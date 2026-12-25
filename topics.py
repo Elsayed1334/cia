@@ -10,15 +10,16 @@ PARTS = [
      ('c1-02','خدمات التأكيد وخدمات الاستشارات','Assurance services and advisory services'),
      ('c1-03','الاستقلالية والموضوعية ونموذج الخطوط الثلاثة','Independence, objectivity and the Three Lines Model')]},
    {'k':'B','ar':'الأخلاقيات والمهنية','en':'Ethics and Professionalism','pct':20,'topics':[
-     ('c1-04','النزاهة والموضوعية والعناية المهنية الواجبة والسرية','Integrity, objectivity, due professional care and confidentiality')]},
+     ('c1-04','النزاهة والموضوعية وحماية الموضوعية','Integrity, objectivity and safeguarding objectivity'),
+     ('c1-05','الكفاءة والعناية المهنية الواجبة والسرية','Competency, due professional care and confidentiality')]},
    {'k':'C','ar':'الحوكمة وإدارة المخاطر والرقابة','en':'Governance, Risk Management, and Control','pct':30,'topics':[
-     ('c1-05','حوكمة المنشأة وثقافة الرقابة والامتثال','Organizational governance, culture and compliance'),
-     ('c1-06','إدارة المخاطر: الأنواع والدورة والاستجابات','Risk management: types, cycle and responses'),
-     ('c1-07','الضوابط الداخلية: الأنواع والتصميم والفعالية','Internal controls: types, design and effectiveness')]},
+     ('c1-06','حوكمة المنشأة وثقافة الرقابة والامتثال','Organizational governance, culture and compliance'),
+     ('c1-07','إدارة المخاطر: الأنواع والدورة والاستجابات','Risk management: types, cycle and responses'),
+     ('c1-08','الضوابط الداخلية: الأنواع والتصميم والفعالية','Internal controls: types, design and effectiveness')]},
    {'k':'D','ar':'مخاطر الغش','en':'Fraud Risks','pct':15,'topics':[
-     ('c1-08','مثلث الغش وأنماط الغش ومؤشرات الخطر','The fraud triangle, fraud schemes and red flags'),
-     ('c1-09','إدارة مخاطر الغش والضوابط الوقائية والكشفية','Fraud risk management, preventive and detective controls'),
-     ('c1-10','التحقيق في الغش وأدوار المراجع الداخلي','Fraud investigation and the internal auditor’s role')]},
+     ('c1-09','مثلث الغش وأنماط الغش ومؤشرات الخطر','The fraud triangle, fraud schemes and red flags'),
+     ('c1-10','إدارة مخاطر الغش والضوابط الوقائية والكشفية','Fraud risk management, preventive and detective controls'),
+     ('c1-11','التحقيق في الغش وأدوار المراجع الداخلي','Fraud investigation and the internal auditor’s role')]},
   ]},
  {'n':2,'ar':'الجزء الثاني: تنفيذ مهمة المراجعة الداخلية','en':'Part 2: Internal Audit Engagement',
   'sections':[

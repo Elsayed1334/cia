@@ -8,6 +8,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://cia.itqan-ifrs.com'
 
 def esc(t): return html.escape(str(t), quote=False)
+AR_D='٠١٢٣٤٥٦٧٨٩'
+def ad(n): return ''.join(AR_D[int(c)] for c in str(n))
 def published(slug): return os.path.exists(os.path.join(ROOT, slug + '.html'))
 
 def card(ar, en, href, note_ar='', note_en=''):
@@ -31,7 +33,7 @@ def gen_index():
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
-    body.append('</div><p class="fine"><span class="ar">%d موضوعًا في المنهج · %d منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (total, pub, total, pub))
+    body.append('</div><p class="fine"><span class="ar">%d موضوعًا في المنهج · %d منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (ad(total), ad(pub), total, pub))
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
@@ -84,9 +86,9 @@ def gen_plan():
     weeks = [
         ('١', 'الجزء ١ · أ', 'طبيعة المراجعة الداخلية والميثاق وخدمات التأكيد', 'c1-01'),
         ('٢', 'الجزء ١ · أ', 'الاستقلالية والموضوعية والخطوط الثلاثة', 'c1-03'),
-        ('٣', 'الجزء ١ · ب', 'الأخلاقيات والعناية المهنية والسرية', 'c1-04'),
-        ('٤', 'الجزء ١ · ج', 'الحوكمة والثقافة والمخاطر', 'c1-05'),
-        ('٥', 'الجزء ١ · ج د', 'الضوابط الداخلية ومخاطر الغش', 'c1-07'),
+        ('٣', 'الجزء ١ · ب', 'النزاهة والموضوعية والعناية المهنية والسرية', 'c1-04'),
+        ('٤', 'الجزء ١ · ج', 'الحوكمة والثقافة والمخاطر', 'c1-06'),
+        ('٥', 'الجزء ١ · ج د', 'الضوابط الداخلية ومخاطر الغش', 'c1-08'),
         ('٦', 'الجزء ٢ · أ', 'أهداف المهمة وتقييم المخاطر وبرنامج العمل', 'c2-01'),
         ('٧', 'الجزء ٢ · ب', 'الأدلة والتحليلات والنتائج وأوراق العمل', 'c2-04'),
         ('٨', 'الجزء ٢ · ج', 'الإشراف والتواصل', 'c2-08'),
