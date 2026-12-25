@@ -1,0 +1,1361 @@
+{
+ "topic": "c3-03",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "بماذا ترتبط استراتيجية المراجعة الداخلية؟",
+    "en": "What does internal audit strategy align with?"
+   },
+   "o": [
+    {
+     "ar": "أهداف الإدارة الشخصية",
+     "en": "Individual managers’ goals"
+    },
+    {
+     "ar": "استراتيجية المنشأة وأهدافها والمخاطر التي تواجهها",
+     "en": "The organization’s strategy, objectives and risks"
+    },
+    {
+     "ar": "ميزانية المراجعة",
+     "en": "The audit budget"
+    },
+    {
+     "ar": "عدد المراجعين",
+     "en": "Auditor headcount"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستراتيجية تُشتق من استراتيجية المنشأة وأهدافها ومخاطرها.",
+    "en": "Strategy derives from the organization’s strategy, objectives and risks."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "من هم أصحاب المصلحة الرئيسيون للمراجعة الداخلية؟",
+    "en": "Who are internal audit’s main stakeholders?"
+   },
+   "o": [
+    {
+     "ar": "الفريق فقط",
+     "en": "The team only"
+    },
+    {
+     "ar": "المجلس والإدارة العليا والمراجع الخارجي والجهات التنظيمية",
+     "en": "The board, senior management, the external auditor and regulators"
+    },
+    {
+     "ar": "العملاء",
+     "en": "Customers"
+    },
+    {
+     "ar": "الموردون",
+     "en": "Suppliers"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أصحاب المصلحة يشملون المجلس والإدارة والمراجع الخارجي والجهات التنظيمية.",
+    "en": "Stakeholders include the board, management, the external auditor and regulators."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أحيانًا",
+     "en": "Sometimes"
+    },
+    {
+     "ar": "أحيانًا"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "لمن يُبلّغ رئيس المراجعة الداخلية التنفيذي وظيفيًا؟",
+    "en": "To whom does the CAE report functionally?"
+   },
+   "o": [
+    {
+     "ar": "المدير المالي",
+     "en": "The CFO"
+    },
+    {
+     "ar": "المجلس أو لجنة المراجعة",
+     "en": "The board or audit committee"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    },
+    {
+     "ar": "إدارة الموارد البشرية",
+     "en": "HR"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ الوظيفي للمجلس أو لجنة المراجعة لضمان الاستقلال.",
+    "en": "Functional reporting to the board or audit committee secures independence."
+   },
+   "x": [
+    {
+     "ar": "يضعف الاستقلال",
+     "en": "Weakens independence"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الهدف من تحليل أصحاب المصلحة؟",
+    "en": "What is the purpose of stakeholder analysis?"
+   },
+   "o": [
+    {
+     "ar": "ترتيب الأسماء",
+     "en": "Listing names"
+    },
+    {
+     "ar": "فهم التوقعات والتأثير وتحديد أسلوب التواصل",
+     "en": "Understanding expectations and influence to shape communication"
+    },
+    {
+     "ar": "تقليل الاجتماعات",
+     "en": "Fewer meetings"
+    },
+    {
+     "ar": "تحديد الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل يفهم التوقعات والتأثير ويحدد التواصل.",
+    "en": "Analysis clarifies expectations, influence and communication."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يعرفه المجلس عن المراجعة الداخلية؟",
+    "en": "What should the board know about internal audit?"
+   },
+   "o": [
+    {
+     "ar": "التفاصيل اليومية",
+     "en": "Daily detail"
+    },
+    {
+     "ar": "الميثاق والاستقلال والخطة والموارد والنتائج والمخاطر",
+     "en": "Charter, independence, plan, resources, results and risks"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "الميزانية فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المجلس يحتاج الميثاق والاستقلال والخطة والموارد والنتائج.",
+    "en": "The board needs charter, independence, plan, resources and results."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما فجوة التوقعات في المراجعة الداخلية؟",
+    "en": "What is the expectations gap in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "نقص الميزانية",
+     "en": "A budget shortfall"
+    },
+    {
+     "ar": "اختلاف ما يتوقعه أصحاب المصلحة عن دور المراجعة الفعلي",
+     "en": "The difference between stakeholder expectations and the actual role"
+    },
+    {
+     "ar": "نقص التدريب",
+     "en": "A training gap"
+    },
+    {
+     "ar": "تأخر التقارير",
+     "en": "Late reports"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة هي تباعد التوقعات عن الدور الفعلي وتُعالج بالتواصل والتوعية.",
+    "en": "The gap is expectation versus actual role, closed by communication and education."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "عرض"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تُبنى الثقة مع الإدارة؟",
+    "en": "How is trust built with management?"
+   },
+   "o": [
+    {
+     "ar": "بالتقارير المفاجئة",
+     "en": "By surprise reports"
+    },
+    {
+     "ar": "بالموضوعية والعدالة والدقة والتواصل المبكر والتركيز على التحسين",
+     "en": "Objectivity, fairness, accuracy, early communication and a focus on improvement"
+    },
+    {
+     "ar": "بالتكتم",
+     "en": "By secrecy"
+    },
+    {
+     "ar": "بالإفراط في الملاحظات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثقة تُبنى بالموضوعية والعدالة والدقة والتواصل والتحسين.",
+    "en": "Trust is built on objectivity, fairness, accuracy, communication and improvement."
+   },
+   "x": [
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يحدد تفويض المراجعة الداخلية؟",
+    "en": "What establishes internal audit’s mandate?"
+   },
+   "o": [
+    {
+     "ar": "رأي المدير المالي",
+     "en": "The CFO’s view"
+    },
+    {
+     "ar": "الميثاق المعتمد من المجلس",
+     "en": "The charter approved by the board"
+    },
+    {
+     "ar": "العقد",
+     "en": "A contract"
+    },
+    {
+     "ar": "السياسة الداخلية للإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق المعتمد من المجلس هو مصدر التفويض.",
+    "en": "The board-approved charter is the source of the mandate."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تُدار العلاقة مع المراجع الخارجي؟",
+    "en": "How is the relationship with the external auditor managed?"
+   },
+   "o": [
+    {
+     "ar": "بلا تواصل",
+     "en": "No contact"
+    },
+    {
+     "ar": "بتنسيق التخطيط وتبادل المعلومات مع حفظ الاستقلال",
+     "en": "Coordinating planning and sharing information while preserving independence"
+    },
+    {
+     "ar": "بتسليم الملفات كاملة",
+     "en": "Handing over all files"
+    },
+    {
+     "ar": "بالتنافس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنسيق وتبادل المعلومات يحفظان الاستقلال ويقللان التكرار.",
+    "en": "Coordination and information sharing preserve independence and cut duplication."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن تتضمنه رسالة التوعية بدور المراجعة الداخلية؟",
+    "en": "What should awareness communication about internal audit cover?"
+   },
+   "o": [
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "الغرض والصلاحيات وحدود الدور وكيفية التواصل",
+     "en": "Purpose, authority, role boundaries and how to engage"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "The budget"
+    },
+    {
+     "ar": "الجدول"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوعية توضح الغرض والصلاحيات والحدود والتواصل.",
+    "en": "Awareness sets purpose, authority, boundaries and contact."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف يتعامل رئيس المراجعة الداخلية التنفيذي مع توقعات غير واقعية من الإدارة؟",
+    "en": "How does the CAE handle unrealistic management expectations?"
+   },
+   "o": [
+    {
+     "ar": "القبول",
+     "en": "Accept them"
+    },
+    {
+     "ar": "التوضيح والتفاوض وإعادة تأطير الدور والتصعيد عند الحاجة",
+     "en": "Clarify, negotiate, reframe the role and escalate if needed"
+    },
+    {
+     "ar": "الرفض الصامت",
+     "en": "Silently refuse"
+    },
+    {
+     "ar": "التجاهل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوقعات تُدار بالتوضيح والتفاوض وإعادة التأطير والتصعيد.",
+    "en": "Expectations are managed by clarification, negotiation, reframing and escalation."
+   },
+   "x": [
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "يضر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما أهمية إبلاغ المجلس بالمخاطر الناشئة؟",
+    "en": "Why inform the board of emerging risks?"
+   },
+   "o": [
+    {
+     "ar": "لا أهمية",
+     "en": "It is not important"
+    },
+    {
+     "ar": "لدعم القرار الاستراتيجي والاستعداد قبل تحقق الخطر",
+     "en": "To support strategic decisions and prepare before the risk materialises"
+    },
+    {
+     "ar": "لتقليل العمل",
+     "en": "To reduce work"
+    },
+    {
+     "ar": "للتقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ المبكر يدعم الاستعداد والقرار.",
+    "en": "Early communication supports readiness and decisions."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تُستخدم استبيانات رضا أصحاب المصلحة؟",
+    "en": "How are stakeholder satisfaction surveys used?"
+   },
+   "o": [
+    {
+     "ar": "للعرض",
+     "en": "For show"
+    },
+    {
+     "ar": "لقياس الفاعلية وتحديد فرص التحسين في التواصل والخدمة",
+     "en": "To measure effectiveness and identify communication and service improvements"
+    },
+    {
+     "ar": "لمعاقبة الفريق",
+     "en": "To punish staff"
+    },
+    {
+     "ar": "لتقليل الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستبيانات تقيس الفاعلية وتكشف فرص التحسين.",
+    "en": "Surveys measure effectiveness and reveal improvement opportunities."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه الاستقلال في علاقة المراجعة بالإدارة؟",
+    "en": "What does independence mean in the relationship with management?"
+   },
+   "o": [
+    {
+     "ar": "عدم التواصل",
+     "en": "No contact"
+    },
+    {
+     "ar": "عدم الخضوع لسلطة الإدارة في تنفيذ العمل وإبلاغ النتائج",
+     "en": "Not being subject to management direction in performing work and reporting results"
+    },
+    {
+     "ar": "عدم المشاركة في الاجتماعات",
+     "en": "Not attending meetings"
+    },
+    {
+     "ar": "عدم قبول الملاحظات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستقلال يعني عدم الخضوع لتوجيه الإدارة في العمل والإبلاغ.",
+    "en": "Independence means freedom from management direction over work and reporting."
+   },
+   "x": [
+    {
+     "ar": "غير عملي",
+     "en": "Impractical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تُبنى خطة التواصل السنوية؟",
+    "en": "How is an annual communication plan built?"
+   },
+   "o": [
+    {
+     "ar": "عشوائيًا",
+     "en": "Randomly"
+    },
+    {
+     "ar": "بتحديد الجمهور والرسائل والقنوات والتوقيت والمسؤول",
+     "en": "Defining audiences, messages, channels, timing and owners"
+    },
+    {
+     "ar": "بالبريد فقط",
+     "en": "Email only"
+    },
+    {
+     "ar": "بالاجتماعات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خطة التواصل تحدد الجمهور والرسالة والقناة والتوقيت والمسؤول.",
+    "en": "A communication plan sets audience, message, channel, timing and owner."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما المطلوب عند إعداد الاستراتيجية لعدة سنوات؟",
+    "en": "What is needed in a multi-year strategy?"
+   },
+   "o": [
+    {
+     "ar": "الأهداف فقط",
+     "en": "Objectives only"
+    },
+    {
+     "ar": "الرؤية والأهداف والمبادرات والمخاطر والموارد والمؤشرات",
+     "en": "Vision, objectives, initiatives, risks, resources and metrics"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الجدول"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستراتيجية تشمل الرؤية والأهداف والمبادرات والمخاطر والموارد والمؤشرات.",
+    "en": "Strategy covers vision, objectives, initiatives, risks, resources and metrics."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "لماذا يجب أن يعتمد المجلس ميثاق المراجعة الداخلية؟",
+    "en": "Why must the board approve the internal audit charter?"
+   },
+   "o": [
+    {
+     "ar": "للشكليات",
+     "en": "For form"
+    },
+    {
+     "ar": "لأنه يمنح التفويض والاستقلال ويحدد النطاق والمسؤوليات",
+     "en": "Because it grants mandate and independence and defines scope and responsibilities"
+    },
+    {
+     "ar": "لتقليل العمل",
+     "en": "To reduce work"
+    },
+    {
+     "ar": "لتحديد الراتب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اعتماد المجلس يمنح التفويض والاستقلال ويحدد النطاق.",
+    "en": "Board approval grants mandate, independence and scope."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تتعامل المراجعة الداخلية مع الجهات التنظيمية؟",
+    "en": "How does internal audit engage regulators?"
+   },
+   "o": [
+    {
+     "ar": "بلا تواصل",
+     "en": "No contact"
+    },
+    {
+     "ar": "بفهم المتطلبات ودعم الالتزام والتنسيق عبر القنوات الرسمية",
+     "en": "By understanding requirements, supporting compliance and coordinating through official channels"
+    },
+    {
+     "ar": "بالمخالفة",
+     "en": "By non-compliance"
+    },
+    {
+     "ar": "بالتكتم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعامل مع الجهات التنظيمية يمر بالقنوات الرسمية وفهم المتطلبات.",
+    "en": "Regulator engagement runs through official channels and clear requirements."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الدفاع عن المراجعة الداخلية» (advocacy)؟",
+    "en": "What does advocacy for internal audit mean?"
+   },
+   "o": [
+    {
+     "ar": "التسويق التجاري",
+     "en": "Commercial marketing"
+    },
+    {
+     "ar": "تعزيز فهم دور المراجعة وقيمتها لدى المجلس والإدارة",
+     "en": "Promoting understanding of internal audit’s role and value to board and management"
+    },
+    {
+     "ar": "الترويج للمنتجات",
+     "en": "Promoting products"
+    },
+    {
+     "ar": "الدعاية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفاع يعني تعزيز فهم الدور والقيمة لدى أصحاب المصلحة.",
+    "en": "Advocacy promotes understanding of the role and value among stakeholders."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما المطلوب إذا تعارض طلب الإدارة مع ميثاق المراجعة؟",
+    "en": "What if a management request conflicts with the charter?"
+   },
+   "o": [
+    {
+     "ar": "التنفيذ",
+     "en": "Comply"
+    },
+    {
+     "ar": "الرفض التوضيحي والتصعيد إلى المجلس",
+     "en": "Decline with explanation and escalate to the board"
+    },
+    {
+     "ar": "التنفيذ مع تحفظ",
+     "en": "Comply with a caveat"
+    },
+    {
+     "ar": "التأجيل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق يعلو على الطلب، ويُصعَّد النزاع للمجلس.",
+    "en": "The charter prevails; the conflict escalates to the board."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "غير حاسم"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف تُدمج المخاطر الناشئة في الاستراتيجية؟",
+    "en": "How are emerging risks embedded in strategy?"
+   },
+   "o": [
+    {
+     "ar": "لا تُدمج",
+     "en": "They are not"
+    },
+    {
+     "ar": "بمراقبة المصادر الخارجية والداخلية وتحديث التقييم دوريًا",
+     "en": "By monitoring external and internal sources and refreshing assessment periodically"
+    },
+    {
+     "ar": "بعد تحقق الخطر",
+     "en": "After the risk materialises"
+    },
+    {
+     "ar": "بالتقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطر الناشئة تُراقب وتُحدَّث ضمن التقييم الدوري.",
+    "en": "Emerging risks are monitored and refreshed in periodic assessment."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يقوّي مصداقية المراجعة الداخلية أمام أصحاب المصلحة؟",
+    "en": "What strengthens internal audit’s credibility with stakeholders?"
+   },
+   "o": [
+    {
+     "ar": "التقارير الطويلة",
+     "en": "Long reports"
+    },
+    {
+     "ar": "الدقة والموضوعية والشفافية والالتزام بالمعايير",
+     "en": "Accuracy, objectivity, transparency and conformance with the Standards"
+    },
+    {
+     "ar": "الحجم",
+     "en": "Size"
+    },
+    {
+     "ar": "قِدَم الفريق",
+     "en": "Team tenure"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المصداقية من الدقة والموضوعية والشفافية والالتزام بالمعايير.",
+    "en": "Credibility comes from accuracy, objectivity, transparency and conformance."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف يتعاون رئيس المراجعة الداخلية التنفيذي مع بقية وظائف الرقابة؟",
+    "en": "How does the CAE work with other assurance functions?"
+   },
+   "o": [
+    {
+     "ar": "بلا تنسيق",
+     "en": "No coordination"
+    },
+    {
+     "ar": "بتنسيق التغطية وتقليل الازدواجية ومشاركة الفهم",
+     "en": "Coordinating coverage, reducing duplication and sharing understanding"
+    },
+    {
+     "ar": "بالتبعية",
+     "en": "By subordination"
+    },
+    {
+     "ar": "بالتنافس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنسيق يقلل الازدواجية ويحسن التغطية الكلية.",
+    "en": "Coordination reduces duplication and improves total coverage."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يضعف الاستقلال",
+     "en": "Weakens independence"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما المطلوب لتعزيز قيمة المراجعة الداخلية لدى الإدارة؟",
+    "en": "What enhances internal audit’s value to management?"
+   },
+   "o": [
+    {
+     "ar": "التركيز على الأخطاء الصغيرة",
+     "en": "Focus on trivia"
+    },
+    {
+     "ar": "التركيز على المخاطر الجوهرية وتقديم توصيات قابلة للتنفيذ",
+     "en": "Focusing on material risks and giving actionable recommendations"
+    },
+    {
+     "ar": "الزيارات المفاجئة",
+     "en": "Surprise visits"
+    },
+    {
+     "ar": "التقارير المتأخرة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تأتي من التركيز على المخاطر الجوهرية والتوصيات القابلة للتنفيذ.",
+    "en": "Value comes from material risk focus and actionable recommendations."
+   },
+   "x": [
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "يضر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "كيف يُبلَّغ المجلس عند تغيّر المخاطر الجوهرية أثناء السنة؟",
+    "en": "How is the board told when material risks change mid-year?"
+   },
+   "o": [
+    {
+     "ar": "في التقرير السنوي فقط",
+     "en": "Only in the annual report"
+    },
+    {
+     "ar": "إبلاغ فوري مع تعديل الخطة والموارد",
+     "en": "Immediate communication with plan and resource adjustment"
+    },
+    {
+     "ar": "بلا إبلاغ",
+     "en": "No communication"
+    },
+    {
+     "ar": "بعد سنة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التغيّر الجوهري يستدعي إبلاغًا فوريًا وتعديل الخطة.",
+    "en": "Material change calls for immediate communication and plan adjustment."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
