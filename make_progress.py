@@ -89,7 +89,7 @@ JS = '''
     var best=bestFor(p), last=lastFor(p);
     var head='<h3><span class="ar">'+ (p===1?'الجزء الأول':p===2?'الجزء الثاني':'الجزء الثالث') +'</span><span class="en">Part '+p+'</span></h3>';
     var summ='<div class="calc">'+
-      '<div class="cl"><span><span class="ar">المواضيع المقروءة</span><span class="en">Topics read</span></span><b>'+rd+' / '+ts.length+'</b></div>'+
+      '<div class="cl"><span><span class="ar">المواضيع المقروءة</span><span class="en">Topics read</span></span><b>'+L(rd+' / '+ts.length)+'</b></div>'+
       '<div class="cl"><span><span class="ar">أفضل نتيجة محاكي</span><span class="en">Best mock score</span></span><b>'+(best===null?'—':L(best+'%'))+'</b></div>'+
       '<div class="cl"><span><span class="ar">آخر محاولة</span><span class="en">Last attempt</span></span><b>'+(last? L(new Date(last.ts).toLocaleDateString() + ' — ' + last.pct + '%') : '—')+'</b></div></div>'+
       '<div class="bar"><i style="width:'+pct+'%"></i></div>';
