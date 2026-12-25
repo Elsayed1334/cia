@@ -1,0 +1,623 @@
+{
+ "topic": "mixed-c3a",
+ "questions": [
+  {
+   "p": 2,
+   "s": "c2-08",
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "ما الذي يحدد مستوى الإشراف المطلوب على عضو فريق؟",
+    "en": "What determines the supervision level for a team member?"
+   },
+   "o": [
+    {
+     "ar": "عمره الوظيفي",
+     "en": "Tenure"
+    },
+    {
+     "ar": "خبرته ومهاراته وتعقيد المهمة والمخاطر",
+     "en": "Experience, skills, engagement complexity and risk"
+    },
+    {
+     "ar": "عدد ساعات العمل",
+     "en": "Working hours"
+    },
+    {
+     "ar": "طلب العضو",
+     "en": "The member’s request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف يتناسب مع الكفاءة والمخاطر، فيزيد للجدد والمهام المعقدة.",
+    "en": "Supervision scales with competence and risk, increasing for newcomers and complex work."
+   },
+   "x": [
+    {
+     "ar": "العمر الوظيفي مؤشر جزئي.",
+     "en": "Tenure is partial."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الساعات ليست معيارًا.",
+     "en": "Hours are not the test."
+    },
+    {
+     "ar": "الطلب لا يحدد المستوى.",
+     "en": "Request does not set the level."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "ما أفضل توقيت للتواصل مع أصحاب المصلحة حول سير المهمة؟",
+    "en": "When is the best time to communicate engagement progress to stakeholders?"
+   },
+   "o": [
+    {
+     "ar": "عند الانتهاء فقط",
+     "en": "Only at the end"
+    },
+    {
+     "ar": "في نقاط محددة مخططة وعند أي تغير جوهري",
+     "en": "At planned checkpoints and on any material change"
+    },
+    {
+     "ar": "عند حدوث مشكلة فقط",
+     "en": "Only when a problem arises"
+    },
+    {
+     "ar": "أسبوعيًا بلا استثناء",
+     "en": "Weekly without exception"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التواصل المخطط والاستثنائي يحفظ التوقعات ويمنع المفاجآت في التقرير النهائي.",
+    "en": "Planned and event-driven communication manages expectations and prevents end-of-engagement surprises."
+   },
+   "x": [
+    {
+     "ar": "النهاية وحدها متأخرة.",
+     "en": "Only at the end is too late."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المشاكل فقط ناقص.",
+     "en": "Problems only is incomplete."
+    },
+    {
+     "ar": "الدورية بلا معنى تستهلك الوقت.",
+     "en": "Purposeless cadence wastes time."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "ما مضمون «اجتماع الافتتاح» مع الإدارة؟",
+    "en": "What does an opening meeting with management cover?"
+   },
+   "o": [
+    {
+     "ar": "إصدار النتائج",
+     "en": "Issuing findings"
+    },
+    {
+     "ar": "تأكيد الأهداف والنطاق والجدول ومسؤوليات الأطراف",
+     "en": "Confirming objectives, scope, timetable and responsibilities"
+    },
+    {
+     "ar": "توقيع التقرير",
+     "en": "Signing the report"
+    },
+    {
+     "ar": "مناقشة المكافآت",
+     "en": "Discussing bonuses"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الافتتاح يوحد التوقعات ويقلل العوائق، أما النتائج فتُناقش في الإقفال.",
+    "en": "The opening aligns expectations and reduces friction, while findings belong to the closing."
+   },
+   "x": [
+    {
+     "ar": "النتائج لاحقًا.",
+     "en": "Findings come later."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع في النهاية.",
+     "en": "Signing happens at the end."
+    },
+    {
+     "ar": "المكافآت خارج النطاق.",
+     "en": "Bonuses are out of scope."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "كيف يُعالج خلاف بين عضو الفريق ورأي المشرف في الاستنتاج؟",
+    "en": "How is a disagreement between a team member and the supervisor over a conclusion resolved?"
+   },
+   "o": [
+    {
+     "ar": "بتجاهل رأي العضو دائمًا",
+     "en": "Always ignore the member"
+    },
+    {
+     "ar": "بمناقشة الأدلة والوصول إلى استنتاج مدعوم مع توثيق الاختلاف عند بقائه",
+     "en": "Discuss the evidence and reach a supported conclusion, documenting residual disagreement"
+    },
+    {
+     "ar": "بإلغاء الملاحظة",
+     "en": "Drop the finding"
+    },
+    {
+     "ar": "بتحويل الأمر للعميل",
+     "en": "Refer to the client"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم يتبع الأدلة، ويُوثق الخلاف المهني ليبقى أثرًا للقرار.",
+    "en": "Judgment follows evidence, with professional disagreement documented."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف الحكم المهني.",
+     "en": "Ignoring breaches judgment."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير مبرر.",
+     "en": "Dropping is unjustified."
+    },
+    {
+     "ar": "العميل ليس مرجعًا للخلاف.",
+     "en": "The client is not the arbiter."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "ما الذي يضمن إدارة فريق متعددة المهام في وقت واحد؟",
+    "en": "What supports managing a team across concurrent engagements?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الساعات فقط",
+     "en": "Only more hours"
+    },
+    {
+     "ar": "تخصيص موارد واقعي وجدول زمني ومتابعة تقدم دورية",
+     "en": "Realistic resourcing, scheduling and periodic progress monitoring"
+    },
+    {
+     "ar": "تقليل عدد الأعضاء",
+     "en": "Fewer members"
+    },
+    {
+     "ar": "إلغاء الإشراف",
+     "en": "Dropping supervision"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوازن بين الموارد والجداول مع المتابعة يمنع التأخير وتآكل الجودة.",
+    "en": "Balancing resources and schedules with monitoring prevents delay and quality erosion."
+   },
+   "x": [
+    {
+     "ar": "الساعات الزائدة تنهك الفريق.",
+     "en": "Extra hours burn out the team."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقليل يزيد الضغط.",
+     "en": "Fewer members raises pressure."
+    },
+    {
+     "ar": "إلغاء الإشراف مخالفة.",
+     "en": "Dropping supervision is a breach."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "من يشرف على مزود خدمة خارجي ينفذ جزءًا من خطة المراجعة؟",
+    "en": "Who oversees an external provider performing part of the audit plan?"
+   },
+   "o": [
+    {
+     "ar": "المدير المالي",
+     "en": "The CFO"
+    },
+    {
+     "ar": "رئيس المراجعة الداخلية مع مساءلة أمام لجنة التدقيق",
+     "en": "The chief audit executive, accountable to the audit committee"
+    },
+    {
+     "ar": "المورد نفسه",
+     "en": "The provider itself"
+    },
+    {
+     "ar": "إدارة المشتريات",
+     "en": "Procurement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعانة بمصدر خارجي لا تنقل المسؤولية، فتبقى المساءلة لرئيس المراجعة.",
+    "en": "Outsourcing does not transfer accountability, which stays with the chief audit executive."
+   },
+   "x": [
+    {
+     "ar": "المالي ليس المشرف.",
+     "en": "The CFO is not the overseer."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المورد لا يراجع نفسه.",
+     "en": "The provider cannot oversee itself."
+    },
+    {
+     "ar": "المشتريات تتعاقد لا تشرف.",
+     "en": "Procurement contracts, not oversees."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "ما الذي يجب تقييمه عند اختيار مزود خدمة خارجي؟",
+    "en": "What is assessed when selecting an external provider?"
+   },
+   "o": [
+    {
+     "ar": "السعر فقط",
+     "en": "Price only"
+    },
+    {
+     "ar": "الكفاءة والاستقلالية والموارد والسمعة والقدرة على الالتزام بالمعايير",
+     "en": "Competence, independence, resources, reputation and standards compliance"
+    },
+    {
+     "ar": "قرب المقر",
+     "en": "Office proximity"
+    },
+    {
+     "ar": "عدد العملاء",
+     "en": "Client count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجودة والاستقلالية والموارد تحدد القدرة على تقديم تأكيد موثوق، والسعر وحده مضلل.",
+    "en": "Quality, independence and resources determine reliable assurance; price alone misleads."
+   },
+   "x": [
+    {
+     "ar": "السعر وحده مضلل.",
+     "en": "Price alone misleads."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القرب ليس معيار جودة.",
+     "en": "Proximity is not quality."
+    },
+    {
+     "ar": "عدد العملاء مؤشر جزئي.",
+     "en": "Client count is partial."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الاستعانة بمصدر خارجي مقبولة؟",
+    "en": "What makes outsourcing internal audit work acceptable?"
+   },
+   "o": [
+    {
+     "ar": "نقل المسؤولية الكاملة",
+     "en": "Transferring full responsibility"
+    },
+    {
+     "ar": "بقاء التوجيه والإشراف والمساءلة داخل المراجعة الداخلية",
+     "en": "Keeping direction, oversight and accountability within internal audit"
+    },
+    {
+     "ar": "إلغاء مراجعة الجودة",
+     "en": "Removing quality review"
+    },
+    {
+     "ar": "تجاوز الميثاق",
+     "en": "Bypassing the charter"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعانة أداة موارد لا نقل مسؤولية، فتبقى المراجعة مسيطرة على التخطيط والإشراف والتقارير.",
+    "en": "Sourcing is a resourcing tool, not a transfer of responsibility; audit keeps planning, oversight and reporting."
+   },
+   "x": [
+    {
+     "ar": "نقل المسؤولية غير جائز.",
+     "en": "Transferring responsibility is not allowed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مراجعة الجودة ضرورية.",
+     "en": "Quality review is essential."
+    },
+    {
+     "ar": "الميثاق يبقى مرجعًا.",
+     "en": "The charter still governs."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "ex": true,
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "مزود خارجي سيقوم بمراجعة إدارة يعمل فيها شريك مؤسسه مستشارًا سابقًا لمدة سنتين. وما الأنسب؟",
+    "en": "An external provider would audit a function where its partner was a consultant until two years ago. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "الإسناد دون تقييم",
+     "en": "Assign without assessment"
+    },
+    {
+     "ar": "تقييم التعارض وتطبيق ضمانات أو إسناد المهمة لمزود آخر",
+     "en": "Assess the conflict and apply safeguards or assign another provider"
+    },
+    {
+     "ar": "إلغاء المهمة من الخطة",
+     "en": "Drop the engagement from the plan"
+    },
+    {
+     "ar": "الإسناد بشرط الإفصاح في التقرير فقط",
+     "en": "Assign with disclosure in the report only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العمل الاستشاري السابق يهدد الموضوعية، فالمطلوب تقييم وضمانات أو مزود بديل.",
+    "en": "Prior consulting threatens objectivity, requiring assessment, safeguards or another provider."
+   },
+   "x": [
+    {
+     "ar": "الإسناد بلا تقييم مخالفة.",
+     "en": "Unassessed assignment is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء ليس العلاج الوحيد.",
+     "en": "Cancelling is not the only remedy."
+    },
+    {
+     "ar": "الإفصاح وحده لا يكفي.",
+     "en": "Disclosure alone is insufficient."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "ex": true,
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "خطة المراجعة تتطلب ٤,٠٠٠ ساعة، والطاقم الداخلي يوفر ٢,٨٠٠ ساعة فقط، وسعر الساعة الخارجية ٣٠٠. وما التقدير الأدنى لميزانية الاستعانة؟",
+    "en": "The audit plan needs 4,000 hours, staff supply 2,800 hours and the external rate is 300 per hour. What is the minimum outsourcing budget?"
+   },
+   "o": [
+    {
+     "ar": "٣٦٠,٠٠٠",
+     "en": "360,000"
+    },
+    {
+     "ar": "١,٢٠٠,٠٠٠",
+     "en": "1,200,000"
+    },
+    {
+     "ar": "٨٤٠,٠٠٠",
+     "en": "840,000"
+    },
+    {
+     "ar": "٢٠٠,٠٠٠",
+     "en": "200,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الفجوة = ٤,٠٠٠ − ٢,٨٠٠ = ١,٢٠٠ ساعة × ٣٠٠ = ٣٦٠,٠٠٠.",
+    "en": "The gap is 1,200 hours at 300, giving 360,000."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١,٢٠٠,٠٠٠ يستخدم كل الساعات.",
+     "en": "1,200,000 uses all hours."
+    },
+    {
+     "ar": "٨٤٠,٠٠٠ يحسب ٢,٨٠٠ ساعة.",
+     "en": "840,000 prices internal hours."
+    },
+    {
+     "ar": "٢٠٠,٠٠٠ لا يتسق.",
+     "en": "200,000 does not follow."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمو الخدمة الخارجيون",
+    "en": "Managing internal audit operations and external service providers"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه عقد مزود الخدمة الخارجي؟",
+    "en": "What should an external provider contract include?"
+   },
+   "o": [
+    {
+     "ar": "السعر فقط",
+     "en": "Price only"
+    },
+    {
+     "ar": "النطاق والتسليمات والمعايير والسرية والملكية والجودة",
+     "en": "Scope, deliverables, standards, confidentiality, ownership and quality"
+    },
+    {
+     "ar": "جدول اجتماعات",
+     "en": "A meeting schedule"
+    },
+    {
+     "ar": "شروط تسويقية",
+     "en": "Marketing terms"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العقد يحمي الجودة والسرية وحقوق المنشأة في المخرجات ويحدد معايير الأداء.",
+    "en": "The contract protects quality, confidentiality and ownership while setting performance standards."
+   },
+   "x": [
+    {
+     "ar": "السعر وحده ناقص.",
+     "en": "Price alone is incomplete."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاجتماعات تفصيل تشغيلي.",
+     "en": "Meetings are operational."
+    },
+    {
+     "ar": "التسويق غير ذي صلة.",
+     "en": "Marketing is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
