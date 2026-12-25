@@ -193,7 +193,7 @@ def patch_pages():
             if '<div class="printfoot">' in s:
                 s = s.replace('<div class="printfoot">', mark + '<div class="printfoot">', 1)
                 n_mark += 1
-        if 'href="progress.html"' not in s:
+        if 'class="l" href="progress.html"' not in s:
             s = s.replace('<a class="l" href="mock.html"><span class="ar">المحاكي</span><span class="en">Mock exam</span></a>',
                           '<a class="l" href="mock.html"><span class="ar">المحاكي</span><span class="en">Mock exam</span></a>' + NAV_LINK_TOP, 1)
             s = s.replace('<a href="mock.html"><span class="ar">محاكي الامتحان</span><span class="en">Mock exam</span></a>',
