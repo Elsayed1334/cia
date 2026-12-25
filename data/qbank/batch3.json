@@ -1,0 +1,574 @@
+{
+ "topic": "mixed-c1c",
+ "questions": [
+  {
+   "p": 1,
+   "s": "c1-02",
+   "ex": true,
+   "d": {
+    "ar": "خدمات التأكيد وخدمات الاستشارات",
+    "en": "Assurance services and advisory services"
+   },
+   "q": {
+    "ar": "طلب المدير التنفيذي من المراجع الداخلي تنفيذ مهمة استشارية لتصميم نظام رقابة جديد ثم مراجعته بعد سنة. وما الأنسب؟",
+    "en": "The CEO asks internal audit for advisory work designing a new control system, then to audit it a year later. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "قبول المهمتين",
+     "en": "Accept both"
+    },
+    {
+     "ar": "قبول الاستشارة بشرط عدم مراجعة ما صممه المراجع نفسه، مع الإفصاح وتقييم الموضوعية",
+     "en": "Accept the advisory work provided the auditor does not later audit its own design, with disclosure and objectivity assessment"
+    },
+    {
+     "ar": "رفض الاستشارة دائمًا",
+     "en": "Always decline advisory work"
+    },
+    {
+     "ar": "قبول الاستشارة والمراجعة مع إفصاح شفهي",
+     "en": "Accept both with an oral caveat"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستشارة مسموحة إن لم تتحول إلى مسؤولية إدارية ولم يراجع المراجع عمله، فالتصميم يمنع التأكيد اللاحق عليه.",
+    "en": "Advisory work is allowed if it creates no management responsibility and is not later self-audited, as design bars later assurance."
+   },
+   "x": [
+    {
+     "ar": "قبول المهمتين يفسد التأكيد.",
+     "en": "Accepting both impairs assurance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض الدائم يخالف الدور.",
+     "en": "A blanket refusal contradicts the role."
+    },
+    {
+     "ar": "الإفصاح الشفهي لا يكفي.",
+     "en": "Oral caveats are insufficient."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-02",
+   "ex": true,
+   "d": {
+    "ar": "خدمات التأكيد وخدمات الاستشارات",
+    "en": "Assurance services and advisory services"
+   },
+   "q": {
+    "ar": "خلال مهمة استشارية عن نظام الرواتب لاحظ المراجع تحويلات مزدوجة لموظفين. وما التصرف الأنسب؟",
+    "en": "During advisory work on payroll, the auditor notices duplicate payments to employees. What is the best course?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها لأن المهمة استشارية",
+     "en": "Ignore them as the work is advisory"
+    },
+    {
+     "ar": "إبلاغ العميل والرئيس المباشر وتقييم ما إذا كانت تستوجب مهمة تأكيد أو تحقيق",
+     "en": "Report to the client and the chief audit executive and assess whether assurance or investigation is needed"
+    },
+    {
+     "ar": "إبلاغ الموظفين المعنيين فقط",
+     "en": "Tell only the affected employees"
+    },
+    {
+     "ar": "تعديل التقرير الاستشاري ليشمل رأيًا",
+     "en": "Turn the advisory report into an opinion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاكتشاف الجوهري يُبلَّغ ولو جاء في مهمة استشارية، ويُقرر بعدها شكل المهمة المناسب، ولا يتحول التقرير إلى رأي تأكيد.",
+    "en": "Material discoveries are reported even from advisory work, with the appropriate engagement form decided afterwards."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف النزاهة.",
+     "en": "Ignoring breaches integrity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إبلاغ الموظفين فقط يضيع المعلومة.",
+     "en": "Telling employees alone loses the information."
+    },
+    {
+     "ar": "تحويل التقرير يخلط الخدمتين.",
+     "en": "Converting the report mixes the services."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-03",
+   "ex": true,
+   "d": {
+    "ar": "الاستقلالية والموضوعية ونموذج الخطوط الثلاثة",
+    "en": "Independence, objectivity and the Three Lines Model"
+   },
+   "q": {
+    "ar": "في نموذج الخطوط الثلاثة، ما موقع المراجعة الداخلية؟",
+    "en": "Under the Three Lines Model, where does internal audit sit?"
+   },
+   "o": [
+    {
+     "ar": "الخط الأول",
+     "en": "The first line"
+    },
+    {
+     "ar": "الخط الثاني",
+     "en": "The second line"
+    },
+    {
+     "ar": "الخط الثالث، يقدم تأكيدًا مستقلًا لمجلس الإدارة",
+     "en": "The third line, providing independent assurance to the board"
+    },
+    {
+     "ar": "خارج النموذج",
+     "en": "Outside the model"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الخط الأول الإدارة التشغيلية، والثاني إدارة المخاطر والامتثال، والثالث المراجعة الداخلية بتأكيد مستقل.",
+    "en": "The first line is operational management, the second risk and compliance functions, and the third internal audit with independent assurance."
+   },
+   "x": [
+    {
+     "ar": "الخط الأول تنفيذي.",
+     "en": "The first line is operational."
+    },
+    {
+     "ar": "الخط الثاني رقابة إدارية.",
+     "en": "The second line is management control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المراجعة جزء من النموذج.",
+     "en": "Audit is part of the model."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-03",
+   "ex": true,
+   "d": {
+    "ar": "الاستقلالية والموضوعية ونموذج الخطوط الثلاثة",
+    "en": "Independence, objectivity and the Three Lines Model"
+   },
+   "q": {
+    "ar": "رئيس المراجعة الداخلية يرفع تقاريره إداريًا للمدير المالي ويجتمع مع لجنة التدقيق مرة سنويًا. وما أهم تحسين؟",
+    "en": "The chief audit executive reports administratively to the CFO and meets the audit committee once a year. What is the most important improvement?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد التقارير",
+     "en": "More frequent reports"
+    },
+    {
+     "ar": "رفع التقارير وظيفيًا للجنة التدقيق مع اجتماعات دورية منتظمة",
+     "en": "Functional reporting to the audit committee with regular meetings"
+    },
+    {
+     "ar": "نقل المراجعة إلى إدارة المخاطر",
+     "en": "Move audit under risk management"
+    },
+    {
+     "ar": "تعيين مدقق خارجي للتقارير",
+     "en": "Appoint an external auditor for reporting"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خط التقارير الوظيفي إلى اللجنة هو الضمانة الأساسية للاستقلالية، والاجتماع السنوي وحده لا يكفي.",
+    "en": "A functional reporting line to the committee is the core safeguard, and one annual meeting is insufficient."
+   },
+   "x": [
+    {
+     "ar": "العدد لا يعالج خط التقارير.",
+     "en": "Frequency does not fix the reporting line."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النقل يخفض الاستقلالية.",
+     "en": "Moving under risk lowers independence."
+    },
+    {
+     "ar": "المدقق الخارجي لا يحل المسألة.",
+     "en": "An external auditor does not solve it."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "ex": true,
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أظهرت استطلاعات الموظفين أن الإبلاغ عن المخالفات يُقابل بالانتقام، وأن الإدارة تتعامل مع المخالفات بتسويات صامتة. وما أهم خطر على الرقابة؟",
+    "en": "Staff surveys show retaliation for reporting breaches and management settling violations quietly. What is the key control risk?"
+   },
+   "o": [
+    {
+     "ar": "خطر على دقة القوائم المالية فقط",
+     "en": "A financial reporting accuracy risk only"
+    },
+    {
+     "ar": "ضعف بيئة الرقابة وارتفاع خطر الغش غير المكتشف",
+     "en": "A weak control environment and elevated undetected fraud risk"
+    },
+    {
+     "ar": "خطر على سمعة الموردين",
+     "en": "A supplier reputation risk"
+    },
+    {
+     "ar": "لا خطر",
+     "en": "No risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانتقام والتسويات الصامتة يخفضان الكشف ويشجعان الغش، فهما ضعف في البيئة الرقابية يسبق كل ضابط آخر.",
+    "en": "Retaliation and quiet settlements suppress detection and encourage fraud, a control environment weakness preceding all other controls."
+   },
+   "x": [
+    {
+     "ar": "الأثر أوسع من القوائم.",
+     "en": "The effect is broader than reporting."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموردون ليسوا محور الخطر.",
+     "en": "Suppliers are not the focus."
+    },
+    {
+     "ar": "نفي الخطر خطأ.",
+     "en": "Denying risk is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-07",
+   "ex": true,
+   "d": {
+    "ar": "إدارة المخاطر: الأنواع والدورة والاستجابات",
+    "en": "Risk management: types, cycle and responses"
+   },
+   "q": {
+    "ar": "منشأة تعمل في سوق واحد ولديها مورد رئيسي واحد وتعمل بنظام تقني واحد قديم. وما تصنيف المخاطر الأنسب؟",
+    "en": "An entity operates in one market, relies on one key supplier and runs one legacy system. What is the best risk characterization?"
+   },
+   "o": [
+    {
+     "ar": "مخاطر منخفضة لتبسيط العمليات",
+     "en": "Low risk through simplicity"
+    },
+    {
+     "ar": "مخاطر تركّز مرتفعة في السوق وسلسلة التوريد والتقنية",
+     "en": "High concentration risk in market, supply chain and technology"
+    },
+    {
+     "ar": "خطر الغش فقط",
+     "en": "Fraud risk only"
+    },
+    {
+     "ar": "خطر السمعة فقط",
+     "en": "Reputation risk only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على مصدر واحد في ثلاثة أبعاد يجعل صدمة واحدة تؤثر في النشاط كله، فالمخاطر مترابطة ومرتفعة.",
+    "en": "Single dependence across three dimensions lets one shock hit the whole operation, so the risks are correlated and high."
+   },
+   "x": [
+    {
+     "ar": "البساطة لا تخفض التركّز.",
+     "en": "Simplicity does not cut concentration."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الغش موضوع مختلف.",
+     "en": "Fraud is different."
+    },
+    {
+     "ar": "السمعة نتيجة لا تصنيف.",
+     "en": "Reputation is a consequence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-08",
+   "ex": true,
+   "d": {
+    "ar": "الضوابط الداخلية: الأنواع والتصميم والفعالية",
+    "en": "Internal controls: types, design and effectiveness"
+   },
+   "q": {
+    "ar": "كيف يُختبر ضابط بشري (اعتماد مدير للمصروفات) للتأكد من فاعليته؟",
+    "en": "How is a manual control such as manager approval of expenses tested for effectiveness?"
+   },
+   "o": [
+    {
+     "ar": "الاكتفاء بوجود السياسة",
+     "en": "Confirming the policy exists"
+    },
+    {
+     "ar": "اختبار عينة من المعاملات للتأكد من الاعتماد قبل الصرف وتوقيته وصلاحيته",
+     "en": "Testing a sample of transactions for approval before payment, its timing and authority"
+    },
+    {
+     "ar": "مقابلة المدير فقط",
+     "en": "Interviewing the manager only"
+    },
+    {
+     "ar": "مراجعة الميزانية",
+     "en": "Reviewing the budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط البشري يُختبر على المعاملات نفسها: هل تم الاعتماد، وهل قبل الصرف، وهل من صاحب صلاحية.",
+    "en": "A manual control is tested on the transactions themselves: approval obtained, before payment, by an authorized person."
+   },
+   "x": [
+    {
+     "ar": "السياسة وصف لا دليل.",
+     "en": "A policy is description, not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المقابلة دليل ضعيف.",
+     "en": "Interview is weak evidence."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "Budget is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "ex": true,
+   "d": {
+    "ar": "مثلث الغش وأنماطه ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "محاسب يرفض الإجازات ويكرر العمل في نهاية كل شهر ويصر على التعامل مع مورد واحد. وما القراءة الأنسب لهذه المؤشرات؟",
+    "en": "A bookkeeper never takes leave, works late at every month end and insists on one supplier. How should these indicators be read?"
+   },
+   "o": [
+    {
+     "ar": "مؤشرات على تفانٍ في العمل",
+     "en": "Signs of dedication"
+    },
+    {
+     "ar": "مؤشرات خطر مترابطة تستوجب اختبارات إضافية على معاملاته",
+     "en": "Correlated red flags warranting extra testing of his transactions"
+    },
+    {
+     "ar": "أمور إدارية لا تخص المراجعة",
+     "en": "Administrative matters outside audit"
+    },
+    {
+     "ar": "دليل قاطع على الغش",
+     "en": "Conclusive proof of fraud"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشرات ترفع الاحتمال ولا تثبت الغش، فتُتبع باختبارات موجهة وتحليل بيانات بدل الاستنتاج المباشر.",
+    "en": "Red flags raise likelihood without proving fraud, so targeted testing and analytics follow rather than conclusions."
+   },
+   "x": [
+    {
+     "ar": "التفاني تفسير محتمل لكنه لا يلغي الخطر.",
+     "en": "Dedication is plausible but does not remove risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموضوع جوهري للمراجعة.",
+     "en": "The matter is material to audit."
+    },
+    {
+     "ar": "الدليل القاطع غير موجود.",
+     "en": "Conclusive proof is absent."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "ex": true,
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "وردت شكوى عن اختلاس محتمل بمبلغ جوهري. وما أول خطوة صحيحة للمراجع الداخلي؟",
+    "en": "A complaint alleges a material embezzlement. What is the internal auditor’s proper first step?"
+   },
+   "o": [
+    {
+     "ar": "مواجهة المشتبه به",
+     "en": "Confront the suspect"
+    },
+    {
+     "ar": "إبلاغ المستوى المخول والحفاظ على الأدلة وتأمين السجلات قبل أي إجراء",
+     "en": "Notify the authorized level, preserve evidence and secure records before acting"
+    },
+    {
+     "ar": "إبلاغ الموظفين جميعًا",
+     "en": "Inform all staff"
+    },
+    {
+     "ar": "تجاهل الشكوى لأنها مجهولة المصدر",
+     "en": "Ignore an anonymous complaint"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحقيق يحتاج تفويضًا وحفظًا للأدلة، والمواجهة المبكرة تتيح إخفاء الأدلة أو تدميرها.",
+    "en": "An investigation needs authorization and evidence preservation, while early confrontation allows destruction of evidence."
+   },
+   "x": [
+    {
+     "ar": "المواجهة المبكرة تفسد التحقيق.",
+     "en": "Early confrontation ruins the inquiry."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإبلاغ العام يضر.",
+     "en": "Broad disclosure harms."
+    },
+    {
+     "ar": "مصدر الشكوى لا يلغي واجب التقييم.",
+     "en": "Source anonymity does not remove the duty to assess."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يميز التحقيق في الغش عن المهمة التأكيدية العادية؟",
+    "en": "What distinguishes a fraud investigation from a normal assurance engagement?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "التحقيق يستهدف واقعة محددة بأدلة إثبات وتفويض خاص وتعاون مع الجهات المختصة",
+     "en": "An investigation targets a specific allegation with evidence of proof, specific authorization and coordination with authorities"
+    },
+    {
+     "ar": "التحقيق أسرع دائمًا",
+     "en": "Investigations are always faster"
+    },
+    {
+     "ar": "التحقيق لا يحتاج توثيقًا",
+     "en": "Investigations need no documentation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحقيق عمل إثباتي بمعايير أدلة أعلى وتفويض واضح، ونتائجه قد تؤدي إلى إجراءات قانونية.",
+    "en": "An investigation is evidentiary with higher proof standards, clear authorization and possible legal consequences."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست سمة.",
+     "en": "Speed is not the trait."
+    },
+    {
+     "ar": "التوثيق ضروري.",
+     "en": "Documentation is essential."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
