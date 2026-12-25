@@ -1,0 +1,625 @@
+{
+ "topic": "mixed-c3b",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يحدد كفاية موارد المراجعة الداخلية؟",
+    "en": "What determines whether internal audit resources are sufficient?"
+   },
+   "o": [
+    {
+     "ar": "عدد الموظفين فقط",
+     "en": "Headcount only"
+    },
+    {
+     "ar": "قدرة الموارد على تغطية الخطة المعتمدة بالكفاءة المطلوبة",
+     "en": "The ability to deliver the approved plan with the required competence"
+    },
+    {
+     "ar": "الميزانية فقط",
+     "en": "Budget only"
+    },
+    {
+     "ar": "رأي المدقق الخارجي",
+     "en": "The external auditor’s view"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تُقاس بقدرة الفريق والمهارات والأدوات على تنفيذ الخطة، ويُبلغ عن أي نقص.",
+    "en": "Sufficiency is the team’s capacity, skills and tools to deliver the plan, with shortfalls reported."
+   },
+   "x": [
+    {
+     "ar": "العدد وحده ناقص.",
+     "en": "Headcount alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية وحدها ناقصة.",
+     "en": "Budget alone is insufficient."
+    },
+    {
+     "ar": "المدقق الخارجي ليس مرجعًا.",
+     "en": "The external auditor is not the reference."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يرفع خطر نقص الموارد؟",
+    "en": "What raises the risk of resource shortfall?"
+   },
+   "o": [
+    {
+     "ar": "توسع المخاطر مع ثبات الموارد",
+     "en": "Growing risk with fixed resources"
+    },
+    {
+     "ar": "زيادة التدريب",
+     "en": "More training"
+    },
+    {
+     "ar": "أتمتة الاختبارات",
+     "en": "Automating tests"
+    },
+    {
+     "ar": "تحديث الأدوات",
+     "en": "Upgraded tools"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الفجوة بين المخاطر والموارد تُنتج تغطية ناقصة يجب الإفصاح عنها لأصحاب المصلحة.",
+    "en": "A gap between risk and resources produces incomplete coverage that must be disclosed."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التدريب يرفع الكفاءة.",
+     "en": "Training raises capability."
+    },
+    {
+     "ar": "الأتمتة ترفع الإنتاجية.",
+     "en": "Automation raises productivity."
+    },
+    {
+     "ar": "الأدوات الحديثة تدعم العمل.",
+     "en": "Modern tools support the work."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف يُعالج نقص المهارة التخصصية داخل الفريق؟",
+    "en": "How is a specialised skill gap handled?"
+   },
+   "o": [
+    {
+     "ar": "بتجاهل الموضوع",
+     "en": "Ignoring it"
+    },
+    {
+     "ar": "بتدريب أو استعانة بخبير مع إشراف المراجعة على العمل",
+     "en": "Training or engaging an expert with audit oversight"
+    },
+    {
+     "ar": "بتأجيل الخطة سنة",
+     "en": "Deferring the plan a year"
+    },
+    {
+     "ar": "بتقليل نطاق الخطة دون إبلاغ",
+     "en": "Quietly narrowing the plan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة تُبنى بالتدريب أو تُستكمل بخبير يخضع لإشراف المراجعة ومسؤوليتها.",
+    "en": "Competence is built by training or supplemented by an expert under audit oversight."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف المعايير.",
+     "en": "Ignoring breaches standards."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل الطويل يضر بالتغطية.",
+     "en": "Long deferral harms coverage."
+    },
+    {
+     "ar": "التقليص الصامت غير مقبول.",
+     "en": "Silent narrowing is unacceptable."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما فائدة أدوات تحليل البيانات للمراجعة الداخلية؟",
+    "en": "What is the benefit of data analytics tools?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء الحاجة للفريق",
+     "en": "Removing the need for staff"
+    },
+    {
+     "ar": "تغطية أوسع وكشف أنماط وتقليل جهد الاختبار اليدوي",
+     "en": "Broader coverage, pattern detection and less manual effort"
+    },
+    {
+     "ar": "تقليل الحاجة للتوثيق",
+     "en": "Less documentation"
+    },
+    {
+     "ar": "إلغاء مراجعة الجودة",
+     "en": "Removing quality review"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأدوات ترفع الإنتاجية والتغطية لكنها لا تستبدل الحكم ولا التوثيق ولا الجودة.",
+    "en": "Tools raise productivity and coverage without replacing judgment, documentation or quality."
+   },
+   "x": [
+    {
+     "ar": "الفريق ضروري.",
+     "en": "Staff remain essential."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق ضروري.",
+     "en": "Documentation remains required."
+    },
+    {
+     "ar": "الجودة لا تُلغى.",
+     "en": "Quality is not removed."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "ex": true,
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "الخطة تحتاج ٦,٠٠٠ ساعة، والفريق يقدم ٤,٥٠٠ ساعة بمتوسط تكلفة ٨٠ للساعة، وميزانية الإدارة ٥٠٠,٠٠٠. وما الفجوة المالية التقريبية؟",
+    "en": "The plan needs 6,000 hours; staff supply 4,500 hours at 80 per hour and the budget is 500,000. What is the approximate funding gap?"
+   },
+   "o": [
+    {
+     "ar": "١٢٠,٠٠٠",
+     "en": "120,000"
+    },
+    {
+     "ar": "٣٦٠,٠٠٠",
+     "en": "360,000"
+    },
+    {
+     "ar": "٨٠,٠٠٠",
+     "en": "80,000"
+    },
+    {
+     "ar": "لا فجوة",
+     "en": "No gap"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "تكلفة الطاقم = ٤,٥٠٠ × ٨٠ = ٣٦٠,٠٠٠، والمطلوب لبقية الساعات ١,٥٠٠ ساعة بمعدل خارجي أعلى؛ بالفجوة الساعية ١,٥٠٠ × ٨٠ = ١٢٠,٠٠٠ زيادة على الميزانية.",
+    "en": "Staff cost 4,500 × 80 = 360,000, and the 1,500-hour gap at 80 adds 120,000 beyond the 500,000 budget."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٣٦٠,٠٠٠ هي تكلفة الطاقم.",
+     "en": "360,000 is the staff cost."
+    },
+    {
+     "ar": "٨٠,٠٠٠ لا يتسق.",
+     "en": "80,000 does not follow."
+    },
+    {
+     "ar": "نفي الفجوة خطأ.",
+     "en": "No gap is wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "ex": true,
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "فريق من ٥ مراجعين، وتغيّر ٣ منهم خلال سنة، وتأخرت مهام بنسبة ٢٥٪. وما أهم إجراء؟",
+    "en": "A five-person team lost three members in a year and engagements slipped 25%. What is the most important action?"
+   },
+   "o": [
+    {
+     "ar": "زيادة ساعات العمل",
+     "en": "Increase working hours"
+    },
+    {
+     "ar": "تقييم كفاية الموارد وإعادة ترتيب الخطة والتوظيف والتدريب مع إبلاغ لجنة التدقيق",
+     "en": "Assess resource sufficiency, re-sequence the plan, recruit and train, and inform the audit committee"
+    },
+    {
+     "ar": "إلغاء المهام المتأخرة",
+     "en": "Cancel late engagements"
+    },
+    {
+     "ar": "تقليل مراجعة الجودة",
+     "en": "Reduce quality review"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدوران المرتفع يهدد التغطية والجودة، فيُعالج بخطة موارد واقعية وإبلاغ الحوكمة.",
+    "en": "High turnover threatens coverage and quality, addressed with realistic resourcing and governance reporting."
+   },
+   "x": [
+    {
+     "ar": "الساعات الزائدة ليست حلًا مستدامًا.",
+     "en": "Extra hours are unsustainable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء يخفض التغطية.",
+     "en": "Cancelling lowers coverage."
+    },
+    {
+     "ar": "تقليل الجودة مخالفة.",
+     "en": "Reducing quality is a breach."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر الاعتماد على أداة تقنية واحدة في المراجعة؟",
+    "en": "How is dependence on a single audit tool managed?"
+   },
+   "o": [
+    {
+     "ar": "بلا إجراء",
+     "en": "No action"
+    },
+    {
+     "ar": "بنسخ احتياطي وخطة بديلة وتدريب على أدوات بديلة وتقييم مخاطر المزود",
+     "en": "Backups, a contingency plan, training on alternatives and provider risk assessment"
+    },
+    {
+     "ar": "بإلغاء الأداة",
+     "en": "Removing the tool"
+    },
+    {
+     "ar": "بزيادة الترخيص",
+     "en": "Buying more licences"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على أداة واحدة يعرض العمل للتوقف، فتُدار باستمرارية وبدائل ومخاطر مزود.",
+    "en": "Single-tool dependence exposes work to interruption, managed through continuity, alternatives and provider risk."
+   },
+   "x": [
+    {
+     "ar": "غياب الإجراء خطر.",
+     "en": "No action is risky."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Removal overreacts."
+    },
+    {
+     "ar": "التراخيص لا تعالج الاعتماد.",
+     "en": "Licences do not address dependence."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي تربطه استراتيجية المراجعة الداخلية بأهداف المنشأة؟",
+    "en": "How does internal audit strategy connect to entity objectives?"
+   },
+   "o": [
+    {
+     "ar": "لا ارتباط",
+     "en": "No connection"
+    },
+    {
+     "ar": "بتوجيه التغطية إلى المخاطر التي تهدد أهداف المنشأة",
+     "en": "By directing coverage to risks threatening entity objectives"
+    },
+    {
+     "ar": "بعدد المهام",
+     "en": "Through engagement volume"
+    },
+    {
+     "ar": "بميزانية الإدارة",
+     "en": "Through management budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستراتيجية تُترجم أهداف المنشأة ومخاطرها إلى خطة تغطية وأولويات.",
+    "en": "Strategy translates entity objectives and risks into coverage and priorities."
+   },
+   "x": [
+    {
+     "ar": "الارتباط جوهري.",
+     "en": "The link is essential."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس استراتيجية.",
+     "en": "Volume is not strategy."
+    },
+    {
+     "ar": "الميزانية قيد.",
+     "en": "Budget is a constraint."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يبني ثقة لجنة التدقيق في المراجعة الداخلية؟",
+    "en": "What builds the audit committee’s trust in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء المشاكل",
+     "en": "Hiding problems"
+    },
+    {
+     "ar": "الإبلاغ الواضح عن المخاطر والتغطية والقدرات والنتائج",
+     "en": "Clear reporting on risk, coverage, capability and results"
+    },
+    {
+     "ar": "طول التقارير",
+     "en": "Long reports"
+    },
+    {
+     "ar": "تقليل عدد الملاحظات",
+     "en": "Fewer findings"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثقة تُبنى بالشفافية عن الحدود والنتائج لا بإخفاء المشكلات.",
+    "en": "Trust is built through transparency about limits and results rather than concealment."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء يهدم الثقة.",
+     "en": "Concealment destroys trust."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطول ليس جودة.",
+     "en": "Length is not quality."
+    },
+    {
+     "ar": "تقليل الملاحظات قد يخفي المخاطر.",
+     "en": "Fewer findings may hide risk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "ex": true,
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "أعرب الرئيس التنفيذي عن انزعاجه من تقرير يخص تسعير التحويلات، وطلب مراجعة إدارات أقل حساسية. وما الأنسب؟",
+    "en": "The CEO is unhappy with a transfer-pricing report and asks audit to review less sensitive areas. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "الموافقة للحفاظ على العلاقة",
+     "en": "Agree to keep relations"
+    },
+    {
+     "ar": "الحفاظ على الخطة القائمة على المخاطر وإحالة الطلب إلى لجنة التدقيق",
+     "en": "Keep the risk-based plan and refer the request to the audit committee"
+    },
+    {
+     "ar": "إلغاء التقرير",
+     "en": "Withdraw the report"
+    },
+    {
+     "ar": "إبلاغ الموظفين",
+     "en": "Inform staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تعتمدها الحوكمة وتُبنى على المخاطر، وتغييرها بضغط إداري يخالف الاستقلالية.",
+    "en": "The plan is governance-approved and risk-based; changing it under management pressure breaches independence."
+   },
+   "x": [
+    {
+     "ar": "الموافقة تخالف الاستقلالية.",
+     "en": "Agreeing breaches independence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء يخفي مخاطر.",
+     "en": "Withdrawal hides risk."
+    },
+    {
+     "ar": "الإبلاغ العام غير مناسب.",
+     "en": "Broad disclosure is inappropriate."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "ex": true,
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "استطلاع رضا الإدارة أظهر انخفاضًا بسبب «كثرة الملاحظات»، بينما ارتفعت مخاطر التشغيل. وما الأنسب؟",
+    "en": "A management satisfaction survey fell citing “too many findings” while operational risk rose. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تقليل الملاحظات لتحسين الرضا",
+     "en": "Reduce findings to improve satisfaction"
+    },
+    {
+     "ar": "تحليل سبب الانخفاض مع الحفاظ على التغطية، وتوضيح القيمة وتقليل الاحتكاك بالتواصل",
+     "en": "Analyze the cause while preserving coverage, clarifying value and reducing friction through communication"
+    },
+    {
+     "ar": "إلغاء الاستطلاع",
+     "en": "Drop the survey"
+    },
+    {
+     "ar": "تجاهل المخاطر",
+     "en": "Ignore the risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرضا مؤشر علاقة لا معيار تغطية؛ يُحسن التواصل مع بقاء التركيز على المخاطر.",
+    "en": "Satisfaction measures relationship, not coverage; communication improves while risk focus stays."
+   },
+   "x": [
+    {
+     "ar": "تقليل الملاحظات يخفض القيمة.",
+     "en": "Fewer findings lower value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إلغاء الاستطلاع يفقد قناة تغذية.",
+     "en": "Dropping the survey loses feedback."
+    },
+    {
+     "ar": "تجاهل المخاطر خطر.",
+     "en": "Ignoring risk is dangerous."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
