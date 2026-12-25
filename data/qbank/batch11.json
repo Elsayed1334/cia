@@ -1,0 +1,567 @@
+{
+ "topic": "mixed-c3d",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "ما مكونات برنامج تحسين الجودة؟",
+    "en": "What makes up the quality assurance and improvement programme?"
+   },
+   "o": [
+    {
+     "ar": "التقييم الخارجي فقط",
+     "en": "External assessment only"
+    },
+    {
+     "ar": "تقييمات داخلية مستمرة ودورية وتقييم خارجي مستقل",
+     "en": "Ongoing and periodic internal assessments plus an independent external assessment"
+    },
+    {
+     "ar": "استطلاع رضا الإدارة",
+     "en": "A management satisfaction survey"
+    },
+    {
+     "ar": "مراجعة المدقق الخارجي",
+     "en": "Review by the external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يجمع التقييم الذاتي المستمر والمراجعة الدورية والتقييم الخارجي المستقل.",
+    "en": "The programme combines ongoing self-assessment, periodic review and independent external assessment."
+   },
+   "x": [
+    {
+     "ar": "الخارجي وحده ناقص.",
+     "en": "External alone is incomplete."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستطلاع مؤشر علاقة.",
+     "en": "Surveys measure relationships."
+    },
+    {
+     "ar": "المدقق الخارجي ليس بديلًا.",
+     "en": "The external auditor is no substitute."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "من يقوم بالتقييم الخارجي للجودة؟",
+    "en": "Who performs the external quality assessment?"
+   },
+   "o": [
+    {
+     "ar": "رئيس المراجعة الداخلية",
+     "en": "The chief audit executive"
+    },
+    {
+     "ar": "مقيّم مستقل مؤهل خارج المنشأة",
+     "en": "A qualified independent assessor from outside the organization"
+    },
+    {
+     "ar": "المدير المالي",
+     "en": "The CFO"
+    },
+    {
+     "ar": "لجنة التدقيق",
+     "en": "The audit committee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستقلال شرط، فيقوم به مقيّم خارجي مؤهل لا من العاملين في المراجعة.",
+    "en": "Independence is required, so a qualified external assessor performs it."
+   },
+   "x": [
+    {
+     "ar": "الداخلي ليس مستقلًا.",
+     "en": "An insider is not independent."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المالي ليس مقيّمًا.",
+     "en": "The CFO is not the assessor."
+    },
+    {
+     "ar": "اللجنة تتلقى النتائج.",
+     "en": "The committee receives results."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه برنامج الجودة؟",
+    "en": "What does the quality programme measure?"
+   },
+   "o": [
+    {
+     "ar": "عدد الملاحظات",
+     "en": "Number of findings"
+    },
+    {
+     "ar": "الالتزام بالمعايير وميثاق الأخلاقيات وكفاءة الأداء والتحسين المستمر",
+     "en": "Conformance with standards and the code of ethics, performance efficiency and continuous improvement"
+    },
+    {
+     "ar": "رضا الإدارة",
+     "en": "Management satisfaction"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يقيس الالتزام والكفاءة والتحسين، لا مجرد العدد أو الرضا.",
+    "en": "The programme measures conformance, efficiency and improvement rather than counts or satisfaction."
+   },
+   "x": [
+    {
+     "ar": "العدد مؤشر جزئي.",
+     "en": "Counts are partial."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرضا مؤشر علاقة.",
+     "en": "Satisfaction is relational."
+    },
+    {
+     "ar": "الميزانية قيد.",
+     "en": "Budget is a constraint."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "ما معالجة عدم الالتزام بالمعايير الذي يكتشفه البرنامج؟",
+    "en": "How is a conformance failure found by the programme handled?"
+   },
+   "o": [
+    {
+     "ar": "يُهمل إن كان بسيطًا",
+     "en": "Ignored if minor"
+    },
+    {
+     "ar": "تقييم أثره وخطة تصحيح وإبلاغ الحوكمة عند كونه جوهريًا",
+     "en": "Assess its effect, prepare a corrective plan and report to governance when significant"
+    },
+    {
+     "ar": "يُحذف من التقرير",
+     "en": "Removed from the report"
+    },
+    {
+     "ar": "يُعالج بتغيير المعيار",
+     "en": "Handled by changing the standard"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "عدم الالتزام يُقيّم ويُصحح ويُبلغ عند جسامته، لأنه يمس مصداقية التأكيد.",
+    "en": "Non-conformance is assessed, corrected and reported when significant as it affects assurance credibility."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يخالف البرنامج.",
+     "en": "Ignoring breaches the programme."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف يخالف النزاهة.",
+     "en": "Removal breaches integrity."
+    },
+    {
+     "ar": "تغيير المعيار غير جائز.",
+     "en": "Changing the standard is not permitted."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "كيف يُبلَّغ عن نتائج التقييم الخارجي؟",
+    "en": "How are external assessment results reported?"
+   },
+   "o": [
+    {
+     "ar": "للمراجعين فقط",
+     "en": "To auditors only"
+    },
+    {
+     "ar": "للجنة التدقيق والإدارة العليا مع بيان الالتزام بالمعايير",
+     "en": "To the audit committee and senior management with a statement on standards conformance"
+    },
+    {
+     "ar": "لا تُبلغ",
+     "en": "Not reported"
+    },
+    {
+     "ar": "تُنشر للجمهور",
+     "en": "Published publicly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتائج تُبلغ للحوكمة لتمكينها من الإشراف، مع بيان الالتزام ونطاق التقييم.",
+    "en": "Results go to governance to enable oversight, with the conformance statement and assessment scope."
+   },
+   "x": [
+    {
+     "ar": "المراجعون وحدهم ناقص.",
+     "en": "Auditors alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم الإبلاغ مخالفة.",
+     "en": "Non-reporting is a breach."
+    },
+    {
+     "ar": "النشر العام ليس مطلوبًا.",
+     "en": "Public disclosure is not required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "ما فائدة التقييم الداخلي الدوري؟",
+    "en": "What is the benefit of periodic internal assessment?"
+   },
+   "o": [
+    {
+     "ar": "استبدال التقييم الخارجي",
+     "en": "Replacing external assessment"
+    },
+    {
+     "ar": "كشف الفجوات مبكرًا وتحسين الممارسة قبل التقييم الخارجي",
+     "en": "Detecting gaps early and improving practice before the external assessment"
+    },
+    {
+     "ar": "تقليل عدد المهام",
+     "en": "Fewer engagements"
+    },
+    {
+     "ar": "زيادة الميزانية",
+     "en": "Higher budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم الدوري يعالج المشكلات مبكرًا ويجهز المراجعة للتقييم الخارجي.",
+    "en": "Periodic assessment fixes issues early and prepares audit for external review."
+   },
+   "x": [
+    {
+     "ar": "لا يستبدل الخارجي.",
+     "en": "It does not replace the external."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقليل المهام ليس هدفًا.",
+     "en": "Fewer engagements is not the aim."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "Budget is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "ex": true,
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "راجع فريق ٢٠ مهمة، ووجد التقييم الداخلي ٣ مهام دون توثيق كافٍ، واثنتان منها جوهرية. وما الأنسب؟",
+    "en": "A team completed 20 engagements; internal assessment found three with insufficient documentation, two of them significant. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "الاكتفاء بإعادة التوثيق",
+     "en": "Just re-document"
+    },
+    {
+     "ar": "تقييم الأثر وإبلاغ الحوكمة وخطة تصحيح وتدريب للفريق",
+     "en": "Assess the effect, report to governance, prepare corrective action and train the team"
+    },
+    {
+     "ar": "إلغاء المهام الثلاث",
+     "en": "Void the three engagements"
+    },
+    {
+     "ar": "عدم الإبلاغ لتجنب الأثر",
+     "en": "Avoid reporting to limit impact"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فجوة التوثيق تمس دعم الاستنتاجات، فتُقيّم وتُصحح وتُبلغ الحوكمة عند الجسامة.",
+    "en": "Documentation gaps undermine conclusions, so they are assessed, corrected and reported when significant."
+   },
+   "x": [
+    {
+     "ar": "إعادة التوثيق وحدها لا تكفي.",
+     "en": "Re-documenting alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Voiding overreacts."
+    },
+    {
+     "ar": "عدم الإبلاغ مخالفة.",
+     "en": "Non-reporting is a breach."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "ex": true,
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement programme"
+   },
+   "q": {
+    "ar": "أظهر التقييم الخارجي ضعفًا في الإشراف على المهام المعقدة، وتكلفة التصحيح ٦٠,٠٠٠ وتقليل خطر المطالبات ٢٠٠,٠٠٠. وما القرار المنطقي؟",
+    "en": "External assessment found weak supervision on complex engagements; correction costs 60,000 and reduces claims risk by 200,000. What is the logical decision?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ التصحيح لأن المنفعة أعلى من التكلفة",
+     "en": "Implement the fix as the benefit exceeds cost"
+    },
+    {
+     "ar": "عدم التنفيذ لتوفير التكلفة",
+     "en": "Skip it to save cost"
+    },
+    {
+     "ar": "تأجيله بلا خطة",
+     "en": "Defer without a plan"
+    },
+    {
+     "ar": "تغيير المقيّم",
+     "en": "Change the assessor"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المنفعة المتوقعة ٢٠٠,٠٠٠ تتجاوز التكلفة ٦٠,٠٠٠، فالتصحيح قرار سليم ويُوثق في خطة التحسين.",
+    "en": "The 200,000 benefit exceeds the 60,000 cost, making correction the sound decision documented in the improvement plan."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوفير يخفي الخطر.",
+     "en": "Saving hides risk."
+    },
+    {
+     "ar": "التأجيل بلا خطة مخالفة.",
+     "en": "Deferral without a plan is a breach."
+    },
+    {
+     "ar": "تغيير المقيّم لا يعالج السبب.",
+     "en": "Changing the assessor fixes nothing."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه تقرير المراجعة؟",
+    "en": "What must an audit report include?"
+   },
+   "o": [
+    {
+     "ar": "أسماء المخالفين",
+     "en": "Names of offenders"
+    },
+    {
+     "ar": "الأهداف والنطاق والنتائج والتوصيات ورد الإدارة",
+     "en": "Objectives, scope, findings, recommendations and management responses"
+    },
+    {
+     "ar": "بيانات مالية كاملة",
+     "en": "Full financial statements"
+    },
+    {
+     "ar": "رأي المدقق الخارجي",
+     "en": "The external auditor’s opinion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يجب أن يفهم منه القارئ ما فُحص ولماذا وما النتيجة وما المطلوب.",
+    "en": "The report must let the reader understand what was examined, why, the result and what is required."
+   },
+   "x": [
+    {
+     "ar": "الأسماء تخالف الموضوعية.",
+     "en": "Naming breaches objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القوائم ليست من التقرير.",
+     "en": "Financial statements are not part of it."
+    },
+    {
+     "ar": "رأي الخارجي ليس من التقرير.",
+     "en": "The external opinion is not part of it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما معالجة رفض الإدارة لملاحظة جوهريّة؟",
+    "en": "How is management disagreement with a significant finding handled?"
+   },
+   "o": [
+    {
+     "ar": "حذف الملاحظة",
+     "en": "Remove the finding"
+    },
+    {
+     "ar": "إبقاء الملاحظة وإدراج رد الإدارة ثم التصعيد للمستوى الأعلى",
+     "en": "Keep the finding, include management’s response and escalate to a higher level"
+    },
+    {
+     "ar": "تأجيل التقرير بلا نهاية",
+     "en": "Postpone the report indefinitely"
+    },
+    {
+     "ar": "تسريب الأمر للخارج",
+     "en": "Leak it externally"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاحظة المدعومة تبقى، ويُوثق الرد، ويُرفع الخلاف لمن يملك قرار قبول المخاطر.",
+    "en": "A supported finding stands, the response is recorded and the disagreement escalates to the risk-accepting authority."
+   },
+   "x": [
+    {
+     "ar": "الحذف يخالف الموضوعية.",
+     "en": "Removal breaches objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل يخفي الخطر.",
+     "en": "Delay hides risk."
+    },
+    {
+     "ar": "التسريب مخالفة.",
+     "en": "Leaking is a breach."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
