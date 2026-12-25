@@ -1,0 +1,567 @@
+{
+ "topic": "mixed-c2d",
+ "questions": [
+  {
+   "p": 2,
+   "s": "c2-06",
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "ما شرط أن تكون الملاحظة «نتيجة» تستحق التقرير؟",
+    "en": "What makes an observation a reportable finding?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون جديدة على المراجع",
+     "en": "Being new to the auditor"
+    },
+    {
+     "ar": "وجود معيار وفرق جوهري وأثر قابل للتقدير وأدلة كافية",
+     "en": "A criterion, a material difference, an estimable effect and sufficient evidence"
+    },
+    {
+     "ar": "أن تكون مكتوبة",
+     "en": "Being written down"
+    },
+    {
+     "ar": "أن يعرفها المدير",
+     "en": "Management being aware"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتيجة تحتاج معيارًا يُقارن به الوضع، وفرقًا جوهريًا، وأثرًا، وأدلة تدعمها، وإلا فهي ملاحظة عابرة.",
+    "en": "A finding needs a criterion, a material gap, an effect and evidence; otherwise it is a passing note."
+   },
+   "x": [
+    {
+     "ar": "الجدة ليست شرطًا.",
+     "en": "Novelty is not required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الكتابة ليست كافية.",
+     "en": "Writing alone is insufficient."
+    },
+    {
+     "ar": "علم المدير لا يغيّر التصنيف.",
+     "en": "Management awareness does not change status."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-06",
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "لماذا يُهمل تحليل السبب الجذري في بعض التقارير؟",
+    "en": "Why is root cause analysis sometimes missing from reports?"
+   },
+   "o": [
+    {
+     "ar": "لأنه ممنوع",
+     "en": "Because it is prohibited"
+    },
+    {
+     "ar": "لأن التركيز يكون على الأعراض والسرعة بدل معالجة أصل المشكلة",
+     "en": "Because focus falls on symptoms and speed rather than the underlying cause"
+    },
+    {
+     "ar": "لأنه غير مفيد",
+     "en": "Because it is useless"
+    },
+    {
+     "ar": "لأن الإدارة ترفضه دائمًا",
+     "en": "Because management always refuses it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إغفال السبب يجعل التوصيات تعالج الأعراض وتتكرر الملاحظة في المهام التالية.",
+    "en": "Skipping the cause makes recommendations treat symptoms, so the finding recurs."
+   },
+   "x": [
+    {
+     "ar": "غير ممنوع.",
+     "en": "It is not prohibited."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مفيد جدًا.",
+     "en": "It is very useful."
+    },
+    {
+     "ar": "الرفض ليس القاعدة.",
+     "en": "Refusal is not the norm."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-06",
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "كيف تُصاغ التوصية بشكل جيد؟",
+    "en": "How should a recommendation be framed?"
+   },
+   "o": [
+    {
+     "ar": "عامة مثل «تحسين الرقابة»",
+     "en": "Generic, such as “improve controls”"
+    },
+    {
+     "ar": "محددة وقابلة للتنفيذ وتعالج السبب وتحدد المسؤول والوقت",
+     "en": "Specific, actionable, addressing the cause with owner and timing"
+    },
+    {
+     "ar": "توجه اللوم لشخص",
+     "en": "Blaming a person"
+    },
+    {
+     "ar": "تتضمن خيارات بلا ترجيح",
+     "en": "Listing options with no view"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوصية القابلة للتنفيذ تُترجم إلى خطة تصحيح قابلة للمتابعة، أما العمومية فلا تُنفذ ولا تُقاس.",
+    "en": "An actionable recommendation converts into a monitorable action plan, while generic ones cannot be executed or measured."
+   },
+   "x": [
+    {
+     "ar": "العمومية لا تُنفذ.",
+     "en": "Generic wording cannot be executed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "اللوم يضر بالتعاون.",
+     "en": "Blaming harms cooperation."
+    },
+    {
+     "ar": "غياب الترجيح يضعف التوصية.",
+     "en": "No view weakens the recommendation."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-06",
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «أثر الملاحظة» في التقرير؟",
+    "en": "What does a finding’s effect represent?"
+   },
+   "o": [
+    {
+     "ar": "عدد الموظفين المتأثرين",
+     "en": "Number of staff affected"
+    },
+    {
+     "ar": "النتيجة المحتملة من الخطر أو الخسارة أو عدم الالتزام إن لم يُعالج",
+     "en": "The potential risk, loss or non-compliance if unaddressed"
+    },
+    {
+     "ar": "زمن الاختبار",
+     "en": "Testing time"
+    },
+    {
+     "ar": "رأي المدير",
+     "en": "Management’s view"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأثر يبرر الأولوية ويقنع الإدارة بالتصحيح، فيُقدّر بالمبالغ أو المخاطر أو الالتزام.",
+    "en": "Effect justifies priority and persuades management, expressed in amounts, risk or compliance terms."
+   },
+   "x": [
+    {
+     "ar": "العدد مؤشر غير كافٍ.",
+     "en": "Headcount is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الزمن ليس أثرًا.",
+     "en": "Time is not effect."
+    },
+    {
+     "ar": "رأي المدير ليس أثرًا.",
+     "en": "Management view is not effect."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الغرض من مراجعة أوراق العمل من مشرف؟",
+    "en": "What is the purpose of supervisory review of workpapers?"
+   },
+   "o": [
+    {
+     "ar": "توقيع شكلي",
+     "en": "A formality"
+    },
+    {
+     "ar": "التأكد من كفاية الدليل واتساق الاستنتاجات وجودة التوثيق",
+     "en": "Confirming evidence sufficiency, consistent conclusions and documentation quality"
+    },
+    {
+     "ar": "تقليل عدد الأوراق",
+     "en": "Reducing paper volume"
+    },
+    {
+     "ar": "إرضاء العميل",
+     "en": "Satisfying the client"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة الإشرافية ضابط جودة يمنع استنتاجات غير مدعومة ويصحح المسار مبكرًا.",
+    "en": "Supervisory review is a quality control preventing unsupported conclusions and correcting course early."
+   },
+   "x": [
+    {
+     "ar": "الشكلية لا تحقق الجودة.",
+     "en": "Formality does not ensure quality."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس الغرض.",
+     "en": "Volume is not the aim."
+    },
+    {
+     "ar": "إرضاء العميل ليس معيارًا.",
+     "en": "Client satisfaction is not the standard."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "متى يجوز إعادة فتح ورقة عمل بعد إقفال المهمة؟",
+    "en": "When may a workpaper be reopened after the engagement closes?"
+   },
+   "o": [
+    {
+     "ar": "في أي وقت دون تسجيل",
+     "en": "Any time without recording"
+    },
+    {
+     "ar": "عند الحاجة الموثقة وبموافقة مخولة مع تسجيل التغيير وسببه",
+     "en": "When documented need arises with authorized approval and a record of the change and reason"
+    },
+    {
+     "ar": "أبدًا",
+     "en": "Never"
+    },
+    {
+     "ar": "بناءً على طلب الإدارة",
+     "en": "On management’s request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "سلامة الملف تتطلب تسجيل أي تعديل بعد الإقفال وسببه وتفويضه.",
+    "en": "File integrity requires recording any post-closing change, its reason and authorization."
+   },
+   "x": [
+    {
+     "ar": "التعديل غير المسجل يفسد الملف.",
+     "en": "Unrecorded changes corrupt the file."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع المطلق غير عملي.",
+     "en": "An absolute ban is impractical."
+    },
+    {
+     "ar": "طلب الإدارة ليس أساسًا كافيًا.",
+     "en": "Management request is not enough."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يعكسه استنتاج المهمة؟",
+    "en": "What must an engagement conclusion reflect?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع الشخصي",
+     "en": "The auditor’s personal view"
+    },
+    {
+     "ar": "تقييم الأهداف مقابل الأدلة المجمعة وما تبقى من قيود",
+     "en": "Assessment of objectives against gathered evidence and any remaining limitations"
+    },
+    {
+     "ar": "عدد الملاحظات فقط",
+     "en": "Only the number of findings"
+    },
+    {
+     "ar": "توقعات الإدارة",
+     "en": "Management expectations"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستنتاج يجيب على أهداف المهمة بأدلة، ويذكر حدود العمل حتى لا يُفهم أكثر مما يحتمل.",
+    "en": "The conclusion answers the objectives with evidence and states limits so it is not overread."
+   },
+   "x": [
+    {
+     "ar": "الرأي الشخصي ليس استنتاجًا.",
+     "en": "Personal view is not a conclusion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد وحده ناقص.",
+     "en": "Counts alone are insufficient."
+    },
+    {
+     "ar": "التوقعات ليست دليلًا.",
+     "en": "Expectations are not evidence."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف تُحمى سرية أوراق العمل؟",
+    "en": "How is workpaper confidentiality protected?"
+   },
+   "o": [
+    {
+     "ar": "بتركها مفتوحة للجميع",
+     "en": "By leaving them open to all"
+    },
+    {
+     "ar": "بصلاحيات وصول محددة وتخزين آمن وسياسة احتفاظ وإتلاف",
+     "en": "Through restricted access, secure storage and retention and destruction policy"
+    },
+    {
+     "ar": "بنسخها على أجهزة شخصية",
+     "en": "By copying to personal devices"
+    },
+    {
+     "ar": "بإرسالها بالبريد العادي",
+     "en": "By ordinary mail"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحماية تجمع تقييد الوصول والتخزين الآمن ودورة حياة واضحة للملف.",
+    "en": "Protection combines restricted access, secure storage and a clear file lifecycle."
+   },
+   "x": [
+    {
+     "ar": "الإتاحة للجميع مخالفة.",
+     "en": "Open access is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأجهزة الشخصية خطر.",
+     "en": "Personal devices add risk."
+    },
+    {
+     "ar": "البريد العادي غير آمن.",
+     "en": "Ordinary mail is insecure."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "ex": true,
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "مراجع جديد ينفذ إجراءات دون إشراف ويصدر استنتاجات غير مدعومة. وما أهم إجراء للمشرف؟",
+    "en": "A new auditor performs procedures unsupervised and reaches unsupported conclusions. What is the supervisor’s most important action?"
+   },
+   "o": [
+    {
+     "ar": "استبداله فورًا",
+     "en": "Replace him immediately"
+    },
+    {
+     "ar": "تحديد مستوى الإشراف المطلوب وتوثيق المراجعة والتدريب وتصحيح الاستنتاجات",
+     "en": "Set the required supervision level, document review, coach and correct the conclusions"
+    },
+    {
+     "ar": "قبول الاستنتاجات لضيق الوقت",
+     "en": "Accept the conclusions for lack of time"
+    },
+    {
+     "ar": "إبلاغ الإدارة بأدائه",
+     "en": "Report his performance to management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف يتناسب مع خبرة الفريق، فيُوثق ويُدرب ويُصحح قبل أن تصل النتائج للتقرير.",
+    "en": "Supervision scales with experience, documented and coaching before conclusions reach the report."
+   },
+   "x": [
+    {
+     "ar": "الاستبدال ليس أول إجراء.",
+     "en": "Replacement is not the first step."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القبول يخالف الجودة.",
+     "en": "Acceptance breaches quality."
+    },
+    {
+     "ar": "الإبلاغ للإدارة لا يصحح العمل.",
+     "en": "Reporting upward does not fix the work."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-08",
+   "ex": true,
+   "d": {
+    "ar": "الإشراف على الفريق والتواصل مع أصحاب المصلحة",
+    "en": "Supervising the team and communicating with stakeholders"
+   },
+   "q": {
+    "ar": "أثناء المهمة يطلب مدير الإدارة من المراجع إبلاغه بنتائج أولية قبل مراجعة المشرف. وما الأنسب؟",
+    "en": "During fieldwork a manager asks for preliminary findings before supervisory review. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "الإبلاغ الفوري بكل ما يوجد",
+     "en": "Report everything immediately"
+    },
+    {
+     "ar": "توضيح أن النتائج غير نهائية حتى المراجعة، ومشاركة ما تم التحقق منه فقط بتفويض مناسب",
+     "en": "Explain findings are not final until reviewed and share only verified matters with proper authorization"
+    },
+    {
+     "ar": "الرفض بلا تفسير",
+     "en": "Refuse without explanation"
+    },
+    {
+     "ar": "إرسال أوراق العمل كاملة",
+     "en": "Send all workpapers"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ المبكر غير المراجع قد ينشر استنتاجات خاطئة، فيُوضح الوضع ويُشارك المؤكد فقط.",
+    "en": "Unreviewed early reporting may spread wrong conclusions, so status is clarified and only verified matters shared."
+   },
+   "x": [
+    {
+     "ar": "الإبلاغ الشامل خطر.",
+     "en": "Reporting everything is risky."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض الصامت يضر بالعلاقة.",
+     "en": "Silent refusal harms the relationship."
+    },
+    {
+     "ar": "أوراق العمل لا تُرسل كاملة.",
+     "en": "Workpapers are not handed over."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
