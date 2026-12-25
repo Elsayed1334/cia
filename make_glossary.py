@@ -61,8 +61,8 @@ def gen_glossary():
     body = []
     body.append(STYLE)
     body.append('<h1><span class="ar">قاموس مصطلحات CIA</span><span class="en">CIA glossary</span></h1>')
-    body.append('<p class="sub"><span class="ar">%d مصطلحًا أساسيًا في المراجعة الداخلية والمخاطر والضوابط والحوكمة، عربي وإنجليزي مع تعريف موجز لكل مصطلح. ابحث بالعربي أو الإنجليزي، أو رشّح بالقسم.</span>'
-                '<span class="en">%d core terms in internal auditing, risk, controls and governance, Arabic and English with a short definition of each. Search in either language, or filter by section.</span></p>' % (len(terms), len(terms)))
+    body.append('<p class="sub"><span class="ar">%s مصطلحًا أساسيًا في المراجعة الداخلية والمخاطر والضوابط والحوكمة، عربي وإنجليزي مع تعريف موجز لكل مصطلح. ابحث بالعربي أو الإنجليزي، أو رشّح بالقسم.</span>'
+                '<span class="en">%d core terms in internal auditing, risk, controls and governance, Arabic and English with a short definition of each. Search in either language, or filter by section.</span></p>' % (ad(len(terms)), len(terms)))
     body.append('<div class="gsearch"><input id="gq" type="search" placeholder="ابحث عن مصطلح… / Search a term…" aria-label="search glossary">'
                 + ''.join('<button class="chip gchip%s" type="button" data-k="%s"><span class="ar">%s</span><span class="en">%s</span></button>'
                           % (' on' if i == 0 else '', 'all' if i == 0 else c['k'], 'الكل' if i == 0 else esc(c['ar']), 'All' if i == 0 else esc(c['en']))
