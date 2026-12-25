@@ -1,0 +1,567 @@
+{
+ "topic": "mixed-c3c",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «توقع أصحاب المصلحة» في استراتيجية المراجعة؟",
+    "en": "What does stakeholder expectation mean in audit strategy?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ كل طلب دون تقييم",
+     "en": "Fulfilling every request without assessment"
+    },
+    {
+     "ar": "فهم احتياجات مجلس الإدارة والإدارة والجهات الرقابية ومواءمتها مع المخاطر",
+     "en": "Understanding board, management and regulator needs and aligning them with risk"
+    },
+    {
+     "ar": "تقليل التواصل",
+     "en": "Reducing communication"
+    },
+    {
+     "ar": "زيادة عدد المهام",
+     "en": "More engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستراتيجية توازن بين توقعات الأطراف والمخاطر الفعلية، ولا تُنفذ الطلبات بلا تقييم.",
+    "en": "Strategy balances stakeholder expectations with actual risk rather than executing requests blindly."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ الأعمى يخالف المخاطر.",
+     "en": "Blind execution ignores risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقليل التواصل يضر.",
+     "en": "Less communication hurts."
+    },
+    {
+     "ar": "العدد ليس هدفًا.",
+     "en": "Volume is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما دور المراجعة الداخلية في التواصل مع الجهات الرقابية الخارجية؟",
+    "en": "What is internal audit’s role with external regulators?"
+   },
+   "o": [
+    {
+     "ar": "تمثيل المنشأة قانونيًا",
+     "en": "Legally representing the entity"
+    },
+    {
+     "ar": "التنسيق وتبادل المعلومات من خلال القنوات المخولة وتقييم أثر متطلباتها",
+     "en": "Coordinating and sharing information through authorized channels and assessing regulatory requirements"
+    },
+    {
+     "ar": "إخفاء المخالفات",
+     "en": "Concealing breaches"
+    },
+    {
+     "ar": "توقيع الإقرارات الرقابية",
+     "en": "Signing regulatory filings"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التواصل يمر بالقنوات المخولة، والمراجعة تقيّم أثر المتطلبات ولا تمثل المنشأة قانونيًا.",
+    "en": "Communication follows authorized channels, with audit assessing impact rather than representing the entity."
+   },
+   "x": [
+    {
+     "ar": "التمثيل القانوني خارج الدور.",
+     "en": "Legal representation is outside the role."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإخفاء مخالفة.",
+     "en": "Concealment is a breach."
+    },
+    {
+     "ar": "التوقيع ليس من الدور.",
+     "en": "Signing is not the role."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-03",
+   "d": {
+    "ar": "استراتيجية المراجعة الداخلية وعلاقات أصحاب المصلحة",
+    "en": "Internal audit strategy and stakeholder relationships"
+   },
+   "q": {
+    "ar": "ما الذي يعزز قيمة المراجعة الداخلية عند أصحاب المصلحة؟",
+    "en": "What enhances internal audit’s value to stakeholders?"
+   },
+   "o": [
+    {
+     "ar": "طول التقرير",
+     "en": "Report length"
+    },
+    {
+     "ar": "الرؤى القابلة للتنفيذ والتوقيت والتركيز على المخاطر الجوهرية",
+     "en": "Actionable insight, timeliness and focus on material risk"
+    },
+    {
+     "ar": "عدد الملاحظات",
+     "en": "Number of findings"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تُقاس بأثر الرؤية وتوقيتها وملاءمتها للمخاطر، لا بالحجم أو العدد.",
+    "en": "Value is measured by insight impact, timeliness and risk relevance rather than volume."
+   },
+   "x": [
+    {
+     "ar": "الطول ليس قيمة.",
+     "en": "Length is not value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس قيمة.",
+     "en": "Count is not value."
+    },
+    {
+     "ar": "التكلفة قيد.",
+     "en": "Cost is a constraint."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما أساس ترتيب الأولويات في الخطة السنوية؟",
+    "en": "What underpins prioritization in the annual plan?"
+   },
+   "o": [
+    {
+     "ar": "طلبات الإدارات",
+     "en": "Departmental requests"
+    },
+    {
+     "ar": "تقييم المخاطر والأهمية والملاءمة الاستراتيجية",
+     "en": "Risk assessment, significance and strategic fit"
+    },
+    {
+     "ar": "الدور التاريخي",
+     "en": "Historical rotation"
+    },
+    {
+     "ar": "سهولة التنفيذ",
+     "en": "Ease of execution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تُبنى على المخاطر وتُحدّث عند تغيرها، مع مراعاة المتطلبات النظامية والتوقعات.",
+    "en": "The plan is risk-based and updated as risk changes, considering regulatory needs and expectations."
+   },
+   "x": [
+    {
+     "ar": "الطلبات مدخل لا أساس.",
+     "en": "Requests are input, not basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدور التاريخي وحده مضلل.",
+     "en": "Rotation alone misleads."
+    },
+    {
+     "ar": "السهولة ليست معيارًا.",
+     "en": "Ease is not the criterion."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُعالج الفجوة بين الموارد والخطة؟",
+    "en": "How is a gap between resources and the plan handled?"
+   },
+   "o": [
+    {
+     "ar": "بتنفيذ الخطة كما هي",
+     "en": "Deliver the plan as written"
+    },
+    {
+     "ar": "بإعادة ترتيب الأولويات وإبلاغ الحوكمة بالمخاطر غير المغطاة",
+     "en": "Re-prioritize and report uncovered risk to governance"
+    },
+    {
+     "ar": "بإلغاء الخطة",
+     "en": "Cancel the plan"
+    },
+    {
+     "ar": "بعدم إبلاغ أحد",
+     "en": "Tell no one"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح عن التغطية الناقصة جزء من المسؤولية المهنية، فتُرتّب الأولويات ويُبلّغ من يملك القرار.",
+    "en": "Disclosing incomplete coverage is a professional duty, so priorities are reordered and governance informed."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ الكامل غير ممكن.",
+     "en": "Full delivery is impossible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء يخالف المسؤولية.",
+     "en": "Cancelling breaches duty."
+    },
+    {
+     "ar": "الصمت غير مقبول.",
+     "en": "Silence is unacceptable."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "ex": true,
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "مخاطر: عمليات الإيراد (أثر ٩، احتمال ٨)، المشتريات (٧، ٦)، الأصول الثابتة (٤، ٣)، الموارد البشرية (٣، ٤). وأي مجال يُقدَّم في الخطة؟",
+    "en": "Risks: revenue operations (impact 9, likelihood 8), procurement (7, 6), fixed assets (4, 3), HR (3, 4). Which area comes first in the plan?"
+   },
+   "o": [
+    {
+     "ar": "الموارد البشرية",
+     "en": "HR"
+    },
+    {
+     "ar": "عمليات الإيراد لأن ناتجها ٧٢ الأعلى",
+     "en": "Revenue because its score of 72 is highest"
+    },
+    {
+     "ar": "الأصول الثابتة",
+     "en": "Fixed assets"
+    },
+    {
+     "ar": "المشتريات لأنها أكبر ميزانية",
+     "en": "Procurement for its budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "حاصل الضرب: الإيراد ٧٢، المشتريات ٤٢، الأصول ١٢، الموارد البشرية ١٢، فالإيراد أولوية.",
+    "en": "Scores: revenue 72, procurement 42, assets 12, HR 12, so revenue leads."
+   },
+   "x": [
+    {
+     "ar": "الموارد البشرية الأدنى.",
+     "en": "HR scores lowest."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول الثابتة منخفضة.",
+     "en": "Fixed assets score low."
+    },
+    {
+     "ar": "الميزانية وحدها لا تحدد الأولوية.",
+     "en": "Budget alone does not prioritize."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "ex": true,
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ظهرت مخاطرة جديدة بعد اعتماد الخطة بنصف سنة، ولا تتيح الموارد إضافتها. وما الأنسب؟",
+    "en": "A new risk emerges mid-year after plan approval with no resources to add it. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها حتى السنة القادمة",
+     "en": "Ignore until next year"
+    },
+    {
+     "ar": "تقييمها وإعادة ترتيب أولويات المهام الأدنى خطرًا وإبلاغ لجنة التدقيق بالتعديل",
+     "en": "Assess it, re-prioritize lower-risk engagements and report the change to the audit committee"
+    },
+    {
+     "ar": "إضافتها دون موارد",
+     "en": "Add it without resources"
+    },
+    {
+     "ar": "إلغاء كل المهام",
+     "en": "Cancel all engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة وثيقة حية، وتُعدّل بتفويض الحوكمة عند ظهور مخاطر أعلى، مع توثيق المقايضات.",
+    "en": "The plan is living, adjusted with governance approval when higher risk appears and trade-offs documented."
+   },
+   "x": [
+    {
+     "ar": "التأجيل يترك خطرًا مكشوفًا.",
+     "en": "Deferral leaves risk uncovered."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإضافة بلا موارد تخفض الجودة.",
+     "en": "Adding without resources erodes quality."
+    },
+    {
+     "ar": "الإلغاء الشامل مبالغة.",
+     "en": "Cancelling everything overreacts."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يشمله توزيع الموارد في الخطة؟",
+    "en": "What does resourcing the plan involve?"
+   },
+   "o": [
+    {
+     "ar": "الميزانية فقط",
+     "en": "Budget only"
+    },
+    {
+     "ar": "مطابقة المهارات والساعات والأدوات مع أولويات المخاطر",
+     "en": "Matching skills, hours and tools to risk priorities"
+    },
+    {
+     "ar": "عدد المهام فقط",
+     "en": "Engagement count only"
+    },
+    {
+     "ar": "جدول الإجازات",
+     "en": "Leave schedules"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع يوائم المهارات والوقت والأدوات مع الأولويات ليصبح التنفيذ واقعيًا.",
+    "en": "Resourcing aligns skills, time and tools with priorities so delivery is realistic."
+   },
+   "x": [
+    {
+     "ar": "الميزانية عنصر واحد.",
+     "en": "Budget is one element."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس توزيعًا.",
+     "en": "Count is not resourcing."
+    },
+    {
+     "ar": "الإجازات تفصيل إداري.",
+     "en": "Leave is administrative."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُعالج الطلبات الإدارية غير المشمولة في الخطة؟",
+    "en": "How are management requests outside the plan handled?"
+   },
+   "o": [
+    {
+     "ar": "بالرفض دائمًا",
+     "en": "Always refuse"
+    },
+    {
+     "ar": "بتقييم المخاطر وتحديد الأثر على الخطة ثم القبول أو الرفض بتفويض مناسب",
+     "en": "Assess the risk and plan impact, then accept or decline with proper authorization"
+    },
+    {
+     "ar": "بالقبول دون تقييم",
+     "en": "Accept without assessment"
+    },
+    {
+     "ar": "بتحويلها للمدقق الخارجي",
+     "en": "Pass them to the external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الطلب يُقيّم بمخاطره وأثره على الخطة والموارد، ويُقرر بتفويض مع توثيق.",
+    "en": "The request is assessed for risk and plan impact, then decided with authorization and documentation."
+   },
+   "x": [
+    {
+     "ar": "الرفض المطلق غير مرن.",
+     "en": "Blanket refusal is inflexible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القبول بلا تقييم يضر بالخطة.",
+     "en": "Unassessed acceptance harms the plan."
+    },
+    {
+     "ar": "المدقق الخارجي ليس بديلًا.",
+     "en": "The external auditor is no substitute."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الخطة قابلة للتحديث؟",
+    "en": "What keeps the plan updatable?"
+   },
+   "o": [
+    {
+     "ar": "ثباتها سنة كاملة",
+     "en": "Fixing it for a year"
+    },
+    {
+     "ar": "متابعة المخاطر والتغيرات التنظيمية والبيئية ومراجعة دورية",
+     "en": "Monitoring risk and regulatory and environmental change with periodic review"
+    },
+    {
+     "ar": "الاعتماد على التاريخ",
+     "en": "Relying on history"
+    },
+    {
+     "ar": "زيادة عدد المهام",
+     "en": "Adding engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتابعة والمراجعة الدورية تجعل الخطة تعكس المخاطر الفعلية لا الصورة القديمة.",
+    "en": "Monitoring and periodic review keep the plan aligned with actual risk."
+   },
+   "x": [
+    {
+     "ar": "الثبات يخالف المخاطر المتغيرة.",
+     "en": "Fixity ignores changing risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التاريخ وحده مضلل.",
+     "en": "History alone misleads."
+    },
+    {
+     "ar": "العدد ليس تحديثًا.",
+     "en": "Volume is not updating."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
