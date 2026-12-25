@@ -24,7 +24,7 @@ HEAD = '''<!doctype html>
 <a class="l" href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a>
 <a class="l" href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a>
 <a class="l" href="part3.html"><span class="ar">الجزء الثالث</span><span class="en">Part 3</span></a>
-<a class="l" href="mock.html"><span class="ar">المحاكي</span><span class="en">Mock exam</span></a><a class="l" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees</span></a><a class="l" href="formulas.html"><span class="ar">الصيغ</span><span class="en">Formulas</span></a><a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>
+<a class="l" href="mock.html"><span class="ar">المحاكي</span><span class="en">Mock exam</span></a><a class="l" href="progress.html"><span class="ar">تقدمي</span><span class="en">My progress</span></a><a class="l" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees</span></a><a class="l" href="formulas.html"><span class="ar">الصيغ</span><span class="en">Formulas</span></a><a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>
 <a class="l" href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>
 <button class="lang" id="lg" type="button">English</button>
 </div></header>
@@ -34,7 +34,7 @@ HEAD = '''<!doctype html>
 FOOT = '''</main>
 <footer><div class="in">
 <p><b><span class="ar">إتقان CIA</span><span class="en">Itqan CIA</span></b> — <span class="ar">موقع مجاني لدراسة شهادة المراجع الداخلي المعتمد CIA: شرح، حالات عملية، أسئلة مشروحة، وامتحانات.</span><span class="en">A free CIA study site: explanations, practice cases, explained questions and mock exams.</span></p>
-<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a><a href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a><a href="part3.html"><span class="ar">الجزء الثالث</span><span class="en">Part 3</span></a><a href="mock.html"><span class="ar">محاكي الامتحان</span><span class="en">Mock exam</span></a><a href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees</span></a><a href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formulas</span></a><a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a><a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a></p>
+<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a><a href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a><a href="part3.html"><span class="ar">الجزء الثالث</span><span class="en">Part 3</span></a><a href="mock.html"><span class="ar">محاكي الامتحان</span><span class="en">Mock exam</span></a><a href="progress.html"><span class="ar">تقدمي</span><span class="en">My progress</span></a><a href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees</span></a><a href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formulas</span></a><a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a><a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a></p>
 <p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="https://sites.itqan-ifrs.com">كل المواقع</a><a href="https://cma.itqan-ifrs.com">CMA</a><a href="https://zomala.itqan-ifrs.com">SOCPA</a><a href="https://itqan-ifrs.com">IFRS</a></p>
 <p class="fine"><span class="ar">من إعداد <a href="index.html" style="color:inherit;text-decoration:underline">إتقان CIA</a> — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CIA الرسمي الصادر عن IIA، وليس منقولًا من مواد محمية الحقوق.</span><span class="en">Prepared by <a href="index.html" style="color:inherit;text-decoration:underline">Itqan CIA</a> — Accountant: Elsayed Ibrahim. Original content built on the official IIA CIA syllabi; no copyrighted materials reproduced.</span></p>
 </div></footer>
@@ -92,6 +92,22 @@ def block(b, lang):
         return '<ul class="tree">%s</ul>' % ''.join(node(n) for n in b['items'])
     return ''
 
+def read_mark(slug):
+    return ('<div class="note" id="rdbar" data-slug="%s" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">'
+            '<span id="rdtxt"><span class="ar">حالة الموضوع: غير مقروء</span><span class="en">Topic status: not marked read</span></span>'
+            '<button class="chip" id="rdbtn" type="button"><span class="ar">علّم كمقروء</span><span class="en">Mark as read</span></button>'
+            '<a class="chip" href="progress.html"><span class="ar">تقدمي</span><span class="en">My progress</span></a></div>'
+            '<script>(function(){var K="cia-read",S=document.getElementById("rdbar").getAttribute("data-slug");'
+            'function m(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}'
+            'function st(){var o=m(),b=document.getElementById("rdbtn"),t=document.getElementById("rdtxt"),'
+            'ar=t.querySelector(".ar"),en=t.querySelector(".en");'
+            'if(o[S]){ar.textContent="حالة الموضوع: مقروء \u2713";en.textContent="Topic status: marked read \u2713";'
+            'b.querySelector(".ar").textContent="إلغاء التعليم";b.querySelector(".en").textContent="Unmark";}'
+            'else{ar.textContent="حالة الموضوع: غير مقروء";en.textContent="Topic status: not marked read";'
+            'b.querySelector(".ar").textContent="علّم كمقروء";b.querySelector(".en").textContent="Mark as read";}}'
+            'document.getElementById("rdbtn").onclick=function(){var o=m();if(o[S]){delete o[S]}else{o[S]=Date.now()}'
+            'try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}st();};st();})();</script>' % slug)
+
 def render_topic(d):
     out = []
     slug = d['slug']
@@ -129,6 +145,7 @@ def render_topic(d):
                     % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why'])))
     out.append('<section class="sec" id="q"><h2><span class="ar">أسئلة الفصل</span><span class="en">Chapter questions</span></h2>'
                '<div class="ar">%s</div><div class="en">%s</div></section>' % (''.join(q_ar), ''.join(q_en)))
+    out.append(read_mark(slug))
     out.append('<div class="printfoot"><span class="ar">إتقان CIA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
                '<span class="en">Itqan CIA — prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')
     return page('%s — إتقان CIA' % ar['title'], ar['sub'], '%s/%s.html' % (SITE, slug), ''.join(out))
