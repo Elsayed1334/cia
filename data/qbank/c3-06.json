@@ -1,0 +1,1251 @@
+{
+ "topic": "c3-06",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الغرض من تقرير المراجعة الداخلية؟",
+    "en": "What is the purpose of an internal audit report?"
+   },
+   "o": [
+    {
+     "ar": "إثبات العمل",
+     "en": "Evidencing work"
+    },
+    {
+     "ar": "إبلاغ النتائج والتوصيات ودعم اتخاذ الإجراء",
+     "en": "Communicating results and recommendations and supporting action"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    },
+    {
+     "ar": "الأرشفة",
+     "en": "Archiving"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يبلغ النتائج ويوصي ويحرك الإجراء.",
+    "en": "The report communicates results, recommends and prompts action."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "ثانوي"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما صفات التقرير الجيد؟",
+    "en": "What are the attributes of a good report?"
+   },
+   "o": [
+    {
+     "ar": "طويل ومفصل",
+     "en": "Long and detailed"
+    },
+    {
+     "ar": "دقيق وموضوعي وواضح وموجز وفي الوقت المناسب وقابل للتنفيذ",
+     "en": "Accurate, objective, clear, concise, timely and constructive"
+    },
+    {
+     "ar": "تقني فقط",
+     "en": "Purely technical"
+    },
+    {
+     "ar": "سري"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصفات: دقة وموضوعية ووضوح وإيجاز وتوقيت وقابلية للتنفيذ.",
+    "en": "Attributes: accurate, objective, clear, concise, timely and constructive."
+   },
+   "x": [
+    {
+     "ar": "ليس صفة",
+     "en": "Not a virtue"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما عناصر الملاحظة الجيدة؟",
+    "en": "What are the elements of a well-formed finding?"
+   },
+   "o": [
+    {
+     "ar": "الرأي فقط",
+     "en": "Opinion only"
+    },
+    {
+     "ar": "المعيار والوضع والسبب والأثر والتوصية",
+     "en": "Criteria, condition, cause, effect and recommendation"
+    },
+    {
+     "ar": "الأسماء",
+     "en": "Names"
+    },
+    {
+     "ar": "التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاحظة تشمل المعيار والوضع والسبب والأثر والتوصية.",
+    "en": "A finding covers criteria, condition, cause, effect and recommendation."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ماذا يعني «المعيار» في الملاحظة؟",
+    "en": "What does criteria mean in a finding?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع",
+     "en": "Auditor opinion"
+    },
+    {
+     "ar": "المرجع الذي يقاس عليه الوضع (سياسة، عقد، معيار، ممارسة)",
+     "en": "The benchmark the condition is measured against (policy, contract, standard, practice)"
+    },
+    {
+     "ar": "النتيجة",
+     "en": "The result"
+    },
+    {
+     "ar": "الأثر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار هو المرجع الذي يُقاس عليه الوضع.",
+    "en": "Criteria is the benchmark the condition is measured against."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التوصية قابلة للتنفيذ؟",
+    "en": "What makes a recommendation actionable?"
+   },
+   "o": [
+    {
+     "ar": "العمومية",
+     "en": "Generality"
+    },
+    {
+     "ar": "وضوح الإجراء والمالك والجدوى والربط بالسبب",
+     "en": "Clear action, owner, feasibility and link to the cause"
+    },
+    {
+     "ar": "الصعوبة",
+     "en": "Difficulty"
+    },
+    {
+     "ar": "الطول"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوصية القابلة للتنفيذ واضحة ومرتبطة بالسبب وقابلة للتطبيق.",
+    "en": "An actionable recommendation is clear, cause-linked and feasible."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما أهمية مناقشة الملاحظات مع الإدارة قبل التقرير النهائي؟",
+    "en": "Why discuss findings with management before the final report?"
+   },
+   "o": [
+    {
+     "ar": "للتأخير",
+     "en": "Delay"
+    },
+    {
+     "ar": "للتأكد من دقة الوقائع والاتفاق على الإجراءات",
+     "en": "To confirm factual accuracy and agree actions"
+    },
+    {
+     "ar": "لتقليل الملاحظات",
+     "en": "Reduce findings"
+    },
+    {
+     "ar": "للشكليات",
+     "en": "For form"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المناقشة المسبقة تضمن الدقة والاتفاق على الإجراء.",
+    "en": "Early discussion ensures accuracy and agreement on action."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما المطلوب إذا رفضت الإدارة ملاحظة؟",
+    "en": "What if management disputes a finding?"
+   },
+   "o": [
+    {
+     "ar": "حذفها",
+     "en": "Delete it"
+    },
+    {
+     "ar": "التحقق من الأدلة وإدراج الرد والتصعيد عند الاختلاف الجوهري",
+     "en": "Re-verify evidence, include the response and escalate on material disagreement"
+    },
+    {
+     "ar": "إخفاء الرد",
+     "en": "Hide the response"
+    },
+    {
+     "ar": "تأجيل التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأدلة تُراجع ويُدرج الرد ويُصعَّد الاختلاف الجوهري.",
+    "en": "Evidence is rechecked, the response included and material disagreement escalated."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير ضروري"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يُوثَّق في التقرير عن نطاق العمل؟",
+    "en": "What must the report state about scope?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "الفترة والوحدات والعمليات والحدود والقيد إن وُجد",
+     "en": "Period, units, processes, boundaries and any restriction"
+    },
+    {
+     "ar": "الساعات",
+     "en": "Hours"
+    },
+    {
+     "ar": "الأسماء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النطاق يُوضح الفترة والوحدات والحدود والقيد.",
+    "en": "Scope states period, units, boundaries and restriction."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "كيف يُصاغ الاستنتاج العام للمهمة؟",
+    "en": "How is an overall engagement conclusion framed?"
+   },
+   "o": [
+    {
+     "ar": "برأي شخصي",
+     "en": "Personal opinion"
+    },
+    {
+     "ar": "بحكم مدعوم بالأدلة حول كفاية الضوابط أو مستوى المخاطرة",
+     "en": "An evidenced judgment on control adequacy or risk level"
+    },
+    {
+     "ar": "بلا دليل",
+     "en": "Without evidence"
+    },
+    {
+     "ar": "بالتصويت"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستنتاج حكم مدعوم بالأدلة على كفاية الضوابط أو المخاطرة.",
+    "en": "The conclusion is an evidenced judgment on controls or risk."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "من يحدد مستلمي التقرير؟",
+    "en": "Who determines report recipients?"
+   },
+   "o": [
+    {
+     "ar": "المراجع",
+     "en": "The auditor"
+    },
+    {
+     "ar": "الميثاق والسياسة واعتماد المجلس",
+     "en": "The charter, policy and board approval"
+    },
+    {
+     "ar": "الإدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "المراجع الخارجي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المستلمون يُحددون بالميثاق والسياسة واعتماد المجلس.",
+    "en": "Recipients are set by the charter, policy and board approval."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما المطلوب لتقارير مكتوبة بأسلوب واضح؟",
+    "en": "What makes report writing clear?"
+   },
+   "o": [
+    {
+     "ar": "مصطلحات معقدة",
+     "en": "Complex jargon"
+    },
+    {
+     "ar": "جمل قصيرة ومباشرة ومنطق منظم وخلو من التكرار",
+     "en": "Short direct sentences, organised logic and no repetition"
+    },
+    {
+     "ar": "طول مفرط",
+     "en": "Length"
+    },
+    {
+     "ar": "مصطلحات قانونية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوضوح من جمل مباشرة ومنطق منظم وخلو من التكرار.",
+    "en": "Clarity comes from direct sentences, organised logic and no repetition."
+   },
+   "x": [
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه الملخص التنفيذي؟",
+    "en": "What should an executive summary contain?"
+   },
+   "o": [
+    {
+     "ar": "التفاصيل",
+     "en": "Detail"
+    },
+    {
+     "ar": "أهم المخاطر والنتائج والاستنتاج العام والتوصيات الرئيسية",
+     "en": "Key risks, results, overall conclusion and main recommendations"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "المنهجية فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملخص يُبرز المخاطر والنتائج والاستنتاج والتوصيات الرئيسية.",
+    "en": "The summary highlights risks, results, conclusion and key recommendations."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "متى يُصدر تقرير مؤقت؟",
+    "en": "When is an interim report issued?"
+   },
+   "o": [
+    {
+     "ar": "عند نهاية المهمة",
+     "en": "At engagement end"
+    },
+    {
+     "ar": "عند الحاجة لإبلاغ مبكر عن خطر جوهري قبل انتهاء العمل",
+     "en": "When a material risk needs early communication before work ends"
+    },
+    {
+     "ar": "كل شهر",
+     "en": "Monthly"
+    },
+    {
+     "ar": "عند الطلب فقط",
+     "en": "Only on request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير المؤقت يبلغ مبكرًا عن مخاطر جوهرية.",
+    "en": "An interim report communicates material risk early."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يعرفه المجلس عن الملاحظات عالية الخطورة؟",
+    "en": "What must the board know about high-risk findings?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "الطبيعة والأثر والإجراء والمالك والموعد",
+     "en": "Nature, impact, action, owner and due date"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "Cost"
+    },
+    {
+     "ar": "أسماء الأفراد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المجلس يحتاج الطبيعة والأثر والإجراء والمالك والموعد.",
+    "en": "The board needs nature, impact, action, owner and due date."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "كيف تُصنَّف الملاحظات في التقرير؟",
+    "en": "How are findings classified in a report?"
+   },
+   "o": [
+    {
+     "ar": "بالطول",
+     "en": "By length"
+    },
+    {
+     "ar": "بدرجة الخطورة أو الأهمية وفق منهجية معتمدة",
+     "en": "By severity or significance under an approved methodology"
+    },
+    {
+     "ar": "بالتاريخ",
+     "en": "By date"
+    },
+    {
+     "ar": "باسم المراجع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يتبع منهجية خطورة معتمدة.",
+    "en": "Classification follows an approved severity methodology."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «وجهة النظر» أو الرأي في تقرير المراجعة الداخلية؟",
+    "en": "What does an opinion in an internal audit report mean?"
+   },
+   "o": [
+    {
+     "ar": "رأي شخصي",
+     "en": "Personal view"
+    },
+    {
+     "ar": "حكم مهني على كفاية الضوابط أو إدارة المخاطر في نطاق محدد",
+     "en": "A professional judgment on control or risk management adequacy within scope"
+    },
+    {
+     "ar": "تأكيد مالي",
+     "en": "Financial assurance"
+    },
+    {
+     "ar": "تصويت"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرأي حكم مهني على كفاية الضوابط أو إدارة المخاطر في نطاق محدد.",
+    "en": "An opinion is a judgment on control or risk adequacy within scope."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس من دوره",
+     "en": "Not its role"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما المطلوب عند وجود معلومات حساسة في التقرير؟",
+    "en": "What is required when a report contains sensitive information?"
+   },
+   "o": [
+    {
+     "ar": "نشرها",
+     "en": "Publish it"
+    },
+    {
+     "ar": "تقييد التوزيع وحماية المصادر مع مراعاة متطلبات الإفصاح",
+     "en": "Restrict distribution and protect sources while meeting disclosure needs"
+    },
+    {
+     "ar": "حذفها",
+     "en": "Delete it"
+    },
+    {
+     "ar": "إرسالها للجميع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعلومات الحساسة تُدار بتقييد التوزيع وحماية المصادر.",
+    "en": "Sensitive information is handled by restricted distribution and source protection."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "كيف يُعرض التقرير على الإدارة قبل الإصدار؟",
+    "en": "How is the report presented to management before issue?"
+   },
+   "o": [
+    {
+     "ar": "بلا مناقشة",
+     "en": "Without discussion"
+    },
+    {
+     "ar": "بمسودة تُناقش ويُجمع الرد الرسمي",
+     "en": "A draft discussed with a formal response collected"
+    },
+    {
+     "ar": "بعد النشر",
+     "en": "After publication"
+    },
+    {
+     "ar": "بالهاتف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسودة تُناقش ويُجمع الرد الرسمي قبل الإصدار.",
+    "en": "The draft is discussed and a formal response collected before issue."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التقرير مقنعًا للمجلس؟",
+    "en": "What makes a report persuasive to the board?"
+   },
+   "o": [
+    {
+     "ar": "الطول",
+     "en": "Length"
+    },
+    {
+     "ar": "الأدلة الواضحة والربط بالمخاطر والأثر والتوصيات المحددة",
+     "en": "Clear evidence, risk linkage, impact and specific recommendations"
+    },
+    {
+     "ar": "المصطلحات",
+     "en": "Terminology"
+    },
+    {
+     "ar": "الرأي الشخصي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإقناع من الدليل والربط بالمخاطر والأثر والتوصيات.",
+    "en": "Persuasion comes from evidence, risk linkage, impact and recommendations."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما المطلوب عند إبلاغ نتيجة تخص شخصًا محددًا؟",
+    "en": "What is required when a finding concerns a specific person?"
+   },
+   "o": [
+    {
+     "ar": "ذكر الاسم دائمًا",
+     "en": "Always name them"
+    },
+    {
+     "ar": "التركيز على العملية والضابط لا الشخص، مع الحفاظ على الموضوعية",
+     "en": "Focus on the process and control, not the person, preserving objectivity"
+    },
+    {
+     "ar": "إخفاء الملاحظة",
+     "en": "Hide the finding"
+    },
+    {
+     "ar": "إبلاغ الجميع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التركيز على العملية والضابط يحفظ الموضوعية والإنصاف.",
+    "en": "Focus on process and control preserves objectivity and fairness."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما فائدة لوحة مؤشرات دورية للمجلس؟",
+    "en": "What is the value of a periodic dashboard for the board?"
+   },
+   "o": [
+    {
+     "ar": "تقليل الاجتماعات",
+     "en": "Fewer meetings"
+    },
+    {
+     "ar": "عرض مختصر للمخاطر والنتائج وحالة الإجراءات",
+     "en": "A concise view of risks, results and action status"
+    },
+    {
+     "ar": "تقليل العمل",
+     "en": "Less work"
+    },
+    {
+     "ar": "الأرشفة",
+     "en": "Archiving"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اللوحة تعرض المخاطر والنتائج وحالة الإجراءات بإيجاز.",
+    "en": "The dashboard shows risks, results and action status concisely."
+   },
+   "x": [
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما المطلوب لتقارير متوافقة مع المعايير؟",
+    "en": "What makes reports conform to the Standards?"
+   },
+   "o": [
+    {
+     "ar": "الشكل",
+     "en": "Format"
+    },
+    {
+     "ar": "تضمين الهدف والنطاق والنتائج والاستنتاج والردود والتوقيت",
+     "en": "Including objective, scope, results, conclusion, responses and timeliness"
+    },
+    {
+     "ar": "الطول",
+     "en": "Length"
+    },
+    {
+     "ar": "الترجمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة تشمل الهدف والنطاق والنتائج والاستنتاج والردود والتوقيت.",
+    "en": "Conformance covers objective, scope, results, conclusion, responses and timeliness."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يفعله رئيس المراجعة الداخلية التنفيذي إذا مُنع من إبلاغ نتيجة جوهرية؟",
+    "en": "What does the CAE do if blocked from communicating a material finding?"
+   },
+   "o": [
+    {
+     "ar": "القبول",
+     "en": "Accept it"
+    },
+    {
+     "ar": "التصعيد إلى المجلس مباشرة بحسب الميثاق",
+     "en": "Escalate directly to the board under the charter"
+    },
+    {
+     "ar": "الحذف",
+     "en": "Delete it"
+    },
+    {
+     "ar": "الانتظار"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المنع لا يوقف الإبلاغ؛ يُصعَّد للمجلس وفق الميثاق.",
+    "en": "Blocking does not stop reporting; it escalates to the board under the charter."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
