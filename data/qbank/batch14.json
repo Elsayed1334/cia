@@ -1,0 +1,509 @@
+{
+ "topic": "c3-08b",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الفرق بين مؤشرات المدخلات والمخرجات والنتائج؟",
+    "en": "What distinguishes input, output and outcome measures?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "المدخلات الموارد، والمخرجات ما أُنتج، والنتائج الأثر المتحقق",
+     "en": "Inputs are resources, outputs what was produced and outcomes the realized effect"
+    },
+    {
+     "ar": "النتائج عدد التقارير",
+     "en": "Outcomes are report counts"
+    },
+    {
+     "ar": "المدخلات الأثر",
+     "en": "Inputs are impact"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمييز يمنع قياس الأداء بالحجم ويوجهه إلى الأثر.",
+    "en": "The distinction prevents measuring performance by volume and points to impact."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد التقارير مخرج.",
+     "en": "Report count is output."
+    },
+    {
+     "ar": "المدخلات موارد لا أثر.",
+     "en": "Inputs are resources."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه الالتزام بمواعيد إصدار التقارير؟",
+    "en": "What does timeliness of reporting measure?"
+   },
+   "o": [
+    {
+     "ar": "سرعة الفريق",
+     "en": "Team speed"
+    },
+    {
+     "ar": "قدرة المراجعة على تقديم المعلومة في وقتها لتؤثر في القرار",
+     "en": "The ability to deliver information when it can still affect decisions"
+    },
+    {
+     "ar": "عدد التقارير",
+     "en": "Report count"
+    },
+    {
+     "ar": "حجم التقرير",
+     "en": "Report size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعلومة المتأخرة تفقد أثرها، فالتوقيت مؤشر قيمة لا سرعة فقط.",
+    "en": "Late information loses impact, so timeliness is a value measure."
+   },
+   "x": [
+    {
+     "ar": "السرعة وحدها ليست الهدف.",
+     "en": "Speed alone is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد مخرج.",
+     "en": "Count is output."
+    },
+    {
+     "ar": "الحجم ليس مؤشرًا.",
+     "en": "Size is not a measure."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف يُقاس أثر التوصيات؟",
+    "en": "How is the effect of recommendations measured?"
+   },
+   "o": [
+    {
+     "ar": "بعددها",
+     "en": "By their count"
+    },
+    {
+     "ar": "بالوفر أو الخطر المتجنب أو التحسين المتحقق بعد التنفيذ",
+     "en": "By savings, risk avoided or improvement achieved after implementation"
+    },
+    {
+     "ar": "بطولها",
+     "en": "By their length"
+    },
+    {
+     "ar": "بموافقة الإدارة",
+     "en": "By management agreement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأثر يُقاس بما تغير فعليًا لا بعدد التوصيات أو قبولها.",
+    "en": "Effect is measured by realized change, not counts or acceptance."
+   },
+   "x": [
+    {
+     "ar": "العدد مخرج.",
+     "en": "Count is output."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطول ليس أثرًا.",
+     "en": "Length is not effect."
+    },
+    {
+     "ar": "الموافقة ليست تنفيذًا.",
+     "en": "Agreement is not implementation."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مقارنة الأداء بمعايير القطاع مفيدة؟",
+    "en": "What makes benchmarking performance useful?"
+   },
+   "o": [
+    {
+     "ar": "النسخ الحرفي",
+     "en": "Copying exactly"
+    },
+    {
+     "ar": "تشابه الحجم والمخاطر والنطاق مع فهم الفروق السياقية",
+     "en": "Similar size, risk and scope with contextual differences understood"
+    },
+    {
+     "ar": "اختيار الأرقام الأفضل",
+     "en": "Choosing the best numbers"
+    },
+    {
+     "ar": "تجاهل السياق",
+     "en": "Ignoring context"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقارنة تُفيد إذا كانت القاعدة متشابهة والفروق مفهومة، وإلا فهي مضللة.",
+    "en": "Benchmarking helps when the base is comparable and differences are understood."
+   },
+   "x": [
+    {
+     "ar": "النسخ لا يناسب كل منشأة.",
+     "en": "Copying does not fit every entity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "اختيار الأفضل انتقائي.",
+     "en": "Picking best figures is selective."
+    },
+    {
+     "ar": "تجاهل السياق يضلل.",
+     "en": "Ignoring context misleads."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يشمله تقرير الأداء السنوي للمراجعة الداخلية؟",
+    "en": "What does the annual performance report cover?"
+   },
+   "o": [
+    {
+     "ar": "الملاحظات فقط",
+     "en": "Findings only"
+    },
+    {
+     "ar": "تنفيذ الخطة والالتزام بالمعايير والجودة والموارد والقيمة المتحققة",
+     "en": "Plan delivery, standards conformance, quality, resources and value achieved"
+    },
+    {
+     "ar": "الميزانية فقط",
+     "en": "Budget only"
+    },
+    {
+     "ar": "أداء الموظفين",
+     "en": "Individual performance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يعطي الحوكمة صورة عن الأداء والقدرات والقيمة لا مجرد الملاحظات.",
+    "en": "The report gives governance a view of performance, capability and value rather than findings alone."
+   },
+   "x": [
+    {
+     "ar": "الملاحظات جزء.",
+     "en": "Findings are one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية جزء.",
+     "en": "Budget is one part."
+    },
+    {
+     "ar": "الأداء الفردي يدار داخليًا.",
+     "en": "Individual performance is managed internally."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «استباقية» المراجعة الداخلية؟",
+    "en": "What does a proactive internal audit mean?"
+   },
+   "o": [
+    {
+     "ar": "التحقيق بعد الحوادث",
+     "en": "Investigating after incidents"
+    },
+    {
+     "ar": "تحديد المخاطر الناشئة مبكرًا وتقديم رؤى قبل تحولها إلى خسائر",
+     "en": "Identifying emerging risks early and offering insight before they become losses"
+    },
+    {
+     "ar": "زيادة عدد المهام",
+     "en": "More engagements"
+    },
+    {
+     "ar": "تقليل التواصل",
+     "en": "Less communication"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستباقية ترفع القيمة لأنها تمنع الخسارة بدل تقريرها بعد الحدوث.",
+    "en": "Proactivity adds value by preventing loss rather than reporting it afterwards."
+   },
+   "x": [
+    {
+     "ar": "التحقيق اللاحق رد فعل.",
+     "en": "Investigation is reactive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس استباقية.",
+     "en": "Volume is not proactivity."
+    },
+    {
+     "ar": "تقليل التواصل يضر.",
+     "en": "Less communication hurts."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما خطر الاعتماد على عدد الملاحظات كمؤشر أداء وحيد؟",
+    "en": "What is the risk of using finding counts as the sole performance measure?"
+   },
+   "o": [
+    {
+     "ar": "لا خطر",
+     "en": "No risk"
+    },
+    {
+     "ar": "تشجيع الكمية على حساب الجودة والأثر وربما الإفراط في الملاحظات التافهة",
+     "en": "Rewarding volume over quality and impact, possibly inflating trivial findings"
+    },
+    {
+     "ar": "تقليل الشفافية",
+     "en": "Reducing transparency"
+    },
+    {
+     "ar": "زيادة التكلفة",
+     "en": "Raising cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر الوحيد يحرّف السلوك نحو ما يُقاس لا ما يهم.",
+    "en": "A single measure shifts behaviour toward what is counted rather than what matters."
+   },
+   "x": [
+    {
+     "ar": "الخطر موجود.",
+     "en": "The risk exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشفافية قد ترتفع شكليًا.",
+     "en": "Transparency may rise superficially."
+    },
+    {
+     "ar": "التكلفة ليست الخطر الأساسي.",
+     "en": "Cost is not the main risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف يُقاس رضا أصحاب المصلحة بموضوعية؟",
+    "en": "How is stakeholder satisfaction measured objectively?"
+   },
+   "o": [
+    {
+     "ar": "بآراء غير موثقة",
+     "en": "By undocumented opinions"
+    },
+    {
+     "ar": "باستطلاعات منتظمة ومؤشرات توقيت وجودة الرؤية ومقارنتها عبر الزمن",
+     "en": "Through regular surveys with timeliness and insight quality indicators tracked over time"
+    },
+    {
+     "ar": "بعدد الاجتماعات",
+     "en": "By meeting counts"
+    },
+    {
+     "ar": "بطلب الإدارة",
+     "en": "By management request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القياس الموضوعي يحتاج أداة ثابتة واتجاهًا زمنيًا لا انطباعًا.",
+    "en": "Objective measurement needs a consistent tool and a trend rather than impressions."
+   },
+   "x": [
+    {
+     "ar": "الآراء غير الموثقة ضعيفة.",
+     "en": "Undocumented opinions are weak."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاجتماعات مخرج.",
+     "en": "Meetings are output."
+    },
+    {
+     "ar": "الطلب ليس قياسًا.",
+     "en": "A request is not measurement."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه إثبات القيمة للمنشأة؟",
+    "en": "What does demonstrating value to the organization mean?"
+   },
+   "o": [
+    {
+     "ar": "إصدار تقارير أكثر",
+     "en": "Issuing more reports"
+    },
+    {
+     "ar": "ربط نتائج المراجعة بتحسينات ملموسة في المخاطر والعمليات والحوكمة",
+     "en": "Linking audit results to tangible improvements in risk, operations and governance"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    },
+    {
+     "ar": "زيادة عدد الموظفين",
+     "en": "More staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تُثبت بالأثر على القرار والعمليات والمخاطر لا بحجم العمل.",
+    "en": "Value is proven by effect on decisions, operations and risk rather than workload."
+   },
+   "x": [
+    {
+     "ar": "العدد ليس قيمة.",
+     "en": "Volume is not value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة قيد.",
+     "en": "Cost is a constraint."
+    },
+    {
+     "ar": "الموظفون مدخل.",
+     "en": "Staff are input."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
