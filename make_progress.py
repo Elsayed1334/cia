@@ -49,6 +49,7 @@ JS = '''
   function load(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v===null?d:v}catch(e){return d}}
   var results=load(RES,[]), qhist=load(HIST,{}), read=load(READ,{});
   var TOPICS=window.CIA_TOPICS||[];
+  function L(x){return '<span dir="ltr" style="unicode-bidi:isolate">'+x+'</span>';}
 
   function partOf(slug){return +slug.charAt(1);}
   function qacc(slug){
@@ -72,7 +73,7 @@ JS = '''
 
   // KPI
   var kpi=[];
-  kpi.push(['<span class="ar">مواضيع مقروءة</span><span class="en">Topics read</span>', readCount+' / '+TOPICS.length]);
+  kpi.push(['<span class="ar">مواضيع مقروءة</span><span class="en">Topics read</span>', L(readCount+' / '+TOPICS.length)]);
   kpi.push(['<span class="ar">محاولات المحاكي</span><span class="en">Mock attempts</span>', String(results.length)]);
   kpi.push(['<span class="ar">دقة الأسئلة</span><span class="en">Question accuracy</span>', answered?Math.round(answeredCorrect/answered*100)+'%':'—']);
   kpi.push(['<span class="ar">أسئلة أُجبت</span><span class="en">Questions answered</span>', String(answered)]);
@@ -89,13 +90,13 @@ JS = '''
     var head='<h3><span class="ar">'+ (p===1?'الجزء الأول':p===2?'الجزء الثاني':'الجزء الثالث') +'</span><span class="en">Part '+p+'</span></h3>';
     var summ='<div class="calc">'+
       '<div class="cl"><span><span class="ar">المواضيع المقروءة</span><span class="en">Topics read</span></span><b>'+rd+' / '+ts.length+'</b></div>'+
-      '<div class="cl"><span><span class="ar">أفضل نتيجة محاكي</span><span class="en">Best mock score</span></span><b>'+(best===null?'—':best+'%')+'</b></div>'+
-      '<div class="cl"><span><span class="ar">آخر محاولة</span><span class="en">Last attempt</span></span><b>'+(last? new Date(last.ts).toLocaleDateString() + ' — ' + last.pct + '%' : '—')+'</b></div></div>'+
+      '<div class="cl"><span><span class="ar">أفضل نتيجة محاكي</span><span class="en">Best mock score</span></span><b>'+(best===null?'—':L(best+'%'))+'</b></div>'+
+      '<div class="cl"><span><span class="ar">آخر محاولة</span><span class="en">Last attempt</span></span><b>'+(last? L(new Date(last.ts).toLocaleDateString() + ' — ' + last.pct + '%') : '—')+'</b></div></div>'+
       '<div class="bar"><i style="width:'+pct+'%"></i></div>';
     var rows=ts.map(function(t){
       var a=qacc(t.slug);
       var st=read[t.slug]?'<span class="ok">✔</span>':'<span class="mut">—</span>';
-      var acc=a.pct===null?'<span class="mut">—</span>':(a.pct>=75?'<span class="ok">'+a.pct+'%</span>':'<span class="bad">'+a.pct+'%</span>');
+      var acc=a.pct===null?'<span class="mut">—</span>':(a.pct>=75?'<span class="ok">'+L(a.pct+'%')+'</span>':'<span class="bad">'+L(a.pct+'%')+'</span>');
       return '<tr><td><a href="'+t.slug+'.html"><span class="ar">'+t.ar+'</span><span class="en">'+t.en+'</span></a></td>'+
              '<td>'+st+'</td><td>'+a.n+'</td><td>'+acc+'</td></tr>';
     }).join('');
@@ -133,7 +134,7 @@ JS = '''
   document.getElementById('weak').innerHTML = arr.length ? '<div class="tw"><table class="tbl"><thead><tr>'+
     '<th><span class="ar">المجال</span><span class="en">Domain</span></th>'+
     '<th><span class="ar">الصحيح</span><span class="en">Correct</span></th><th>%</th></tr></thead><tbody>'+
-    arr.map(function(a){ return '<tr><td>'+a.name+'</td><td>'+a.c+' / '+a.n+'</td><td>'+(a.pct>=75?'<span class="ok">'+a.pct+'%</span>':'<span class="bad">'+a.pct+'%</span>')+'</td></tr>'; }).join('')+
+    arr.map(function(a){ return '<tr><td>'+a.name+'</td><td>'+a.c+' / '+a.n+'</td><td>'+(a.pct>=75?'<span class="ok">'+L(a.pct+'%')+'</span>':'<span class="bad">'+L(a.pct+'%')+'</span>')+'</td></tr>'; }).join('')+
     '</tbody></table></div><p class="mut"><span class="ar">المجالات الأقل من ٧٥٪ هي أولويات المراجعة القادمة.</span><span class="en">Domains below 75% are the next revision priorities.</span></p>'
     : '<div class="note"><span class="ar">تظهر هنا نتائج المجالات بعد أول محاولة محاكي.</span><span class="en">Domain results appear here after your first mock attempt.</span></div>';
 
