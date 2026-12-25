@@ -161,7 +161,11 @@ html[lang="en"] #mock .opt, html[lang="en"] #mock .qtext{text-align:left}
     document.getElementById('prev').onclick=function(){ if(state.i>0){state.i--; render();} };
     document.getElementById('next').onclick=function(){ if(state.i<state.qs.length-1){state.i++; render();} };
     document.getElementById('flag').onclick=function(){ state.flag[state.i]=!state.flag[state.i]; save(); render(); };
-    document.getElementById('fin').onclick=function(){ if(confirm(t('submit')+'؟')) submit(false); };
+    var armed=false;
+    var fin=document.getElementById('fin');
+    fin.onclick=function(){ if(armed){ submit(false); return; }
+      armed=true; fin.textContent=t('submit')+' — '+t('yes'); fin.classList.add('on');
+      setTimeout(function(){ armed=false; if(document.getElementById('fin')){ document.getElementById('fin').textContent=t('submit'); } }, 6000); };
   }
 
   function submit(auto){
@@ -223,11 +227,11 @@ html[lang="en"] #mock .opt, html[lang="en"] #mock .qtext{text-align:left}
     try{ saved = JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
     if (saved && saved.qs && !saved.done && saved.left > 0){
       state = saved;
-      if (confirm(t('resume'))){
-        state.started = Date.now() - 1000; // استكمال بسيط
-        run(); return;
-      }
-      try{ localStorage.removeItem(KEY); }catch(e){}
+      root.innerHTML = '<div class="note">'+t('resume')+
+        ' <button class="chip on" id="yes">'+t('yes')+'</button> <button class="chip" id="no">'+t('no')+'</button></div>';
+      document.getElementById('yes').onclick=function(){ run(); };
+      document.getElementById('no').onclick=function(){ try{localStorage.removeItem(KEY);}catch(e){} state={part:saved.part||1}; intro(); };
+      return;
     }
     state = {part:1};
     intro();
