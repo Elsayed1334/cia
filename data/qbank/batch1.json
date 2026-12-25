@@ -1,0 +1,626 @@
+{
+ "topic": "mixed-c1a",
+ "questions": [
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, its mandate and its charter"
+   },
+   "q": {
+    "ar": "ما الذي يمنح المراجعة الداخلية سلطتها للوصول إلى السجلات والأفراد؟",
+    "en": "What gives internal audit the authority to access records and people?"
+   },
+   "o": [
+    {
+     "ar": "طلب المدير المالي",
+     "en": "A request from the CFO"
+    },
+    {
+     "ar": "الميثاق المعتمد من مجلس الإدارة أو لجنة التدقيق",
+     "en": "A charter approved by the board or audit committee"
+    },
+    {
+     "ar": "عقد العمل",
+     "en": "The employment contract"
+    },
+    {
+     "ar": "لوائح الموظفين",
+     "en": "Staff regulations"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق وثيقة حوكمة تحدد الغرض والصلاحية والمسؤولية والوصول، ويُعتمد من أعلى مستوى حوكمي.",
+    "en": "The charter is a governance document defining purpose, authority, responsibility and access, approved at the highest governance level."
+   },
+   "x": [
+    {
+     "ar": "الإدارة التنفيذية لا تمنح الصلاحية الأساسية.",
+     "en": "Management does not grant the core mandate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عقد العمل لا يحدد النطاق.",
+     "en": "An employment contract does not set scope."
+    },
+    {
+     "ar": "لوائح الموظفين لا تمنح الوصول.",
+     "en": "Staff rules do not grant access."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "ex": true,
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, its mandate and its charter"
+   },
+   "q": {
+    "ar": "أثناء مهمة تأكيد على المشتريات اكتشف المراجع أن مدير المشتريات، وهو عضو في لجنة المخاطر، هو من يعتمد صرف المكافآت له. وما الإجراء الأنسب؟",
+    "en": "During an assurance engagement on procurement the auditor finds the procurement director, who sits on the risk committee, approves his own incentive payments. What is the most appropriate action?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الأمر لأنه خارج نطاق المهمة",
+     "en": "Ignore it as outside scope"
+    },
+    {
+     "ar": "توسيع نطاق المهمة أو إصدار مهمة منفصلة، وتقييم أثر التعارض على الاستقلالية والإبلاغ لمستوى أعلى",
+     "en": "Extend or open a separate engagement, assess the objectivity impact and report to a higher level"
+    },
+    {
+     "ar": "مناقشته مع مدير المشتريات فقط",
+     "en": "Discuss only with the procurement director"
+    },
+    {
+     "ar": "إيقاف المهمة نهائيًا",
+     "en": "Abandon the engagement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الواقعة تشير إلى تعارض مصالح وضعف رقابي، فتُعالج بتوسيع العمل أو مهمة منفصلة مع تقييم الموضوعية والإبلاغ لمن يملك السلطة.",
+    "en": "The facts indicate a conflict of interest and a control gap, handled by extending or separating the work, assessing objectivity and reporting upward."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف المسؤولية المهنية.",
+     "en": "Ignoring breaches professional duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المناقشة مع الطرف نفسه لا تحقق الموضوعية.",
+     "en": "Talking to the subject alone fails objectivity."
+    },
+    {
+     "ar": "الإيقاف يهدر المهمة بلا مبرر.",
+     "en": "Abandoning wastes the engagement."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يهدد الموضوعية دون أن يهدد الاستقلالية الظاهرة؟",
+    "en": "What threatens objectivity without threatening apparent independence?"
+   },
+   "o": [
+    {
+     "ar": "التحيز الشخصي للمراجع تجاه نتيجة معينة",
+     "en": "The auditor’s personal bias toward a particular conclusion"
+    },
+    {
+     "ar": "ملكية أسهم في الشركة",
+     "en": "Owning company shares"
+    },
+    {
+     "ar": "عمل سابق في الإدارة",
+     "en": "Prior management employment"
+    },
+    {
+     "ar": "علاقة قرابة بالمدير المالي",
+     "en": "Family ties to the CFO"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التحيز الذهني لا يظهر في الظاهر لكنه يفسد الحكم، ويُعالج بالتوعية والمراجعة والتدوير.",
+    "en": "Cognitive bias is invisible externally but corrupts judgment, addressed through awareness, review and rotation."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ملكية الأسهم تهدد الاستقلالية أيضًا.",
+     "en": "Shares threaten independence too."
+    },
+    {
+     "ar": "العمل السابق مؤشر ظاهر.",
+     "en": "Prior employment is visible."
+    },
+    {
+     "ar": "القرابة مؤشر ظاهر.",
+     "en": "Family ties are visible."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "ex": true,
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "كُلّف مراجع داخلي بمراجعة إدارة كان مديرها قبل ستة أشهر رئيسًا مباشرًا له. وما الأنسب؟",
+    "en": "An internal auditor is assigned to review a department whose head was his direct manager six months ago. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ المهمة والاكتفاء بالإفصاح في التقرير",
+     "en": "Perform it and disclose in the report"
+    },
+    {
+     "ar": "الإفصاح عن التعارض وطلب إعادة التكليف أو إضافة مراجعة إشرافية مستقلة",
+     "en": "Disclose the conflict and seek reassignment or independent supervisory review"
+    },
+    {
+     "ar": "تنفيذ المهمة دون ذكر",
+     "en": "Perform it silently"
+    },
+    {
+     "ar": "تأجيل المهمة سنة كاملة",
+     "en": "Delay a full year"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العلاقة الإشرافية القريبة حديثة تهدد الموضوعية، فالمطلوب إفصاح وترتيب يحمي الحكم قبل التنفيذ.",
+    "en": "A recent close reporting relationship threatens objectivity, so disclosure and a safeguard before performing are required."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح وحده لا يكفي.",
+     "en": "Disclosure alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الكتمان يخالف الميثاق.",
+     "en": "Silence breaches the charter."
+    },
+    {
+     "ar": "التأجيل ليس العلاج الوحيد.",
+     "en": "Delay is not the only remedy."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما مضمون العناية المهنية الواجبة؟",
+    "en": "What does due professional care require?"
+   },
+   "o": [
+    {
+     "ar": "ضمان عدم وجود مخالفات",
+     "en": "Guaranteeing no irregularities"
+    },
+    {
+     "ar": "بذل العناية والاجتهاد المتوقع من مراجع حكيم في الظروف نفسها",
+     "en": "Applying the care and diligence expected of a prudent auditor in the same circumstances"
+    },
+    {
+     "ar": "أداء كل الإجراءات الممكنة",
+     "en": "Performing every possible procedure"
+    },
+    {
+     "ar": "الاعتماد على خبرة سابقة فقط",
+     "en": "Relying only on prior experience"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العناية معيار سلوك لا نتيجة، فلا تُضمن النتائج، لكن يُتوقع التخطيط والإشراف والتوثيق المناسب.",
+    "en": "Due care is a standard of conduct rather than outcome, expecting proper planning, supervision and documentation."
+   },
+   "x": [
+    {
+     "ar": "الضمان المطلق غير ممكن.",
+     "en": "Absolute assurance is impossible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كل الإجراءات غير عملية.",
+     "en": "Every procedure is impractical."
+    },
+    {
+     "ar": "الخبرة السابقة وحدها لا تكفي.",
+     "en": "Prior experience alone is insufficient."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "متى يجوز للمراجع الداخلي الإفصاح عن معلومات سرية حصل عليها؟",
+    "en": "When may an internal auditor disclose confidential information obtained at work?"
+   },
+   "o": [
+    {
+     "ar": "في أي وقت للزملاء",
+     "en": "To colleagues at any time"
+    },
+    {
+     "ar": "عند وجود التزام نظامي أو مهني، أو بموافقة الجهة المالكة للمعلومة",
+     "en": "When legally or professionally required, or with the information owner’s consent"
+    },
+    {
+     "ar": "لمدقق خارجي دون إذن",
+     "en": "To an external auditor without consent"
+    },
+    {
+     "ar": "في محادثة اجتماعية",
+     "en": "In social conversation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تُحمى إلا لواجب نظامي أو مهني أو موافقة، ويجب أن يكون الإفصاح بالقدر اللازم.",
+    "en": "Confidentiality yields only to a legal or professional duty or consent, limited to what is needed."
+   },
+   "x": [
+    {
+     "ar": "الزملاء ليسوا جهة مخولة تلقائيًا.",
+     "en": "Colleagues are not automatically authorized."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المدقق الخارجي يحتاج إطارًا مخولًا.",
+     "en": "External auditors need an authorized basis."
+    },
+    {
+     "ar": "المحادثة الاجتماعية مخالفة.",
+     "en": "Social conversation breaches it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "ex": true,
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "طُلب من مراجع داخلي تغطية نموذج تقييم مشتقات مالية معقد دون خبرة سابقة، والمهمة تبدأ بعد أسبوعين. وما الأنسب؟",
+    "en": "An internal auditor is asked to cover a complex derivatives valuation model without prior experience, starting in two weeks. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "قبول المهمة وتوثيق التحفظ",
+     "en": "Accept and document the reservation"
+    },
+    {
+     "ar": "الحصول على تدريب أو دعم خبير قبل البدء، أو رفض التكليف إن تعذر تحقيق الكفاءة",
+     "en": "Obtain training or expert support before starting, or decline if competence cannot be achieved"
+    },
+    {
+     "ar": "تأجيل المهمة بلا إبلاغ",
+     "en": "Delay without notice"
+    },
+    {
+     "ar": "الاعتماد على عمل الإدارة كدليل كافٍ",
+     "en": "Rely on management’s work as sufficient evidence"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة شرط لتنفيذ المهمة، فتُبنى قبل البدء بتدريب أو خبير، وإلا رُفض التكليف بإبلاغ مسبب.",
+    "en": "Competence is a precondition, built beforehand through training or an expert, otherwise the assignment is declined with reasons."
+   },
+   "x": [
+    {
+     "ar": "التحفظ وحده لا يعالج نقص الكفاءة.",
+     "en": "A caveat does not cure missing competence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل الصامت يضر بالخطة.",
+     "en": "Silent delay harms the plan."
+    },
+    {
+     "ar": "عمل الإدارة ليس دليلًا مستقلًا.",
+     "en": "Management work is not independent evidence."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يعكس ثقافة الرقابة في المنشأة؟",
+    "en": "What reflects an entity’s control culture?"
+   },
+   "o": [
+    {
+     "ar": "عدد السياسات المكتوبة",
+     "en": "The number of written policies"
+    },
+    {
+     "ar": "سلوك الإدارة العليا ونبرتها في التعامل مع المخالفات",
+     "en": "Senior management’s behaviour and tone in handling breaches"
+    },
+    {
+     "ar": "حجم قسم المراجعة",
+     "en": "The size of the audit function"
+    },
+    {
+     "ar": "عدد الدورات التدريبية",
+     "en": "The number of training courses"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السلوك الفعلي هو الدليل على الثقافة، فالسياسات بلا التزام من القمة تبقى حبرًا على ورق.",
+    "en": "Actual behaviour evidences culture, since policies without leadership commitment remain paper."
+   },
+   "x": [
+    {
+     "ar": "العدد مؤشر شكلي.",
+     "en": "Counts are cosmetic."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم ليس ثقافة.",
+     "en": "Size is not culture."
+    },
+    {
+     "ar": "التدريب عنصر مساند.",
+     "en": "Training is supporting."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "ex": true,
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أبلغ المراجع الداخلي عن تجاوز مدير تنفيذي لحدود الصلاحيات، فطلب الرئيس التنفيذي تخفيف الصياغة وإرجاء الإبلاغ للجنة التدقيق. وما الأنسب؟",
+    "en": "Internal audit reported a senior executive exceeding authority; the CEO asks to soften the wording and delay reporting to the audit committee. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تخفيف الصياغة للحفاظ على العلاقة",
+     "en": "Soften the wording to preserve relations"
+    },
+    {
+     "ar": "الإبقاء على النتائج الموضوعية والإبلاغ للجنة التدقيق في موعده",
+     "en": "Keep the objective findings and report to the audit committee on schedule"
+    },
+    {
+     "ar": "إلغاء الملاحظة",
+     "en": "Withdraw the finding"
+    },
+    {
+     "ar": "إبلاغ الموظفين بدلًا من اللجنة",
+     "en": "Inform staff instead of the committee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضغط الإداري لا يغيّر النتائج، والميثاق يجعل الإبلاغ للجنة التدقيق مستقلًا عن الإدارة التنفيذية.",
+    "en": "Executive pressure does not alter findings, and the charter keeps audit committee reporting independent of management."
+   },
+   "x": [
+    {
+     "ar": "التخفيف يمس النزاهة.",
+     "en": "Softening breaches integrity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء يخالف الموضوعية.",
+     "en": "Withdrawal breaches objectivity."
+    },
+    {
+     "ar": "الإبلاغ للجميع بدل اللجنة يخالف خط التقارير.",
+     "en": "Reporting to all instead of the committee breaches the line."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-07",
+   "d": {
+    "ar": "إدارة المخاطر: الأنواع والدورة والاستجابات",
+    "en": "Risk management: types, cycle and responses"
+   },
+   "q": {
+    "ar": "ما استجابة «التقليل» للمخاطر؟",
+    "en": "What is the risk response of reduction?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء النشاط",
+     "en": "Ceasing the activity"
+    },
+    {
+     "ar": "إضافة ضوابط تخفض الاحتمال أو الأثر",
+     "en": "Adding controls that lower likelihood or impact"
+    },
+    {
+     "ar": "نقل الخطر لطرف آخر",
+     "en": "Transferring risk to another party"
+    },
+    {
+     "ar": "قبول الخطر كما هو",
+     "en": "Accepting the risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقليل يعمل على الاحتمال أو الأثر داخل المنشأة، بينما التجنب يلغي النشاط والنقل يحوّل الأثر للغير.",
+    "en": "Reduction addresses likelihood or impact internally, while avoidance ends the activity and transfer shifts the impact."
+   },
+   "x": [
+    {
+     "ar": "الإلغاء هو التجنب.",
+     "en": "Ceasing is avoidance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النقل استجابة أخرى.",
+     "en": "Transfer is a separate response."
+    },
+    {
+     "ar": "القبول استجابة أخرى.",
+     "en": "Acceptance is a separate response."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-07",
+   "ex": true,
+   "d": {
+    "ar": "إدارة المخاطر: الأنواع والدورة والاستجابات",
+    "en": "Risk management: types, cycle and responses"
+   },
+   "q": {
+    "ar": "مخاطر: احتمال ٢٠٪ وأثر ٥٠٠,٠٠٠ قبل الضوابط. ضابط بتكلفة ٣٠,٠٠٠ يخفض الاحتمال إلى ٥٪. هل يستحق الضابط ماليًا؟",
+    "en": "A risk has 20% likelihood and 500,000 impact before controls. A 30,000 control cuts likelihood to 5%. Is it worth the cost financially?"
+   },
+   "o": [
+    {
+     "ar": "نعم، الوفر ٤٥,٠٠٠",
+     "en": "Yes, saving 45,000"
+    },
+    {
+     "ar": "نعم، الوفر ١٠٠,٠٠٠",
+     "en": "Yes, saving 100,000"
+    },
+    {
+     "ar": "لا، الوفر ٣٠,٠٠٠ فقط",
+     "en": "No, saving only 30,000"
+    },
+    {
+     "ar": "لا، لا وفر",
+     "en": "No, no saving"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الخطر المتوقع قبل = ٢٠٪ × ٥٠٠,٠٠٠ = ١٠٠,٠٠٠، وبعد = ٥٪ × ٥٠٠,٠٠٠ = ٢٥,٠٠٠، فالوفر ٧٥,٠٠٠ ناقص تكلفة ٣٠,٠٠٠ = ٤٥,٠٠٠ موجب.",
+    "en": "Expected risk falls from 100,000 to 25,000, a 75,000 reduction less 30,000 cost, giving a 45,000 net benefit."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٠٠,٠٠٠ هو الخطر قبل الضوابط.",
+     "en": "100,000 is the pre-control exposure."
+    },
+    {
+     "ar": "٣٠,٠٠٠ هو التكلفة لا الوفر.",
+     "en": "30,000 is the cost."
+    },
+    {
+     "ar": "نفي الوفر خطأ.",
+     "en": "Denying benefit is wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
