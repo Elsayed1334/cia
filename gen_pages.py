@@ -28,7 +28,7 @@ def gen_index():
                 '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
-                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
+                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
@@ -50,11 +50,11 @@ def gen_index():
                 '<div class="ar"><ul><li>ثلاثة أجزاء، كلها أسئلة اختيار من متعدد على الحاسب، بدون أسئلة مقالية.</li>'
                 '<li>الجزء الأول ١٢٥ سؤالًا في ١٥٠ دقيقة، والجزء الثاني ١٠٠ سؤال في ١٢٠ دقيقة، والجزء الثالث ١٠٠ سؤال في ١٢٠ دقيقة.</li>'
                 '<li>النجاح ٦٠٠ من ٧٥٠ في كل جزء، والدرجات لا تُجمع بين الأجزاء.</li>'
-                '<li>الأجزاء تُطلب منفصلة، ويمكن التقدم لأكثر من جزء في نفس نافذة الاختبار.</li></ul></div>'
+                '<li>لا توجد نوافذ اختبار محددة: بعد دفع رسم كل جزء لديك ١٨٠ يومًا لحجز الموعد والحضور في مركز Pearson VUE أو عبر الاختبار المراقب عن بُعد.</li></ul></div>'
                 '<div class="en"><ul><li>Three parts, all multiple-choice on computer; there are no essay questions.</li>'
                 '<li>Part 1 is 125 questions in 150 minutes, Part 2 is 100 questions in 120 minutes, Part 3 is 100 questions in 120 minutes.</li>'
                 '<li>The passing score is 600 out of 750 per part; scores do not carry between parts.</li>'
-                '<li>Each part is sat separately, and more than one part can be taken in the same testing window.</li></ul></div>'
+                '<li>There are no fixed testing windows: once a part fee is paid you have 180 days to schedule and sit it at a Pearson VUE centre or online proctored.</li></ul></div>'
                 '<p class="fine"><span class="ar">المصدر: منهج CIA الرسمي الصادر عن IIA (النسخة المعدّلة السارية من ٢٠٢٥)، المواءم مع المعايير العالمية للمراجعة الداخلية السارية من يناير ٢٠٢٥.</span>'
                 '<span class="en">Source: The IIA CIA exam syllabi, revised version effective 2025, aligned with the Global Internal Audit Standards effective January 2025.</span></p></section>')
     body.append('<section class="sec"><h2><span class="ar">منهجية المحتوى</span><span class="en">How the content is written</span></h2>'
@@ -147,7 +147,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cia.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/plan.html', '/exams.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
