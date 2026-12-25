@@ -1,0 +1,573 @@
+{
+ "topic": "mixed-c2a",
+ "questions": [
+  {
+   "p": 1,
+   "s": "c1-11",
+   "ex": true,
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "أثناء تحقيق في غش، طلب مدير الموارد البشرية استبعاد الموظف فورًا وإلغاء وصوله دون إبلاغ الإدارة القانونية. وما الأنسب؟",
+    "en": "During a fraud investigation, HR wants to remove the employee immediately and revoke access without informing legal. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "التنفيذ الفوري دون تنسيق",
+     "en": "Act immediately without coordination"
+    },
+    {
+     "ar": "التنسيق مع الإدارة القانونية والجهة المخولة لتحديد الإجراء المناسب مع حفظ الأدلة",
+     "en": "Coordinate with legal and the authorized level to set the right action while preserving evidence"
+    },
+    {
+     "ar": "إلغاء التحقيق",
+     "en": "Drop the investigation"
+    },
+    {
+     "ar": "إبلاغ الموظف بتفاصيل الأدلة",
+     "en": "Share the evidence with the employee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإجراءات التأديبية والتقنية تُتخذ بتنسيق مع القانوني لتجنب إتلاف الأدلة أو الإخلال بالحقوق أو بالتحقيق.",
+    "en": "Disciplinary and technical actions are coordinated with legal to avoid destroying evidence or prejudicing rights and the inquiry."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ المنفرد قد يتلف الأدلة.",
+     "en": "Acting alone may destroy evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إلغاء التحقيق خطأ.",
+     "en": "Dropping it is wrong."
+    },
+    {
+     "ar": "إبلاغ الموظف يفسد التحقيق.",
+     "en": "Sharing evidence ruins it."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يحدد نطاق المهمة؟",
+    "en": "What defines engagement scope?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع وحده",
+     "en": "The auditor’s view alone"
+    },
+    {
+     "ar": "الأهداف المتفق عليها والحدود الزمنية والأنشطة المشمولة",
+     "en": "Agreed objectives, time boundaries and activities covered"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Headcount"
+    },
+    {
+     "ar": "الميزانية المتاحة",
+     "en": "Available budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النطاق يعبّر عن حدود العمل المتفق عليه ويُوثق قبل التنفيذ ليحمي التوقعات ويوجه الموارد.",
+    "en": "Scope expresses the agreed boundaries of work, documented before fieldwork to align expectations and resources."
+   },
+   "x": [
+    {
+     "ar": "الرأي المنفرد يخالف التخطيط.",
+     "en": "Unilateral judgment contradicts planning."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الموظفين مؤشر.",
+     "en": "Headcount is an indicator."
+    },
+    {
+     "ar": "الميزانية قيد لا نطاق.",
+     "en": "Budget is a constraint, not scope."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "ex": true,
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "أثناء مهمة على المخزون اكتشف المراجع أن نظام المشتريات يعتمد على مورد وحيد لأصناف حرجة، وهو خارج نطاق المهمة. وما الأنسب؟",
+    "en": "During an inventory engagement the auditor finds procurement depends on a single supplier for critical items, outside the engagement scope. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الأمر لأنه خارج النطاق",
+     "en": "Ignore it as out of scope"
+    },
+    {
+     "ar": "تسجيل الملاحظة وإبلاغ رئيس المراجعة لتقرير توسيع النطاق أو مهمة منفصلة",
+     "en": "Record the observation and notify the chief audit executive to decide on scope extension or a separate engagement"
+    },
+    {
+     "ar": "توسيع النطاق منفردًا",
+     "en": "Extend scope unilaterally"
+    },
+    {
+     "ar": "تضمينها في التقرير دون اختبار",
+     "en": "Include it in the report untested"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاحظة الجوهرية تُوثق وتُرفع لتقرير النطاق، ولا تُضمن نتيجة بلا عمل كافٍ ولا تُهمل.",
+    "en": "A material observation is documented and escalated for a scope decision, neither reported untested nor ignored."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف العناية.",
+     "en": "Ignoring breaches due care."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوسيع المنفرد يخالف التخطيط.",
+     "en": "Unilateral extension breaches planning."
+    },
+    {
+     "ar": "التقرير بلا اختبار غير مدعوم.",
+     "en": "Reporting without testing is unsupported."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما معيار التقييم المناسب لمهمة على الالتزام بالسياسات الداخلية؟",
+    "en": "What is the right evaluation criterion for a compliance engagement on internal policies?"
+   },
+   "o": [
+    {
+     "ar": "ممارسات القطاع فقط",
+     "en": "Industry practice only"
+    },
+    {
+     "ar": "السياسات والإجراءات المعتمدة والأنظمة ذات العلاقة",
+     "en": "Approved policies and procedures plus applicable regulations"
+    },
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management opinion"
+    },
+    {
+     "ar": "تقديرات المراجع",
+     "en": "Auditor estimates"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم على الالتزام يحتاج معيارًا موثقًا يقارن به الوضع الفعلي، وهو السياسات المعتمدة والأنظمة.",
+    "en": "Judging compliance requires a documented standard to compare against: approved policies and regulations."
+   },
+   "x": [
+    {
+     "ar": "الممارسات مساندة لا أساس.",
+     "en": "Practice is supporting, not the basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي الإدارة ليس معيارًا.",
+     "en": "Management opinion is not a criterion."
+    },
+    {
+     "ar": "تقديرات المراجع ليست معيارًا.",
+     "en": "Auditor estimates are not criteria."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "ex": true,
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "إدارة تُجري ١٢,٠٠٠ معاملة نقدية سنويًا بقيمة ٦ ملايين، وتقبل مدفوعات من ٤٠٠ عميل، وتستخدم نظامًا واحدًا دون اختبار استعادة. وما أولوية الاختبار الأنسب؟",
+    "en": "A department handles 12,000 cash transactions worth 6 million a year from 400 customers using one system with no recovery testing. What testing priority is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "اختبار كل المعاملات",
+     "en": "Test every transaction"
+    },
+    {
+     "ar": "التركيز على ضوابط النقد والصلاحيات واستمرارية النظام مع عينات موجهة",
+     "en": "Focus on cash, access controls and system continuity with targeted samples"
+    },
+    {
+     "ar": "الاكتفاء بالاستفسارات",
+     "en": "Rely on inquiry"
+    },
+    {
+     "ar": "اختبار الأصول الثابتة",
+     "en": "Test fixed assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقييم المخاطر يوجه الاختبار إلى الأعلى خطرًا: النقد والصلاحيات والاستمرارية، بعينات كافية لا شاملة.",
+    "en": "Risk assessment directs testing to the highest risks: cash, access and continuity, with adequate rather than exhaustive samples."
+   },
+   "x": [
+    {
+     "ar": "اختبار الكل غير ممكن.",
+     "en": "Testing all is impractical."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستفسار وحده ضعيف.",
+     "en": "Inquiry alone is weak."
+    },
+    {
+     "ar": "الأصول الثابتة خارج النشاط.",
+     "en": "Fixed assets are outside the activity."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "ex": true,
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "في قسم المشتريات، يُعدّ الموظف نفسه طلب الشراء ويعتمده ويستلم البضاعة. وما أثر ذلك على تقييم المخاطر؟",
+    "en": "In procurement one employee raises the purchase request, approves it and receives the goods. What is the effect on risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر لأن العمل منظم",
+     "en": "No effect as work is organized"
+    },
+    {
+     "ar": "خطر مرتفع بسبب غياب الفصل، مع تركيز اختبارات على المعاملات التي أجراها",
+     "en": "High risk from missing segregation, with testing concentrated on his transactions"
+    },
+    {
+     "ar": "خطر منخفض لتقليل الأخطاء",
+     "en": "Low risk through fewer handoffs"
+    },
+    {
+     "ar": "خطر تشغيلي فقط لا رقابي",
+     "en": "An operational, not control, risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب الفصل يخلق فرصة غش مباشرة، فيرتفع الخطر ويُوجه الاختبار لمعاملات الموظف نفسه وللمقارنة بالسوق.",
+    "en": "Missing segregation creates direct fraud opportunity, raising risk and directing testing to his transactions and price comparison."
+   },
+   "x": [
+    {
+     "ar": "التنظيم لا يزيل التعارض.",
+     "en": "Organization does not remove the conflict."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقليل ليس مبررًا.",
+     "en": "Fewer handoffs is no justification."
+    },
+    {
+     "ar": "الخطر رقابي جوهري.",
+     "en": "The risk is a control risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "ex": true,
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه برنامج العمل قبل بدء التنفيذ؟",
+    "en": "What must the work program include before fieldwork begins?"
+   },
+   "o": [
+    {
+     "ar": "أسماء الموظفين فقط",
+     "en": "Staff names only"
+    },
+    {
+     "ar": "الإجراءات المطلوبة لكل هدف وخطر والوقت المتوقع والمسؤول",
+     "en": "Procedures for each objective and risk with timing and ownership"
+    },
+    {
+     "ar": "نتائج المهمة",
+     "en": "Engagement results"
+    },
+    {
+     "ar": "الميزانية السنوية",
+     "en": "The annual budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يربط كل خطر بإجراء وموارد ووقت، ويُعتمد قبل التنفيذ ويُحدّث عند تغير المخاطر.",
+    "en": "The program ties each risk to procedures, resources and timing, approved before fieldwork and updated as risks change."
+   },
+   "x": [
+    {
+     "ar": "الأسماء وحدها لا تخطط.",
+     "en": "Names alone do not plan."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النتائج تأتي لاحقًا.",
+     "en": "Results come later."
+    },
+    {
+     "ar": "الميزانية ليست البرنامج.",
+     "en": "Budget is not the program."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "ex": true,
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "بقيت ٣ أيام للمهمة واكتُشف خطر جديد يتطلب اختبارًا موسعًا لا يتسع له الوقت. وما الأنسب؟",
+    "en": "Three days remain and a new risk emerges needing extended testing beyond available time. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الخطر لإكمال الجدول",
+     "en": "Ignore the risk to keep the schedule"
+    },
+    {
+     "ar": "إعادة تقييم البرنامج وإبلاغ الإدارة بالتأخير أو تضييق نطاق مبرر موثق",
+     "en": "Reassess the program and notify management of delay or a documented justified scope reduction"
+    },
+    {
+     "ar": "إصدار تقرير بلا اختبار",
+     "en": "Issue a report with no testing"
+    },
+    {
+     "ar": "العمل بلا إشراف",
+     "en": "Proceed unsupervised"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجدول لا يسبق المخاطر؛ يُعاد التخطيط ويُوثق القرار وأثره على الاستنتاجات مع إبلاغ أصحاب المصلحة.",
+    "en": "The schedule does not outrank risk; replanning with a documented decision and its effect on conclusions, communicated to stakeholders."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف الموضوعية.",
+     "en": "Ignoring breaches objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقرير بلا اختبار غير مدعوم.",
+     "en": "Untested reporting is unsupported."
+    },
+    {
+     "ar": "غياب الإشراف مخالفة.",
+     "en": "Unsupervised work is a breach."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "ex": true,
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "أي الأدلة التالية أقوى في إثبات وجود مخزون فعلي؟",
+    "en": "Which evidence best proves physical inventory exists?"
+   },
+   "o": [
+    {
+     "ar": "استفسار أمين المخزن",
+     "en": "Inquiry of the storekeeper"
+    },
+    {
+     "ar": "مشاهدة المراجع للجرد بنفسه مع مطابقة العينات",
+     "en": "The auditor’s direct observation of the count with sample agreement"
+    },
+    {
+     "ar": "تقرير الإدارة الشهري",
+     "en": "A monthly management report"
+    },
+    {
+     "ar": "بريد إلكتروني من المورد",
+     "en": "An email from the supplier"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشاهدة المباشرة والفحص ينتجان دليلًا قويًا للوجود، أما الاستفسار والتقارير فدليل غير مباشر.",
+    "en": "Direct observation and inspection give strong existence evidence, while inquiry and reports are indirect."
+   },
+   "x": [
+    {
+     "ar": "الاستفسار دليل ضعيف.",
+     "en": "Inquiry is weak evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقرير الإدارة داخلي.",
+     "en": "Management reports are internal."
+    },
+    {
+     "ar": "بريد المورد يثبت الشحن لا الوجود.",
+     "en": "A supplier email proves shipment, not existence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "ex": true,
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "اعتمد المراجع على تقرير أعدته الإدارة نفسها للاستنتاج أن الرقابة فعالة، دون أي إجراء آخر. وما تقييم هذا الدليل؟",
+    "en": "The auditor relied on a management-prepared report alone to conclude controls are effective. How should that evidence be assessed?"
+   },
+   "o": [
+    {
+     "ar": "كافٍ لأن التقرير موثق",
+     "en": "Sufficient as the report is documented"
+    },
+    {
+     "ar": "غير كافٍ: مصدره داخلي وغير مستقل ويحتاج إجراءات تحقق إضافية",
+     "en": "Insufficient: internal, non-independent source needing corroborating procedures"
+    },
+    {
+     "ar": "كافٍ إذا وقعه المدير",
+     "en": "Sufficient if the manager signs it"
+    },
+    {
+     "ar": "أقوى من الاختبار المباشر",
+     "en": "Stronger than direct testing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدليل من داخل الإدارة لا يثبت فعالية الضابط بذاته، فيلزم اختبار مستقل أو تأكيد من مصدر خارجي.",
+    "en": "Management evidence alone does not prove control effectiveness, requiring independent testing or external corroboration."
+   },
+   "x": [
+    {
+     "ar": "التوثيق لا يمنح الاستقلال.",
+     "en": "Documentation does not confer independence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع لا يرفع الجودة.",
+     "en": "A signature does not raise quality."
+    },
+    {
+     "ar": "الدليل الداخلي أضعف من الاختبار.",
+     "en": "Internal evidence is weaker than testing."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
