@@ -1,0 +1,1358 @@
+{
+ "topic": "c3-04",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "على ماذا تُبنى خطة المراجعة السنوية؟",
+    "en": "What is the annual audit plan based on?"
+   },
+   "o": [
+    {
+     "ar": "طلب الإدارة",
+     "en": "Management requests"
+    },
+    {
+     "ar": "تقييم مخاطر المنشأة وأهميتها وأهدافها",
+     "en": "The organization’s risk assessment, materiality and objectives"
+    },
+    {
+     "ar": "الجدول السابق",
+     "en": "Last year’s schedule"
+    },
+    {
+     "ar": "عدد المراجعين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تُبنى على تقييم مخاطر المنشأة وأهميتها وأهدافها.",
+    "en": "The plan is built on the entity’s risk assessment, materiality and objectives."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "من يعتمد خطة المراجعة السنوية؟",
+    "en": "Who approves the annual audit plan?"
+   },
+   "o": [
+    {
+     "ar": "المدير المالي",
+     "en": "The CFO"
+    },
+    {
+     "ar": "المجلس أو لجنة المراجعة",
+     "en": "The board or audit committee"
+    },
+    {
+     "ar": "رئيس المراجعة الداخلية التنفيذي",
+     "en": "The CAE"
+    },
+    {
+     "ar": "الإدارة التنفيذية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تُعتمد من المجلس أو لجنة المراجعة مع إبلاغ الإدارة العليا.",
+    "en": "The plan is approved by the board or audit committee with senior management informed."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يعدها",
+     "en": "Prepares it"
+    },
+    {
+     "ar": "يُستشار"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما العناصر التي تدخل في ترتيب أولويات المهام؟",
+    "en": "What factors rank engagements?"
+   },
+   "o": [
+    {
+     "ar": "حجم القسم",
+     "en": "Department size"
+    },
+    {
+     "ar": "الخطورة والاحتمالية والأهمية ووقت آخر مراجعة",
+     "en": "Risk severity, likelihood, materiality and time since last review"
+    },
+    {
+     "ar": "رغبة الإدارة",
+     "en": "Management preference"
+    },
+    {
+     "ar": "عدد الفروع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الترتيب يعتمد على الخطورة والاحتمالية والأهمية والزمن منذ آخر مراجعة.",
+    "en": "Ranking uses severity, likelihood, materiality and time since last review."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُوزَّع الموارد على الخطة؟",
+    "en": "How are resources allocated across the plan?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بحسب المخاطر وأهمية المهام وتوافر المهارات",
+     "en": "By risk, engagement significance and available skills"
+    },
+    {
+     "ar": "بحسب الطلبات",
+     "en": "By requests"
+    },
+    {
+     "ar": "عشوائيًا",
+     "en": "Randomly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع يتبع المخاطر وأهمية المهمة والمهارات.",
+    "en": "Allocation follows risk, significance and skills."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Unsuitable"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ماذا يحدث عند وجود طلبات إدارية غير مدرجة في الخطة؟",
+    "en": "What happens with management requests not in the plan?"
+   },
+   "o": [
+    {
+     "ar": "تُنفّذ فورًا دائمًا",
+     "en": "Always executed immediately"
+    },
+    {
+     "ar": "تُقيَّم أهميتها وأثرها على الخطة وتُوثَّق وتُعتمد",
+     "en": "Assess significance and plan impact, document and get approval"
+    },
+    {
+     "ar": "تُرفض",
+     "en": "Refused"
+    },
+    {
+     "ar": "تُؤجَّل سنة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الطلبات الجديدة تُقيَّم وتُوثَّق وتُعتمد قبل إدراجها.",
+    "en": "New requests are assessed, documented and approved before inclusion."
+   },
+   "x": [
+    {
+     "ar": "يخل بالخطة",
+     "en": "Disrupts the plan"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مرن",
+     "en": "Inflexible"
+    },
+    {
+     "ar": "غير عملي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه في مذكرة تقييم المخاطر السنوي؟",
+    "en": "What is documented in the annual risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "الأسماء",
+     "en": "Names"
+    },
+    {
+     "ar": "مصادر المعلومات والمعايير والنتائج وافتراضات الترتيب",
+     "en": "Information sources, criteria, results and prioritisation assumptions"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الجدول"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يشمل المصادر والمعايير والنتائج والافتراضات.",
+    "en": "Documentation covers sources, criteria, results and assumptions."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما فائدة الخطة المتجددة (rolling plan)؟",
+    "en": "What is the benefit of a rolling plan?"
+   },
+   "o": [
+    {
+     "ar": "تقليل العمل",
+     "en": "Less work"
+    },
+    {
+     "ar": "مرونة في الاستجابة لتغيرات المخاطر مع الحفاظ على التغطية",
+     "en": "Flexibility to respond to risk changes while keeping coverage"
+    },
+    {
+     "ar": "زيادة المهام",
+     "en": "More engagements"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة المتجددة تعطي مرونة في مواجهة تغيّر المخاطر.",
+    "en": "A rolling plan gives flexibility against changing risk."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُعالج الفجوة بين الخطة والموارد؟",
+    "en": "How is a plan-resource gap handled?"
+   },
+   "o": [
+    {
+     "ar": "بالإخفاء",
+     "en": "Hidden"
+    },
+    {
+     "ar": "بتقليص النطاق أو ترتيب الأولويات وإبلاغ المجلس",
+     "en": "Scope reduction or re-prioritisation, with the board informed"
+    },
+    {
+     "ar": "بتجاهل الخطة",
+     "en": "Ignoring the plan"
+    },
+    {
+     "ar": "بالعمل الإضافي بلا مقابل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة تُدار بالأولويات وإبلاغ المجلس بأثر التغطية.",
+    "en": "The gap is managed by prioritisation and board disclosure of coverage impact."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يشمله نطاق المهمة؟",
+    "en": "What does engagement scope cover?"
+   },
+   "o": [
+    {
+     "ar": "كل المنشأة دائمًا",
+     "en": "Always the whole entity"
+    },
+    {
+     "ar": "العمليات والوحدات والفترة والحدود المتفق عليها",
+     "en": "Processes, units, period and agreed boundaries"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "The budget"
+    },
+    {
+     "ar": "عدد الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النطاق يحدد العمليات والوحدات والفترة والحدود.",
+    "en": "Scope defines processes, units, period and boundaries."
+   },
+   "x": [
+    {
+     "ar": "غير عملي",
+     "en": "Impractical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُقاس كفاية التغطية في الخطة؟",
+    "en": "How is coverage adequacy judged?"
+   },
+   "o": [
+    {
+     "ar": "بعدد المهام",
+     "en": "Number of engagements"
+    },
+    {
+     "ar": "بتغطية المخاطر الجوهرية ضمن قدرة الموارد",
+     "en": "Coverage of material risks within resource capacity"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "بعدد الصفحات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تُقاس بتغطية المخاطر الجوهرية ضمن الموارد.",
+    "en": "Adequacy is coverage of material risks within resources."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما مصادر المعلومات لتقييم المخاطر؟",
+    "en": "What informs the risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "التقارير المالية فقط",
+     "en": "Financial reports only"
+    },
+    {
+     "ar": "استراتيجية المنشأة وسجل المخاطر والبيانات والاجتماعات ومصادر خارجية",
+     "en": "Strategy, risk register, data, meetings and external sources"
+    },
+    {
+     "ar": "الحدس",
+     "en": "Intuition"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم يستند إلى الاستراتيجية والسجل والبيانات والاجتماعات والمصادر الخارجية.",
+    "en": "Assessment draws on strategy, register, data, meetings and external sources."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تعديل الخطة أثناء السنة؟",
+    "en": "What is required when the plan changes mid-year?"
+   },
+   "o": [
+    {
+     "ar": "تعديل صامت",
+     "en": "Silent change"
+    },
+    {
+     "ar": "توثيق السبب واعتماد التعديل وإبلاغ المجلس",
+     "en": "Document the reason, approve the change and inform the board"
+    },
+    {
+     "ar": "إلغاء الخطة",
+     "en": "Cancel the plan"
+    },
+    {
+     "ar": "إبلاغ الفريق فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعديل يُوثَّق ويُعتمد ويُبلَّغ للمجلس.",
+    "en": "Changes are documented, approved and communicated to the board."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُدرج المخاطر السيبرانية في الخطة؟",
+    "en": "How is cyber risk included in the plan?"
+   },
+   "o": [
+    {
+     "ar": "لا تُدرج",
+     "en": "It is not"
+    },
+    {
+     "ar": "بتقييم التعرض والأهمية وإدراج مهام أو عمل مستمر",
+     "en": "Assess exposure and significance and include engagements or continuous work"
+    },
+    {
+     "ar": "بعد الحادث",
+     "en": "After an incident"
+    },
+    {
+     "ar": "بطلب الإدارة فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطر السيبرانية تُقيَّم وتُدرج حسب التعرض والأهمية.",
+    "en": "Cyber risk is assessed and included by exposure and significance."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الخطة قابلة للتنفيذ؟",
+    "en": "What makes a plan deliverable?"
+   },
+   "o": [
+    {
+     "ar": "الطموح",
+     "en": "Ambition"
+    },
+    {
+     "ar": "تقدير واقعي للساعات والمهارات مع احتياطي للمهام غير المخططة",
+     "en": "Realistic hours and skills estimates with contingency for unplanned work"
+    },
+    {
+     "ar": "الضغط على الفريق",
+     "en": "Team pressure"
+    },
+    {
+     "ar": "التوسع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الواقعية في التقدير والاحتياطي تجعل الخطة قابلة للتنفيذ.",
+    "en": "Realistic estimates and contingency make a plan deliverable."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُحدد ساعات المهمة التقديرية؟",
+    "en": "How are estimated engagement hours set?"
+   },
+   "o": [
+    {
+     "ar": "بالتخمين",
+     "en": "By guess"
+    },
+    {
+     "ar": "بتحليل النطاق والمخاطر وتعقيد العملية وخبرة سابقة",
+     "en": "By analysing scope, risk, process complexity and prior experience"
+    },
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بطلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير يتبع النطاق والمخاطر والتعقيد والخبرة السابقة.",
+    "en": "Estimates follow scope, risk, complexity and prior experience."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما المطلوب قبل اعتماد الخطة من حيث التشاور؟",
+    "en": "What consultation precedes plan approval?"
+   },
+   "o": [
+    {
+     "ar": "لا تشاور",
+     "en": "None"
+    },
+    {
+     "ar": "التشاور مع الإدارة العليا والمجلس لفهم المخاطر والتوقعات",
+     "en": "Consult senior management and the board on risks and expectations"
+    },
+    {
+     "ar": "التشاور مع الفريق فقط",
+     "en": "Team only"
+    },
+    {
+     "ar": "التشاور مع المراجع الخارجي فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التشاور مع الإدارة والمجلس يضمن فهم المخاطر والتوقعات.",
+    "en": "Consulting management and the board secures risk and expectation understanding."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُعالج المهام المتكررة منخفضة المخاطر؟",
+    "en": "How are recurring low-risk engagements handled?"
+   },
+   "o": [
+    {
+     "ar": "تُنفّذ سنويًا دائمًا",
+     "en": "Always annually"
+    },
+    {
+     "ar": "بتقليل التكرار أو استخدام المراقبة المستمرة والتحليلات",
+     "en": "Reduce frequency or use continuous monitoring and analytics"
+    },
+    {
+     "ar": "تُلغى",
+     "en": "Cancelled"
+    },
+    {
+     "ar": "تُنقل للخارج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطر المنخفضة يمكن متابعتها بالمراقبة والتحليلات بدل التكرار.",
+    "en": "Low risk can be monitored with analytics instead of repeated engagements."
+   },
+   "x": [
+    {
+     "ar": "هدر",
+     "en": "Wasteful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يوضحه تقرير التقدم للخطة؟",
+    "en": "What should a plan progress report show?"
+   },
+   "o": [
+    {
+     "ar": "عدد الصفحات",
+     "en": "Page count"
+    },
+    {
+     "ar": "المهام المنجزة والمؤجلة والأسباب والتغطية والتعديلات",
+     "en": "Completed and deferred engagements, reasons, coverage and changes"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "الميزانية فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقرير التقدم يُظهر الإنجاز والتأجيل والأسباب والتغطية.",
+    "en": "Progress reporting shows completion, deferral, reasons and coverage."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما معنى «التركيز على المخاطر» في اختيار المهام؟",
+    "en": "What does a risk-based focus mean in engagement selection?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة كل شيء",
+     "en": "Audit everything"
+    },
+    {
+     "ar": "توجيه الموارد إلى أعلى المخاطر أثرًا واحتمالية",
+     "en": "Directing resources to the highest impact and likelihood risks"
+    },
+    {
+     "ar": "مراجعة السهل",
+     "en": "Audit the easiest"
+    },
+    {
+     "ar": "مراجعة المتعثر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التركيز على المخاطر يعني توجيه الموارد للأعلى أثرًا واحتمالية.",
+    "en": "Risk focus means resources go to highest impact and likelihood."
+   },
+   "x": [
+    {
+     "ar": "غير ممكن",
+     "en": "Impossible"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "كيف تُستخدم خريطة المخاطر في الخطة؟",
+    "en": "How is a risk map used in the plan?"
+   },
+   "o": [
+    {
+     "ar": "لل عرض",
+     "en": "For display"
+    },
+    {
+     "ar": "لمقارنة المخاطر وتحديد الفجوات والتغطية",
+     "en": "To compare risks and identify gaps and coverage"
+    },
+    {
+     "ar": "لتحديد الرواتب",
+     "en": "For salaries"
+    },
+    {
+     "ar": "لا تُستخدم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخريطة تساعد على مقارنة المخاطر وتحديد الفجوات.",
+    "en": "The map compares risks and identifies gaps."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يحدث إذا لم تُغطَّ مخاطر عالية بسبب الموارد؟",
+    "en": "What if high risks go uncovered for lack of resources?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "إبلاغ المجلس رسميًا بوجود خطر غير مغطى",
+     "en": "Formally report the uncovered risk to the board"
+    },
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تأجيلها بصمت"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر غير المغطى يُبلَّغ رسميًا للمجلس.",
+    "en": "Uncovered risk is formally reported to the board."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما العلاقة بين الخطة وخطة المنشأة الاستراتيجية؟",
+    "en": "How does the plan relate to the entity’s strategy?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    },
+    {
+     "ar": "الخطة تدعم أهداف المنشأة بتغطية مخاطر تحقيقها",
+     "en": "The plan supports entity objectives by covering risks to achieving them"
+    },
+    {
+     "ar": "الخطة مستقلة",
+     "en": "Independent"
+    },
+    {
+     "ar": "الخطة للامتثال فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خطة المراجعة تخدم أهداف المنشأة بتغطية مخاطرها.",
+    "en": "The audit plan serves entity objectives by covering their risks."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما المطلوب لتغطية الوحدات الصغيرة المتعددة؟",
+    "en": "How are many small units covered?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة كل وحدة سنويًا",
+     "en": "Review every unit annually"
+    },
+    {
+     "ar": "بمهام مجمعة أو تحليلات مركزية حسب المخاطر",
+     "en": "Grouped engagements or centralised analytics based on risk"
+    },
+    {
+     "ar": "إهمالها",
+     "en": "Ignore them"
+    },
+    {
+     "ar": "تأجيلها دائمًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوحدات الصغيرة تُغطى بمهام مجمعة أو تحليلات حسب المخاطر.",
+    "en": "Small units are covered by grouped work or analytics by risk."
+   },
+   "x": [
+    {
+     "ar": "غير عملي",
+     "en": "Impractical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما أهمية التنسيق مع مقدمي التأكيد الآخرين في الخطة؟",
+    "en": "Why coordinate with other assurance providers in the plan?"
+   },
+   "o": [
+    {
+     "ar": "لتقليل عددهم",
+     "en": "To reduce their number"
+    },
+    {
+     "ar": "لتفادي الازدواجية وتحديد فجوات التغطية",
+     "en": "To avoid duplication and identify coverage gaps"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To cut cost"
+    },
+    {
+     "ar": "لا أهمية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنسيق يقلل الازدواجية ويكشف الفجوات.",
+    "en": "Coordination cuts duplication and reveals gaps."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-04",
+   "d": {
+    "ar": "الخطة القائمة على المخاطر وتوزيع الموارد",
+    "en": "The risk-based audit plan and resourcing"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الخطة مرنة وفعالة في الوقت نفسه؟",
+    "en": "What keeps a plan both flexible and effective?"
+   },
+   "o": [
+    {
+     "ar": "الجمود",
+     "en": "Rigidity"
+    },
+    {
+     "ar": "أولويات واضحة مع آلية معتمدة للتعديل عند تغير المخاطر",
+     "en": "Clear priorities with an approved mechanism to change when risks shift"
+    },
+    {
+     "ar": "إلغاء الخطة",
+     "en": "Cancelling the plan"
+    },
+    {
+     "ar": "العمل بلا خطة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأولويات الواضحة مع آلية تعديل معتمدة تحقق المرونة والفاعلية.",
+    "en": "Clear priorities plus an approved change mechanism deliver both."
+   },
+   "x": [
+    {
+     "ar": "يضر",
+     "en": "Harmful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
