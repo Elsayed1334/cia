@@ -1,0 +1,1418 @@
+{
+ "topic": "c2-07",
+ "questions": [
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الغرض الأساسي من أوراق العمل؟",
+    "en": "What is the primary purpose of workpapers?"
+   },
+   "o": [
+    {
+     "ar": "تجميل الملف",
+     "en": "Completing the file"
+    },
+    {
+     "ar": "إثبات أن العمل نُفّذ ودعم الاستنتاج وإتاحة المراجعة",
+     "en": "Evidencing that work was performed, supporting the conclusion and enabling review"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    },
+    {
+     "ar": "تقليل الساعات",
+     "en": "Reducing hours"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أوراق العمل تُثبت التنفيذ وتدعم الاستنتاج وتُمكّن المراجعة.",
+    "en": "Workpapers evidence performance, support the conclusion and enable review."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "ليس الغرض"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "من يملك أوراق العمل؟",
+    "en": "Who owns the workpapers?"
+   },
+   "o": [
+    {
+     "ar": "المراجع شخصيًا",
+     "en": "The auditor personally"
+    },
+    {
+     "ar": "المنشأة",
+     "en": "The organization"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    },
+    {
+     "ar": "الجهة التنظيمية",
+     "en": "The regulator"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أوراق العمل ملك المنشأة، والوصول إليها يخضع للسياسة والسرية.",
+    "en": "Workpapers belong to the organization; access is governed by policy and confidentiality."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما صفات أوراق العمل الجيدة؟",
+    "en": "What are the attributes of good workpapers?"
+   },
+   "o": [
+    {
+     "ar": "طويلة ومفصلة",
+     "en": "Long and detailed"
+    },
+    {
+     "ar": "مكتملة ودقيقة وواضحة وموجزة وقابلة للاسترجاع",
+     "en": "Complete, accurate, clear, concise and retrievable"
+    },
+    {
+     "ar": "مكتوبة بخط اليد",
+     "en": "Handwritten"
+    },
+    {
+     "ar": "سرية تمامًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصفات: اكتمال ودقة ووضوح وإيجاز وقابلية استرجاع.",
+    "en": "The attributes are completeness, accuracy, clarity, concision and retrievability."
+   },
+   "x": [
+    {
+     "ar": "الطول ليس صفة",
+     "en": "Length is not a virtue"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شكل",
+     "en": "Form"
+    },
+    {
+     "ar": "مطلوبة للوصول المصرح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ماذا يجب أن تُظهر ورقة العمل؟",
+    "en": "What must a workpaper show?"
+   },
+   "o": [
+    {
+     "ar": "النتيجة فقط",
+     "en": "Only the conclusion"
+    },
+    {
+     "ar": "الإجراء والمصدر والدليل والاستنتاج وتوقيع المنفّذ والمراجع",
+     "en": "Procedure, source, evidence, conclusion, preparer and reviewer"
+    },
+    {
+     "ar": "اسم الإدارة",
+     "en": "The department"
+    },
+    {
+     "ar": "التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ورقة العمل تُظهر الإجراء والمصدر والدليل والاستنتاج والمراجعة.",
+    "en": "A workpaper shows procedure, source, evidence, conclusion and review."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سياق",
+     "en": "Context"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "لماذا يُشترط أن يدعم الدليل الاستنتاج؟",
+    "en": "Why must evidence support the conclusion?"
+   },
+   "o": [
+    {
+     "ar": "لتقليل الوقت",
+     "en": "To save time"
+    },
+    {
+     "ar": "لأن الاستنتاج غير المدعوم لا يمكن الدفاع عنه أمام المجلس أو المدقق الخارجي",
+     "en": "Because an unsupported conclusion cannot be defended before the board or external auditor"
+    },
+    {
+     "ar": "لإرضاء الإدارة",
+     "en": "To satisfy management"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To reduce cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستنتاج يحتاج دعمًا في الملف ليصمد أمام المراجعة والمساءلة.",
+    "en": "A conclusion needs file support to withstand review and challenge."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف يُوثَّق إشراف المشرف على أوراق العمل؟",
+    "en": "How is supervisory review documented?"
+   },
+   "o": [
+    {
+     "ar": "لا يُوثَّق",
+     "en": "It is not"
+    },
+    {
+     "ar": "بعلامة مراجعة وتاريخ وملاحظات ومعالجة الملاحظات",
+     "en": "A review mark, date, comments and evidence comments were cleared"
+    },
+    {
+     "ar": "بالبريد الإلكتروني",
+     "en": "By email"
+    },
+    {
+     "ar": "بالتوقيع فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة الإشرافية تُوثَّق بعلامة وتاريخ وملاحظات ومعالجة.",
+    "en": "Supervisory review is evidenced by mark, date, comments and clearance."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تعديل ورقة عمل بعد اكتمال المهمة؟",
+    "en": "What is required when a workpaper is amended after completion?"
+   },
+   "o": [
+    {
+     "ar": "تعديل صامت",
+     "en": "Silent edit"
+    },
+    {
+     "ar": "توثيق التعديل وسببه ومن اعتمده والاحتفاظ بالسجل",
+     "en": "Document the change, reason, approver and retain the trail"
+    },
+    {
+     "ar": "حذف القديم",
+     "en": "Delete the old version"
+    },
+    {
+     "ar": "إبلاغ الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعديل بعد الاكتمال يحتاج توثيقًا واعتمادًا وسجلًا.",
+    "en": "Post-completion change needs documentation, approval and a trail."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يفقد السجل",
+     "en": "Destroys the trail"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجعل ورقة العمل قابلة للاسترجاع؟",
+    "en": "What makes a workpaper retrievable?"
+   },
+   "o": [
+    {
+     "ar": "حفظها في بريد",
+     "en": "Storing it in email"
+    },
+    {
+     "ar": "فهرسة وترقيم وربط بالبرنامج والمهمة",
+     "en": "Indexing, numbering and linking to the programme and engagement"
+    },
+    {
+     "ar": "طباعتها",
+     "en": "Printing it"
+    },
+    {
+     "ar": "حفظها على جهاز شخصي",
+     "en": "Saving it on a personal device"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفهرسة والترقيم والربط تُمكّن من الوصول والمراجعة.",
+    "en": "Indexing, numbering and linking enable access and review."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Unsuitable"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شكل",
+     "en": "Form"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يوثّق عند إجراء غير مخطط؟",
+    "en": "What should be documented for an unplanned procedure?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "السبب والإجراء والنتيجة وأثرها على البرنامج",
+     "en": "The reason, procedure, result and effect on the programme"
+    },
+    {
+     "ar": "الوقت فقط",
+     "en": "Only time"
+    },
+    {
+     "ar": "اسم المنفّذ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإجراء غير المخطط يُوثّق بسببه ونتيجته وأثره.",
+    "en": "An unplanned procedure is documented with reason, result and effect."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب لتوثيق حكم مهني؟",
+    "en": "What is needed to document a professional judgment?"
+   },
+   "o": [
+    {
+     "ar": "النتيجة فقط",
+     "en": "Only the outcome"
+    },
+    {
+     "ar": "الوقائع والبدائل التي نُظرت والأساس والاستنتاج",
+     "en": "Facts, alternatives considered, rationale and conclusion"
+    },
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management’s view"
+    },
+    {
+     "ar": "التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توثيق الحكم يشمل الوقائع والبدائل والأساس والاستنتاج.",
+    "en": "Judgment documentation covers facts, alternatives, rationale and conclusion."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يضعف جودة التوثيق؟",
+    "en": "Which weakens documentation quality?"
+   },
+   "o": [
+    {
+     "ar": "الربط بالبرنامج",
+     "en": "Linking to the programme"
+    },
+    {
+     "ar": "نسخ ورقة من مهمة سابقة بلا تعديل",
+     "en": "Copying a prior workpaper without adaptation"
+    },
+    {
+     "ar": "توقيع المنفّذ",
+     "en": "Preparer sign-off"
+    },
+    {
+     "ar": "الفهرسة",
+     "en": "Indexing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسخ بلا تكييف يفقد الصلة بالواقع الحالي ويُنتج دليلًا مضللًا.",
+    "en": "Copying without adaptation loses relevance and produces misleading evidence."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف تُحفظ سرية أوراق العمل؟",
+    "en": "How is workpaper confidentiality maintained?"
+   },
+   "o": [
+    {
+     "ar": "بلا ضوابط",
+     "en": "No controls"
+    },
+    {
+     "ar": "بتقييد الوصول والسياسات ووسائل تخزين آمنة ونسخ احتياطي",
+     "en": "Access restriction, policy, secure storage and backups"
+    },
+    {
+     "ar": "بنسخها للخارج",
+     "en": "Copying outside"
+    },
+    {
+     "ar": "بمشاركتها"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تُحفظ بتقييد الوصول والتخزين الآمن والنسخ الاحتياطي.",
+    "en": "Confidentiality comes from access restriction, secure storage and backups."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "A risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب في سياسة الاحتفاظ؟",
+    "en": "What should a retention policy specify?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء محدد",
+     "en": "Nothing specific"
+    },
+    {
+     "ar": "مدة الاحتفاظ وأسلوب الإتلاف والصلاحيات",
+     "en": "Retention period, destruction method and authorities"
+    },
+    {
+     "ar": "عدد النسخ",
+     "en": "Number of copies"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السياسة تحدد المدة والإتلاف والصلاحيات.",
+    "en": "The policy sets period, destruction and authorities."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الفرق بين ورقة العمل والتقرير؟",
+    "en": "How does a workpaper differ from the report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "ورقة العمل سجل تفصيلي داخلي، والتقرير ملخص موجه للمستلمين",
+     "en": "A workpaper is the detailed internal record; the report is a summary for recipients"
+    },
+    {
+     "ar": "التقرير أكثر تفصيلًا",
+     "en": "The report is more detailed"
+    },
+    {
+     "ar": "ورقة العمل للخارج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الورقة تفصيل داخلي والتقرير ملخص موجه.",
+    "en": "The workpaper is internal detail; the report is a directed summary."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف يُوثَّق قيد النطاق في الملف؟",
+    "en": "How is a scope restriction documented in the file?"
+   },
+   "o": [
+    {
+     "ar": "لا يُوثَّق",
+     "en": "It is not"
+    },
+    {
+     "ar": "بوصف القيد وطلبه ورد الإدارة وأثره على الاستنتاج",
+     "en": "Describe the restriction, the request, management’s response and the effect on the conclusion"
+    },
+    {
+     "ar": "بذكر اسم الإدارة",
+     "en": "Name the department"
+    },
+    {
+     "ar": "برقم فقط",
+     "en": "Only a number"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيد يُوثَّق مع طلبه ورده وأثره على الاستنتاج.",
+    "en": "The restriction is documented with request, response and effect."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب قبل إصدار التقرير من حيث الملف؟",
+    "en": "What is required of the file before the report is issued?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "اكتمال التوثيق والمراجعة الإشرافية ووجود الاستنتاج المدعوم",
+     "en": "Complete documentation, supervisory review and a supported conclusion"
+    },
+    {
+     "ar": "إغلاق الملف",
+     "en": "Close the file"
+    },
+    {
+     "ar": "إتلاف المسودات",
+     "en": "Destroy drafts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإصدار يتطلب اكتمال التوثيق والمراجعة ودعم الاستنتاج.",
+    "en": "Issue requires complete documentation, review and a supported conclusion."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لاحق",
+     "en": "Later"
+    },
+    {
+     "ar": "غير مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف تُحفظ أوراق العمل الإلكترونية؟",
+    "en": "How are electronic workpapers kept?"
+   },
+   "o": [
+    {
+     "ar": "على أجهزة شخصية",
+     "en": "On personal devices"
+    },
+    {
+     "ar": "في نظام معتمد بصلاحيات وسجل وصول ونسخ احتياطي",
+     "en": "In an approved system with permissions, access logs and backups"
+    },
+    {
+     "ar": "بلا نسخ احتياطي",
+     "en": "Without backups"
+    },
+    {
+     "ar": "بالبريد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النظام المعتمد بالصلاحيات والسجل والنسخ يحمي الملف.",
+    "en": "An approved system with permissions, logs and backups protects the file."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الاستنتاج غير مدعوم؟",
+    "en": "What makes a conclusion unsupported?"
+   },
+   "o": [
+    {
+     "ar": "وجود مراجع",
+     "en": "Having references"
+    },
+    {
+     "ar": "عدم وجود دليل كافٍ في الملف يربط الإجراء بالاستنتاج",
+     "en": "No sufficient evidence in the file linking procedure to conclusion"
+    },
+    {
+     "ar": "طول الملف",
+     "en": "File length"
+    },
+    {
+     "ar": "وجود ملاحظات المشرف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستنتاج يحتاج دليلًا موثقًا يربطه بالإجراء.",
+    "en": "A conclusion needs documented evidence linking it to the procedure."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب عند الاعتماد على ورقة عمل أعدّها مراجع آخر؟",
+    "en": "What is required when relying on another auditor’s workpaper?"
+   },
+   "o": [
+    {
+     "ar": "قبولها",
+     "en": "Accept it"
+    },
+    {
+     "ar": "مراجعتها والتأكد من كفايتها وتوثيق الاعتماد",
+     "en": "Review it, confirm sufficiency and document reliance"
+    },
+    {
+     "ar": "إعادة إعدادها دائمًا",
+     "en": "Always redo it"
+    },
+    {
+     "ar": "تجاهلها"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد يحتاج مراجعة وتأكيد كفاية وتوثيقًا.",
+    "en": "Reliance needs review, sufficiency confirmation and documentation."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مكلف بلا داعٍ",
+     "en": "Unnecessarily costly"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "كيف يُوثَّق التواصل مع الإدارة أثناء المهمة؟",
+    "en": "How is communication with management documented during the engagement?"
+   },
+   "o": [
+    {
+     "ar": "لا يُوثَّق",
+     "en": "It is not"
+    },
+    {
+     "ar": "بملاحظات اجتماعات ومذكرات ورسائل تُحفظ في الملف",
+     "en": "Meeting notes, memos and messages retained in the file"
+    },
+    {
+     "ar": "شفهيًا",
+     "en": "Orally"
+    },
+    {
+     "ar": "بعد التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التواصل الجوهري يُوثَّق في الملف لأنه يؤثر على الفهم والنتائج.",
+    "en": "Material communication is documented as it affects understanding and findings."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع عند نقص التوثيق في مرحلة المراجعة الإشرافية؟",
+    "en": "What should the auditor do when documentation gaps appear in supervisory review?"
+   },
+   "o": [
+    {
+     "ar": "إغلاق الملف",
+     "en": "Close the file"
+    },
+    {
+     "ar": "استكمال التوثيق قبل الإغلاق وتوثيق الملاحظات",
+     "en": "Complete documentation before closure and record the comments"
+    },
+    {
+     "ar": "إخفاء الملاحظة",
+     "en": "Hide the comment"
+    },
+    {
+     "ar": "تأجيل التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النقص يُستكمل قبل الإغلاق وتُوثَّق الملاحظات.",
+    "en": "Gaps are completed before closure and comments recorded."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما المطلوب لحماية أوراق العمل عند مشاركتها مع المراجع الخارجي؟",
+    "en": "What protects workpapers shared with the external auditor?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "موافقة مناسبة وسرية وتوثيق ما شُورك",
+     "en": "Appropriate approval, confidentiality and documenting what was shared"
+    },
+    {
+     "ar": "مشاركتها كاملة دائمًا",
+     "en": "Always share everything"
+    },
+    {
+     "ar": "رفض المشاركة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشاركة تحتاج موافقة وسرية وتوثيقًا.",
+    "en": "Sharing needs approval, confidentiality and documentation."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مناسب",
+     "en": "Unsuitable"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما أهمية الربط بين ورقة العمل والبرنامج؟",
+    "en": "Why link a workpaper to the programme?"
+   },
+   "o": [
+    {
+     "ar": "لا أهمية",
+     "en": "No importance"
+    },
+    {
+     "ar": "لإثبات أن كل إجراء مخطط نُفّذ ووُثّق",
+     "en": "To prove every planned procedure was performed and documented"
+    },
+    {
+     "ar": "لتقليل الساعات",
+     "en": "To reduce hours"
+    },
+    {
+     "ar": "لتجميل الملف",
+     "en": "To improve presentation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الربط يُثبت تنفيذ البرنامج ويكشف ما لم يُنفَّذ.",
+    "en": "Linking evidences programme execution and reveals gaps."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الملف قابلًا للمراجعة الخارجية للجودة؟",
+    "en": "What makes a file reviewable in an external quality assessment?"
+   },
+   "o": [
+    {
+     "ar": "حجمه",
+     "en": "Its size"
+    },
+    {
+     "ar": "الاكتمال والربط بالمعايير والاستنتاجات المدعومة وسجل المراجعة",
+     "en": "Completeness, links to the Standards, supported conclusions and review trail"
+    },
+    {
+     "ar": "عدد الملفات",
+     "en": "Number of files"
+    },
+    {
+     "ar": "حداثته"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القابلية للمراجعة تعتمد على الاكتمال والربط والدعم وسجل المراجعة.",
+    "en": "Reviewability rests on completeness, linkage, support and review trail."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "عامل ثانوي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما التصرف عند طلب الإدارة الاطلاع على أوراق عمل مهمة جارية؟",
+    "en": "What is the response when management asks to see live workpapers?"
+   },
+   "o": [
+    {
+     "ar": "الرفض المطلق",
+     "en": "Refuse outright"
+    },
+    {
+     "ar": "تقييم الطلب والصلاحية والسياسة والاتفاق على ما يُشارك",
+     "en": "Assess the request, authority and policy and agree what is shared"
+    },
+    {
+     "ar": "التسليم الكامل",
+     "en": "Hand everything over"
+    },
+    {
+     "ar": "إخفاء الطلب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الطلب يُقيَّم ويُدار وفق الصلاحية والسياسة والاتفاق.",
+    "en": "The request is assessed against authority, policy and agreement."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يوثّق عند استخدام عينة؟",
+    "en": "What should be documented when a sample is used?"
+   },
+   "o": [
+    {
+     "ar": "النتيجة فقط",
+     "en": "Only the result"
+    },
+    {
+     "ar": "المجتمع والحجم والطريقة والمعايير والنتائج والإسقاط",
+     "en": "Population, size, method, criteria, results and projection"
+    },
+    {
+     "ar": "اسم المراجع",
+     "en": "Auditor name"
+    },
+    {
+     "ar": "التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توثيق العينة يشمل المجتمع والحجم والطريقة والنتائج والإسقاط.",
+    "en": "Sampling documentation covers population, size, method, results and projection."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
