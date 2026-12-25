@@ -1,0 +1,1353 @@
+{
+ "topic": "c3-02",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الهدف من تخطيط الموارد في المراجعة الداخلية؟",
+    "en": "What is the goal of internal audit resource planning?"
+   },
+   "o": [
+    {
+     "ar": "تقليل التكلفة دائمًا",
+     "en": "Always minimize cost"
+    },
+    {
+     "ar": "التأكد من كفاية الموارد لتنفيذ الخطة القائمة على المخاطر",
+     "en": "Ensuring resources suffice to deliver the risk-based plan"
+    },
+    {
+     "ar": "زيادة عدد الموظفين",
+     "en": "Growing headcount"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموارد تُخطط لتغطية الخطة القائمة على المخاطر بكفاية.",
+    "en": "Resources are planned to deliver the risk-based plan adequately."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "ليس الهدف",
+     "en": "Not the goal"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يشمله إطار الكفاءة للمراجعين الداخليين؟",
+    "en": "What does an internal audit competency framework cover?"
+   },
+   "o": [
+    {
+     "ar": "الراتب فقط",
+     "en": "Salary only"
+    },
+    {
+     "ar": "المعارف والمهارات والسلوكيات المطلوبة لكل مستوى",
+     "en": "Knowledge, skills and behaviours expected at each level"
+    },
+    {
+     "ar": "عدد الساعات",
+     "en": "Hours"
+    },
+    {
+     "ar": "الشهادات فقط",
+     "en": "Certificates only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإطار يحدد المعارف والمهارات والسلوكيات لكل مستوى.",
+    "en": "The framework sets knowledge, skills and behaviours per level."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف يُعالج نقص الكفاءة في موضوع معين؟",
+    "en": "How is a competency gap on a topic addressed?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الموضوع",
+     "en": "Ignore the topic"
+    },
+    {
+     "ar": "تدريب أو توظيف أو استعانة بخبير",
+     "en": "Training, hiring or engaging a specialist"
+    },
+    {
+     "ar": "تكليف غير مختص",
+     "en": "Assign an unqualified person"
+    },
+    {
+     "ar": "تأجيل دائم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة تُعالج بالتدريب أو التوظيف أو الخبير.",
+    "en": "The gap is closed by training, hiring or a specialist."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما أهمية خطة التعاقب الوظيفي للمراجعة الداخلية؟",
+    "en": "Why does succession planning matter in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "لا أهمية",
+     "en": "It does not"
+    },
+    {
+     "ar": "تضمن استمرارية الكفاءة والقدرة على تغطية المخاطر",
+     "en": "It secures continuity of competence and risk coverage"
+    },
+    {
+     "ar": "لتقليل الرواتب",
+     "en": "To cut salaries"
+    },
+    {
+     "ar": "للشكليات",
+     "en": "For form"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعاقب يضمن استمرارية الكفاءة والتغطية.",
+    "en": "Succession secures continuity of competence and coverage."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُستخدم أدوات تحليل البيانات في المراجعة الداخلية؟",
+    "en": "How are data analytics tools used in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "للتوثيق فقط",
+     "en": "Documentation only"
+    },
+    {
+     "ar": "لاستخراج وتحليل بيانات كاملة للكشف عن الأنماط والشذوذ",
+     "en": "To extract and analyse full datasets for patterns and anomalies"
+    },
+    {
+     "ar": "للتقارير",
+     "en": "Reporting"
+    },
+    {
+     "ar": "لا تُستخدم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليلات تكشف الأنماط والشذوذ على بيانات كاملة.",
+    "en": "Analytics reveals patterns and anomalies across full data."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما المطلوب قبل الاعتماد على أداة آلية في جمع الأدلة؟",
+    "en": "What is required before relying on an automated tool for evidence?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "التحقق من ملاءمتها وسلامتها وتوثيق الإجراء",
+     "en": "Confirm its suitability and integrity and document the procedure"
+    },
+    {
+     "ar": "شراؤها فقط",
+     "en": "Buying it"
+    },
+    {
+     "ar": "تجربتها مرة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأداة تُوثَّق ملاءمتها وسلامتها قبل الاعتماد على مخرجاتها.",
+    "en": "A tool’s suitability and integrity are documented before relying on outputs."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما مخاطر الاعتماد على تقنية غير معتمدة من إدارة التقنية؟",
+    "en": "What is the risk of using technology not approved by IT?"
+   },
+   "o": [
+    {
+     "ar": "لا مخاطر",
+     "en": "None"
+    },
+    {
+     "ar": "مخاطر أمن البيانات وسلامة المخرجات وعدم التوافق",
+     "en": "Data security, output integrity and compatibility risks"
+    },
+    {
+     "ar": "ارتفاع السعر",
+     "en": "Higher price"
+    },
+    {
+     "ar": "بطء العمل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأدوات غير المعتمدة تُخاطر بأمن البيانات وسلامة المخرجات.",
+    "en": "Unapproved tools risk data security and output integrity."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "ثانوي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف يُبلَّغ عن نقص الموارد؟",
+    "en": "How is a resource shortfall reported?"
+   },
+   "o": [
+    {
+     "ar": "لا يُبلَّغ",
+     "en": "It is not"
+    },
+    {
+     "ar": "إلى المجلس مع بيان أثره على التغطية والمخاطر",
+     "en": "To the board with its effect on coverage and risk"
+    },
+    {
+     "ar": "إلى الفريق فقط",
+     "en": "To the team only"
+    },
+    {
+     "ar": "بعد سنة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقص الموارد يُبلَّغ للمجلس بأثره على التغطية.",
+    "en": "Shortfalls go to the board with their effect on coverage."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يحدد حجم فريق المراجعة الداخلية؟",
+    "en": "What determines the size of the internal audit team?"
+   },
+   "o": [
+    {
+     "ar": "الميزانية فقط",
+     "en": "Budget only"
+    },
+    {
+     "ar": "حجم المخاطر وطبيعة الأعمال والمتطلبات التنظيمية والخطة",
+     "en": "Risk profile, business nature, regulatory needs and the plan"
+    },
+    {
+     "ar": "عدد الفروع",
+     "en": "Number of branches"
+    },
+    {
+     "ar": "مقارنة بالمنافسين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحجم يتبع المخاطر والأعمال والمتطلبات والخطة.",
+    "en": "Size follows risk, business, requirements and the plan."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عامل",
+     "en": "A factor"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما المطلوب لتطوير مهارات الفريق باستمرار؟",
+    "en": "What supports continuous team development?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "خطة تدريب سنوية مبنية على فجوات الكفاءة",
+     "en": "An annual training plan built on competency gaps"
+    },
+    {
+     "ar": "الاجتماعات",
+     "en": "Meetings"
+    },
+    {
+     "ar": "الشهادات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التطوير يقوم على خطة تدريب مبنية على الفجوات.",
+    "en": "Development rests on a training plan built on gaps."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُقاس كفاية الميزانية؟",
+    "en": "How is budget adequacy assessed?"
+   },
+   "o": [
+    {
+     "ar": "بالمقارنة بالعام السابق",
+     "en": "Versus last year"
+    },
+    {
+     "ar": "بقدرة الميزانية على تنفيذ الخطة دون تأخير أو تقليص النطاق",
+     "en": "By whether it delivers the plan without delay or scope cuts"
+    },
+    {
+     "ar": "بعدد الموظفين",
+     "en": "Headcount"
+    },
+    {
+     "ar": "بالسعر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تُقاس بالقدرة على تنفيذ الخطة كاملة.",
+    "en": "Adequacy is measured by delivering the full plan."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما مزايا مركز الخدمة المشتركة أو نموذج الفريق المركزي؟",
+    "en": "What are the benefits of a shared-service or central team model?"
+   },
+   "o": [
+    {
+     "ar": "زيادة التكلفة",
+     "en": "Higher cost"
+    },
+    {
+     "ar": "اتساق المنهجية وكفاءة استخدام الموارد",
+     "en": "Consistency of methodology and efficient resource use"
+    },
+    {
+     "ar": "تقليل الاستقلال",
+     "en": "Less independence"
+    },
+    {
+     "ar": "لا مزايا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المركزية تعطي اتساقًا وكفاءة في استخدام الموارد.",
+    "en": "Centralization brings consistency and efficient use of resources."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "A risk"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُحمى بيانات المراجعة الحساسة المستخدمة في التحليلات؟",
+    "en": "How is sensitive audit data used in analytics protected?"
+   },
+   "o": [
+    {
+     "ar": "لا تُحمى",
+     "en": "It is not"
+    },
+    {
+     "ar": "بتقييد الوصول والتشفير والاحتفاظ المؤقت والمساءلة",
+     "en": "Access control, encryption, temporary retention and accountability"
+    },
+    {
+     "ar": "بالنسخ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحماية عبر الوصول والتشفير والاحتفاظ المؤقت والمساءلة.",
+    "en": "Protection comes from access control, encryption, retention limits and accountability."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن تتضمنه سياسة استخدام أدوات الذكاء الاصطناعي في المراجعة؟",
+    "en": "What should a policy on AI tool use in audit cover?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "الحالات المسموحة والتحقق من المخرجات وحماية البيانات والمسؤولية",
+     "en": "Permitted uses, output verification, data protection and accountability"
+    },
+    {
+     "ar": "الترخيص فقط",
+     "en": "Licensing only"
+    },
+    {
+     "ar": "السعر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السياسة تحدد الاستخدام والتحقق والحماية والمسؤولية.",
+    "en": "Policy sets permitted use, verification, protection and accountability."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما العلاقة بين تقييم أداء المراجعين وجودة العمل؟",
+    "en": "How does auditor performance evaluation relate to quality?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    },
+    {
+     "ar": "التقييم المبني على الجودة والدقة والدعم يوجّه السلوك الصحيح",
+     "en": "Evaluation on quality, accuracy and support drives the right behaviour"
+    },
+    {
+     "ar": "التقييم بالكم فقط",
+     "en": "Volume-based only"
+    },
+    {
+     "ar": "التقييم بالساعات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم المبني على الجودة يوجّه السلوك المهني.",
+    "en": "Quality-based evaluation drives professional behaviour."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "مضلل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "متى يُعاد تقدير الموارد أثناء السنة؟",
+    "en": "When is resourcing re-estimated during the year?"
+   },
+   "o": [
+    {
+     "ar": "أبدًا",
+     "en": "Never"
+    },
+    {
+     "ar": "عند تغيّر المخاطر أو الأولويات أو ظهور متطلبات جديدة",
+     "en": "When risks, priorities or new requirements change"
+    },
+    {
+     "ar": "عند طلب الإدارة",
+     "en": "On management request"
+    },
+    {
+     "ar": "بعد التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إعادة التقدير تحدث عند تغيّر المخاطر أو الأولويات.",
+    "en": "Re-estimation follows changes in risk or priorities."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الاستثمار في الأتمتة مبررًا؟",
+    "en": "What justifies investment in automation?"
+   },
+   "o": [
+    {
+     "ar": "الحداثة",
+     "en": "Novelty"
+    },
+    {
+     "ar": "تحسين التغطية والاتساق وتقليل الوقت على المهام المتكررة",
+     "en": "Better coverage, consistency and less time on repetitive work"
+    },
+    {
+     "ar": "التكلفة العالية",
+     "en": "High cost"
+    },
+    {
+     "ar": "طلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبرر هو التغطية والاتساق وتحرير الوقت.",
+    "en": "The case is coverage, consistency and freed time."
+   },
+   "x": [
+    {
+     "ar": "غير مبرر",
+     "en": "Not a justification"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مبرر",
+     "en": "Not a justification"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما المطلوب عند شراء نظام جديد لإدارة المراجعة؟",
+    "en": "What is required when buying a new audit management system?"
+   },
+   "o": [
+    {
+     "ar": "الشراء المباشر",
+     "en": "Buy directly"
+    },
+    {
+     "ar": "تحديد المتطلبات وتقييم البدائل والأمن والتكامل والتدريب",
+     "en": "Define requirements and assess options, security, integration and training"
+    },
+    {
+     "ar": "السعر",
+     "en": "Price"
+    },
+    {
+     "ar": "السمعة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختيار يبدأ بالمتطلبات ويشمل الأمن والتكامل والتدريب.",
+    "en": "Selection starts with requirements and covers security, integration and training."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُحافظ على استقلال المراجعة عند الاعتماد على أدوات تديرها الإدارة؟",
+    "en": "How is independence preserved when using tools run by management?"
+   },
+   "o": [
+    {
+     "ar": "بلا ضوابط",
+     "en": "No controls"
+    },
+    {
+     "ar": "بالوصول المباشر للبيانات الأصلية والتحقق المستقل من المخرجات",
+     "en": "Direct access to source data and independent verification of outputs"
+    },
+    {
+     "ar": "بالصدق",
+     "en": "By trust"
+    },
+    {
+     "ar": "بالتقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستقلال يُحفظ بالوصول للبيانات والتحقق المستقل.",
+    "en": "Independence is kept by source access and independent verification."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما أهمية التنوع في مهارات الفريق؟",
+    "en": "Why does skill diversity matter in the team?"
+   },
+   "o": [
+    {
+     "ar": "لا أهمية",
+     "en": "It does not"
+    },
+    {
+     "ar": "يغطي مخاطر متنوعة ويحسّن جودة التحليل",
+     "en": "It covers varied risks and improves analytical quality"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To cut cost"
+    },
+    {
+     "ar": "للشكليات",
+     "en": "For form"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تنوع المهارات يغطي مخاطر أوسع ويحسّن التحليل.",
+    "en": "Skill diversity covers more risks and improves analysis."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الموارد الكافية» في المعايير؟",
+    "en": "What does adequate resourcing mean under the Standards?"
+   },
+   "o": [
+    {
+     "ar": "أكبر فريق ممكن",
+     "en": "The biggest possible team"
+    },
+    {
+     "ar": "موارد تُمكّن المراجعة من تحقيق خطتها بفاعلية",
+     "en": "Resources that let internal audit deliver its plan effectively"
+    },
+    {
+     "ar": "أقل تكلفة",
+     "en": "Lowest cost"
+    },
+    {
+     "ar": "الحد الأدنى التنظيمي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تعني القدرة على تحقيق الخطة بفاعلية.",
+    "en": "Adequacy means capability to deliver the plan effectively."
+   },
+   "x": [
+    {
+     "ar": "غير ضروري",
+     "en": "Unnecessary"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف تُستخدم مؤشرات الأداء لمتابعة إنتاجية المراجعة؟",
+    "en": "How are KPIs used to monitor audit productivity?"
+   },
+   "o": [
+    {
+     "ar": "لمعاقبة الفريق",
+     "en": "To punish staff"
+    },
+    {
+     "ar": "لمتابعة الوقت والالتزام بالخطة دون الإضرار بالجودة",
+     "en": "To track time and plan delivery without harming quality"
+    },
+    {
+     "ar": "لتقليل العدد",
+     "en": "To cut numbers"
+    },
+    {
+     "ar": "للتقارير فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشرات تتابع الوقت والالتزام مع حماية الجودة.",
+    "en": "KPIs track time and delivery while protecting quality."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما مخاطر الاعتماد على شخص واحد في مهارة حرجة؟",
+    "en": "What is the risk of one person holding a critical skill?"
+   },
+   "o": [
+    {
+     "ar": "لا مخاطر",
+     "en": "None"
+    },
+    {
+     "ar": "انقطاع القدرة عند غيابه وتأثر الخطة",
+     "en": "Capability loss in their absence and impact on the plan"
+    },
+    {
+     "ar": "زيادة التكلفة",
+     "en": "Higher cost"
+    },
+    {
+     "ar": "بطء التقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على فرد واحد يعرّض القدرة والخطة للخطر.",
+    "en": "Single-person dependence threatens capability and the plan."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "ثانوي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "كيف يدعم نظام إدارة المراجعة جودة التوثيق؟",
+    "en": "How does an audit management system support documentation quality?"
+   },
+   "o": [
+    {
+     "ar": "بالكم",
+     "en": "Volume"
+    },
+    {
+     "ar": "بقوالب وربط بالمعايير وتتبع المراجعة والاحتفاظ",
+     "en": "Templates, Standards linkage, review tracking and retention"
+    },
+    {
+     "ar": "بالبريد",
+     "en": "Email"
+    },
+    {
+     "ar": "بلا دور"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النظام يدعم التوثيق بالقوالب والربط والتتبع والاحتفاظ.",
+    "en": "The system supports documentation via templates, linkage, tracking and retention."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-02",
+   "d": {
+    "ar": "الموارد المالية والبشرية والتقنية",
+    "en": "Financial, human and technology resources"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تقليص الميزانية؟",
+    "en": "What is required when the budget is cut?"
+   },
+   "o": [
+    {
+     "ar": "تقليص الجودة",
+     "en": "Cut quality"
+    },
+    {
+     "ar": "إعادة ترتيب أولويات الخطة وإبلاغ المجلس بأثر التغطية",
+     "en": "Re-prioritise the plan and inform the board of coverage impact"
+    },
+    {
+     "ar": "إخفاء الأثر",
+     "en": "Hide the effect"
+    },
+    {
+     "ar": "إلغاء المراجعة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقليص يستلزم إعادة أولويات وإبلاغ المجلس بالأثر.",
+    "en": "Cuts require re-prioritisation and board disclosure of impact."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
