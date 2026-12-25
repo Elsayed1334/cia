@@ -1,0 +1,1086 @@
+{
+ "topic": "c3-07",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "من يملك عملية المتابعة في المراجعة الداخلية؟",
+    "en": "Who owns the follow-up process in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "الإدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "رئيس المراجعة الداخلية التنفيذي",
+     "en": "The chief audit executive"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    },
+    {
+     "ar": "المجلس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتابعة عملية تملكها المراجعة الداخلية ويشرف عليها رئيسها التنفيذي.",
+    "en": "Follow-up is an internal audit process owned by the CAE."
+   },
+   "x": [
+    {
+     "ar": "تنفّذ",
+     "en": "Implements"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "يشرف"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما معيار إغلاق ملاحظة؟",
+    "en": "What is the criterion for closing a finding?"
+   },
+   "o": [
+    {
+     "ar": "مرور الوقت",
+     "en": "Elapsed time"
+    },
+    {
+     "ar": "تنفيذ الإجراء والتحقق من فعاليته بدليل",
+     "en": "Action implemented with effectiveness verified by evidence"
+    },
+    {
+     "ar": "وعد الإدارة",
+     "en": "Management’s promise"
+    },
+    {
+     "ar": "طلب المراجع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإغلاق يتطلب تنفيذًا وتحقّقًا من الفعالية بالدليل.",
+    "en": "Closure requires implementation and evidence-based effectiveness verification."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "من يملك صلاحية قبول المخاطرة المتبقية؟",
+    "en": "Who has authority to accept residual risk?"
+   },
+   "o": [
+    {
+     "ar": "المراجع الداخلي",
+     "en": "The internal auditor"
+    },
+    {
+     "ar": "من يملك الصلاحية على المستوى المحدد وفق السياسة",
+     "en": "Whoever holds authority at the defined level under policy"
+    },
+    {
+     "ar": "الفريق",
+     "en": "The team"
+    },
+    {
+     "ar": "المستشار"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول يحتاج صلاحية على المستوى المحدد، وليس من اختصاص المراجع.",
+    "en": "Acceptance requires authority at the defined level; it is not the auditor’s call."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف تُراقب خطط التصحيح؟",
+    "en": "How are action plans monitored?"
+   },
+   "o": [
+    {
+     "ar": "بالذاكرة",
+     "en": "By memory"
+    },
+    {
+     "ar": "بسجل مركزي بمالك وموعد وحالة ومتابعة دورية",
+     "en": "A central log with owner, date, status and periodic review"
+    },
+    {
+     "ar": "بالبريد",
+     "en": "By email"
+    },
+    {
+     "ar": "عند نهاية السنة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السجل المركزي بالمالك والموعد والحالة يمكّن المتابعة.",
+    "en": "A central log with owner, date and status enables monitoring."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ماذا يحدث عند تأخر إجراء جوهري؟",
+    "en": "What happens when a material action is overdue?"
+   },
+   "o": [
+    {
+     "ar": "الإغلاق",
+     "en": "Closure"
+    },
+    {
+     "ar": "التصعيد إلى الإدارة العليا والمجلس",
+     "en": "Escalation to senior management and the board"
+    },
+    {
+     "ar": "التجاهل",
+     "en": "Ignoring"
+    },
+    {
+     "ar": "الحذف",
+     "en": "Deletion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأخر الجوهري يُصعَّد.",
+    "en": "Material overdue items escalate."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يوثّق عند قبول مخاطرة؟",
+    "en": "What is documented when risk is accepted?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "وصف المخاطرة ومستواها والسبب والمدة والمعتمد",
+     "en": "Risk description, level, reason, duration and approver"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "Cost"
+    },
+    {
+     "ar": "اسم المراجع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول يُوثَّق بالمخاطرة والمستوى والسبب والمدة والمعتمد.",
+    "en": "Acceptance is documented with risk, level, reason, duration and approver."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف تُحدد أولوية متابعة الملاحظات؟",
+    "en": "How is follow-up priority set?"
+   },
+   "o": [
+    {
+     "ar": "بالتاريخ",
+     "en": "By date"
+    },
+    {
+     "ar": "بدرجة الخطورة وأثرها على الأهداف",
+     "en": "By severity and impact on objectives"
+    },
+    {
+     "ar": "بعدد الملاحظات",
+     "en": "By count"
+    },
+    {
+     "ar": "برغبة الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأولوية تتبع الخطورة والأثر.",
+    "en": "Priority follows severity and impact."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله رئيس المراجعة الداخلية التنفيذي عند رفض الإدارة التصرف؟",
+    "en": "What should the CAE do when management declines to act?"
+   },
+   "o": [
+    {
+     "ar": "إغلاق الملاحظة",
+     "en": "Close the finding"
+    },
+    {
+     "ar": "توثيق الرفض وتحديد من يقبل المخاطرة والتصعيد",
+     "en": "Document the refusal, identify who accepts the risk and escalate"
+    },
+    {
+     "ar": "إخفاء الأمر",
+     "en": "Conceal it"
+    },
+    {
+     "ar": "الاستقالة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرفض يُوثَّق ويُحدد من يقبل المخاطرة ويُصعَّد.",
+    "en": "Refusal is documented, the accepting owner identified and escalated."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير ضروري"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تكرار ملاحظة سابقة؟",
+    "en": "What is required when a prior finding recurs?"
+   },
+   "o": [
+    {
+     "ar": "تسجيلها كملاحظة جديدة بلا إشارة",
+     "en": "Log as new without reference"
+    },
+    {
+     "ar": "الإشارة إلى التكرار وتحليل فشل الإجراء السابق",
+     "en": "Flag the recurrence and analyse why the prior action failed"
+    },
+    {
+     "ar": "حذفها",
+     "en": "Delete it"
+    },
+    {
+     "ar": "تجاهلها"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكرار يُشار إليه ويُحلَّل سببه.",
+    "en": "Recurrence is flagged and its cause analysed."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يظهره تقرير متابعة للمجلس؟",
+    "en": "What should a follow-up report to the board show?"
+   },
+   "o": [
+    {
+     "ar": "عدد الملاحظات",
+     "en": "Finding count"
+    },
+    {
+     "ar": "الملاحظات المفتوحة والمتأخرة والمخاطر المقبولة",
+     "en": "Open and overdue findings and accepted risks"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الأسماء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يُظهر المفتوح والمتأخر والمخاطر المقبولة.",
+    "en": "The report shows open, overdue and accepted risks."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير مناسب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "متى تكون المتابعة غير فعالة؟",
+    "en": "When is follow-up ineffective?"
+   },
+   "o": [
+    {
+     "ar": "عند وجود سجل",
+     "en": "When a log exists"
+    },
+    {
+     "ar": "عند الاعتماد على وعود الإدارة دون تحقق",
+     "en": "When management promises are accepted without verification"
+    },
+    {
+     "ar": "عند وجود مواعيد",
+     "en": "When dates exist"
+    },
+    {
+     "ar": "عند التصعيد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول بلا تحقق يُفقد المتابعة معناها.",
+    "en": "Acceptance without verification empties follow-up of meaning."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما العلاقة بين متابعة الإجراءات وتقييم المخاطر السنوي؟",
+    "en": "How does action follow-up feed the annual risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "No link"
+    },
+    {
+     "ar": "الملاحظات المفتوحة والمخاطر المقبولة تغذي تقييم المخاطر",
+     "en": "Open findings and accepted risks inform the risk assessment"
+    },
+    {
+     "ar": "المتابعة لاحقة",
+     "en": "Follow-up is later"
+    },
+    {
+     "ar": "لا تُستخدم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتابعة تغذي تقييم المخاطر والخطة القادمة.",
+    "en": "Follow-up informs the risk assessment and next plan."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف يُتحقق من فعالية الإجراء؟",
+    "en": "How is action effectiveness verified?"
+   },
+   "o": [
+    {
+     "ar": "بالتصريح",
+     "en": "By declaration"
+    },
+    {
+     "ar": "باختبار الضابط بعد التنفيذ ومقارنة النتيجة بالمخاطرة",
+     "en": "By testing the control after implementation and comparing to the risk"
+    },
+    {
+     "ar": "بالوثائق",
+     "en": "By documents"
+    },
+    {
+     "ar": "بالمواعيد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفعالية تُختبر بعد التنفيذ وتُقارن بالمخاطرة.",
+    "en": "Effectiveness is tested post-implementation against the risk."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تنفيذ إجراء جزئي؟",
+    "en": "What when an action is partially implemented?"
+   },
+   "o": [
+    {
+     "ar": "الإغلاق",
+     "en": "Close it"
+    },
+    {
+     "ar": "الإبقاء مفتوحًا مع توثيق المتبقي",
+     "en": "Keep it open with the remainder documented"
+    },
+    {
+     "ar": "الحذف",
+     "en": "Delete it"
+    },
+    {
+     "ar": "الإغلاق مع ملاحظة صغيرة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنفيذ الجزئي يبقى مفتوحًا.",
+    "en": "Partial implementation stays open."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مضلل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف تُدار المخاطر المقبولة على المدى الطويل؟",
+    "en": "How are accepted risks managed over time?"
+   },
+   "o": [
+    {
+     "ar": "تُنسى",
+     "en": "Forgotten"
+    },
+    {
+     "ar": "تُراجع دوريًا وتُعاد الموافقة عند تغير الظروف",
+     "en": "Periodically reviewed and re-approved when circumstances change"
+    },
+    {
+     "ar": "تُحذف",
+     "en": "Deleted"
+    },
+    {
+     "ar": "تُخفى"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول يُراجع دوريًا ويُعاد اعتماده عند التغير.",
+    "en": "Acceptance is reviewed and re-approved when things change."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجعل خطة تصحيح ضعيفة؟",
+    "en": "What makes a corrective plan weak?"
+   },
+   "o": [
+    {
+     "ar": "وجود مالك",
+     "en": "A named owner"
+    },
+    {
+     "ar": "غياب إجراء محدد أو موعد أو معيار إنجاز",
+     "en": "No specific action, date or completion criterion"
+    },
+    {
+     "ar": "وجود موعد",
+     "en": "A due date"
+    },
+    {
+     "ar": "وجود متابعة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة الضعيفة بلا إجراء أو موعد أو معيار إنجاز.",
+    "en": "A weak plan lacks action, date or completion criteria."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما المطلوب عند قبول مخاطرة عالية؟",
+    "en": "What is required when accepting a high risk?"
+   },
+   "o": [
+    {
+     "ar": "قرار إداري عادي",
+     "en": "An ordinary management decision"
+    },
+    {
+     "ar": "اعتماد على مستوى المجلس وتوثيق الأثر",
+     "en": "Board-level approval with the impact documented"
+    },
+    {
+     "ar": "قرار المراجع",
+     "en": "Auditor decision"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطرة العالية تُقبل على مستوى المجلس مع توثيق الأثر.",
+    "en": "High risk acceptance sits at board level with documented impact."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف يُعالج التأخر المتكرر في تنفيذ الإجراءات؟",
+    "en": "How is repeated lateness in actions addressed?"
+   },
+   "o": [
+    {
+     "ar": "بتمديد المواعيد دائمًا",
+     "en": "Always extend dates"
+    },
+    {
+     "ar": "بتحليل الأسباب والتصعيد وتعديل الموارد أو الأولويات",
+     "en": "Root-cause analysis, escalation and adjusting resources or priorities"
+    },
+    {
+     "ar": "بالإغلاق",
+     "en": "Closure"
+    },
+    {
+     "ar": "بالتجاهل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأخر المتكرر يُحلَّل ويُصعَّد ويُعاد ترتيب الأولويات.",
+    "en": "Repeated lateness is analysed, escalated and re-prioritised."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما العلاقة بين المتابعة وإدارة المخاطر المؤسسية؟",
+    "en": "How does follow-up relate to enterprise risk management?"
+   },
+   "o": [
+    {
+     "ar": "مستقلة",
+     "en": "Separate"
+    },
+    {
+     "ar": "تغذي سجل المخاطر بحالة المعالجة",
+     "en": "It feeds the risk register with treatment status"
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    },
+    {
+     "ar": "بديلة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتابعة تغذي سجل المخاطر بحالة المعالجة.",
+    "en": "Follow-up feeds the risk register with treatment status."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يُحدد في سياسة المتابعة؟",
+    "en": "What should a follow-up policy define?"
+   },
+   "o": [
+    {
+     "ar": "الأسماء",
+     "en": "Names"
+    },
+    {
+     "ar": "التوقيت والمسؤوليات ومعايير الإغلاق والتصعيد",
+     "en": "Timing, responsibilities, closure criteria and escalation"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "التقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السياسة تحدد التوقيت والمسؤوليات والإغلاق والتصعيد.",
+    "en": "The policy sets timing, responsibilities, closure and escalation."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

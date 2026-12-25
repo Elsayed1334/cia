@@ -1,0 +1,1154 @@
+{
+ "topic": "c3-08",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف تُقاس قيمة المراجعة الداخلية؟",
+    "en": "How is internal audit value measured?"
+   },
+   "o": [
+    {
+     "ar": "بعدد التقارير",
+     "en": "By report count"
+    },
+    {
+     "ar": "بأثرها على إدارة المخاطر والضوابط والحوكمة",
+     "en": "By its effect on risk management, controls and governance"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "By budget"
+    },
+    {
+     "ar": "بعدد الموظفين",
+     "en": "By headcount"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تُقاس بالأثر على المخاطر والضوابط والحوكمة.",
+    "en": "Value is measured by impact on risk, controls and governance."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما مثال على مؤشر مخرجات (output)؟",
+    "en": "Which is an output measure?"
+   },
+   "o": [
+    {
+     "ar": "تحسّن المخاطر",
+     "en": "Risk improvement"
+    },
+    {
+     "ar": "عدد المهام المنجزة مقابل الخطة",
+     "en": "Engagements completed versus plan"
+    },
+    {
+     "ar": "رضا المجلس",
+     "en": "Board satisfaction"
+    },
+    {
+     "ar": "تقليل الخسائر",
+     "en": "Loss reduction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخرجات تقيس الإنتاج (مهام، تقارير)، والنتائج تقيس الأثر.",
+    "en": "Outputs measure production; outcomes measure effect."
+   },
+   "x": [
+    {
+     "ar": "نتيجة",
+     "en": "Outcome"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "نتيجة",
+     "en": "Outcome"
+    },
+    {
+     "ar": "نتيجة",
+     "en": "Outcome"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما مخاطر الاعتماد على مؤشرات الكم فقط؟",
+    "en": "What is the risk of volume-only metrics?"
+   },
+   "o": [
+    {
+     "ar": "لا مخاطر",
+     "en": "None"
+    },
+    {
+     "ar": "تشجيع الكم على حساب الجودة والأثر",
+     "en": "Encouraging volume over quality and impact"
+    },
+    {
+     "ar": "زيادة الجودة",
+     "en": "Improving quality"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Cutting cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مؤشرات الكم وحدها تشجع الإنتاج على حساب الجودة.",
+    "en": "Volume metrics alone reward production over quality."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عكس الصحيح",
+     "en": "The opposite"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه مؤشر «نسبة الملاحظات المعالجة»؟",
+    "en": "What does the share of findings remediated measure?"
+   },
+   "o": [
+    {
+     "ar": "الكم",
+     "en": "Volume"
+    },
+    {
+     "ar": "فاعلية التأثير على الضوابط",
+     "en": "Effectiveness of impact on controls"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "السرعة",
+     "en": "Speed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نسبة المعالجة تقيس الأثر على الضوابط.",
+    "en": "Remediation rate measures impact on controls."
+   },
+   "x": [
+    {
+     "ar": "غير دقيق",
+     "en": "Not accurate"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف يُقاس الالتزام بالخطة؟",
+    "en": "How is plan delivery measured?"
+   },
+   "o": [
+    {
+     "ar": "بعدد الساعات",
+     "en": "By hours"
+    },
+    {
+     "ar": "بنسبة المهام المنجزة من الخطة المعتمدة وأسباب الانحراف",
+     "en": "Share of approved plan completed plus reasons for variance"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "By budget"
+    },
+    {
+     "ar": "بعدد الفريق",
+     "en": "By team size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الالتزام يُقاس بنسبة الإنجاز وأسباب الانحراف.",
+    "en": "Delivery is measured by completion and variance reasons."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما فائدة مقارنة الأداء بمنظمات مشابهة (benchmarking)؟",
+    "en": "What is the value of benchmarking?"
+   },
+   "o": [
+    {
+     "ar": "تقليد الآخرين",
+     "en": "Copying others"
+    },
+    {
+     "ar": "تحديد فجوات الأداء والفرص بحذر مع مراعاة الاختلافات",
+     "en": "Identifying performance gaps and opportunities, mindful of differences"
+    },
+    {
+     "ar": "تقليل الميزانية",
+     "en": "Cutting budget"
+    },
+    {
+     "ar": "زيادة العدد",
+     "en": "More staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقارنة تكشف الفجوات مع مراعاة الاختلافات في الحجم والمخاطر.",
+    "en": "Benchmarking reveals gaps while accounting for size and risk differences."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف يُقاس رضا أصحاب المصلحة؟",
+    "en": "How is stakeholder satisfaction measured?"
+   },
+   "o": [
+    {
+     "ar": "بالحدس",
+     "en": "By intuition"
+    },
+    {
+     "ar": "باستبيانات ومقابلات ومؤشرات تفاعل موثقة",
+     "en": "Surveys, interviews and documented engagement indicators"
+    },
+    {
+     "ar": "بعدد التقارير",
+     "en": "By report count"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "By budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرضا يُقاس بأدوات موثقة كالاستبيانات والمقابلات.",
+    "en": "Satisfaction is measured with documented tools like surveys and interviews."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه مؤشر الوقت من الإصدار إلى الإغلاق؟",
+    "en": "What does the cycle time from issue to closure measure?"
+   },
+   "o": [
+    {
+     "ar": "الجودة",
+     "en": "Quality"
+    },
+    {
+     "ar": "سرعة معالجة الملاحظات",
+     "en": "Speed of remediating findings"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "Cost"
+    },
+    {
+     "ar": "الاستقلال",
+     "en": "Independence"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "دورة الإصدار إلى الإغلاق تقيس سرعة المعالجة.",
+    "en": "Issue-to-closure cycle time measures remediation speed."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يشمله تقرير الأداء السنوي للمراجعة؟",
+    "en": "What does an annual performance report cover?"
+   },
+   "o": [
+    {
+     "ar": "الميزانية فقط",
+     "en": "Budget only"
+    },
+    {
+     "ar": "الالتزام بالخطة والجودة والأثر ورضا أصحاب المصلحة والتطوير",
+     "en": "Plan delivery, quality, impact, stakeholder satisfaction and development"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "عدد الصفحات",
+     "en": "Page count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يغطي الالتزام والجودة والأثر والرضا والتطوير.",
+    "en": "The report covers delivery, quality, impact, satisfaction and development."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما معنى «الإضافة» أو القيمة المضافة في المراجعة؟",
+    "en": "What does added value mean in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد الملاحظات",
+     "en": "More findings"
+    },
+    {
+     "ar": "تحسين ملموس في إدارة المخاطر والضوابط والكفاءة",
+     "en": "Tangible improvement in risk management, controls and efficiency"
+    },
+    {
+     "ar": "تقليل التكلفة فقط",
+     "en": "Cost reduction only"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Management satisfaction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة المضافة تحسّن ملموس في المخاطر والضوابط والكفاءة.",
+    "en": "Added value is tangible improvement in risk, controls and efficiency."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف تُستخدم نماذج النضج (maturity models)؟",
+    "en": "How are maturity models used?"
+   },
+   "o": [
+    {
+     "ar": "للتصنيف فقط",
+     "en": "Labelling only"
+    },
+    {
+     "ar": "لتقييم الوضع الحالي وتحديد مسار التطوير",
+     "en": "To assess current state and define an improvement path"
+    },
+    {
+     "ar": "للمقارنة بالراتب",
+     "en": "Pay comparisons"
+    },
+    {
+     "ar": "لا تُستخدم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النماذج تقيّم الوضع وتحدد مسار التطوير.",
+    "en": "Models assess the current state and set an improvement path."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يجعل المؤشرات مضللة؟",
+    "en": "What makes indicators misleading?"
+   },
+   "o": [
+    {
+     "ar": "الوضوح",
+     "en": "Clarity"
+    },
+    {
+     "ar": "غياب تعريف دقيق ومصدر بيانات موثوق",
+     "en": "No precise definition or reliable data source"
+    },
+    {
+     "ar": "الانتظام",
+     "en": "Regularity"
+    },
+    {
+     "ar": "التوثيق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر بلا تعريف أو مصدر موثوق مضلل.",
+    "en": "An indicator without definition or a reliable source misleads."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف يُقاس أثر المراجعة على الحوكمة؟",
+    "en": "How is internal audit’s effect on governance measured?"
+   },
+   "o": [
+    {
+     "ar": "بعدد الاجتماعات",
+     "en": "By meeting count"
+    },
+    {
+     "ar": "بتحسن الرقابة والشفافية وقرارات المجلس المستنيرة",
+     "en": "Improved oversight, transparency and better-informed board decisions"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "By budget"
+    },
+    {
+     "ar": "بعدد التقارير",
+     "en": "By report count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأثر على الحوكمة يظهر في الرقابة والشفافية وجودة القرار.",
+    "en": "Governance impact shows in oversight, transparency and decision quality."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اختيار مؤشرات الأداء؟",
+    "en": "What is required when selecting KPIs?"
+   },
+   "o": [
+    {
+     "ar": "كثرة المؤشرات",
+     "en": "Many indicators"
+    },
+    {
+     "ar": "الارتباط بالأهداف وقابلية القياس والتوازن بين الكم والجودة",
+     "en": "Link to objectives, measurability and balance of quantity and quality"
+    },
+    {
+     "ar": "السهولة فقط",
+     "en": "Ease only"
+    },
+    {
+     "ar": "المقارنة بالمنافسين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشرات ترتبط بالأهداف وتُقاس وتوازن الكم والجودة.",
+    "en": "KPIs link to objectives, are measurable and balance quantity and quality."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يحدد مدى ملاءمة مستوى الموارد للأداء؟",
+    "en": "What shows whether resourcing matches performance needs?"
+   },
+   "o": [
+    {
+     "ar": "عدد الموظفين",
+     "en": "Headcount"
+    },
+    {
+     "ar": "قدرة الوظيفة على تغطية المخاطر وتحقيق أهدافها بكفاءة",
+     "en": "Ability to cover risk and meet objectives efficiently"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "المقارنة الخارجية فقط",
+     "en": "External comparison only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاءمة تظهر في القدرة على التغطية وتحقيق الأهداف بكفاءة.",
+    "en": "Fit shows in coverage and efficient achievement of objectives."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف تُستخدم نتائج قياس الأداء في تحسين الوظيفة؟",
+    "en": "How are performance results used to improve the function?"
+   },
+   "o": [
+    {
+     "ar": "للأرشفة",
+     "en": "Archiving"
+    },
+    {
+     "ar": "لتحديد الفجوات ووضع خطط تحسين قابلة للقياس",
+     "en": "Identifying gaps and setting measurable improvement plans"
+    },
+    {
+     "ar": "لمعاقبة الفريق",
+     "en": "Punishing staff"
+    },
+    {
+     "ar": "لتقليل الميزانية",
+     "en": "Cutting budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتائج تحدد الفجوات وتغذي خطط تحسين قابلة للقياس.",
+    "en": "Results identify gaps and feed measurable improvement plans."
+   },
+   "x": [
+    {
+     "ar": "غير مفيد",
+     "en": "Unhelpful"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الفاعلية» مقابل «الكفاءة» في المراجعة؟",
+    "en": "What do effectiveness and efficiency mean in internal audit?"
+   },
+   "o": [
+    {
+     "ar": "مترادفان",
+     "en": "Synonymous"
+    },
+    {
+     "ar": "الفاعلية تحقيق الأهداف، والكفاءة حسن استخدام الموارد",
+     "en": "Effectiveness is achieving objectives; efficiency is good use of resources"
+    },
+    {
+     "ar": "الفاعلية السرعة",
+     "en": "Effectiveness is speed"
+    },
+    {
+     "ar": "الكفاءة الجودة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفاعلية تحقيق الأهداف، والكفاءة حسن استخدام الموارد.",
+    "en": "Effectiveness is achieving objectives; efficiency is resource use."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير دقيق",
+     "en": "Not precise"
+    },
+    {
+     "ar": "غير دقيق"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "كيف تُقارن تكلفة المراجعة الداخلية بقيمتها؟",
+    "en": "How is internal audit cost compared with its value?"
+   },
+   "o": [
+    {
+     "ar": "بالميزانية فقط",
+     "en": "Budget alone"
+    },
+    {
+     "ar": "بمقارنة التكلفة بالأثر المتوقع والمخاطر التي أُديرت",
+     "en": "By comparing cost with expected impact and risks managed"
+    },
+    {
+     "ar": "بعدد الموظفين",
+     "en": "Headcount"
+    },
+    {
+     "ar": "لا تُقارن",
+     "en": "They are not compared"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تُقاس بأثرها والمخاطر التي أُديرت مقابل التكلفة.",
+    "en": "Value is impact and risks managed against cost."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله رئيس المراجعة الداخلية التنفيذي إذا أظهرت المؤشرات ضعف الأداء؟",
+    "en": "What should the CAE do when indicators show weak performance?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء المؤشرات",
+     "en": "Hide the indicators"
+    },
+    {
+     "ar": "تحليل الأسباب ووضع خطة تحسين وإبلاغ المجلس",
+     "en": "Analyse causes, set an improvement plan and inform the board"
+    },
+    {
+     "ar": "تغيير المؤشرات",
+     "en": "Change the indicators"
+    },
+    {
+     "ar": "الاستقالة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضعف يُحلَّل ويُعالج بخطة ويُبلَّغ للمجلس.",
+    "en": "Weakness is analysed, planned for and reported to the board."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "غير ضروري"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما فائدة قياس «الوقت المستغرق لإصدار التقرير»؟",
+    "en": "Why measure time to issue the report?"
+   },
+   "o": [
+    {
+     "ar": "للتقليل فقط",
+     "en": "Only to reduce it"
+    },
+    {
+     "ar": "لأن التوقيت يؤثر في قيمة النتيجة وقرارات الإدارة",
+     "en": "Because timeliness affects the value of the result and management action"
+    },
+    {
+     "ar": "للأرشفة",
+     "en": "Archiving"
+    },
+    {
+     "ar": "لا فائدة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوقيت يؤثر على قيمة النتيجة وقرارات الإدارة.",
+    "en": "Timeliness affects result value and management action."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "ما العلاقة بين برنامج الجودة وقياس الأداء؟",
+    "en": "How does the quality programme relate to performance measurement?"
+   },
+   "o": [
+    {
+     "ar": "منفصلان",
+     "en": "Separate"
+    },
+    {
+     "ar": "نتائج الجودة تغذي مؤشرات الأداء والتطوير",
+     "en": "Quality results feed performance indicators and development"
+    },
+    {
+     "ar": "متضاربان",
+     "en": "Conflicting"
+    },
+    {
+     "ar": "لا علاقة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نتائج الجودة تغذي قياس الأداء والتطوير.",
+    "en": "Quality results feed performance measurement and development."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
