@@ -1,341 +1,1685 @@
 {
  "topic": "c1-01",
  "questions": [
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما التعريف الأدق للمراجعة الداخلية؟","en":"Which is the most accurate definition of internal auditing?"},
-   "o":[{"ar":"نشاط محاسبي يتحقق من صحة القوائم المالية","en":"An accounting activity that verifies the financial statements"},
-        {"ar":"نشاط تأكيد واستشارات مستقل وموضوعي يضيف قيمة ويحسّن العمليات","en":"An independent, objective assurance and advisory activity that adds value and improves operations"},
-        {"ar":"إدارة تنفيذية مسؤولة عن تصميم الضوابط","en":"An executive function responsible for designing controls"},
-        {"ar":"جهة رقابية حكومية تراقب الالتزام","en":"A governmental body that monitors compliance"}],
-   "a":1,
-   "w":{"ar":"التعريف يجمع الاستقلالية والموضوعية وخدمتي التأكيد والاستشارات وإضافة القيمة وتحسين العمليات.","en":"The definition combines independence, objectivity, assurance and advisory services, adding value and improving operations."},
-   "x":[{"ar":"هذا دور المراجع الخارجي","en":"That is the external auditor’s role"},
-        {"ar":"","en":""},
-        {"ar":"التصميم مسؤولية الإدارة لا المراجعة","en":"Design is management’s job, not audit’s"},
-        {"ar":"المراجعة الداخلية ليست جهة تنظيمية","en":"Internal audit is not a regulator"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"من يعتمد ميثاق المراجعة الداخلية؟","en":"Who approves the internal audit charter?"},
-   "o":[{"ar":"المدير المالي","en":"The CFO"},{"ar":"المجلس أو لجنة المراجعة","en":"The board or audit committee"},
-        {"ar":"المدير التنفيذي للمراجعة الداخلية وحده","en":"The CAE alone"},{"ar":"المراجع الخارجي","en":"The external auditor"}],
-   "a":1,
-   "w":{"ar":"الميثاق وثيقة حوكمة تُعتمد من أعلى مستوى (المجلس/لجنة المراجعة) لتمنح الوظيفة صلاحيتها.","en":"The charter is a governance document approved at the highest level (board/audit committee) to give the function its mandate."},
-   "x":[{"ar":"الإدارة تُستشار ولا تعتمد","en":"Management is consulted, not approving"},
-        {"ar":"","en":""},
-        {"ar":"CAE يقترح ولا يعتمد","en":"The CAE proposes, does not approve"},
-        {"ar":"المراجع الخارجي خارج الحوكمة الداخلية","en":"The external auditor is outside this governance"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي بند يجب أن يتضمنه الميثاق؟","en":"Which item must the charter include?"},
-   "o":[{"ar":"أسماء المراجعين المؤهلين","en":"The names of qualified auditors"},
-        {"ar":"الغرض والصلاحية والمسؤولية والالتزام بالمعايير","en":"Purpose, authority, responsibility and conformance with the Standards"},
-        {"ar":"خطة المهام السنوية بالتفصيل","en":"The detailed annual engagement plan"},
-        {"ar":"ميزانية الوظيفة","en":"The function’s budget"}],
-   "a":1,
-   "w":{"ar":"الميثاق يحدد الغرض والصلاحية والمسؤولية والعلاقة بالمعايير، أما الخطة والميزانية فوثائق منفصلة.","en":"The charter sets purpose, authority, responsibility and conformance; the plan and budget are separate documents."},
-   "x":[{"ar":"تفاصيل تشغيلية لا تُدرج","en":"Operational detail, not charter content"},
-        {"ar":"","en":""},
-        {"ar":"الخطة وثيقة سنوية منفصلة","en":"The plan is a separate annual document"},
-        {"ar":"الميزانية تُعرض للمجلس منفصلة","en":"The budget is presented separately"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ماذا يعني «وصول غير مقيد» في الميثاق؟","en":"What does “unrestricted access” in the charter mean?"},
-   "o":[{"ar":"حق الوصول إلى السجلات والأصول والأشخاص والأنظمة اللازمة للمهمة","en":"Access to the records, assets, people and systems needed for the engagement"},
-        {"ar":"حق حضور اجتماعات المجلس","en":"The right to attend board meetings"},
-        {"ar":"حق تعيين موظفي الإدارة","en":"The right to appoint management staff"},
-        {"ar":"حق تعديل السياسات","en":"The right to amend policies"}],
-   "a":0,
-   "w":{"ar":"الوصول غير المقيد يخص المعلومات والأصول والأشخاص، وهو شرط لتنفيذ المهمة، وليس صلاحية إدارية.","en":"Unrestricted access concerns information, assets and people as needed to do the work; it is not managerial authority."},
-   "x":[{"ar":"","en":""},{"ar":"حق منفصل لا يعني الوصول للمعلومات","en":"A separate right, not information access"},
-        {"ar":"التعيين صلاحية إدارة","en":"Appointment is management authority"},
-        {"ar":"تعديل السياسات صلاحية إدارة","en":"Policy changes are management’s"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الفرق الأساسي بين المراجعة الداخلية والخارجية؟","en":"What is the key difference between internal and external audit?"},
-   "o":[{"ar":"الداخلية أكثر دقة","en":"Internal audit is more accurate"},
-        {"ar":"الداخلية تُقدّم تأكيدًا واستشارات للمنشأة، والخارجية رأيًا مستقلًا لأصحاب المصلحة الخارجيين","en":"Internal audit serves the organization with assurance and advisory work; external audit gives an independent opinion to external stakeholders"},
-        {"ar":"الخارجية لا تتبع معايير","en":"External audit follows no standards"},
-        {"ar":"الداخلية تُعين من الجهة التنظيمية","en":"Internal auditors are appointed by the regulator"}],
-   "a":1,
-   "w":{"ar":"الاختلاف في المستفيد والنطاق لا في الدقة: الداخلية تخدم الحوكمة الداخلية، والخارجية تخدم مستخدمي القوائم.","en":"The difference is the beneficiary and scope, not accuracy: internal serves internal governance, external serves statement users."},
-   "x":[{"ar":"الدقة ليست معيار الفرق","en":"Accuracy is not the distinguishing test"},
-        {"ar":"","en":""},
-        {"ar":"الخارجية تتبع معايير التدقيق","en":"External audit follows auditing standards"},
-        {"ar":"التعيين إداري داخلي","en":"Appointment is internal"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يُعد خدمة استشارية؟","en":"Which of the following is an advisory service?"},
-   "o":[{"ar":"تأكيد فعالية ضوابط المشتريات","en":"Assurance on purchasing control effectiveness"},
-        {"ar":"تقديم مشورة لتحسين عملية الاعتماد قبل التنفيذ","en":"Advising on improving an approval process before implementation"},
-        {"ar":"التحقيق في حالة غش","en":"Investigating a fraud case"},
-        {"ar":"متابعة تنفيذ توصية","en":"Following up a recommendation"}],
-   "a":1,
-   "w":{"ar":"الاستشارات طبيعة عملها المشورة والتوصية، والمسؤولية عن القرار تبقى على الإدارة.","en":"Advisory work gives advice and recommendations, while the decision stays with management."},
-   "x":[{"ar":"هذه مهمة تأكيد","en":"That is assurance"},{"ar":"","en":""},
-        {"ar":"التحقيق عمل تأكيد/استقصاء","en":"Investigation is assurance-type work"},
-        {"ar":"المتابعة جزء من التأكيد","en":"Follow-up is part of assurance"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ماذا يحدث إذا رفضت الإدارة منح المراجع وصولًا إلى سجلات لازمة؟","en":"What happens if management refuses access to needed records?"},
-   "o":[{"ar":"يكمل المراجع ويقدّر النتائج","en":"The auditor completes the work and estimates results"},
-        {"ar":"يُوثّق القيد ويُبلغ المستوى المخوّل ويُذكر أثره على النتيجة","en":"The restriction is documented, reported to the authorized level and its effect on the conclusion stated"},
-        {"ar":"يلغي المهمة فورًا","en":"The engagement is cancelled immediately"},
-        {"ar":"يطلب من الإدارة كتابة تعهد","en":"A written undertaking is requested from management"}],
-   "a":1,
-   "w":{"ar":"قيد النطاق يُدار بالتوثيق والإبلاغ وبيان أثره، ولا يُخفى ولا يُنهي المهمة تلقائيًا.","en":"A scope restriction is handled by documenting, reporting and disclosing its effect; it is neither hidden nor an automatic cancellation."},
-   "x":[{"ar":"التقدير بلا إفصاح مضلل","en":"Estimating without disclosure misleads"},
-        {"ar":"","en":""},
-        {"ar":"الإلغاء مبالغة قبل استنفاد المسار","en":"Cancellation is premature before escalation"},
-        {"ar":"التعهد لا يعالج القيد","en":"An undertaking does not cure the restriction"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الرسالة المختصرة للمراجعة الداخلية في المعايير؟","en":"What is the internal audit mission statement in the Standards?"},
-   "o":[{"ar":"كشف الغش ومعاقبة المسؤولين","en":"Detect fraud and punish those responsible"},
-        {"ar":"تعزيز القيمة وحماية المنشأة بتقديم تأكيد موضوعي ومشورة وتبصّر قائم على المخاطر","en":"To enhance value and protect the organization by providing objective, risk-based assurance, advice and insight"},
-        {"ar":"ضمان الامتثال للقوانين فقط","en":"Guarantee legal compliance only"},
-        {"ar":"إعداد القوائم المالية","en":"Prepare the financial statements"}],
-   "a":1,
-   "w":{"ar":"الرسالة تركّز على حماية المنشأة وتعزيز قيمتها بتأكيد ومشورة وتبصّر قائم على المخاطر.","en":"The mission is protecting and adding value through risk-based assurance, advice and insight."},
-   "x":[{"ar":"العقاب ليس دور المراجعة","en":"Punishment is not audit’s role"},
-        {"ar":"","en":""},
-        {"ar":"النطاق أوسع من الامتثال","en":"Scope is wider than compliance"},
-        {"ar":"الإعداد عمل الإدارة المالية","en":"Preparation is finance’s job"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يمنح الوظيفة صلاحيتها داخل المنشأة؟","en":"What gives the function its mandate inside the organization?"},
-   "o":[{"ar":"شهادة CIA للمراجعين","en":"The auditors’ CIA certification"},
-        {"ar":"الميثاق المعتمد من المجلس","en":"A board-approved charter"},
-        {"ar":"عضوية IIA","en":"IIA membership"},
-        {"ar":"سياسة الموارد البشرية","en":"An HR policy"}],
-   "a":1,
-   "w":{"ar":"الصلاحية مصدرها الميثاق المعتمد، والشهادات والعضوية تدعم الكفاءة لا الصلاحية.","en":"Authority comes from the approved charter; certifications and membership support competence, not authority."},
-   "x":[{"ar":"الشهادة كفاءة لا صلاحية","en":"Certification is competence, not authority"},
-        {"ar":"","en":""},{"ar":"العضوية دعم مهني","en":"Membership is professional support"},
-        {"ar":"لا علاقة للصلاحية","en":"Not related to mandate"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"المراجع الداخلي يقدّم مشورة لعملية ثم يُطلب منه تأكيد فعاليتها. ما الإجراء؟","en":"An auditor advises on a process and is then asked to assure its effectiveness. What is the right action?"},
-   "o":[{"ar":"التأكيد مباشرة","en":"Provide the assurance directly"},
-        {"ar":"الإفصاح عن إعاقة الموضوعية، وإما الاستنحاب أو إعادة توزيع المهمة بإشراف مستقل","en":"Disclose the objectivity impairment and either step aside or reassign the work under independent oversight"},
-        {"ar":"رفض الاستشارة دائمًا","en":"Always refuse advisory work"},
-        {"ar":"تأجيل التأكيد سنة","en":"Delay the assurance by a year"}],
-   "a":1,
-   "w":{"ar":"من صمّم أو نفّذ لا يؤكد باستقلال؛ الحل الإفصاح والحماية لا التجاهل ولا رفض الاستشارات كلها.","en":"Whoever designed or implemented cannot independently assure; disclose and safeguard rather than ignore or ban all advisory work."},
-   "x":[{"ar":"يتجاهل الإعاقة","en":"Ignores the impairment"},{"ar":"","en":""},
-        {"ar":"الرفض المطلق يمنع قيمة مشروعة","en":"A blanket refusal blocks legitimate value"},
-        {"ar":"التأجيل لا يعالج السبب","en":"Delay does not cure the cause"}],
-   "lv":3,"df":"hard","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الذي لا يدخل في نطاق المراجعة الداخلية عادة؟","en":"What is normally outside internal audit’s scope?"},
-   "o":[{"ar":"تقييم فعالية إدارة المخاطر","en":"Assessing risk management effectiveness"},
-        {"ar":"تولي مسؤولية تشغيل الضوابط اليومية","en":"Taking over the operation of daily controls"},
-        {"ar":"تقييم الحوكمة","en":"Assessing governance"},
-        {"ar":"تقييم الامتثال","en":"Assessing compliance"}],
-   "a":1,
-   "w":{"ar":"المراجعة تُقيّم ولا تُشغّل؛ تولي التشغيل يخلق إعاقة موضوعية.","en":"Audit assesses, it does not operate; running controls creates an objectivity impairment."},
-   "x":[{"ar":"داخل النطاق","en":"In scope"},{"ar":"","en":""},{"ar":"داخل النطاق","en":"In scope"},{"ar":"داخل النطاق","en":"In scope"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي عبارة تصف «إضافة القيمة» بدقة؟","en":"Which statement best describes “adding value”?"},
-   "o":[{"ar":"زيادة عدد التقارير","en":"Producing more reports"},
-        {"ar":"تحسين العمليات وإدارة المخاطر والحوكمة بأثر قابل للقياس","en":"Improving processes, risk management and governance with measurable impact"},
-        {"ar":"تقليل تكلفة الوظيفة","en":"Cutting the function’s cost"},
-        {"ar":"إرضاء الإدارة","en":"Satisfying management"}],
-   "a":1,
-   "w":{"ar":"القيمة تُقاس بالأثر على العمليات والمخاطر والحوكمة لا بعدد المخرجات.","en":"Value is measured by impact on processes, risk and governance, not by output counts."},
-   "x":[{"ar":"العدد مخرج لا قيمة","en":"Counts are output, not value"},{"ar":"","en":""},
-        {"ar":"التكلفة عامل لا قيمة","en":"Cost is a factor, not value"},{"ar":"الرضا ليس مقياس القيمة","en":"Satisfaction is not the value measure"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما علاقة المراجعة الداخلية بالمعايير العالمية (GIAS)؟","en":"What is internal audit’s relationship to the Global Internal Audit Standards?"},
-   "o":[{"ar":"اختيارية بالكامل","en":"Fully optional"},
-        {"ar":"ملزمة، ويجب الإفصاح عن عدم المطابقة وأثرها","en":"Mandatory, with non-conformance disclosed together with its effect"},
-        {"ar":"تُطبق فقط في الشركات الكبيرة","en":"Applied only in large companies"},
-        {"ar":"بديل عنها المعايير المحلية دائمًا","en":"Always replaced by local standards"}],
-   "a":1,
-   "w":{"ar":"المعايير إلزامية لمن يلتزم بها، وأي عدم مطابقة يُفصح عنه مع بيان أثره.","en":"The Standards are mandatory for those conforming, and any non-conformance is disclosed with its effect."},
-   "x":[{"ar":"ليست اختيارية","en":"Not optional"},{"ar":"","en":""},
-        {"ar":"لا ترتبط بالحجم","en":"Not size-dependent"},{"ar":"المحلية تُضاف لا تُبدّل","en":"Local rules add, they do not replace"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الذي يجب أن يفعله CAE عند وجود قيد على الاستقلالية أو الموارد؟","en":"What must the CAE do when independence or resources are constrained?"},
-   "o":[{"ar":"التكيّف بصمت","en":"Adapt silently"},
-        {"ar":"إبلاغ المجلس بالأثر على النطاق والقدرة على تنفيذ الميثاق","en":"Report the effect on scope and the ability to deliver the charter to the board"},
-        {"ar":"تقليص النطاق دون إبلاغ","en":"Reduce scope without telling anyone"},
-        {"ar":"الاستقالة","en":"Resign"}],
-   "a":1,
-   "w":{"ar":"القيد الجوهري مسألة حوكمة تُبلَّغ للمجلس لأنها تمس تنفيذ الميثاق.","en":"A material constraint is a governance matter reported to the board because it affects delivery of the charter."},
-   "x":[{"ar":"الصمت يخفي قيدًا جوهريًا","en":"Silence hides a material constraint"},{"ar":"","en":""},
-        {"ar":"التقليص الصامت يضلل","en":"Silent scope reduction misleads"},{"ar":"الاستقالة ليست الخطوة الأولى","en":"Resignation is not the first step"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يميّز المراجعة الداخلية عن وظيفة الامتثال؟","en":"What distinguishes internal audit from a compliance function?"},
-   "o":[{"ar":"الامتثال يعمل على كل المخاطر والمراجعة على القوانين","en":"Compliance covers all risks while audit covers laws"},
-        {"ar":"المراجعة تقيّم الحوكمة والمخاطر والرقابة بشكل مستقل، والامتثال يدير برنامجًا تنفيذيًا","en":"Audit independently assesses governance, risk and control, while compliance runs an executive programme"},
-        {"ar":"لا فرق بينهما","en":"There is no difference"},
-        {"ar":"الامتثال أكثر استقلالية","en":"Compliance is more independent"}],
-   "a":1,
-   "w":{"ar":"الامتثال خط دفاع تنفيذي، والمراجعة الداخلية تقييم مستقل عبر الخطوط.","en":"Compliance is an executive line of defence; internal audit is an independent assessment across the lines."},
-   "x":[{"ar":"معكوسة","en":"Reversed"},{"ar":"","en":""},{"ar":"وظيفتان مختلفتان","en":"They are distinct"},{"ar":"الامتثال تنفيذي","en":"Compliance is executive"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الوثيقة التي تحدد العلاقة بين المراجعة الداخلية والمجلس والإدارة؟","en":"Which document defines the relationship among internal audit, the board and management?"},
-   "o":[{"ar":"خطة المهام","en":"The engagement plan"},{"ar":"الميثاق","en":"The charter"},
-        {"ar":"دليل الموارد البشرية","en":"The HR manual"},{"ar":"التقرير السنوي","en":"The annual report"}],
-   "a":1,
-   "w":{"ar":"الميثاق يوثّق العلاقة وخط الإبلاغ والصلاحيات.","en":"The charter documents the relationship, reporting line and authority."},
-   "x":[{"ar":"الخطة تشغيلية","en":"The plan is operational"},{"ar":"","en":""},{"ar":"لا علاقة","en":"Unrelated"},{"ar":"التقرير مخرج","en":"The report is an output"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يُعد مؤشرًا على ضعف الصلاحية في الميثاق؟","en":"Which indicates weak authority in the charter?"},
-   "o":[{"ar":"حق الوصول الكامل للمعلومات","en":"Full access to information"},
-        {"ar":"اشتراط موافقة الإدارة على كل مهمة قبل تنفيذها","en":"Requiring management approval of every engagement before it starts"},
-        {"ar":"خط إبلاغ وظيفي للمجلس","en":"A functional reporting line to the board"},
-        {"ar":"اعتماد المجلس للخطة","en":"Board approval of the plan"}],
-   "a":1,
-   "w":{"ar":"اشتراط موافقة الإدارة على كل مهمة يقيّد النطاق ويهدد الاستقلال.","en":"Management pre-approval of every engagement restricts scope and threatens independence."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},{"ar":"مطلوب","en":"Required"},{"ar":"مطلوب","en":"Required"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما معنى «موضوعية» في عمل المراجع الداخلي؟","en":"What does objectivity mean in an internal auditor’s work?"},
-   "o":[{"ar":"عدم وجود علاقة عمل مع الإدارة","en":"Having no working relationship with management"},
-        {"ar":"حالة ذهنية تُمكّن المراجع من تقديم حكم غير متحيز دون إخضاعه لآخرين","en":"A mental state that lets the auditor give an unbiased judgment without subordinating it to others"},
-        {"ar":"الحياد تجاه المخالفات","en":"Neutrality about violations"},
-        {"ar":"الالتزام برأي الأغلبية","en":"Following the majority view"}],
-   "a":1,
-   "w":{"ar":"الموضوعية حالة ذهنية تُترجم إلى حكم غير متحيز، لا إلى عزلة أو حياد عن المخالفات.","en":"Objectivity is a mental state producing unbiased judgment, not isolation or indifference to violations."},
-   "x":[{"ar":"العلاقة المهنية مطلوبة","en":"A professional relationship is needed"},{"ar":"","en":""},
-        {"ar":"الحياد عن المخالفات خطأ","en":"Indifference is wrong"},{"ar":"الأغلبية ليست معيارًا","en":"Majority is not the standard"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يعتبر من مسؤوليات المراجعة الداخلية تجاه المعايير؟","en":"Which is an internal audit responsibility under the Standards?"},
-   "o":[{"ar":"تطبيق المعايير على الإدارة","en":"Applying the Standards to management"},
-        {"ar":"تقييم المطابقة وتحسين الجودة والإفصاح عن الفجوات","en":"Assessing conformance, improving quality and disclosing gaps"},
-        {"ar":"إصدار المعايير","en":"Issuing the Standards"},
-        {"ar":"إلغاء المعايير عند التعارض مع السياسة","en":"Suspending the Standards when policy conflicts"}],
-   "a":1,
-   "w":{"ar":"الوظيفة تقيّم مطابقتها وتحسّن جودتها وتفصح، ولا تصدر المعايير ولا تلغيها.","en":"The function assesses its conformance, improves quality and discloses; it neither issues nor suspends the Standards."},
-   "x":[{"ar":"الإدارة ليست طرف التطبيق","en":"Management is not the subject here"},
-        {"ar":"","en":""},{"ar":"الإصدار لـIIA","en":"Issuing is IIA’s role"},{"ar":"لا تُلغى بالسياسة","en":"They are not suspended by policy"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"طلب المدير التنفيذي من المراجع تعديل نتيجة جوهرية قبل التقرير. ما التصنيف الصحيح؟","en":"The CEO asks the auditor to change a significant finding before the report. How is this classified?"},
-   "o":[{"ar":"إدارة عادية للمشروع","en":"Normal project management"},
-        {"ar":"ضغط على النزاهة والموضوعية يستدعي التوثيق والإبلاغ","en":"Pressure on integrity and objectivity requiring documentation and reporting"},
-        {"ar":"مسألة صياغة فقط","en":"Only a wording matter"},
-        {"ar":"قرار إداري مقبول","en":"An acceptable management decision"}],
-   "a":1,
-   "w":{"ar":"تعديل نتيجة جوهرية بلا دليل يمس النزاهة؛ يُوثّق الطلب ويُبلَّغ للمستوى المخوّل.","en":"Changing a significant finding without evidence impairs integrity; document the request and escalate."},
-   "x":[{"ar":"ليس إدارة عادية","en":"Not routine"},{"ar":"","en":""},
-        {"ar":"الصياغة لا تُغيّر الجوهر","en":"Wording must not change substance"},{"ar":"ليس مقبولًا","en":"Not acceptable"}],
-   "lv":3,"df":"hard","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما أفضل وصف لعلاقة المراجعة الداخلية بالحوكمة؟","en":"What best describes internal audit’s relationship to governance?"},
-   "o":[{"ar":"تنفّذ قرارات الحوكمة","en":"It executes governance decisions"},
-        {"ar":"تقيّم عمليات الحوكمة وتقدّم تأكيدًا وتبصّرًا بشأنها","en":"It assesses governance processes and provides assurance and insight on them"},
-        {"ar":"تضع سياسات الحوكمة","en":"It sets governance policy"},
-        {"ar":"لا علاقة لها بالحوكمة","en":"It has no governance role"}],
-   "a":1,
-   "w":{"ar":"المراجعة تقيّم الحوكمة وتقدّم تأكيدًا، ولا تضع السياسات ولا تنفّذها.","en":"Audit assesses and assures on governance; it neither sets nor executes policy."},
-   "x":[{"ar":"التنفيذ إدارة","en":"Execution is management"},{"ar":"","en":""},
-        {"ar":"الوضع إدارة/مجلس","en":"Setting is board/management"},{"ar":"دور أساسي","en":"A core role"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يمثل إعاقة موضوعية يجب الإفصاح عنها؟","en":"Which represents an objectivity impairment that must be disclosed?"},
-   "o":[{"ar":"مراجعة عملية في إدارة أخرى","en":"Auditing a process in another department"},
-        {"ar":"مراجعة نظام صمّمه المراجع نفسه قبل سنة","en":"Auditing a system the auditor designed a year earlier"},
-        {"ar":"استخدام تحليلات البيانات","en":"Using data analytics"},
-        {"ar":"مقابلة مالك العملية","en":"Interviewing the process owner"}],
-   "a":1,
-   "w":{"ar":"تصميم النظام سابقًا إعاقة موضوعية تُفصح ويُعاد تقييمها.","en":"Prior design of the system is an objectivity impairment to disclose and reassess."},
-   "x":[{"ar":"عادي","en":"Normal"},{"ar":"","en":""},{"ar":"أداة عمل","en":"A working tool"},{"ar":"إجراء عادي","en":"A normal procedure"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الغرض من عرض الميثاق على الإدارة العليا قبل اعتماده من المجلس؟","en":"Why is the charter discussed with senior management before board approval?"},
-   "o":[{"ar":"لأن الإدارة تعتمده","en":"Because management approves it"},
-        {"ar":"لضمان الفهم والالتزام بالوصول والصلاحيات","en":"To secure understanding of and commitment to access and authority"},
-        {"ar":"لتعديل المعايير","en":"To amend the Standards"},
-        {"ar":"لتقليل النطاق","en":"To narrow the scope"}],
-   "a":1,
-   "w":{"ar":"التشاور يبني الالتزام العملي بالوصول، والاعتماد يبقى للمجلس.","en":"Consultation builds practical commitment to access; approval stays with the board."},
-   "x":[{"ar":"الاعتماد للمجلس","en":"Approval is the board’s"},{"ar":"","en":""},
-        {"ar":"المعايير لا تُعدّل","en":"The Standards are not amended"},{"ar":"الغرض ليس التقليص","en":"Not to shrink scope"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"متى يجب تحديث الميثاق؟","en":"When should the charter be updated?"},
-   "o":[{"ar":"كل عشر سنوات","en":"Every ten years"},
-        {"ar":"عند تغيّر الهيكل أو التوقعات أو المعايير أو خط الإبلاغ","en":"When structure, expectations, the Standards or the reporting line change"},
-        {"ar":"عند تغيير CAE فقط","en":"Only when the CAE changes"},
-        {"ar":"لا يُحدَّث أبدًا","en":"Never"}],
-   "a":1,
-   "w":{"ar":"الميثاق وثيقة حية تُراجع دوريًا وعند التغيرات الجوهرية.","en":"The charter is a living document reviewed periodically and after material change."},
-   "x":[{"ar":"مدة اعتباطية","en":"An arbitrary period"},{"ar":"","en":""},
-        {"ar":"تغيير CAE سبب واحد فقط","en":"A CAE change is only one trigger"},{"ar":"خطأ","en":"Wrong"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الذي يحدث إذا تجاوزت المراجعة الداخلية صلاحياتها وأصدرت قرارات إدارية؟","en":"What happens if internal audit exceeds its authority and issues management decisions?"},
-   "o":[{"ar":"تحسين الكفاءة","en":"Improved efficiency"},
-        {"ar":"خلق إعاقة موضوعية وفقدان الاستقلال في نظر أصحاب المصلحة","en":"It creates an objectivity impairment and loses perceived independence"},
-        {"ar":"تقليل التكلفة","en":"Lower cost"},
-        {"ar":"زيادة التأكيد","en":"More assurance"}],
-   "a":1,
-   "w":{"ar":"تجاوز الدور إلى التنفيذ يمس الموضوعية والاستقلال المُدرك.","en":"Stepping into execution impairs objectivity and perceived independence."},
-   "x":[{"ar":"ليس تحسينًا","en":"Not an improvement"},{"ar":"","en":""},{"ar":"لا علاقة","en":"Unrelated"},{"ar":"العكس","en":"The opposite"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يُعد تهديدًا للاستقلال على مستوى الوظيفة؟","en":"Which is a threat to independence at the function level?"},
-   "o":[{"ar":"إبلاغ نتائج غير مريحة للإدارة","en":"Reporting uncomfortable results to management"},
-        {"ar":"خضوع ميزانية الوظيفة لاعتماد مدير مالي يستفيد من قراراتها","en":"The function’s budget being approved by a CFO who is affected by its work"},
-        {"ar":"استخدام أدوات تحليلات","en":"Using analytics tools"},
-        {"ar":"التنسيق مع المراجع الخارجي","en":"Coordinating with the external auditor"}],
-   "a":1,
-   "w":{"ar":"تبعية الميزانية لطرف خاضع للمراجعة تهدد الاستقلال، وتُعالج بإبلاغ المجلس ومناقشة الموارد.","en":"Budget dependence on an auditee threatens independence; escalate to the board and discuss resources."},
-   "x":[{"ar":"عمل مهني مطلوب","en":"Required professional work"},{"ar":"","en":""},
-        {"ar":"أداة محايدة","en":"A neutral tool"},{"ar":"ممارسة جيدة","en":"Good practice"}],
-   "lv":3,"df":"hard","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما الذي يجب أن يقرره الميثاق بشأن الإبلاغ؟","en":"What must the charter decide about reporting?"},
-   "o":[{"ar":"عدد التقارير السنوية","en":"The number of annual reports"},
-        {"ar":"خط الإبلاغ الوظيفي والإداري والوصول إلى المجلس","en":"The functional and administrative reporting lines and access to the board"},
-        {"ar":"صيغة التقرير","en":"The report template"},
-        {"ar":"أسماء المستلمين في كل مهمة","en":"Recipient names for each engagement"}],
-   "a":1,
-   "w":{"ar":"خط الإبلاغ والوصول للمجلس عنصر حوكمة في الميثاق، أما الصيغة والمستلمون فتفاصيل تشغيلية.","en":"Reporting lines and board access are charter-level governance; templates and recipients are operational."},
-   "x":[{"ar":"ليس بند ميثاق","en":"Not a charter item"},{"ar":"","en":""},
-        {"ar":"تفصيل تشغيلي","en":"Operational detail"},{"ar":"تفصيل تشغيلي","en":"Operational detail"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"المنشأة تعمل في ثلاث دول ولكل دولة فريق مراجعة محلي. ما الترتيب الصحيح؟","en":"The organization operates in three countries with a local audit team in each. What is the right arrangement?"},
-   "o":[{"ar":"كل فريق يعمل بمعايير محلية بلا تنسيق","en":"Each team uses local standards with no coordination"},
-        {"ar":"ميثاق وسياسات ومنهجية مشتركة مع تكييف محلي وتنسيق مركزي","en":"A shared charter, policies and methodology with local adaptation and central coordination"},
-        {"ar":"إلغاء الفرق المحلية","en":"Abolish the local teams"},
-        {"ar":"ترك القرار لكل مدير مالي","en":"Leave the decision to each CFO"}],
-   "a":1,
-   "w":{"ar":"الوظيفة الواحدة تحتاج ميثاقًا ومنهجية مشتركة مع تكييف محلي وتنسيق يضمن الاتساق.","en":"One function needs a shared charter and methodology with local adaptation and coordination for consistency."},
-   "x":[{"ar":"يفقد الاتساق","en":"Loses consistency"},{"ar":"","en":""},
-        {"ar":"مبالغة غير مبررة","en":"Unjustified"},{"ar":"يُفقد الاستقلال","en":"Loses independence"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"ما العلاقة بين الميثاق وخطة المراجعة السنوية؟","en":"What is the relationship between the charter and the annual audit plan?"},
-   "o":[{"ar":"لا علاقة","en":"None"},
-        {"ar":"الخطة تُنفّذ الغرض المحدد في الميثاق ضمن الموارد المتاحة","en":"The plan delivers the charter’s purpose within available resources"},
-        {"ar":"الخطة تُلغي الميثاق","en":"The plan overrides the charter"},
-        {"ar":"الميثاق يُلغي الخطة","en":"The charter overrides the plan"}],
-   "a":1,
-   "w":{"ar":"الميثاق يحدد الغرض والصلاحية، والخطة تُترجمه إلى مهام.","en":"The charter sets purpose and authority; the plan translates it into engagements."},
-   "x":[{"ar":"علاقة مباشرة","en":"Direct relationship"},{"ar":"","en":""},
-        {"ar":"لا يُلغى","en":"No override"},{"ar":"لا يُلغى","en":"No override"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-01","d":{"ar":"طبيعة المراجعة الداخلية ورسالتها وميثاقها","en":"The purpose of internal auditing, the mandate and the charter"},
-   "q":{"ar":"أي مما يلي يُعد مخالفة للسلوك المهني المتوقع من مراجع داخلي؟","en":"Which is a breach of expected professional conduct for an internal auditor?"},
-   "o":[{"ar":"رفض هدية من مالك العملية","en":"Declining a gift from a process owner"},
-        {"ar":"استخدام معلومات سرية من مهمة سابقة لمصلحة شخصية","en":"Using confidential information from a prior engagement for personal benefit"},
-        {"ar":"الإفصاح عن إعاقة موضوعية","en":"Disclosing an objectivity impairment"},
-        {"ar":"توثيق قيد نطاق","en":"Documenting a scope restriction"}],
-   "a":1,
-   "w":{"ar":"استخدام المعلومات لمصلحة شخصية يخالف السرية والنزاهة.","en":"Using information for personal benefit breaches confidentiality and integrity."},
-   "x":[{"ar":"سلوك صحيح","en":"Correct conduct"},{"ar":"","en":""},
-        {"ar":"سلوك صحيح","en":"Correct conduct"},{"ar":"سلوك صحيح","en":"Correct conduct"}],
-   "lv":1,"df":"easy","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما التعريف الأدق للمراجعة الداخلية؟",
+    "en": "Which is the most accurate definition of internal auditing?"
+   },
+   "o": [
+    {
+     "ar": "نشاط محاسبي يتحقق من صحة القوائم المالية",
+     "en": "An accounting activity that verifies the financial statements"
+    },
+    {
+     "ar": "نشاط تأكيد واستشارات مستقل وموضوعي يضيف قيمة ويحسّن العمليات",
+     "en": "An independent, objective assurance and advisory activity that adds value and improves operations"
+    },
+    {
+     "ar": "إدارة تنفيذية مسؤولة عن تصميم الضوابط",
+     "en": "An executive function responsible for designing controls"
+    },
+    {
+     "ar": "جهة رقابية حكومية تراقب الالتزام",
+     "en": "A governmental body that monitors compliance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعريف يجمع الاستقلالية والموضوعية وخدمتي التأكيد والاستشارات وإضافة القيمة وتحسين العمليات.",
+    "en": "The definition combines independence, objectivity, assurance and advisory services, adding value and improving operations."
+   },
+   "x": [
+    {
+     "ar": "هذا دور المراجع الخارجي",
+     "en": "That is the external auditor’s role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التصميم مسؤولية الإدارة لا المراجعة",
+     "en": "Design is management’s job, not audit’s"
+    },
+    {
+     "ar": "المراجعة الداخلية ليست جهة تنظيمية",
+     "en": "Internal audit is not a regulator"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "من يعتمد ميثاق المراجعة الداخلية؟",
+    "en": "Who approves the internal audit charter?"
+   },
+   "o": [
+    {
+     "ar": "المدير المالي",
+     "en": "The CFO"
+    },
+    {
+     "ar": "المجلس أو لجنة المراجعة",
+     "en": "The board or audit committee"
+    },
+    {
+     "ar": "المدير التنفيذي للمراجعة الداخلية وحده",
+     "en": "The CAE alone"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق وثيقة حوكمة تُعتمد من أعلى مستوى (المجلس/لجنة المراجعة) لتمنح الوظيفة صلاحيتها.",
+    "en": "The charter is a governance document approved at the highest level (board/audit committee) to give the function its mandate."
+   },
+   "x": [
+    {
+     "ar": "الإدارة تُستشار ولا تعتمد",
+     "en": "Management is consulted, not approving"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "CAE يقترح ولا يعتمد",
+     "en": "The CAE proposes, does not approve"
+    },
+    {
+     "ar": "المراجع الخارجي خارج الحوكمة الداخلية",
+     "en": "The external auditor is outside this governance"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي بند يجب أن يتضمنه الميثاق؟",
+    "en": "Which item must the charter include?"
+   },
+   "o": [
+    {
+     "ar": "أسماء المراجعين المؤهلين",
+     "en": "The names of qualified auditors"
+    },
+    {
+     "ar": "الغرض والصلاحية والمسؤولية والالتزام بالمعايير",
+     "en": "Purpose, authority, responsibility and conformance with the Standards"
+    },
+    {
+     "ar": "خطة المهام السنوية بالتفصيل",
+     "en": "The detailed annual engagement plan"
+    },
+    {
+     "ar": "ميزانية الوظيفة",
+     "en": "The function’s budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق يحدد الغرض والصلاحية والمسؤولية والعلاقة بالمعايير، أما الخطة والميزانية فوثائق منفصلة.",
+    "en": "The charter sets purpose, authority, responsibility and conformance; the plan and budget are separate documents."
+   },
+   "x": [
+    {
+     "ar": "تفاصيل تشغيلية لا تُدرج",
+     "en": "Operational detail, not charter content"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخطة وثيقة سنوية منفصلة",
+     "en": "The plan is a separate annual document"
+    },
+    {
+     "ar": "الميزانية تُعرض للمجلس منفصلة",
+     "en": "The budget is presented separately"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ماذا يعني «وصول غير مقيد» في الميثاق؟",
+    "en": "What does “unrestricted access” in the charter mean?"
+   },
+   "o": [
+    {
+     "ar": "حق الوصول إلى السجلات والأصول والأشخاص والأنظمة اللازمة للمهمة",
+     "en": "Access to the records, assets, people and systems needed for the engagement"
+    },
+    {
+     "ar": "حق حضور اجتماعات المجلس",
+     "en": "The right to attend board meetings"
+    },
+    {
+     "ar": "حق تعيين موظفي الإدارة",
+     "en": "The right to appoint management staff"
+    },
+    {
+     "ar": "حق تعديل السياسات",
+     "en": "The right to amend policies"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الوصول غير المقيد يخص المعلومات والأصول والأشخاص، وهو شرط لتنفيذ المهمة، وليس صلاحية إدارية.",
+    "en": "Unrestricted access concerns information, assets and people as needed to do the work; it is not managerial authority."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حق منفصل لا يعني الوصول للمعلومات",
+     "en": "A separate right, not information access"
+    },
+    {
+     "ar": "التعيين صلاحية إدارة",
+     "en": "Appointment is management authority"
+    },
+    {
+     "ar": "تعديل السياسات صلاحية إدارة",
+     "en": "Policy changes are management’s"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الفرق الأساسي بين المراجعة الداخلية والخارجية؟",
+    "en": "What is the key difference between internal and external audit?"
+   },
+   "o": [
+    {
+     "ar": "الداخلية أكثر دقة",
+     "en": "Internal audit is more accurate"
+    },
+    {
+     "ar": "الداخلية تُقدّم تأكيدًا واستشارات للمنشأة، والخارجية رأيًا مستقلًا لأصحاب المصلحة الخارجيين",
+     "en": "Internal audit serves the organization with assurance and advisory work; external audit gives an independent opinion to external stakeholders"
+    },
+    {
+     "ar": "الخارجية لا تتبع معايير",
+     "en": "External audit follows no standards"
+    },
+    {
+     "ar": "الداخلية تُعين من الجهة التنظيمية",
+     "en": "Internal auditors are appointed by the regulator"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختلاف في المستفيد والنطاق لا في الدقة: الداخلية تخدم الحوكمة الداخلية، والخارجية تخدم مستخدمي القوائم.",
+    "en": "The difference is the beneficiary and scope, not accuracy: internal serves internal governance, external serves statement users."
+   },
+   "x": [
+    {
+     "ar": "الدقة ليست معيار الفرق",
+     "en": "Accuracy is not the distinguishing test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخارجية تتبع معايير التدقيق",
+     "en": "External audit follows auditing standards"
+    },
+    {
+     "ar": "التعيين إداري داخلي",
+     "en": "Appointment is internal"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد خدمة استشارية؟",
+    "en": "Which of the following is an advisory service?"
+   },
+   "o": [
+    {
+     "ar": "تأكيد فعالية ضوابط المشتريات",
+     "en": "Assurance on purchasing control effectiveness"
+    },
+    {
+     "ar": "تقديم مشورة لتحسين عملية الاعتماد قبل التنفيذ",
+     "en": "Advising on improving an approval process before implementation"
+    },
+    {
+     "ar": "التحقيق في حالة غش",
+     "en": "Investigating a fraud case"
+    },
+    {
+     "ar": "متابعة تنفيذ توصية",
+     "en": "Following up a recommendation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستشارات طبيعة عملها المشورة والتوصية، والمسؤولية عن القرار تبقى على الإدارة.",
+    "en": "Advisory work gives advice and recommendations, while the decision stays with management."
+   },
+   "x": [
+    {
+     "ar": "هذه مهمة تأكيد",
+     "en": "That is assurance"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحقيق عمل تأكيد/استقصاء",
+     "en": "Investigation is assurance-type work"
+    },
+    {
+     "ar": "المتابعة جزء من التأكيد",
+     "en": "Follow-up is part of assurance"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ماذا يحدث إذا رفضت الإدارة منح المراجع وصولًا إلى سجلات لازمة؟",
+    "en": "What happens if management refuses access to needed records?"
+   },
+   "o": [
+    {
+     "ar": "يكمل المراجع ويقدّر النتائج",
+     "en": "The auditor completes the work and estimates results"
+    },
+    {
+     "ar": "يُوثّق القيد ويُبلغ المستوى المخوّل ويُذكر أثره على النتيجة",
+     "en": "The restriction is documented, reported to the authorized level and its effect on the conclusion stated"
+    },
+    {
+     "ar": "يلغي المهمة فورًا",
+     "en": "The engagement is cancelled immediately"
+    },
+    {
+     "ar": "يطلب من الإدارة كتابة تعهد",
+     "en": "A written undertaking is requested from management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قيد النطاق يُدار بالتوثيق والإبلاغ وبيان أثره، ولا يُخفى ولا يُنهي المهمة تلقائيًا.",
+    "en": "A scope restriction is handled by documenting, reporting and disclosing its effect; it is neither hidden nor an automatic cancellation."
+   },
+   "x": [
+    {
+     "ar": "التقدير بلا إفصاح مضلل",
+     "en": "Estimating without disclosure misleads"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء مبالغة قبل استنفاد المسار",
+     "en": "Cancellation is premature before escalation"
+    },
+    {
+     "ar": "التعهد لا يعالج القيد",
+     "en": "An undertaking does not cure the restriction"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الرسالة المختصرة للمراجعة الداخلية في المعايير؟",
+    "en": "What is the internal audit mission statement in the Standards?"
+   },
+   "o": [
+    {
+     "ar": "كشف الغش ومعاقبة المسؤولين",
+     "en": "Detect fraud and punish those responsible"
+    },
+    {
+     "ar": "تعزيز القيمة وحماية المنشأة بتقديم تأكيد موضوعي ومشورة وتبصّر قائم على المخاطر",
+     "en": "To enhance value and protect the organization by providing objective, risk-based assurance, advice and insight"
+    },
+    {
+     "ar": "ضمان الامتثال للقوانين فقط",
+     "en": "Guarantee legal compliance only"
+    },
+    {
+     "ar": "إعداد القوائم المالية",
+     "en": "Prepare the financial statements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرسالة تركّز على حماية المنشأة وتعزيز قيمتها بتأكيد ومشورة وتبصّر قائم على المخاطر.",
+    "en": "The mission is protecting and adding value through risk-based assurance, advice and insight."
+   },
+   "x": [
+    {
+     "ar": "العقاب ليس دور المراجعة",
+     "en": "Punishment is not audit’s role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النطاق أوسع من الامتثال",
+     "en": "Scope is wider than compliance"
+    },
+    {
+     "ar": "الإعداد عمل الإدارة المالية",
+     "en": "Preparation is finance’s job"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يمنح الوظيفة صلاحيتها داخل المنشأة؟",
+    "en": "What gives the function its mandate inside the organization?"
+   },
+   "o": [
+    {
+     "ar": "شهادة CIA للمراجعين",
+     "en": "The auditors’ CIA certification"
+    },
+    {
+     "ar": "الميثاق المعتمد من المجلس",
+     "en": "A board-approved charter"
+    },
+    {
+     "ar": "عضوية IIA",
+     "en": "IIA membership"
+    },
+    {
+     "ar": "سياسة الموارد البشرية",
+     "en": "An HR policy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصلاحية مصدرها الميثاق المعتمد، والشهادات والعضوية تدعم الكفاءة لا الصلاحية.",
+    "en": "Authority comes from the approved charter; certifications and membership support competence, not authority."
+   },
+   "x": [
+    {
+     "ar": "الشهادة كفاءة لا صلاحية",
+     "en": "Certification is competence, not authority"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العضوية دعم مهني",
+     "en": "Membership is professional support"
+    },
+    {
+     "ar": "لا علاقة للصلاحية",
+     "en": "Not related to mandate"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "المراجع الداخلي يقدّم مشورة لعملية ثم يُطلب منه تأكيد فعاليتها. ما الإجراء؟",
+    "en": "An auditor advises on a process and is then asked to assure its effectiveness. What is the right action?"
+   },
+   "o": [
+    {
+     "ar": "التأكيد مباشرة",
+     "en": "Provide the assurance directly"
+    },
+    {
+     "ar": "الإفصاح عن إعاقة الموضوعية، وإما الاستنحاب أو إعادة توزيع المهمة بإشراف مستقل",
+     "en": "Disclose the objectivity impairment and either step aside or reassign the work under independent oversight"
+    },
+    {
+     "ar": "رفض الاستشارة دائمًا",
+     "en": "Always refuse advisory work"
+    },
+    {
+     "ar": "تأجيل التأكيد سنة",
+     "en": "Delay the assurance by a year"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "من صمّم أو نفّذ لا يؤكد باستقلال؛ الحل الإفصاح والحماية لا التجاهل ولا رفض الاستشارات كلها.",
+    "en": "Whoever designed or implemented cannot independently assure; disclose and safeguard rather than ignore or ban all advisory work."
+   },
+   "x": [
+    {
+     "ar": "يتجاهل الإعاقة",
+     "en": "Ignores the impairment"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض المطلق يمنع قيمة مشروعة",
+     "en": "A blanket refusal blocks legitimate value"
+    },
+    {
+     "ar": "التأجيل لا يعالج السبب",
+     "en": "Delay does not cure the cause"
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الذي لا يدخل في نطاق المراجعة الداخلية عادة؟",
+    "en": "What is normally outside internal audit’s scope?"
+   },
+   "o": [
+    {
+     "ar": "تقييم فعالية إدارة المخاطر",
+     "en": "Assessing risk management effectiveness"
+    },
+    {
+     "ar": "تولي مسؤولية تشغيل الضوابط اليومية",
+     "en": "Taking over the operation of daily controls"
+    },
+    {
+     "ar": "تقييم الحوكمة",
+     "en": "Assessing governance"
+    },
+    {
+     "ar": "تقييم الامتثال",
+     "en": "Assessing compliance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة تُقيّم ولا تُشغّل؛ تولي التشغيل يخلق إعاقة موضوعية.",
+    "en": "Audit assesses, it does not operate; running controls creates an objectivity impairment."
+   },
+   "x": [
+    {
+     "ar": "داخل النطاق",
+     "en": "In scope"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "داخل النطاق",
+     "en": "In scope"
+    },
+    {
+     "ar": "داخل النطاق",
+     "en": "In scope"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي عبارة تصف «إضافة القيمة» بدقة؟",
+    "en": "Which statement best describes “adding value”?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد التقارير",
+     "en": "Producing more reports"
+    },
+    {
+     "ar": "تحسين العمليات وإدارة المخاطر والحوكمة بأثر قابل للقياس",
+     "en": "Improving processes, risk management and governance with measurable impact"
+    },
+    {
+     "ar": "تقليل تكلفة الوظيفة",
+     "en": "Cutting the function’s cost"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تُقاس بالأثر على العمليات والمخاطر والحوكمة لا بعدد المخرجات.",
+    "en": "Value is measured by impact on processes, risk and governance, not by output counts."
+   },
+   "x": [
+    {
+     "ar": "العدد مخرج لا قيمة",
+     "en": "Counts are output, not value"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة عامل لا قيمة",
+     "en": "Cost is a factor, not value"
+    },
+    {
+     "ar": "الرضا ليس مقياس القيمة",
+     "en": "Satisfaction is not the value measure"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما علاقة المراجعة الداخلية بالمعايير العالمية (GIAS)؟",
+    "en": "What is internal audit’s relationship to the Global Internal Audit Standards?"
+   },
+   "o": [
+    {
+     "ar": "اختيارية بالكامل",
+     "en": "Fully optional"
+    },
+    {
+     "ar": "ملزمة، ويجب الإفصاح عن عدم المطابقة وأثرها",
+     "en": "Mandatory, with non-conformance disclosed together with its effect"
+    },
+    {
+     "ar": "تُطبق فقط في الشركات الكبيرة",
+     "en": "Applied only in large companies"
+    },
+    {
+     "ar": "بديل عنها المعايير المحلية دائمًا",
+     "en": "Always replaced by local standards"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير إلزامية لمن يلتزم بها، وأي عدم مطابقة يُفصح عنه مع بيان أثره.",
+    "en": "The Standards are mandatory for those conforming, and any non-conformance is disclosed with its effect."
+   },
+   "x": [
+    {
+     "ar": "ليست اختيارية",
+     "en": "Not optional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا ترتبط بالحجم",
+     "en": "Not size-dependent"
+    },
+    {
+     "ar": "المحلية تُضاف لا تُبدّل",
+     "en": "Local rules add, they do not replace"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله CAE عند وجود قيد على الاستقلالية أو الموارد؟",
+    "en": "What must the CAE do when independence or resources are constrained?"
+   },
+   "o": [
+    {
+     "ar": "التكيّف بصمت",
+     "en": "Adapt silently"
+    },
+    {
+     "ar": "إبلاغ المجلس بالأثر على النطاق والقدرة على تنفيذ الميثاق",
+     "en": "Report the effect on scope and the ability to deliver the charter to the board"
+    },
+    {
+     "ar": "تقليص النطاق دون إبلاغ",
+     "en": "Reduce scope without telling anyone"
+    },
+    {
+     "ar": "الاستقالة",
+     "en": "Resign"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيد الجوهري مسألة حوكمة تُبلَّغ للمجلس لأنها تمس تنفيذ الميثاق.",
+    "en": "A material constraint is a governance matter reported to the board because it affects delivery of the charter."
+   },
+   "x": [
+    {
+     "ar": "الصمت يخفي قيدًا جوهريًا",
+     "en": "Silence hides a material constraint"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقليص الصامت يضلل",
+     "en": "Silent scope reduction misleads"
+    },
+    {
+     "ar": "الاستقالة ليست الخطوة الأولى",
+     "en": "Resignation is not the first step"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يميّز المراجعة الداخلية عن وظيفة الامتثال؟",
+    "en": "What distinguishes internal audit from a compliance function?"
+   },
+   "o": [
+    {
+     "ar": "الامتثال يعمل على كل المخاطر والمراجعة على القوانين",
+     "en": "Compliance covers all risks while audit covers laws"
+    },
+    {
+     "ar": "المراجعة تقيّم الحوكمة والمخاطر والرقابة بشكل مستقل، والامتثال يدير برنامجًا تنفيذيًا",
+     "en": "Audit independently assesses governance, risk and control, while compliance runs an executive programme"
+    },
+    {
+     "ar": "لا فرق بينهما",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الامتثال أكثر استقلالية",
+     "en": "Compliance is more independent"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الامتثال خط دفاع تنفيذي، والمراجعة الداخلية تقييم مستقل عبر الخطوط.",
+    "en": "Compliance is an executive line of defence; internal audit is an independent assessment across the lines."
+   },
+   "x": [
+    {
+     "ar": "معكوسة",
+     "en": "Reversed"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "وظيفتان مختلفتان",
+     "en": "They are distinct"
+    },
+    {
+     "ar": "الامتثال تنفيذي",
+     "en": "Compliance is executive"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الوثيقة التي تحدد العلاقة بين المراجعة الداخلية والمجلس والإدارة؟",
+    "en": "Which document defines the relationship among internal audit, the board and management?"
+   },
+   "o": [
+    {
+     "ar": "خطة المهام",
+     "en": "The engagement plan"
+    },
+    {
+     "ar": "الميثاق",
+     "en": "The charter"
+    },
+    {
+     "ar": "دليل الموارد البشرية",
+     "en": "The HR manual"
+    },
+    {
+     "ar": "التقرير السنوي",
+     "en": "The annual report"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق يوثّق العلاقة وخط الإبلاغ والصلاحيات.",
+    "en": "The charter documents the relationship, reporting line and authority."
+   },
+   "x": [
+    {
+     "ar": "الخطة تشغيلية",
+     "en": "The plan is operational"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "Unrelated"
+    },
+    {
+     "ar": "التقرير مخرج",
+     "en": "The report is an output"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على ضعف الصلاحية في الميثاق؟",
+    "en": "Which indicates weak authority in the charter?"
+   },
+   "o": [
+    {
+     "ar": "حق الوصول الكامل للمعلومات",
+     "en": "Full access to information"
+    },
+    {
+     "ar": "اشتراط موافقة الإدارة على كل مهمة قبل تنفيذها",
+     "en": "Requiring management approval of every engagement before it starts"
+    },
+    {
+     "ar": "خط إبلاغ وظيفي للمجلس",
+     "en": "A functional reporting line to the board"
+    },
+    {
+     "ar": "اعتماد المجلس للخطة",
+     "en": "Board approval of the plan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اشتراط موافقة الإدارة على كل مهمة يقيّد النطاق ويهدد الاستقلال.",
+    "en": "Management pre-approval of every engagement restricts scope and threatens independence."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما معنى «موضوعية» في عمل المراجع الداخلي؟",
+    "en": "What does objectivity mean in an internal auditor’s work?"
+   },
+   "o": [
+    {
+     "ar": "عدم وجود علاقة عمل مع الإدارة",
+     "en": "Having no working relationship with management"
+    },
+    {
+     "ar": "حالة ذهنية تُمكّن المراجع من تقديم حكم غير متحيز دون إخضاعه لآخرين",
+     "en": "A mental state that lets the auditor give an unbiased judgment without subordinating it to others"
+    },
+    {
+     "ar": "الحياد تجاه المخالفات",
+     "en": "Neutrality about violations"
+    },
+    {
+     "ar": "الالتزام برأي الأغلبية",
+     "en": "Following the majority view"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموضوعية حالة ذهنية تُترجم إلى حكم غير متحيز، لا إلى عزلة أو حياد عن المخالفات.",
+    "en": "Objectivity is a mental state producing unbiased judgment, not isolation or indifference to violations."
+   },
+   "x": [
+    {
+     "ar": "العلاقة المهنية مطلوبة",
+     "en": "A professional relationship is needed"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحياد عن المخالفات خطأ",
+     "en": "Indifference is wrong"
+    },
+    {
+     "ar": "الأغلبية ليست معيارًا",
+     "en": "Majority is not the standard"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يعتبر من مسؤوليات المراجعة الداخلية تجاه المعايير؟",
+    "en": "Which is an internal audit responsibility under the Standards?"
+   },
+   "o": [
+    {
+     "ar": "تطبيق المعايير على الإدارة",
+     "en": "Applying the Standards to management"
+    },
+    {
+     "ar": "تقييم المطابقة وتحسين الجودة والإفصاح عن الفجوات",
+     "en": "Assessing conformance, improving quality and disclosing gaps"
+    },
+    {
+     "ar": "إصدار المعايير",
+     "en": "Issuing the Standards"
+    },
+    {
+     "ar": "إلغاء المعايير عند التعارض مع السياسة",
+     "en": "Suspending the Standards when policy conflicts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوظيفة تقيّم مطابقتها وتحسّن جودتها وتفصح، ولا تصدر المعايير ولا تلغيها.",
+    "en": "The function assesses its conformance, improves quality and discloses; it neither issues nor suspends the Standards."
+   },
+   "x": [
+    {
+     "ar": "الإدارة ليست طرف التطبيق",
+     "en": "Management is not the subject here"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإصدار لـIIA",
+     "en": "Issuing is IIA’s role"
+    },
+    {
+     "ar": "لا تُلغى بالسياسة",
+     "en": "They are not suspended by policy"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "طلب المدير التنفيذي من المراجع تعديل نتيجة جوهرية قبل التقرير. ما التصنيف الصحيح؟",
+    "en": "The CEO asks the auditor to change a significant finding before the report. How is this classified?"
+   },
+   "o": [
+    {
+     "ar": "إدارة عادية للمشروع",
+     "en": "Normal project management"
+    },
+    {
+     "ar": "ضغط على النزاهة والموضوعية يستدعي التوثيق والإبلاغ",
+     "en": "Pressure on integrity and objectivity requiring documentation and reporting"
+    },
+    {
+     "ar": "مسألة صياغة فقط",
+     "en": "Only a wording matter"
+    },
+    {
+     "ar": "قرار إداري مقبول",
+     "en": "An acceptable management decision"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تعديل نتيجة جوهرية بلا دليل يمس النزاهة؛ يُوثّق الطلب ويُبلَّغ للمستوى المخوّل.",
+    "en": "Changing a significant finding without evidence impairs integrity; document the request and escalate."
+   },
+   "x": [
+    {
+     "ar": "ليس إدارة عادية",
+     "en": "Not routine"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصياغة لا تُغيّر الجوهر",
+     "en": "Wording must not change substance"
+    },
+    {
+     "ar": "ليس مقبولًا",
+     "en": "Not acceptable"
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما أفضل وصف لعلاقة المراجعة الداخلية بالحوكمة؟",
+    "en": "What best describes internal audit’s relationship to governance?"
+   },
+   "o": [
+    {
+     "ar": "تنفّذ قرارات الحوكمة",
+     "en": "It executes governance decisions"
+    },
+    {
+     "ar": "تقيّم عمليات الحوكمة وتقدّم تأكيدًا وتبصّرًا بشأنها",
+     "en": "It assesses governance processes and provides assurance and insight on them"
+    },
+    {
+     "ar": "تضع سياسات الحوكمة",
+     "en": "It sets governance policy"
+    },
+    {
+     "ar": "لا علاقة لها بالحوكمة",
+     "en": "It has no governance role"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة تقيّم الحوكمة وتقدّم تأكيدًا، ولا تضع السياسات ولا تنفّذها.",
+    "en": "Audit assesses and assures on governance; it neither sets nor executes policy."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ إدارة",
+     "en": "Execution is management"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الوضع إدارة/مجلس",
+     "en": "Setting is board/management"
+    },
+    {
+     "ar": "دور أساسي",
+     "en": "A core role"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل إعاقة موضوعية يجب الإفصاح عنها؟",
+    "en": "Which represents an objectivity impairment that must be disclosed?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة عملية في إدارة أخرى",
+     "en": "Auditing a process in another department"
+    },
+    {
+     "ar": "مراجعة نظام صمّمه المراجع نفسه قبل سنة",
+     "en": "Auditing a system the auditor designed a year earlier"
+    },
+    {
+     "ar": "استخدام تحليلات البيانات",
+     "en": "Using data analytics"
+    },
+    {
+     "ar": "مقابلة مالك العملية",
+     "en": "Interviewing the process owner"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تصميم النظام سابقًا إعاقة موضوعية تُفصح ويُعاد تقييمها.",
+    "en": "Prior design of the system is an objectivity impairment to disclose and reassess."
+   },
+   "x": [
+    {
+     "ar": "عادي",
+     "en": "Normal"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أداة عمل",
+     "en": "A working tool"
+    },
+    {
+     "ar": "إجراء عادي",
+     "en": "A normal procedure"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الغرض من عرض الميثاق على الإدارة العليا قبل اعتماده من المجلس؟",
+    "en": "Why is the charter discussed with senior management before board approval?"
+   },
+   "o": [
+    {
+     "ar": "لأن الإدارة تعتمده",
+     "en": "Because management approves it"
+    },
+    {
+     "ar": "لضمان الفهم والالتزام بالوصول والصلاحيات",
+     "en": "To secure understanding of and commitment to access and authority"
+    },
+    {
+     "ar": "لتعديل المعايير",
+     "en": "To amend the Standards"
+    },
+    {
+     "ar": "لتقليل النطاق",
+     "en": "To narrow the scope"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التشاور يبني الالتزام العملي بالوصول، والاعتماد يبقى للمجلس.",
+    "en": "Consultation builds practical commitment to access; approval stays with the board."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد للمجلس",
+     "en": "Approval is the board’s"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المعايير لا تُعدّل",
+     "en": "The Standards are not amended"
+    },
+    {
+     "ar": "الغرض ليس التقليص",
+     "en": "Not to shrink scope"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "متى يجب تحديث الميثاق؟",
+    "en": "When should the charter be updated?"
+   },
+   "o": [
+    {
+     "ar": "كل عشر سنوات",
+     "en": "Every ten years"
+    },
+    {
+     "ar": "عند تغيّر الهيكل أو التوقعات أو المعايير أو خط الإبلاغ",
+     "en": "When structure, expectations, the Standards or the reporting line change"
+    },
+    {
+     "ar": "عند تغيير CAE فقط",
+     "en": "Only when the CAE changes"
+    },
+    {
+     "ar": "لا يُحدَّث أبدًا",
+     "en": "Never"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق وثيقة حية تُراجع دوريًا وعند التغيرات الجوهرية.",
+    "en": "The charter is a living document reviewed periodically and after material change."
+   },
+   "x": [
+    {
+     "ar": "مدة اعتباطية",
+     "en": "An arbitrary period"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تغيير CAE سبب واحد فقط",
+     "en": "A CAE change is only one trigger"
+    },
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الذي يحدث إذا تجاوزت المراجعة الداخلية صلاحياتها وأصدرت قرارات إدارية؟",
+    "en": "What happens if internal audit exceeds its authority and issues management decisions?"
+   },
+   "o": [
+    {
+     "ar": "تحسين الكفاءة",
+     "en": "Improved efficiency"
+    },
+    {
+     "ar": "خلق إعاقة موضوعية وفقدان الاستقلال في نظر أصحاب المصلحة",
+     "en": "It creates an objectivity impairment and loses perceived independence"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    },
+    {
+     "ar": "زيادة التأكيد",
+     "en": "More assurance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تجاوز الدور إلى التنفيذ يمس الموضوعية والاستقلال المُدرك.",
+    "en": "Stepping into execution impairs objectivity and perceived independence."
+   },
+   "x": [
+    {
+     "ar": "ليس تحسينًا",
+     "en": "Not an improvement"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "Unrelated"
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تهديدًا للاستقلال على مستوى الوظيفة؟",
+    "en": "Which is a threat to independence at the function level?"
+   },
+   "o": [
+    {
+     "ar": "إبلاغ نتائج غير مريحة للإدارة",
+     "en": "Reporting uncomfortable results to management"
+    },
+    {
+     "ar": "خضوع ميزانية الوظيفة لاعتماد مدير مالي يستفيد من قراراتها",
+     "en": "The function’s budget being approved by a CFO who is affected by its work"
+    },
+    {
+     "ar": "استخدام أدوات تحليلات",
+     "en": "Using analytics tools"
+    },
+    {
+     "ar": "التنسيق مع المراجع الخارجي",
+     "en": "Coordinating with the external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تبعية الميزانية لطرف خاضع للمراجعة تهدد الاستقلال، وتُعالج بإبلاغ المجلس ومناقشة الموارد.",
+    "en": "Budget dependence on an auditee threatens independence; escalate to the board and discuss resources."
+   },
+   "x": [
+    {
+     "ar": "عمل مهني مطلوب",
+     "en": "Required professional work"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أداة محايدة",
+     "en": "A neutral tool"
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يقرره الميثاق بشأن الإبلاغ؟",
+    "en": "What must the charter decide about reporting?"
+   },
+   "o": [
+    {
+     "ar": "عدد التقارير السنوية",
+     "en": "The number of annual reports"
+    },
+    {
+     "ar": "خط الإبلاغ الوظيفي والإداري والوصول إلى المجلس",
+     "en": "The functional and administrative reporting lines and access to the board"
+    },
+    {
+     "ar": "صيغة التقرير",
+     "en": "The report template"
+    },
+    {
+     "ar": "أسماء المستلمين في كل مهمة",
+     "en": "Recipient names for each engagement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خط الإبلاغ والوصول للمجلس عنصر حوكمة في الميثاق، أما الصيغة والمستلمون فتفاصيل تشغيلية.",
+    "en": "Reporting lines and board access are charter-level governance; templates and recipients are operational."
+   },
+   "x": [
+    {
+     "ar": "ليس بند ميثاق",
+     "en": "Not a charter item"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تفصيل تشغيلي",
+     "en": "Operational detail"
+    },
+    {
+     "ar": "تفصيل تشغيلي",
+     "en": "Operational detail"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "المنشأة تعمل في ثلاث دول ولكل دولة فريق مراجعة محلي. ما الترتيب الصحيح؟",
+    "en": "The organization operates in three countries with a local audit team in each. What is the right arrangement?"
+   },
+   "o": [
+    {
+     "ar": "كل فريق يعمل بمعايير محلية بلا تنسيق",
+     "en": "Each team uses local standards with no coordination"
+    },
+    {
+     "ar": "ميثاق وسياسات ومنهجية مشتركة مع تكييف محلي وتنسيق مركزي",
+     "en": "A shared charter, policies and methodology with local adaptation and central coordination"
+    },
+    {
+     "ar": "إلغاء الفرق المحلية",
+     "en": "Abolish the local teams"
+    },
+    {
+     "ar": "ترك القرار لكل مدير مالي",
+     "en": "Leave the decision to each CFO"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوظيفة الواحدة تحتاج ميثاقًا ومنهجية مشتركة مع تكييف محلي وتنسيق يضمن الاتساق.",
+    "en": "One function needs a shared charter and methodology with local adaptation and coordination for consistency."
+   },
+   "x": [
+    {
+     "ar": "يفقد الاتساق",
+     "en": "Loses consistency"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة غير مبررة",
+     "en": "Unjustified"
+    },
+    {
+     "ar": "يُفقد الاستقلال",
+     "en": "Loses independence"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "ما العلاقة بين الميثاق وخطة المراجعة السنوية؟",
+    "en": "What is the relationship between the charter and the annual audit plan?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "None"
+    },
+    {
+     "ar": "الخطة تُنفّذ الغرض المحدد في الميثاق ضمن الموارد المتاحة",
+     "en": "The plan delivers the charter’s purpose within available resources"
+    },
+    {
+     "ar": "الخطة تُلغي الميثاق",
+     "en": "The plan overrides the charter"
+    },
+    {
+     "ar": "الميثاق يُلغي الخطة",
+     "en": "The charter overrides the plan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميثاق يحدد الغرض والصلاحية، والخطة تُترجمه إلى مهام.",
+    "en": "The charter sets purpose and authority; the plan translates it into engagements."
+   },
+   "x": [
+    {
+     "ar": "علاقة مباشرة",
+     "en": "Direct relationship"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يُلغى",
+     "en": "No override"
+    },
+    {
+     "ar": "لا يُلغى",
+     "en": "No override"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-01",
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, the mandate and the charter"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مخالفة للسلوك المهني المتوقع من مراجع داخلي؟",
+    "en": "Which is a breach of expected professional conduct for an internal auditor?"
+   },
+   "o": [
+    {
+     "ar": "رفض هدية من مالك العملية",
+     "en": "Declining a gift from a process owner"
+    },
+    {
+     "ar": "استخدام معلومات سرية من مهمة سابقة لمصلحة شخصية",
+     "en": "Using confidential information from a prior engagement for personal benefit"
+    },
+    {
+     "ar": "الإفصاح عن إعاقة موضوعية",
+     "en": "Disclosing an objectivity impairment"
+    },
+    {
+     "ar": "توثيق قيد نطاق",
+     "en": "Documenting a scope restriction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "استخدام المعلومات لمصلحة شخصية يخالف السرية والنزاهة.",
+    "en": "Using information for personal benefit breaches confidentiality and integrity."
+   },
+   "x": [
+    {
+     "ar": "سلوك صحيح",
+     "en": "Correct conduct"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سلوك صحيح",
+     "en": "Correct conduct"
+    },
+    {
+     "ar": "سلوك صحيح",
+     "en": "Correct conduct"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
  ]
 }

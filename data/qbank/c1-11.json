@@ -1,313 +1,1520 @@
 {
  "topic": "c1-11",
  "questions": [
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما دور المراجع الداخلي عادة عند الاشتباه في غش؟","en":"What is internal audit’s usual role on suspected fraud?"},
-   "o":[{"ar":"إصدار حكم الإدانة","en":"Issuing a guilty verdict"},
-        {"ar":"تقييم المؤشرات وتقديم التأكيد والمشورة ودعم التحقيق بحسب التكليف","en":"Assess indicators, provide assurance and advice and support the investigation as assigned"},
-        {"ar":"اعتقال المشتبه به","en":"Arresting the suspect"},
-        {"ar":"تمثيل المنشأة قانونيًا","en":"Legally representing the organization"}],
-   "a":1,
-   "w":{"ar":"دور المراجعة مهني: تقييم وتأكيد ودعم، لا حكم ولا تنفيذ قانوني.","en":"The role is professional: assess, assure and support, not judge or enforce."},
-   "x":[{"ar":"خارج الدور","en":"Outside the role"},{"ar":"","en":""},
-        {"ar":"خارج الدور","en":"Outside the role"},{"ar":"خارج الدور"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"من يقرر بدء تحقيق رسمي في الغش عادة؟","en":"Who usually decides to open a formal fraud investigation?"},
-   "o":[{"ar":"المراجع الداخلي","en":"Internal audit"},
-        {"ar":"الإدارة العليا أو المجلس بحسب السياسة","en":"Senior management or the board per policy"},
-        {"ar":"الشاهد","en":"The witness"},
-        {"ar":"المراجع الخارجي","en":"The external auditor"}],
-   "a":1,
-   "w":{"ar":"قرار التحقيق قرار إداري/حوكمة، والمراجعة تدعمه بحسب التكليف.","en":"The decision is managerial or governance-level; audit supports as assigned."},
-   "x":[{"ar":"لا يقرر","en":"Audit does not decide"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"لماذا يُحفظ دليل الغش بسلسلة حيازة موثقة؟","en":"Why is fraud evidence kept with a documented chain of custody?"},
-   "o":[{"ar":"لتقليل التكلفة","en":"To cut cost"},
-        {"ar":"لضمان قبوله في الإجراءات القانونية والتأكد من عدم التلاعب","en":"To keep it admissible in legal proceedings and prove no tampering"},
-        {"ar":"لتسريع العمل","en":"To speed up work"},
-        {"ar":"لإخفاء المصدر"}],
-   "a":1,
-   "w":{"ar":"سلسلة الحيازة تُثبت سلامة الدليل وقبوله قانونيًا.","en":"Chain of custody proves integrity and admissibility."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"العكس","en":"The opposite"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما أول ما يجب فعله عند اكتشاف مؤشر غش في نظام؟","en":"What comes first on discovering a fraud indicator in a system?"},
-   "o":[{"ar":"حذف البيانات المشبوهة","en":"Delete the suspicious data"},
-        {"ar":"الحفاظ على الأدلة وتقييد الوصول وتوثيق الحالة","en":"Preserve evidence, restrict access and document the situation"},
-        {"ar":"إبلاغ الموظفين","en":"Tell staff"},
-        {"ar":"إعادة تشغيل النظام"}],
-   "a":1,
-   "w":{"ar":"الحفظ والتقييد والتوثيق يحمي الأدلة قبل أي خطوة أخرى.","en":"Preservation, restricted access and documentation protect evidence first."},
-   "x":[{"ar":"إتلاف","en":"Destruction"},{"ar":"","en":""},
-        {"ar":"تسريب","en":"Leak"},{"ar":"إتلاف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف تُدار مقابلة مع مشتبه به؟","en":"How should an interview with a suspect be handled?"},
-   "o":[{"ar":"بلا توثيق","en":"Undocumented"},
-        {"ar":"بتخطيط مسبق وحضور مختص وتوثيق ومحضر معتمد ومراعاة الإجراءات النظامية","en":"Planned in advance, with a specialist present, documented and acknowledged, respecting legal procedure"},
-        {"ar":"بالإكراه","en":"Under coercion"},
-        {"ar":"بحضور بقية الفريق"}],
-   "a":1,
-   "w":{"ar":"المقابلة تحتاج تخطيطًا وحضورًا مختصًا وتوثيقًا واحترامًا للإجراءات.","en":"Interviews need planning, a specialist present, documentation and legal procedure."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير مقبول","en":"Unacceptable"},{"ar":"خطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع عند تكليفه بتحقيق في غش يخص مديرًا سابقًا له؟","en":"What should the auditor do when assigned an investigation into a former manager?"},
-   "o":[{"ar":"القيام به بلا إفصاح","en":"Proceed without disclosure"},
-        {"ar":"الإفصاح عن الإعاقة وطلب إسناد المهمة لآخر أو إشراف مستقل","en":"Disclose the impairment and request reassignment or independent oversight"},
-        {"ar":"رفض كل التحقيقات","en":"Refuse all investigations"},
-        {"ar":"تغيير النتائج"}],
-   "a":1,
-   "w":{"ar":"العلاقة السابقة إعاقة تُدار بالإفصاح والإسناد أو الإشراف.","en":"A prior relationship is an impairment managed by disclosure and reassignment or oversight."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يميز تقرير التحقيق عن تقرير المراجعة العادي؟","en":"What distinguishes an investigation report from a normal audit report?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"يركز على الوقائع والأدلة والإجراءات والسرية وقد يكون مقيّد التوزيع","en":"It focuses on facts, evidence and procedure, is confidential and may have restricted distribution"},
-        {"ar":"أقصر دائمًا","en":"Always shorter"},
-        {"ar":"لا يحتاج توثيقًا","en":"Needs no documentation"}],
-   "a":1,
-   "w":{"ar":"تقرير التحقيق وثيقة وقائع وأدلة محدودة التوزيع، بخلاف تقرير المراجعة.","en":"An investigation report is a restricted fact-and-evidence document, unlike an audit report."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not a criterion"},{"ar":"التوثيق مطلوب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف تُحفظ سرية التحقيق؟","en":"How is investigation confidentiality maintained?"},
-   "o":[{"ar":"بنشر النتائج","en":"By publishing results"},
-        {"ar":"بتقييد الوصول إلى فريق محدود وتوثيق موزع بحسب الحاجة","en":"Restricting access to a small team and need-to-know distribution"},
-        {"ar":"بإبلاغ كل الإدارة","en":"Telling all management"},
-        {"ar":"بلا ضوابط"}],
-   "a":1,
-   "w":{"ar":"السرية تُحفظ بتقييد الوصول والتوزيع بحسب الحاجة.","en":"Confidentiality comes from restricted access and need-to-know distribution."},
-   "x":[{"ar":"عكسها","en":"The opposite"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"مخالف"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما دور المستشار القانوني في التحقيق؟","en":"What is legal counsel’s role in an investigation?"},
-   "o":[{"ar":"تنفيذ الاختبارات","en":"Performing testing"},
-        {"ar":"توجيه الجوانب النظامية وحماية الامتياز القانوني وحقوق الأطراف","en":"Guiding legal procedure, protecting privilege and parties’ rights"},
-        {"ar":"كتابة التقرير المالي","en":"Writing the financial report"},
-        {"ar":"إدارة المخاطر"}],
-   "a":1,
-   "w":{"ar":"المستشار القانوني يوجّه الإجراءات ويحمي الحقوق والامتياز، لا ينفّذ الاختبار.","en":"Counsel guides procedure and protects rights and privilege; they do not perform testing."},
-   "x":[{"ar":"دور المراجعة","en":"Audit’s role"},{"ar":"","en":""},
-        {"ar":"دور مالي","en":"A finance role"},{"ar":"دور آخر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما المطلوب عند وجود مؤشر غش يخص عضوًا في المجلس؟","en":"What is required when a fraud indicator involves a board member?"},
-   "o":[{"ar":"إبلاغه","en":"Tell them"},
-        {"ar":"إبلاغ رئيس لجنة المراجعة أو المستشار القانوني بحسب السياسة","en":"Report to the audit committee chair or legal counsel per policy"},
-        {"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"إبلاغ الموظفين"}],
-   "a":1,
-   "w":{"ar":"المؤشر على عضو مجلس يُبلَّغ للمستوى الأعلى المخوّل بسرية.","en":"A board-level indicator goes to the highest authorized level, confidentially."},
-   "x":[{"ar":"تعارض","en":"A conflict"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"تسريب"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف يُتعامل مع الأدلة الرقمية؟","en":"How should digital evidence be handled?"},
-   "o":[{"ar":"نسخها على جهاز شخصي","en":"Copy to a personal device"},
-        {"ar":"بنسخ جنائي موثّق (forensic image) وحفظ البصمة الرقمية وسلسلة الحيازة","en":"Forensic imaging with hash values and chain of custody"},
-        {"ar":"طباعتها فقط","en":"Print it only"},
-        {"ar":"حذف الأصل"}],
-   "a":1,
-   "w":{"ar":"الأدلة الرقمية تحتاج نسخًا جنائيًا وبصمة رقمية وسلسلة حيازة.","en":"Digital evidence needs forensic imaging, hashing and chain of custody."},
-   "x":[{"ar":"إتلاف","en":"Destruction"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"إتلاف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجب أن يتحقق منه المراجع قبل وصف واقعة بأنها «غش»؟","en":"What must the auditor establish before calling something “fraud”?"},
-   "o":[{"ar":"رأي الإدارة","en":"Management’s view"},
-        {"ar":"أدلة كافية على النية والخداع مع استشارة قانونية","en":"Sufficient evidence of intent and deception, with legal advice"},
-        {"ar":"شك شخصي","en":"Personal suspicion"},
-        {"ar":"حجم المبلغ"}],
-   "a":1,
-   "w":{"ar":"الوصف يحتاج أدلة على النية والخداع؛ وإلا فهو مخالفة أو خطأ.","en":"The label needs evidence of intent and deception; otherwise it is an irregularity or error."},
-   "x":[{"ar":"لا يكفي","en":"Not enough"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Not enough"},{"ar":"ليس معيارًا"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما فائدة فريق متعدد التخصصات في التحقيق؟","en":"What is the value of a multi-disciplinary investigation team?"},
-   "o":[{"ar":"تقليل التكلفة","en":"Lower cost"},
-        {"ar":"تغطية الجوانب المالية والقانونية والتقنية والموارد البشرية","en":"Covering financial, legal, technical and HR dimensions"},
-        {"ar":"إخفاء النتائج","en":"Hiding results"},
-        {"ar":"تسريع العقوبة"}],
-   "a":1,
-   "w":{"ar":"التخصصات المتعددة تغطي الجوانب المختلفة وتحمي سلامة الإجراء.","en":"Multiple disciplines cover different dimensions and protect the process."},
-   "x":[{"ar":"ثانوي","en":"Secondary"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"ليس الغرض"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما التصرف عند طلب الإدارة إيقاف التحقيق لأسباب تجارية؟","en":"What is the response when management halts an investigation for commercial reasons?"},
-   "o":[{"ar":"القبول بلا إبلاغ","en":"Accept silently"},
-        {"ar":"توثيق الطلب وتقييم أثره وإبلاغ المجلس","en":"Document the request, assess its effect and report to the board"},
-        {"ar":"الاستمرار سرًّا","en":"Continue secretly"},
-        {"ar":"إبلاغ الإعلام"}],
-   "a":1,
-   "w":{"ar":"إيقاف تحقيق جوهري قرار حوكمة يُوثّق ويُبلَّغ.","en":"Halting a significant investigation is a governance decision to document and escalate."},
-   "x":[{"ar":"يخفي خطرًا","en":"Hides risk"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"خارج الدور"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجب فعله بعد إثبات الغش؟","en":"What should be done after fraud is established?"},
-   "o":[{"ar":"إغلاق الملف فورًا","en":"Close the file immediately"},
-        {"ar":"معالجة الفجوة في الضوابط وتقدير الخسارة واسترداد ما يمكن ومتابعة الإجراءات","en":"Fix the control gap, quantify loss, recover what is possible and follow due process"},
-        {"ar":"نشر التفاصيل","en":"Publish details"},
-        {"ar":"تجاهل السبب"}],
-   "a":1,
-   "w":{"ar":"المعالجة تشمل الضوابط والخسارة والاسترداد والإجراء النظامي.","en":"Remediation covers controls, loss, recovery and due process."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"تسريب","en":"Leak"},{"ar":"يفوّت السبب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف يتعامل المراجع مع بلاغ غش مجهول عن مدير تنفيذي؟","en":"How does the auditor handle an anonymous report about an executive?"},
-   "o":[{"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"تقييم أولي سري وتوثيق ثم إبلاغ لجنة المراجعة","en":"Confidential preliminary assessment, documentation, then report to the audit committee"},
-        {"ar":"مواجهة المدير","en":"Confront the executive"},
-        {"ar":"نشره"}],
-   "a":1,
-   "w":{"ar":"البلاغ المجهول يُقيّم بسرية ويُبلَّغ للمستوى المخوّل.","en":"Anonymous reports get confidential assessment and escalation."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجعل التحقيق عادلًا؟","en":"What makes an investigation fair?"},
-   "o":[{"ar":"سرعة النتيجة","en":"A fast result"},
-        {"ar":"الحياد والاستماع للطرفين وتوثيق الأدلة واحترام الإجراءات","en":"Impartiality, hearing both sides, documented evidence and due process"},
-        {"ar":"قرار الإدارة","en":"A management decision"},
-        {"ar":"عدد الشهود"}],
-   "a":1,
-   "w":{"ar":"العدالة تحتاج حيادًا واستماعًا وتوثيقًا وإجراءً نظاميًا.","en":"Fairness needs impartiality, a hearing, documentation and procedure."},
-   "x":[{"ar":"ليست معيارًا","en":"Not a criterion"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما خطر اتهام شخص بالغش قبل اكتمال الأدلة؟","en":"What is the risk of accusing someone of fraud before evidence is complete?"},
-   "o":[{"ar":"لا خطر","en":"No risk"},
-        {"ar":"ضرر قانوني وسمعي للمنشأة والشخص وانتهاك الإجراء","en":"Legal and reputational harm to the organization and the individual, and a procedural breach"},
-        {"ar":"تسريع التحقيق","en":"Faster investigation"},
-        {"ar":"تقليل التكلفة"}],
-   "a":1,
-   "w":{"ar":"الاتهام المبكر يضر قانونيًا وسمعيًا ويُفسد الإجراء.","en":"Premature accusation causes legal and reputational harm and spoils the process."},
-   "x":[{"ar":"خطر جوهري","en":"A material risk"},{"ar":"","en":""},
-        {"ar":"العكس","en":"The opposite"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف يُقدّر أثر الغش على القوائم المالية؟","en":"How is the financial statement effect of fraud quantified?"},
-   "o":[{"ar":"بالتقدير العشوائي","en":"Randomly"},
-        {"ar":"بتحليل الحركات والفترة والقيمة المعرضة مع توثيق المنهج","en":"By analysing transactions, period and exposed value, documenting the method"},
-        {"ar":"بسؤال المشتبه به فقط","en":"Only by asking the suspect"},
-        {"ar":"لا يُقدّر"}],
-   "a":1,
-   "w":{"ar":"التقدير يحتاج منهجًا موثقًا وبيانات ونطاقًا زمنيًا.","en":"Quantification needs a documented method, data and period."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"مطلوب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع إذا طلب منه الإدلاء بشهادة؟","en":"What should the auditor do when asked to testify?"},
-   "o":[{"ar":"رفض دائمًا","en":"Always refuse"},
-        {"ar":"التنسيق مع المستشار القانوني والإدلاء بالوقائع الموثقة","en":"Coordinate with legal counsel and testify to documented facts"},
-        {"ar":"تغيير الوقائع","en":"Alter the facts"},
-        {"ar":"إخفاء التقارير"}],
-   "a":1,
-   "w":{"ar":"الشهادة تُنسّق قانونيًا وتقتصر على الوقائع الموثقة.","en":"Testimony is coordinated legally and limited to documented facts."},
-   "x":[{"ar":"غير مبرر","en":"Unjustified"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما التصرف عند وجود خطر تلف أو فقدان أدلة؟","en":"What is the response when evidence may be lost or destroyed?"},
-   "o":[{"ar":"الانتظار","en":"Wait"},
-        {"ar":"إجراءات حفظ فورية (نسخ، تقييد وصول، إشعار قانوني بالحفظ)","en":"Immediate preservation (imaging, access restriction, legal hold notice)"},
-        {"ar":"حذف الجزء التالف","en":"Delete the damaged part"},
-        {"ar":"إبلاغ الموظفين"}],
-   "a":1,
-   "w":{"ar":"الحفظ الفوري والإشعار القانوني يمنعان فقدان الدليل.","en":"Immediate preservation and legal hold prevent loss."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"إتلاف","en":"Destruction"},{"ar":"تسريب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الفرق بين التحقيق والمراجعة الروتينية؟","en":"How does an investigation differ from a routine audit?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"التحقيق يستهدف واقعة محددة بأدلة وتوثيق إجرائي وسرية أعلى","en":"An investigation targets a specific allegation with evidence, procedural documentation and higher confidentiality"},
-        {"ar":"التحقيق أوسع دائمًا","en":"Investigations are always broader"},
-        {"ar":"المراجعة أسرع"}],
-   "a":1,
-   "w":{"ar":"التحقيق يركز على واقعة وأدلة وإجراء، والمراجعة على تقييم نظام.","en":"An investigation focuses on an allegation, evidence and procedure; an audit assesses a system."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس دائمًا","en":"Not always"},{"ar":"ليس معيارًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف تُمنع إعاقة الموضوعية عند تولي المراجعة تحقيقًا في عملية راجعها سابقًا؟","en":"How is objectivity protected when audit investigates a process it previously audited?"},
-   "o":[{"ar":"لا حاجة","en":"No need"},
-        {"ar":"تقييم الإعاقة وإشراف مستقل وإفصاح بحسب الحالة","en":"Assess the impairment, apply independent oversight and disclose as needed"},
-        {"ar":"تغيير الفريق بلا توثيق","en":"Change the team undocumented"},
-        {"ar":"رفض التحقيق"}],
-   "a":1,
-   "w":{"ar":"مراجعة سابقة ليست إعاقة تلقائية، لكنها تحتاج تقييمًا وإشرافًا وإفصاحًا.","en":"A prior audit is not automatically impairing but needs assessment, oversight and disclosure."},
-   "x":[{"ar":"مطلوب تقييم","en":"Assessment is required"},{"ar":"","en":""},
-        {"ar":"التوثيق مطلوب","en":"Documentation is required"},{"ar":"مبالغة"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجعل تقرير التحقيق مقبولًا قانونيًا؟","en":"What makes an investigation report legally usable?"},
-   "o":[{"ar":"طول التقرير","en":"Its length"},
-        {"ar":"وقائع مؤيدة بأدلة موثقة وإجراء سليم ومراجعة قانونية","en":"Facts supported by documented evidence, sound procedure and legal review"},
-        {"ar":"رأي المراجع","en":"The auditor’s opinion"},
-        {"ar":"توقيع الإدارة"}],
-   "a":1,
-   "w":{"ar":"القبول القانوني يحتاج أدلة موثقة وإجراءً سليمًا ومراجعة قانونية.","en":"Legal usability needs documented evidence, sound procedure and legal review."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما المطلوب عند اكتشاف أن الغش وقع بمساعدة طرف خارجي؟","en":"What is required on finding a third party assisted the fraud?"},
-   "o":[{"ar":"إخفاء الدور","en":"Hide their role"},
-        {"ar":"توثيق الأدلة وإبلاغ المستوى المخوّل ومراجعة العلاقة التعاقدية","en":"Document evidence, report to the authorized level and review the contractual relationship"},
-        {"ar":"إلغاء العقد فورًا","en":"Terminate the contract immediately"},
-        {"ar":"تجاهل الأمر"}],
-   "a":1,
-   "w":{"ar":"الدور الخارجي يُوثّق ويُبلَّغ وتُراجع العلاقة التعاقدية بحسب الاستشارة القانونية.","en":"The third party’s role is documented, reported and the contract reviewed with legal advice."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"متسرع","en":"Premature"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"كيف تُستخدم نتائج التحقيق في تحسين الضوابط؟","en":"How are investigation results used to improve controls?"},
-   "o":[{"ar":"لا تُستخدم","en":"They are not used"},
-        {"ar":"بتحليل السبب الجذري وتحديث تقييم مخاطر الغش والضوابط والتوعية","en":"Through root cause analysis, updating the fraud risk assessment, controls and awareness"},
-        {"ar":"بمعاقبة الجميع","en":"By punishing everyone"},
-        {"ar":"بنشر التفاصيل"}],
-   "a":1,
-   "w":{"ar":"النتائج تُغذّي تقييم المخاطر والضوابط والتوعية.","en":"Results feed the risk assessment, controls and awareness."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"غير عادل","en":"Unfair"},{"ar":"تسريب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع عند شكه في تورط المستشار القانوني؟","en":"What should the auditor do when suspecting legal counsel is involved?"},
-   "o":[{"ar":"إبلاغه","en":"Tell them"},
-        {"ar":"إبلاغ لجنة المراجعة ومستشار خارجي مستقل","en":"Report to the audit committee and an independent external counsel"},
-        {"ar":"إكمال التحقيق وحده","en":"Finish alone"},
-        {"ar":"إغلاق الملف"}],
-   "a":1,
-   "w":{"ar":"تورط مستشار داخلي يستدعي مستوى أعلى ومستشارًا خارجيًا مستقلًا.","en":"Involvement of internal counsel requires a higher level and independent external counsel."},
-   "x":[{"ar":"تعارض","en":"A conflict"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-11","d":{"ar":"التحقيق في الغش وأدوار المراجع الداخلي","en":"Fraud investigation and the internal auditor’s role"},
-   "q":{"ar":"ما أفضل وصف لدور المراجعة الداخلية في التحقيقات؟","en":"What best describes internal audit’s investigation role?"},
-   "o":[{"ar":"القيادة دائمًا","en":"Always leading"},
-        {"ar":"بحسب التكليف والسياسة، مع الحفاظ على الكفاءة والاستقلال والتوثيق","en":"As assigned by policy, preserving competence, independence and documentation"},
-        {"ar":"الغياب التام","en":"Complete absence"},
-        {"ar":"إصدار الأحكام"}],
-   "a":1,
-   "w":{"ar":"الدور محدد بالتكليف والسياسة، مع كفاءة واستقلال وتوثيق.","en":"The role follows assignment and policy with competence, independence and documentation."},
-   "x":[{"ar":"ليس دائمًا","en":"Not always"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"خارج الدور"}],
-   "lv":2,"df":"easy","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما دور المراجع الداخلي عادة عند الاشتباه في غش؟",
+    "en": "What is internal audit’s usual role on suspected fraud?"
+   },
+   "o": [
+    {
+     "ar": "إصدار حكم الإدانة",
+     "en": "Issuing a guilty verdict"
+    },
+    {
+     "ar": "تقييم المؤشرات وتقديم التأكيد والمشورة ودعم التحقيق بحسب التكليف",
+     "en": "Assess indicators, provide assurance and advice and support the investigation as assigned"
+    },
+    {
+     "ar": "اعتقال المشتبه به",
+     "en": "Arresting the suspect"
+    },
+    {
+     "ar": "تمثيل المنشأة قانونيًا",
+     "en": "Legally representing the organization"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "دور المراجعة مهني: تقييم وتأكيد ودعم، لا حكم ولا تنفيذ قانوني.",
+    "en": "The role is professional: assess, assure and support, not judge or enforce."
+   },
+   "x": [
+    {
+     "ar": "خارج الدور",
+     "en": "Outside the role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خارج الدور",
+     "en": "Outside the role"
+    },
+    {
+     "ar": "خارج الدور"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "من يقرر بدء تحقيق رسمي في الغش عادة؟",
+    "en": "Who usually decides to open a formal fraud investigation?"
+   },
+   "o": [
+    {
+     "ar": "المراجع الداخلي",
+     "en": "Internal audit"
+    },
+    {
+     "ar": "الإدارة العليا أو المجلس بحسب السياسة",
+     "en": "Senior management or the board per policy"
+    },
+    {
+     "ar": "الشاهد",
+     "en": "The witness"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قرار التحقيق قرار إداري/حوكمة، والمراجعة تدعمه بحسب التكليف.",
+    "en": "The decision is managerial or governance-level; audit supports as assigned."
+   },
+   "x": [
+    {
+     "ar": "لا يقرر",
+     "en": "Audit does not decide"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "لماذا يُحفظ دليل الغش بسلسلة حيازة موثقة؟",
+    "en": "Why is fraud evidence kept with a documented chain of custody?"
+   },
+   "o": [
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To cut cost"
+    },
+    {
+     "ar": "لضمان قبوله في الإجراءات القانونية والتأكد من عدم التلاعب",
+     "en": "To keep it admissible in legal proceedings and prove no tampering"
+    },
+    {
+     "ar": "لتسريع العمل",
+     "en": "To speed up work"
+    },
+    {
+     "ar": "لإخفاء المصدر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "سلسلة الحيازة تُثبت سلامة الدليل وقبوله قانونيًا.",
+    "en": "Chain of custody proves integrity and admissibility."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما أول ما يجب فعله عند اكتشاف مؤشر غش في نظام؟",
+    "en": "What comes first on discovering a fraud indicator in a system?"
+   },
+   "o": [
+    {
+     "ar": "حذف البيانات المشبوهة",
+     "en": "Delete the suspicious data"
+    },
+    {
+     "ar": "الحفاظ على الأدلة وتقييد الوصول وتوثيق الحالة",
+     "en": "Preserve evidence, restrict access and document the situation"
+    },
+    {
+     "ar": "إبلاغ الموظفين",
+     "en": "Tell staff"
+    },
+    {
+     "ar": "إعادة تشغيل النظام"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحفظ والتقييد والتوثيق يحمي الأدلة قبل أي خطوة أخرى.",
+    "en": "Preservation, restricted access and documentation protect evidence first."
+   },
+   "x": [
+    {
+     "ar": "إتلاف",
+     "en": "Destruction"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تسريب",
+     "en": "Leak"
+    },
+    {
+     "ar": "إتلاف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف تُدار مقابلة مع مشتبه به؟",
+    "en": "How should an interview with a suspect be handled?"
+   },
+   "o": [
+    {
+     "ar": "بلا توثيق",
+     "en": "Undocumented"
+    },
+    {
+     "ar": "بتخطيط مسبق وحضور مختص وتوثيق ومحضر معتمد ومراعاة الإجراءات النظامية",
+     "en": "Planned in advance, with a specialist present, documented and acknowledged, respecting legal procedure"
+    },
+    {
+     "ar": "بالإكراه",
+     "en": "Under coercion"
+    },
+    {
+     "ar": "بحضور بقية الفريق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقابلة تحتاج تخطيطًا وحضورًا مختصًا وتوثيقًا واحترامًا للإجراءات.",
+    "en": "Interviews need planning, a specialist present, documentation and legal procedure."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مقبول",
+     "en": "Unacceptable"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع عند تكليفه بتحقيق في غش يخص مديرًا سابقًا له؟",
+    "en": "What should the auditor do when assigned an investigation into a former manager?"
+   },
+   "o": [
+    {
+     "ar": "القيام به بلا إفصاح",
+     "en": "Proceed without disclosure"
+    },
+    {
+     "ar": "الإفصاح عن الإعاقة وطلب إسناد المهمة لآخر أو إشراف مستقل",
+     "en": "Disclose the impairment and request reassignment or independent oversight"
+    },
+    {
+     "ar": "رفض كل التحقيقات",
+     "en": "Refuse all investigations"
+    },
+    {
+     "ar": "تغيير النتائج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العلاقة السابقة إعاقة تُدار بالإفصاح والإسناد أو الإشراف.",
+    "en": "A prior relationship is an impairment managed by disclosure and reassignment or oversight."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يميز تقرير التحقيق عن تقرير المراجعة العادي؟",
+    "en": "What distinguishes an investigation report from a normal audit report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "يركز على الوقائع والأدلة والإجراءات والسرية وقد يكون مقيّد التوزيع",
+     "en": "It focuses on facts, evidence and procedure, is confidential and may have restricted distribution"
+    },
+    {
+     "ar": "أقصر دائمًا",
+     "en": "Always shorter"
+    },
+    {
+     "ar": "لا يحتاج توثيقًا",
+     "en": "Needs no documentation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقرير التحقيق وثيقة وقائع وأدلة محدودة التوزيع، بخلاف تقرير المراجعة.",
+    "en": "An investigation report is a restricted fact-and-evidence document, unlike an audit report."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not a criterion"
+    },
+    {
+     "ar": "التوثيق مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف تُحفظ سرية التحقيق؟",
+    "en": "How is investigation confidentiality maintained?"
+   },
+   "o": [
+    {
+     "ar": "بنشر النتائج",
+     "en": "By publishing results"
+    },
+    {
+     "ar": "بتقييد الوصول إلى فريق محدود وتوثيق موزع بحسب الحاجة",
+     "en": "Restricting access to a small team and need-to-know distribution"
+    },
+    {
+     "ar": "بإبلاغ كل الإدارة",
+     "en": "Telling all management"
+    },
+    {
+     "ar": "بلا ضوابط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تُحفظ بتقييد الوصول والتوزيع بحسب الحاجة.",
+    "en": "Confidentiality comes from restricted access and need-to-know distribution."
+   },
+   "x": [
+    {
+     "ar": "عكسها",
+     "en": "The opposite"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما دور المستشار القانوني في التحقيق؟",
+    "en": "What is legal counsel’s role in an investigation?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ الاختبارات",
+     "en": "Performing testing"
+    },
+    {
+     "ar": "توجيه الجوانب النظامية وحماية الامتياز القانوني وحقوق الأطراف",
+     "en": "Guiding legal procedure, protecting privilege and parties’ rights"
+    },
+    {
+     "ar": "كتابة التقرير المالي",
+     "en": "Writing the financial report"
+    },
+    {
+     "ar": "إدارة المخاطر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المستشار القانوني يوجّه الإجراءات ويحمي الحقوق والامتياز، لا ينفّذ الاختبار.",
+    "en": "Counsel guides procedure and protects rights and privilege; they do not perform testing."
+   },
+   "x": [
+    {
+     "ar": "دور المراجعة",
+     "en": "Audit’s role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "دور مالي",
+     "en": "A finance role"
+    },
+    {
+     "ar": "دور آخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما المطلوب عند وجود مؤشر غش يخص عضوًا في المجلس؟",
+    "en": "What is required when a fraud indicator involves a board member?"
+   },
+   "o": [
+    {
+     "ar": "إبلاغه",
+     "en": "Tell them"
+    },
+    {
+     "ar": "إبلاغ رئيس لجنة المراجعة أو المستشار القانوني بحسب السياسة",
+     "en": "Report to the audit committee chair or legal counsel per policy"
+    },
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "إبلاغ الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر على عضو مجلس يُبلَّغ للمستوى الأعلى المخوّل بسرية.",
+    "en": "A board-level indicator goes to the highest authorized level, confidentially."
+   },
+   "x": [
+    {
+     "ar": "تعارض",
+     "en": "A conflict"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "تسريب"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف يُتعامل مع الأدلة الرقمية؟",
+    "en": "How should digital evidence be handled?"
+   },
+   "o": [
+    {
+     "ar": "نسخها على جهاز شخصي",
+     "en": "Copy to a personal device"
+    },
+    {
+     "ar": "بنسخ جنائي موثّق (forensic image) وحفظ البصمة الرقمية وسلسلة الحيازة",
+     "en": "Forensic imaging with hash values and chain of custody"
+    },
+    {
+     "ar": "طباعتها فقط",
+     "en": "Print it only"
+    },
+    {
+     "ar": "حذف الأصل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأدلة الرقمية تحتاج نسخًا جنائيًا وبصمة رقمية وسلسلة حيازة.",
+    "en": "Digital evidence needs forensic imaging, hashing and chain of custody."
+   },
+   "x": [
+    {
+     "ar": "إتلاف",
+     "en": "Destruction"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "إتلاف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتحقق منه المراجع قبل وصف واقعة بأنها «غش»؟",
+    "en": "What must the auditor establish before calling something “fraud”?"
+   },
+   "o": [
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management’s view"
+    },
+    {
+     "ar": "أدلة كافية على النية والخداع مع استشارة قانونية",
+     "en": "Sufficient evidence of intent and deception, with legal advice"
+    },
+    {
+     "ar": "شك شخصي",
+     "en": "Personal suspicion"
+    },
+    {
+     "ar": "حجم المبلغ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوصف يحتاج أدلة على النية والخداع؛ وإلا فهو مخالفة أو خطأ.",
+    "en": "The label needs evidence of intent and deception; otherwise it is an irregularity or error."
+   },
+   "x": [
+    {
+     "ar": "لا يكفي",
+     "en": "Not enough"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Not enough"
+    },
+    {
+     "ar": "ليس معيارًا"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما فائدة فريق متعدد التخصصات في التحقيق؟",
+    "en": "What is the value of a multi-disciplinary investigation team?"
+   },
+   "o": [
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    },
+    {
+     "ar": "تغطية الجوانب المالية والقانونية والتقنية والموارد البشرية",
+     "en": "Covering financial, legal, technical and HR dimensions"
+    },
+    {
+     "ar": "إخفاء النتائج",
+     "en": "Hiding results"
+    },
+    {
+     "ar": "تسريع العقوبة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخصصات المتعددة تغطي الجوانب المختلفة وتحمي سلامة الإجراء.",
+    "en": "Multiple disciplines cover different dimensions and protect the process."
+   },
+   "x": [
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "ليس الغرض"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما التصرف عند طلب الإدارة إيقاف التحقيق لأسباب تجارية؟",
+    "en": "What is the response when management halts an investigation for commercial reasons?"
+   },
+   "o": [
+    {
+     "ar": "القبول بلا إبلاغ",
+     "en": "Accept silently"
+    },
+    {
+     "ar": "توثيق الطلب وتقييم أثره وإبلاغ المجلس",
+     "en": "Document the request, assess its effect and report to the board"
+    },
+    {
+     "ar": "الاستمرار سرًّا",
+     "en": "Continue secretly"
+    },
+    {
+     "ar": "إبلاغ الإعلام"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إيقاف تحقيق جوهري قرار حوكمة يُوثّق ويُبلَّغ.",
+    "en": "Halting a significant investigation is a governance decision to document and escalate."
+   },
+   "x": [
+    {
+     "ar": "يخفي خطرًا",
+     "en": "Hides risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "خارج الدور"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجب فعله بعد إثبات الغش؟",
+    "en": "What should be done after fraud is established?"
+   },
+   "o": [
+    {
+     "ar": "إغلاق الملف فورًا",
+     "en": "Close the file immediately"
+    },
+    {
+     "ar": "معالجة الفجوة في الضوابط وتقدير الخسارة واسترداد ما يمكن ومتابعة الإجراءات",
+     "en": "Fix the control gap, quantify loss, recover what is possible and follow due process"
+    },
+    {
+     "ar": "نشر التفاصيل",
+     "en": "Publish details"
+    },
+    {
+     "ar": "تجاهل السبب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالجة تشمل الضوابط والخسارة والاسترداد والإجراء النظامي.",
+    "en": "Remediation covers controls, loss, recovery and due process."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تسريب",
+     "en": "Leak"
+    },
+    {
+     "ar": "يفوّت السبب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع بلاغ غش مجهول عن مدير تنفيذي؟",
+    "en": "How does the auditor handle an anonymous report about an executive?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم أولي سري وتوثيق ثم إبلاغ لجنة المراجعة",
+     "en": "Confidential preliminary assessment, documentation, then report to the audit committee"
+    },
+    {
+     "ar": "مواجهة المدير",
+     "en": "Confront the executive"
+    },
+    {
+     "ar": "نشره"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البلاغ المجهول يُقيّم بسرية ويُبلَّغ للمستوى المخوّل.",
+    "en": "Anonymous reports get confidential assessment and escalation."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التحقيق عادلًا؟",
+    "en": "What makes an investigation fair?"
+   },
+   "o": [
+    {
+     "ar": "سرعة النتيجة",
+     "en": "A fast result"
+    },
+    {
+     "ar": "الحياد والاستماع للطرفين وتوثيق الأدلة واحترام الإجراءات",
+     "en": "Impartiality, hearing both sides, documented evidence and due process"
+    },
+    {
+     "ar": "قرار الإدارة",
+     "en": "A management decision"
+    },
+    {
+     "ar": "عدد الشهود"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العدالة تحتاج حيادًا واستماعًا وتوثيقًا وإجراءً نظاميًا.",
+    "en": "Fairness needs impartiality, a hearing, documentation and procedure."
+   },
+   "x": [
+    {
+     "ar": "ليست معيارًا",
+     "en": "Not a criterion"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما خطر اتهام شخص بالغش قبل اكتمال الأدلة؟",
+    "en": "What is the risk of accusing someone of fraud before evidence is complete?"
+   },
+   "o": [
+    {
+     "ar": "لا خطر",
+     "en": "No risk"
+    },
+    {
+     "ar": "ضرر قانوني وسمعي للمنشأة والشخص وانتهاك الإجراء",
+     "en": "Legal and reputational harm to the organization and the individual, and a procedural breach"
+    },
+    {
+     "ar": "تسريع التحقيق",
+     "en": "Faster investigation"
+    },
+    {
+     "ar": "تقليل التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاتهام المبكر يضر قانونيًا وسمعيًا ويُفسد الإجراء.",
+    "en": "Premature accusation causes legal and reputational harm and spoils the process."
+   },
+   "x": [
+    {
+     "ar": "خطر جوهري",
+     "en": "A material risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف يُقدّر أثر الغش على القوائم المالية؟",
+    "en": "How is the financial statement effect of fraud quantified?"
+   },
+   "o": [
+    {
+     "ar": "بالتقدير العشوائي",
+     "en": "Randomly"
+    },
+    {
+     "ar": "بتحليل الحركات والفترة والقيمة المعرضة مع توثيق المنهج",
+     "en": "By analysing transactions, period and exposed value, documenting the method"
+    },
+    {
+     "ar": "بسؤال المشتبه به فقط",
+     "en": "Only by asking the suspect"
+    },
+    {
+     "ar": "لا يُقدّر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير يحتاج منهجًا موثقًا وبيانات ونطاقًا زمنيًا.",
+    "en": "Quantification needs a documented method, data and period."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع إذا طلب منه الإدلاء بشهادة؟",
+    "en": "What should the auditor do when asked to testify?"
+   },
+   "o": [
+    {
+     "ar": "رفض دائمًا",
+     "en": "Always refuse"
+    },
+    {
+     "ar": "التنسيق مع المستشار القانوني والإدلاء بالوقائع الموثقة",
+     "en": "Coordinate with legal counsel and testify to documented facts"
+    },
+    {
+     "ar": "تغيير الوقائع",
+     "en": "Alter the facts"
+    },
+    {
+     "ar": "إخفاء التقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشهادة تُنسّق قانونيًا وتقتصر على الوقائع الموثقة.",
+    "en": "Testimony is coordinated legally and limited to documented facts."
+   },
+   "x": [
+    {
+     "ar": "غير مبرر",
+     "en": "Unjustified"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما التصرف عند وجود خطر تلف أو فقدان أدلة؟",
+    "en": "What is the response when evidence may be lost or destroyed?"
+   },
+   "o": [
+    {
+     "ar": "الانتظار",
+     "en": "Wait"
+    },
+    {
+     "ar": "إجراءات حفظ فورية (نسخ، تقييد وصول، إشعار قانوني بالحفظ)",
+     "en": "Immediate preservation (imaging, access restriction, legal hold notice)"
+    },
+    {
+     "ar": "حذف الجزء التالف",
+     "en": "Delete the damaged part"
+    },
+    {
+     "ar": "إبلاغ الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحفظ الفوري والإشعار القانوني يمنعان فقدان الدليل.",
+    "en": "Immediate preservation and legal hold prevent loss."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إتلاف",
+     "en": "Destruction"
+    },
+    {
+     "ar": "تسريب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الفرق بين التحقيق والمراجعة الروتينية؟",
+    "en": "How does an investigation differ from a routine audit?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "التحقيق يستهدف واقعة محددة بأدلة وتوثيق إجرائي وسرية أعلى",
+     "en": "An investigation targets a specific allegation with evidence, procedural documentation and higher confidentiality"
+    },
+    {
+     "ar": "التحقيق أوسع دائمًا",
+     "en": "Investigations are always broader"
+    },
+    {
+     "ar": "المراجعة أسرع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحقيق يركز على واقعة وأدلة وإجراء، والمراجعة على تقييم نظام.",
+    "en": "An investigation focuses on an allegation, evidence and procedure; an audit assesses a system."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس دائمًا",
+     "en": "Not always"
+    },
+    {
+     "ar": "ليس معيارًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف تُمنع إعاقة الموضوعية عند تولي المراجعة تحقيقًا في عملية راجعها سابقًا؟",
+    "en": "How is objectivity protected when audit investigates a process it previously audited?"
+   },
+   "o": [
+    {
+     "ar": "لا حاجة",
+     "en": "No need"
+    },
+    {
+     "ar": "تقييم الإعاقة وإشراف مستقل وإفصاح بحسب الحالة",
+     "en": "Assess the impairment, apply independent oversight and disclose as needed"
+    },
+    {
+     "ar": "تغيير الفريق بلا توثيق",
+     "en": "Change the team undocumented"
+    },
+    {
+     "ar": "رفض التحقيق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مراجعة سابقة ليست إعاقة تلقائية، لكنها تحتاج تقييمًا وإشرافًا وإفصاحًا.",
+    "en": "A prior audit is not automatically impairing but needs assessment, oversight and disclosure."
+   },
+   "x": [
+    {
+     "ar": "مطلوب تقييم",
+     "en": "Assessment is required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق مطلوب",
+     "en": "Documentation is required"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجعل تقرير التحقيق مقبولًا قانونيًا؟",
+    "en": "What makes an investigation report legally usable?"
+   },
+   "o": [
+    {
+     "ar": "طول التقرير",
+     "en": "Its length"
+    },
+    {
+     "ar": "وقائع مؤيدة بأدلة موثقة وإجراء سليم ومراجعة قانونية",
+     "en": "Facts supported by documented evidence, sound procedure and legal review"
+    },
+    {
+     "ar": "رأي المراجع",
+     "en": "The auditor’s opinion"
+    },
+    {
+     "ar": "توقيع الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول القانوني يحتاج أدلة موثقة وإجراءً سليمًا ومراجعة قانونية.",
+    "en": "Legal usability needs documented evidence, sound procedure and legal review."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اكتشاف أن الغش وقع بمساعدة طرف خارجي؟",
+    "en": "What is required on finding a third party assisted the fraud?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء الدور",
+     "en": "Hide their role"
+    },
+    {
+     "ar": "توثيق الأدلة وإبلاغ المستوى المخوّل ومراجعة العلاقة التعاقدية",
+     "en": "Document evidence, report to the authorized level and review the contractual relationship"
+    },
+    {
+     "ar": "إلغاء العقد فورًا",
+     "en": "Terminate the contract immediately"
+    },
+    {
+     "ar": "تجاهل الأمر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدور الخارجي يُوثّق ويُبلَّغ وتُراجع العلاقة التعاقدية بحسب الاستشارة القانونية.",
+    "en": "The third party’s role is documented, reported and the contract reviewed with legal advice."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متسرع",
+     "en": "Premature"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "كيف تُستخدم نتائج التحقيق في تحسين الضوابط؟",
+    "en": "How are investigation results used to improve controls?"
+   },
+   "o": [
+    {
+     "ar": "لا تُستخدم",
+     "en": "They are not used"
+    },
+    {
+     "ar": "بتحليل السبب الجذري وتحديث تقييم مخاطر الغش والضوابط والتوعية",
+     "en": "Through root cause analysis, updating the fraud risk assessment, controls and awareness"
+    },
+    {
+     "ar": "بمعاقبة الجميع",
+     "en": "By punishing everyone"
+    },
+    {
+     "ar": "بنشر التفاصيل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتائج تُغذّي تقييم المخاطر والضوابط والتوعية.",
+    "en": "Results feed the risk assessment, controls and awareness."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير عادل",
+     "en": "Unfair"
+    },
+    {
+     "ar": "تسريب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع عند شكه في تورط المستشار القانوني؟",
+    "en": "What should the auditor do when suspecting legal counsel is involved?"
+   },
+   "o": [
+    {
+     "ar": "إبلاغه",
+     "en": "Tell them"
+    },
+    {
+     "ar": "إبلاغ لجنة المراجعة ومستشار خارجي مستقل",
+     "en": "Report to the audit committee and an independent external counsel"
+    },
+    {
+     "ar": "إكمال التحقيق وحده",
+     "en": "Finish alone"
+    },
+    {
+     "ar": "إغلاق الملف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تورط مستشار داخلي يستدعي مستوى أعلى ومستشارًا خارجيًا مستقلًا.",
+    "en": "Involvement of internal counsel requires a higher level and independent external counsel."
+   },
+   "x": [
+    {
+     "ar": "تعارض",
+     "en": "A conflict"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-11",
+   "d": {
+    "ar": "التحقيق في الغش وأدوار المراجع الداخلي",
+    "en": "Fraud investigation and the internal auditor’s role"
+   },
+   "q": {
+    "ar": "ما أفضل وصف لدور المراجعة الداخلية في التحقيقات؟",
+    "en": "What best describes internal audit’s investigation role?"
+   },
+   "o": [
+    {
+     "ar": "القيادة دائمًا",
+     "en": "Always leading"
+    },
+    {
+     "ar": "بحسب التكليف والسياسة، مع الحفاظ على الكفاءة والاستقلال والتوثيق",
+     "en": "As assigned by policy, preserving competence, independence and documentation"
+    },
+    {
+     "ar": "الغياب التام",
+     "en": "Complete absence"
+    },
+    {
+     "ar": "إصدار الأحكام"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدور محدد بالتكليف والسياسة، مع كفاءة واستقلال وتوثيق.",
+    "en": "The role follows assignment and policy with competence, independence and documentation."
+   },
+   "x": [
+    {
+     "ar": "ليس دائمًا",
+     "en": "Not always"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خارج الدور"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  }
  ]
 }

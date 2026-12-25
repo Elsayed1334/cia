@@ -1,311 +1,1519 @@
 {
  "topic": "c2-03",
  "questions": [
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما وظيفة برنامج العمل؟","en":"What is the work programme for?"},
-   "o":[{"ar":"تجميل الملف","en":"Completing the file"},
-        {"ar":"تحويل الأهداف إلى إجراءات محددة قابلة للتنفيذ والمراجعة","en":"Turning objectives into specific procedures that can be performed and reviewed"},
-        {"ar":"إرضاء الإدارة","en":"Satisfying management"},
-        {"ar":"تقليل الساعات"}],
-   "a":1,
-   "w":{"ar":"البرنامج يُترجم الأهداف إلى إجراءات وأدلة ووقت ومهارة.","en":"The programme converts objectives into procedures, evidence, time and skill."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"ليس الغرض","en":"Not the purpose"},{"ar":"ليس الغرض"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"أي مما يلي إجراء اختبار مباشر؟","en":"Which is a substantive test procedure?"},
-   "o":[{"ar":"الاستفسار فقط","en":"Inquiry only"},
-        {"ar":"فحص مستندات ومطابقة أرصدة وإعادة حساب","en":"Inspecting documents, reconciling balances and recalculating"},
-        {"ar":"قراءة السياسات","en":"Reading policies"},
-        {"ar":"الملاحظة"}],
-   "a":1,
-   "w":{"ar":"الإجراءات الموضوعية تفحص الأرقام والمستندات لا مجرد الاستفسار.","en":"Substantive procedures examine amounts and documents, not just ask."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"فهم فقط","en":"Understanding only"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"متى يمكن الاعتماد على الضوابط لتقليل الاختبار الموضوعي؟","en":"When may reliance on controls reduce substantive testing?"},
-   "o":[{"ar":"دائمًا","en":"Always"},
-        {"ar":"بعد اختبار تصميم الضابط وتشغيله ونجاحه","en":"After testing control design and operation successfully"},
-        {"ar":"بمجرد وجود الضابط","en":"As soon as the control exists"},
-        {"ar":"بطلب الإدارة"}],
-   "a":1,
-   "w":{"ar":"الاعتماد على الضوابط يحتاج اختبار تصميم وتشغيل ناجح.","en":"Reliance requires successful design and operating tests."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما فائدة المشي العملي (walkthrough)؟","en":"What is a walkthrough for?"},
-   "o":[{"ar":"اختبار فعالية الضوابط","en":"Testing control effectiveness"},
-        {"ar":"تأكيد الفهم بتتبع معاملة واحدة من البداية للنهاية","en":"Confirming understanding by tracing one transaction end to end"},
-        {"ar":"تقدير التكلفة","en":"Estimating cost"},
-        {"ar":"تقييم الموظفين"}],
-   "a":1,
-   "w":{"ar":"المشي العملي يؤكد الفهم ولا يُعد اختبارًا كافيًا للفعالية.","en":"A walkthrough confirms understanding; it is not sufficient effectiveness testing."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف تُقدَّر ساعات المهمة؟","en":"How are engagement hours estimated?"},
-   "o":[{"ar":"بالتخمين","en":"By guesswork"},
-        {"ar":"بتفصيل الإجراءات وعدد الحالات والوقت لكل إجراء","en":"By detailing procedures, sample sizes and time per procedure"},
-        {"ar":"بعدد الصفحات","en":"By page count"},
-        {"ar":"بمقارنة عشوائية"}],
-   "a":1,
-   "w":{"ar":"التقدير يُبنى على الإجراءات وعدد الحالات والوقت المتوقع لكل منها.","en":"Estimation rests on procedures, sample sizes and expected time each."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير دقيق"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يجب أن يُحدَّد قبل اختيار العينة؟","en":"What must be decided before selecting a sample?"},
-   "o":[{"ar":"اسم المراجع","en":"Auditor name"},
-        {"ar":"مجتمع الدراسة وحجم العينة وطريقة الاختيار والهدف","en":"The population, sample size, selection method and objective"},
-        {"ar":"التقرير","en":"The report"},
-        {"ar":"الميزانية"}],
-   "a":1,
-   "w":{"ar":"العينة تحتاج مجتمعًا محددًا وحجمًا وطريقة اختيار مرتبطة بالهدف.","en":"Sampling needs a defined population, size and method tied to the objective."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"لاحق","en":"Later"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"أي مما يلي ليس من أنواع إجراءات جمع الأدلة؟","en":"Which is not an evidence-gathering procedure?"},
-   "o":[{"ar":"الاستفسار","en":"Inquiry"},{"ar":"الملاحظة","en":"Observation"},
-        {"ar":"إعادة الأداء","en":"Reperformance"},{"ar":"تعديل السجلات"}],
-   "a":3,
-   "w":{"ar":"تعديل السجلات ليس إجراءً؛ المراجع لا يعدّل بيانات المنشأة.","en":"Altering records is not a procedure; the auditor does not change entity data."},
-   "x":[{"ar":"إجراء","en":"A procedure"},{"ar":"إجراء","en":"A procedure"},
-        {"ar":"إجراء","en":"A procedure"},{"ar":"","en":""}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف تُحدَّد الموارد البشرية للمهمة؟","en":"How are human resources assigned to an engagement?"},
-   "o":[{"ar":"بالتساوي","en":"Equally"},
-        {"ar":"بحسب المهارات المطلوبة وتوفرها واحتياج الإشراف","en":"By required skills, availability and supervision needs"},
-        {"ar":"بالأقدمية","en":"By seniority"},
-        {"ar":"برغبة الإدارة"}],
-   "a":1,
-   "w":{"ar":"التوزيع يتبع المهارات والتوفر وحاجة الإشراف.","en":"Assignment follows skills, availability and supervision needs."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not the basis"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما المطلوب عند اكتشاف أن الإجراء المخطط لا يحقق الهدف؟","en":"What is required when a planned procedure will not meet the objective?"},
-   "o":[{"ar":"تنفيذه كما هو","en":"Perform it anyway"},
-        {"ar":"تعديل البرنامج وإضافة إجراء بديل وتوثيق السبب","en":"Amend the programme, add an alternative procedure and document why"},
-        {"ar":"حذفه","en":"Delete it"},
-        {"ar":"تأجيل المهمة"}],
-   "a":1,
-   "w":{"ar":"البرنامج وثيقة حية تُعدّل مع توثيق السبب والإجراء البديل.","en":"The programme is a living document amended with documented reason and alternative."},
-   "x":[{"ar":"يفقد الهدف","en":"Misses the objective"},{"ar":"","en":""},
-        {"ar":"يفقد التغطية","en":"Loses coverage"},{"ar":"مبالغة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما دور المصادقة (confirmation) في الأدلة؟","en":"What role do confirmations play in evidence?"},
-   "o":[{"ar":"دليل ضعيف","en":"Weak evidence"},
-        {"ar":"دليل قوي من طرف مستقل عند إدارتها بضبط","en":"Strong evidence from an independent party when properly controlled"},
-        {"ar":"لا تُستخدم","en":"They are not used"},
-        {"ar":"بديل عن الفحص"}],
-   "a":1,
-   "w":{"ar":"المصادقة دليل قوي من مصدر مستقل إذا أُديرت العملية بضبط.","en":"A confirmation is strong independent evidence when the process is controlled."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"تُستخدم","en":"They are used"},{"ar":"مكمل لا بديل"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف تُدار المهمة عند نقص الساعات المتاحة؟","en":"How is an engagement managed when hours run short?"},
-   "o":[{"ar":"إسقاط الإجراءات بلا توثيق","en":"Drop procedures undocumented"},
-        {"ar":"إعادة ترتيب الأولويات وتوثيق ما لم يُنفَّذ وأثره وإبلاغ المشرف","en":"Reprioritise, document what was not done and its effect, and inform the supervisor"},
-        {"ar":"تغيير النتائج","en":"Change findings"},
-        {"ar":"تأجيل التقرير بلا إبلاغ"}],
-   "a":1,
-   "w":{"ar":"النقص يُدار بإعادة ترتيب وتوثيق وإبلاغ، لا بإسقاط صامت.","en":"Shortfall is handled by reprioritising, documenting and escalating, not silent omission."},
-   "x":[{"ar":"يخالف العناية","en":"Breaches due care"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الغرض من الإجراءات التحليلية في مرحلة التنفيذ؟","en":"What is the purpose of analytical procedures during fieldwork?"},
-   "o":[{"ar":"استبدال الاختبار","en":"Replacing testing"},
-        {"ar":"كشف العلاقات غير المتوقعة وتوجيه الاختبار التفصيلي","en":"Detecting unexpected relationships and directing detailed testing"},
-        {"ar":"إعداد الميزانية","en":"Budgeting"},
-        {"ar":"تقييم الموظفين"}],
-   "a":1,
-   "w":{"ar":"التحليلات تكشف الشذوذ وتوجّه الاختبار، وقد تكون اختبارًا موضوعيًا عند الاقتضاء.","en":"Analytics reveal anomalies and direct testing, and can be substantive where appropriate."},
-   "x":[{"ar":"ليست بديلًا دائمًا","en":"Not always a substitute"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يجعل الإجراء قابلًا للتنفيذ من مراجع آخر؟","en":"What makes a procedure executable by another auditor?"},
-   "o":[{"ar":"الاختصار","en":"Brevity"},
-        {"ar":"وضوح الهدف والخطوات والمصدر والمخرج المتوقع","en":"Clear objective, steps, source and expected output"},
-        {"ar":"الإشارة إلى الخبرة","en":"Referring to experience"},
-        {"ar":"السرية"}],
-   "a":1,
-   "w":{"ar":"الإجراء الجيد محدد الهدف والخطوات والمصدر والمخرج.","en":"A good procedure specifies objective, steps, source and output."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف يُخطط لاختبار ضابط آلي؟","en":"How is testing an automated control planned?"},
-   "o":[{"ar":"بلا خطة","en":"Without a plan"},
-        {"ar":"بفهم المنطق والإعداد وتحديد حالات الاختبار ومن يعتمد عليه","en":"By understanding logic and configuration, defining test cases and identifying reliance"},
-        {"ar":"بالملاحظة فقط","en":"Observation only"},
-        {"ar":"بمقابلة المدير"}],
-   "a":1,
-   "w":{"ar":"اختبار الآلي يحتاج فهم المنطق والإعداد وحالات اختبار محددة.","en":"Automated testing needs logic and configuration understanding plus defined test cases."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما المطلوب عند الاعتماد على عمل خبير داخل المهمة؟","en":"What is required when relying on an expert inside the engagement?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"تقييم كفايته وموضوعيته وملاءمة عمله وتوثيق ذلك","en":"Assess competence, objectivity and adequacy of work and document it"},
-        {"ar":"دفع أتعابه","en":"Paying the fee"},
-        {"ar":"موافقته الشفهية"}],
-   "a":1,
-   "w":{"ar":"الاعتماد على الخبير يحتاج تقييمًا وتوثيقًا.","en":"Reliance on an expert requires assessment and documentation."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف يُدار الإشراف على المهمة من البداية؟","en":"How is supervision planned from the start?"},
-   "o":[{"ar":"في النهاية فقط","en":"Only at the end"},
-        {"ar":"بتحديد نقاط مراجعة ومسؤوليات ومواعيد ومستوى تفصيل المراجعة","en":"By setting review points, responsibilities, dates and level of review detail"},
-        {"ar":"بلا خطة","en":"Without a plan"},
-        {"ar":"بطلب الإدارة"}],
-   "a":1,
-   "w":{"ar":"الإشراف يُخطط بنقاط مراجعة ومسؤوليات ومواعيد.","en":"Supervision is planned with review points, responsibilities and dates."},
-   "x":[{"ar":"متأخر","en":"Too late"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يجب أن يتضمنه ملف المهمة عند الانتهاء؟","en":"What must the engagement file contain at completion?"},
-   "o":[{"ar":"التقرير فقط","en":"Only the report"},
-        {"ar":"البرنامج المنفذ والأدلة والنتائج والاستنتاج والمراجعة الإشرافية","en":"The executed programme, evidence, findings, conclusion and supervisory review"},
-        {"ar":"الميزانية","en":"The budget"},
-        {"ar":"أسماء الفريق"}],
-   "a":1,
-   "w":{"ar":"الملف يجمع البرنامج والأدلة والنتائج والاستنتاج والإشراف.","en":"The file holds programme, evidence, findings, conclusion and supervision."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"متى يُستخدم إجراء «إعادة الأداء»؟","en":"When is reperformance used?"},
-   "o":[{"ar":"عندما لا تتوفر مستندات","en":"When documents are unavailable"},
-        {"ar":"للتحقق من أن إجراء رقابي يعمل كما صُمم بإعادة تنفيذه","en":"To verify a control works as designed by repeating it"},
-        {"ar":"لتقليل العينة","en":"To reduce the sample"},
-        {"ar":"لتقييم الموظفين"}],
-   "a":1,
-   "w":{"ar":"إعادة الأداء تتحقق من التشغيل بإعادة تنفيذ الإجراء.","en":"Reperformance verifies operation by repeating the procedure."},
-   "x":[{"ar":"غير مناسب","en":"Not suitable"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف تُدار مهمة تتطلب زيارات متعددة لمواقع؟","en":"How is an engagement with several site visits managed?"},
-   "o":[{"ar":"بلا خطة","en":"Without a plan"},
-        {"ar":"بجدول زيارات وخطة لكل موقع ومراجعة موحدة للنتائج","en":"With a visit schedule, a plan per site and consolidated review of results"},
-        {"ar":"بزيارة واحدة دائمًا","en":"Always one visit"},
-        {"ar":"برأي المدير"}],
-   "a":1,
-   "w":{"ar":"تعدد المواقع يحتاج جدولًا وخطة لكل موقع وتوحيدًا للنتائج.","en":"Multiple sites need a schedule, per-site plans and consolidated results."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير مهني"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يحدد حجم العينة في اختبار الضوابط؟","en":"What determines sample size in control testing?"},
-   "o":[{"ar":"رغبة المراجع","en":"Auditor preference"},
-        {"ar":"مستوى الثقة المطلوب ومعدل الانحراف المتوقع وحجم المجتمع","en":"Required confidence, expected deviation rate and population size"},
-        {"ar":"الميزانية","en":"Budget"},
-        {"ar":"عدد الموظفين"}],
-   "a":1,
-   "w":{"ar":"الحجم يتبع الثقة ومعدل الانحراف المتوقع وحجم المجتمع.","en":"Size follows confidence, expected deviation rate and population size."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"قيد","en":"A constraint"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما المطلوب إذا فشل اختبار ضابط خطط المراجع الاعتماد عليه؟","en":"What is required if a control planned for reliance fails testing?"},
-   "o":[{"ar":"تجاهل الفشل","en":"Ignore the failure"},
-        {"ar":"إعادة تقييم الاعتماد وتوسيع الاختبار الموضوعي وتوثيق الأثر","en":"Reassess reliance, extend substantive testing and document the effect"},
-        {"ar":"إلغاء المهمة","en":"Cancel the engagement"},
-        {"ar":"تغيير العينة"}],
-   "a":1,
-   "w":{"ar":"فشل الضابط يقلل الاعتماد ويوسّع الاختبار الموضوعي مع التوثيق.","en":"Control failure reduces reliance and expands substantive testing, documented."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"غير مهني"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما مضمون «الاختبار المزدوج الغرض»؟","en":"What does dual-purpose testing mean?"},
-   "o":[{"ar":"اختباران منفصلان","en":"Two separate tests"},
-        {"ar":"إجراء يخدم اختبار الضابط والاختبار الموضوعي معًا","en":"One procedure serving both control and substantive testing"},
-        {"ar":"اختبار بلا هدف","en":"A test with no objective"},
-        {"ar":"اختبار عشوائي"}],
-   "a":1,
-   "w":{"ar":"الإجراء المزدوج يخدم هدفين بكفاءة عند تصميمه جيدًا.","en":"A dual-purpose procedure serves two aims efficiently when designed well."},
-   "x":[{"ar":"عكس المعنى","en":"The opposite"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"غير مهني"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف يُتعامل مع بيانات غير مكتملة أثناء التنفيذ؟","en":"How is incomplete data handled during fieldwork?"},
-   "o":[{"ar":"افتراض الاكتمال","en":"Assume completeness"},
-        {"ar":"تحديد النقص وأثره وطلب استكمال أو استخدام بديل مع الإفصاح","en":"Identify the gap and its effect, request completion or use an alternative with disclosure"},
-        {"ar":"تجاهل النقص","en":"Ignore it"},
-        {"ar":"إلغاء المهمة"}],
-   "a":1,
-   "w":{"ar":"نقص البيانات يُدار بتحديد الأثر والبديل والإفصاح.","en":"Data gaps are handled by assessing effect, alternatives and disclosure."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مبالغة"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يجعل البرنامج مرنًا بلا فقدان جودة؟","en":"What makes a programme flexible without losing quality?"},
-   "o":[{"ar":"تغيير الأهداف","en":"Changing objectives"},
-        {"ar":"تحديد إجراءات بديلة مسبقًا لنقاط الخطر العالية","en":"Defining alternative procedures in advance for high-risk points"},
-        {"ar":"تقليل التوثيق","en":"Less documentation"},
-        {"ar":"إلغاء المراجعة"}],
-   "a":1,
-   "w":{"ar":"المرونة تُبنى ببدائل معرّفة مسبقًا لا بتغيير الأهداف.","en":"Flexibility comes from pre-defined alternatives, not shifting objectives."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"أي مما يلي يضعف جودة برنامج العمل؟","en":"Which weakens work programme quality?"},
-   "o":[{"ar":"ربط الإجراء بالهدف","en":"Linking each procedure to the objective"},
-        {"ar":"إجراءات منسوخة من مهمة سابقة بلا تعديل للسياق","en":"Procedures copied from a prior engagement without adapting to context"},
-        {"ar":"تحديد المصادر","en":"Specifying sources"},
-        {"ar":"تحديد المخرجات","en":"Specifying outputs"}],
-   "a":1,
-   "w":{"ar":"النسخ بلا تكييف يفقد الصلة بأهداف المهمة الحالية ومخاطرها.","en":"Copying without adaptation loses relevance to current objectives and risks."},
-   "x":[{"ar":"ممارسة جيدة","en":"Good practice"},{"ar":"","en":""},
-        {"ar":"ممارسة جيدة","en":"Good practice"},{"ar":"ممارسة جيدة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما المطلوب قبل بدء العمل الميداني من حيث الاعتماد؟","en":"What approval is needed before fieldwork starts?"},
-   "o":[{"ar":"لا اعتماد","en":"None"},
-        {"ar":"اعتماد البرنامج والموارد من المشرف/CAE بحسب السياسة","en":"Programme and resource approval by the supervisor or CAE per policy"},
-        {"ar":"اعتماد الإدارة","en":"Management approval"},
-        {"ar":"اعتماد المراجع الخارجي"}],
-   "a":1,
-   "w":{"ar":"البرنامج يُعتمد داخليًا قبل التنفيذ لضمان الملاءمة والكفاية.","en":"The programme is internally approved before execution for relevance and sufficiency."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"لا يعتمد العمل","en":"Management does not approve the work"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"كيف تُستخدم نتائج الاختبار الأولي في تعديل البرنامج؟","en":"How do early test results change the programme?"},
-   "o":[{"ar":"لا تُستخدم","en":"They are not used"},
-        {"ar":"بتوسيع الاختبار في مناطق الخطر المكتشفة وتقليله حيث الضوابط سليمة","en":"By extending testing in newly found risk areas and reducing where controls are sound"},
-        {"ar":"بتقليل الجودة","en":"By lowering quality"},
-        {"ar":"بتغيير الهدف"}],
-   "a":1,
-   "w":{"ar":"النتائج المبكرة تعيد توزيع الجهد بحسب الخطر المكتشف.","en":"Early results redistribute effort toward discovered risk."},
-   "x":[{"ar":"خطأ","en":"Wrong"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-03","d":{"ar":"برنامج العمل والإجراءات والموارد","en":"The engagement work program, procedures and resources"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع عند طلب الإدارة تقليل حجم العينة؟","en":"What should the auditor do when management asks to reduce sample size?"},
-   "o":[{"ar":"الموافقة","en":"Agree"},
-        {"ar":"رفض التقليل غير المبرر وتوثيق الطلب وشرح أثر الكفاية","en":"Refuse an unjustified reduction, document the request and explain the effect on sufficiency"},
-        {"ar":"التقليل بلا توثيق","en":"Reduce undocumented"},
-        {"ar":"تأجيل المهمة"}],
-   "a":1,
-   "w":{"ar":"كفاية الأدلة قرار مهني لا يُخفَّض بطلب إداري.","en":"Evidence sufficiency is a professional decision, not reduced on request."},
-   "x":[{"ar":"يخالف المعايير","en":"Breaches the Standards"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"}
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما وظيفة برنامج العمل؟",
+    "en": "What is the work programme for?"
+   },
+   "o": [
+    {
+     "ar": "تجميل الملف",
+     "en": "Completing the file"
+    },
+    {
+     "ar": "تحويل الأهداف إلى إجراءات محددة قابلة للتنفيذ والمراجعة",
+     "en": "Turning objectives into specific procedures that can be performed and reviewed"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    },
+    {
+     "ar": "تقليل الساعات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يُترجم الأهداف إلى إجراءات وأدلة ووقت ومهارة.",
+    "en": "The programme converts objectives into procedures, evidence, time and skill."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "ليس الغرض"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "أي مما يلي إجراء اختبار مباشر؟",
+    "en": "Which is a substantive test procedure?"
+   },
+   "o": [
+    {
+     "ar": "الاستفسار فقط",
+     "en": "Inquiry only"
+    },
+    {
+     "ar": "فحص مستندات ومطابقة أرصدة وإعادة حساب",
+     "en": "Inspecting documents, reconciling balances and recalculating"
+    },
+    {
+     "ar": "قراءة السياسات",
+     "en": "Reading policies"
+    },
+    {
+     "ar": "الملاحظة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإجراءات الموضوعية تفحص الأرقام والمستندات لا مجرد الاستفسار.",
+    "en": "Substantive procedures examine amounts and documents, not just ask."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "فهم فقط",
+     "en": "Understanding only"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "متى يمكن الاعتماد على الضوابط لتقليل الاختبار الموضوعي؟",
+    "en": "When may reliance on controls reduce substantive testing?"
+   },
+   "o": [
+    {
+     "ar": "دائمًا",
+     "en": "Always"
+    },
+    {
+     "ar": "بعد اختبار تصميم الضابط وتشغيله ونجاحه",
+     "en": "After testing control design and operation successfully"
+    },
+    {
+     "ar": "بمجرد وجود الضابط",
+     "en": "As soon as the control exists"
+    },
+    {
+     "ar": "بطلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على الضوابط يحتاج اختبار تصميم وتشغيل ناجح.",
+    "en": "Reliance requires successful design and operating tests."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما فائدة المشي العملي (walkthrough)؟",
+    "en": "What is a walkthrough for?"
+   },
+   "o": [
+    {
+     "ar": "اختبار فعالية الضوابط",
+     "en": "Testing control effectiveness"
+    },
+    {
+     "ar": "تأكيد الفهم بتتبع معاملة واحدة من البداية للنهاية",
+     "en": "Confirming understanding by tracing one transaction end to end"
+    },
+    {
+     "ar": "تقدير التكلفة",
+     "en": "Estimating cost"
+    },
+    {
+     "ar": "تقييم الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشي العملي يؤكد الفهم ولا يُعد اختبارًا كافيًا للفعالية.",
+    "en": "A walkthrough confirms understanding; it is not sufficient effectiveness testing."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف تُقدَّر ساعات المهمة؟",
+    "en": "How are engagement hours estimated?"
+   },
+   "o": [
+    {
+     "ar": "بالتخمين",
+     "en": "By guesswork"
+    },
+    {
+     "ar": "بتفصيل الإجراءات وعدد الحالات والوقت لكل إجراء",
+     "en": "By detailing procedures, sample sizes and time per procedure"
+    },
+    {
+     "ar": "بعدد الصفحات",
+     "en": "By page count"
+    },
+    {
+     "ar": "بمقارنة عشوائية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير يُبنى على الإجراءات وعدد الحالات والوقت المتوقع لكل منها.",
+    "en": "Estimation rests on procedures, sample sizes and expected time each."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير دقيق"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يُحدَّد قبل اختيار العينة؟",
+    "en": "What must be decided before selecting a sample?"
+   },
+   "o": [
+    {
+     "ar": "اسم المراجع",
+     "en": "Auditor name"
+    },
+    {
+     "ar": "مجتمع الدراسة وحجم العينة وطريقة الاختيار والهدف",
+     "en": "The population, sample size, selection method and objective"
+    },
+    {
+     "ar": "التقرير",
+     "en": "The report"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العينة تحتاج مجتمعًا محددًا وحجمًا وطريقة اختيار مرتبطة بالهدف.",
+    "en": "Sampling needs a defined population, size and method tied to the objective."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لاحق",
+     "en": "Later"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس من أنواع إجراءات جمع الأدلة؟",
+    "en": "Which is not an evidence-gathering procedure?"
+   },
+   "o": [
+    {
+     "ar": "الاستفسار",
+     "en": "Inquiry"
+    },
+    {
+     "ar": "الملاحظة",
+     "en": "Observation"
+    },
+    {
+     "ar": "إعادة الأداء",
+     "en": "Reperformance"
+    },
+    {
+     "ar": "تعديل السجلات"
+    }
+   ],
+   "a": 3,
+   "w": {
+    "ar": "تعديل السجلات ليس إجراءً؛ المراجع لا يعدّل بيانات المنشأة.",
+    "en": "Altering records is not a procedure; the auditor does not change entity data."
+   },
+   "x": [
+    {
+     "ar": "إجراء",
+     "en": "A procedure"
+    },
+    {
+     "ar": "إجراء",
+     "en": "A procedure"
+    },
+    {
+     "ar": "إجراء",
+     "en": "A procedure"
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف تُحدَّد الموارد البشرية للمهمة؟",
+    "en": "How are human resources assigned to an engagement?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بحسب المهارات المطلوبة وتوفرها واحتياج الإشراف",
+     "en": "By required skills, availability and supervision needs"
+    },
+    {
+     "ar": "بالأقدمية",
+     "en": "By seniority"
+    },
+    {
+     "ar": "برغبة الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع يتبع المهارات والتوفر وحاجة الإشراف.",
+    "en": "Assignment follows skills, availability and supervision needs."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the basis"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اكتشاف أن الإجراء المخطط لا يحقق الهدف؟",
+    "en": "What is required when a planned procedure will not meet the objective?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذه كما هو",
+     "en": "Perform it anyway"
+    },
+    {
+     "ar": "تعديل البرنامج وإضافة إجراء بديل وتوثيق السبب",
+     "en": "Amend the programme, add an alternative procedure and document why"
+    },
+    {
+     "ar": "حذفه",
+     "en": "Delete it"
+    },
+    {
+     "ar": "تأجيل المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج وثيقة حية تُعدّل مع توثيق السبب والإجراء البديل.",
+    "en": "The programme is a living document amended with documented reason and alternative."
+   },
+   "x": [
+    {
+     "ar": "يفقد الهدف",
+     "en": "Misses the objective"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يفقد التغطية",
+     "en": "Loses coverage"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما دور المصادقة (confirmation) في الأدلة؟",
+    "en": "What role do confirmations play in evidence?"
+   },
+   "o": [
+    {
+     "ar": "دليل ضعيف",
+     "en": "Weak evidence"
+    },
+    {
+     "ar": "دليل قوي من طرف مستقل عند إدارتها بضبط",
+     "en": "Strong evidence from an independent party when properly controlled"
+    },
+    {
+     "ar": "لا تُستخدم",
+     "en": "They are not used"
+    },
+    {
+     "ar": "بديل عن الفحص"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المصادقة دليل قوي من مصدر مستقل إذا أُديرت العملية بضبط.",
+    "en": "A confirmation is strong independent evidence when the process is controlled."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تُستخدم",
+     "en": "They are used"
+    },
+    {
+     "ar": "مكمل لا بديل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف تُدار المهمة عند نقص الساعات المتاحة؟",
+    "en": "How is an engagement managed when hours run short?"
+   },
+   "o": [
+    {
+     "ar": "إسقاط الإجراءات بلا توثيق",
+     "en": "Drop procedures undocumented"
+    },
+    {
+     "ar": "إعادة ترتيب الأولويات وتوثيق ما لم يُنفَّذ وأثره وإبلاغ المشرف",
+     "en": "Reprioritise, document what was not done and its effect, and inform the supervisor"
+    },
+    {
+     "ar": "تغيير النتائج",
+     "en": "Change findings"
+    },
+    {
+     "ar": "تأجيل التقرير بلا إبلاغ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النقص يُدار بإعادة ترتيب وتوثيق وإبلاغ، لا بإسقاط صامت.",
+    "en": "Shortfall is handled by reprioritising, documenting and escalating, not silent omission."
+   },
+   "x": [
+    {
+     "ar": "يخالف العناية",
+     "en": "Breaches due care"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الغرض من الإجراءات التحليلية في مرحلة التنفيذ؟",
+    "en": "What is the purpose of analytical procedures during fieldwork?"
+   },
+   "o": [
+    {
+     "ar": "استبدال الاختبار",
+     "en": "Replacing testing"
+    },
+    {
+     "ar": "كشف العلاقات غير المتوقعة وتوجيه الاختبار التفصيلي",
+     "en": "Detecting unexpected relationships and directing detailed testing"
+    },
+    {
+     "ar": "إعداد الميزانية",
+     "en": "Budgeting"
+    },
+    {
+     "ar": "تقييم الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليلات تكشف الشذوذ وتوجّه الاختبار، وقد تكون اختبارًا موضوعيًا عند الاقتضاء.",
+    "en": "Analytics reveal anomalies and direct testing, and can be substantive where appropriate."
+   },
+   "x": [
+    {
+     "ar": "ليست بديلًا دائمًا",
+     "en": "Not always a substitute"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الإجراء قابلًا للتنفيذ من مراجع آخر؟",
+    "en": "What makes a procedure executable by another auditor?"
+   },
+   "o": [
+    {
+     "ar": "الاختصار",
+     "en": "Brevity"
+    },
+    {
+     "ar": "وضوح الهدف والخطوات والمصدر والمخرج المتوقع",
+     "en": "Clear objective, steps, source and expected output"
+    },
+    {
+     "ar": "الإشارة إلى الخبرة",
+     "en": "Referring to experience"
+    },
+    {
+     "ar": "السرية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإجراء الجيد محدد الهدف والخطوات والمصدر والمخرج.",
+    "en": "A good procedure specifies objective, steps, source and output."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف يُخطط لاختبار ضابط آلي؟",
+    "en": "How is testing an automated control planned?"
+   },
+   "o": [
+    {
+     "ar": "بلا خطة",
+     "en": "Without a plan"
+    },
+    {
+     "ar": "بفهم المنطق والإعداد وتحديد حالات الاختبار ومن يعتمد عليه",
+     "en": "By understanding logic and configuration, defining test cases and identifying reliance"
+    },
+    {
+     "ar": "بالملاحظة فقط",
+     "en": "Observation only"
+    },
+    {
+     "ar": "بمقابلة المدير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختبار الآلي يحتاج فهم المنطق والإعداد وحالات اختبار محددة.",
+    "en": "Automated testing needs logic and configuration understanding plus defined test cases."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما المطلوب عند الاعتماد على عمل خبير داخل المهمة؟",
+    "en": "What is required when relying on an expert inside the engagement?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "تقييم كفايته وموضوعيته وملاءمة عمله وتوثيق ذلك",
+     "en": "Assess competence, objectivity and adequacy of work and document it"
+    },
+    {
+     "ar": "دفع أتعابه",
+     "en": "Paying the fee"
+    },
+    {
+     "ar": "موافقته الشفهية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على الخبير يحتاج تقييمًا وتوثيقًا.",
+    "en": "Reliance on an expert requires assessment and documentation."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف يُدار الإشراف على المهمة من البداية؟",
+    "en": "How is supervision planned from the start?"
+   },
+   "o": [
+    {
+     "ar": "في النهاية فقط",
+     "en": "Only at the end"
+    },
+    {
+     "ar": "بتحديد نقاط مراجعة ومسؤوليات ومواعيد ومستوى تفصيل المراجعة",
+     "en": "By setting review points, responsibilities, dates and level of review detail"
+    },
+    {
+     "ar": "بلا خطة",
+     "en": "Without a plan"
+    },
+    {
+     "ar": "بطلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف يُخطط بنقاط مراجعة ومسؤوليات ومواعيد.",
+    "en": "Supervision is planned with review points, responsibilities and dates."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه ملف المهمة عند الانتهاء؟",
+    "en": "What must the engagement file contain at completion?"
+   },
+   "o": [
+    {
+     "ar": "التقرير فقط",
+     "en": "Only the report"
+    },
+    {
+     "ar": "البرنامج المنفذ والأدلة والنتائج والاستنتاج والمراجعة الإشرافية",
+     "en": "The executed programme, evidence, findings, conclusion and supervisory review"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "The budget"
+    },
+    {
+     "ar": "أسماء الفريق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملف يجمع البرنامج والأدلة والنتائج والاستنتاج والإشراف.",
+    "en": "The file holds programme, evidence, findings, conclusion and supervision."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "متى يُستخدم إجراء «إعادة الأداء»؟",
+    "en": "When is reperformance used?"
+   },
+   "o": [
+    {
+     "ar": "عندما لا تتوفر مستندات",
+     "en": "When documents are unavailable"
+    },
+    {
+     "ar": "للتحقق من أن إجراء رقابي يعمل كما صُمم بإعادة تنفيذه",
+     "en": "To verify a control works as designed by repeating it"
+    },
+    {
+     "ar": "لتقليل العينة",
+     "en": "To reduce the sample"
+    },
+    {
+     "ar": "لتقييم الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إعادة الأداء تتحقق من التشغيل بإعادة تنفيذ الإجراء.",
+    "en": "Reperformance verifies operation by repeating the procedure."
+   },
+   "x": [
+    {
+     "ar": "غير مناسب",
+     "en": "Not suitable"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف تُدار مهمة تتطلب زيارات متعددة لمواقع؟",
+    "en": "How is an engagement with several site visits managed?"
+   },
+   "o": [
+    {
+     "ar": "بلا خطة",
+     "en": "Without a plan"
+    },
+    {
+     "ar": "بجدول زيارات وخطة لكل موقع ومراجعة موحدة للنتائج",
+     "en": "With a visit schedule, a plan per site and consolidated review of results"
+    },
+    {
+     "ar": "بزيارة واحدة دائمًا",
+     "en": "Always one visit"
+    },
+    {
+     "ar": "برأي المدير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تعدد المواقع يحتاج جدولًا وخطة لكل موقع وتوحيدًا للنتائج.",
+    "en": "Multiple sites need a schedule, per-site plans and consolidated results."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يحدد حجم العينة في اختبار الضوابط؟",
+    "en": "What determines sample size in control testing?"
+   },
+   "o": [
+    {
+     "ar": "رغبة المراجع",
+     "en": "Auditor preference"
+    },
+    {
+     "ar": "مستوى الثقة المطلوب ومعدل الانحراف المتوقع وحجم المجتمع",
+     "en": "Required confidence, expected deviation rate and population size"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "عدد الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحجم يتبع الثقة ومعدل الانحراف المتوقع وحجم المجتمع.",
+    "en": "Size follows confidence, expected deviation rate and population size."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "قيد",
+     "en": "A constraint"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما المطلوب إذا فشل اختبار ضابط خطط المراجع الاعتماد عليه؟",
+    "en": "What is required if a control planned for reliance fails testing?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الفشل",
+     "en": "Ignore the failure"
+    },
+    {
+     "ar": "إعادة تقييم الاعتماد وتوسيع الاختبار الموضوعي وتوثيق الأثر",
+     "en": "Reassess reliance, extend substantive testing and document the effect"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    },
+    {
+     "ar": "تغيير العينة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فشل الضابط يقلل الاعتماد ويوسّع الاختبار الموضوعي مع التوثيق.",
+    "en": "Control failure reduces reliance and expands substantive testing, documented."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما مضمون «الاختبار المزدوج الغرض»؟",
+    "en": "What does dual-purpose testing mean?"
+   },
+   "o": [
+    {
+     "ar": "اختباران منفصلان",
+     "en": "Two separate tests"
+    },
+    {
+     "ar": "إجراء يخدم اختبار الضابط والاختبار الموضوعي معًا",
+     "en": "One procedure serving both control and substantive testing"
+    },
+    {
+     "ar": "اختبار بلا هدف",
+     "en": "A test with no objective"
+    },
+    {
+     "ar": "اختبار عشوائي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإجراء المزدوج يخدم هدفين بكفاءة عند تصميمه جيدًا.",
+    "en": "A dual-purpose procedure serves two aims efficiently when designed well."
+   },
+   "x": [
+    {
+     "ar": "عكس المعنى",
+     "en": "The opposite"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف يُتعامل مع بيانات غير مكتملة أثناء التنفيذ؟",
+    "en": "How is incomplete data handled during fieldwork?"
+   },
+   "o": [
+    {
+     "ar": "افتراض الاكتمال",
+     "en": "Assume completeness"
+    },
+    {
+     "ar": "تحديد النقص وأثره وطلب استكمال أو استخدام بديل مع الإفصاح",
+     "en": "Identify the gap and its effect, request completion or use an alternative with disclosure"
+    },
+    {
+     "ar": "تجاهل النقص",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "إلغاء المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقص البيانات يُدار بتحديد الأثر والبديل والإفصاح.",
+    "en": "Data gaps are handled by assessing effect, alternatives and disclosure."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجعل البرنامج مرنًا بلا فقدان جودة؟",
+    "en": "What makes a programme flexible without losing quality?"
+   },
+   "o": [
+    {
+     "ar": "تغيير الأهداف",
+     "en": "Changing objectives"
+    },
+    {
+     "ar": "تحديد إجراءات بديلة مسبقًا لنقاط الخطر العالية",
+     "en": "Defining alternative procedures in advance for high-risk points"
+    },
+    {
+     "ar": "تقليل التوثيق",
+     "en": "Less documentation"
+    },
+    {
+     "ar": "إلغاء المراجعة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المرونة تُبنى ببدائل معرّفة مسبقًا لا بتغيير الأهداف.",
+    "en": "Flexibility comes from pre-defined alternatives, not shifting objectives."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "أي مما يلي يضعف جودة برنامج العمل؟",
+    "en": "Which weakens work programme quality?"
+   },
+   "o": [
+    {
+     "ar": "ربط الإجراء بالهدف",
+     "en": "Linking each procedure to the objective"
+    },
+    {
+     "ar": "إجراءات منسوخة من مهمة سابقة بلا تعديل للسياق",
+     "en": "Procedures copied from a prior engagement without adapting to context"
+    },
+    {
+     "ar": "تحديد المصادر",
+     "en": "Specifying sources"
+    },
+    {
+     "ar": "تحديد المخرجات",
+     "en": "Specifying outputs"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسخ بلا تكييف يفقد الصلة بأهداف المهمة الحالية ومخاطرها.",
+    "en": "Copying without adaptation loses relevance to current objectives and risks."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما المطلوب قبل بدء العمل الميداني من حيث الاعتماد؟",
+    "en": "What approval is needed before fieldwork starts?"
+   },
+   "o": [
+    {
+     "ar": "لا اعتماد",
+     "en": "None"
+    },
+    {
+     "ar": "اعتماد البرنامج والموارد من المشرف/CAE بحسب السياسة",
+     "en": "Programme and resource approval by the supervisor or CAE per policy"
+    },
+    {
+     "ar": "اعتماد الإدارة",
+     "en": "Management approval"
+    },
+    {
+     "ar": "اعتماد المراجع الخارجي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يُعتمد داخليًا قبل التنفيذ لضمان الملاءمة والكفاية.",
+    "en": "The programme is internally approved before execution for relevance and sufficiency."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يعتمد العمل",
+     "en": "Management does not approve the work"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "كيف تُستخدم نتائج الاختبار الأولي في تعديل البرنامج؟",
+    "en": "How do early test results change the programme?"
+   },
+   "o": [
+    {
+     "ar": "لا تُستخدم",
+     "en": "They are not used"
+    },
+    {
+     "ar": "بتوسيع الاختبار في مناطق الخطر المكتشفة وتقليله حيث الضوابط سليمة",
+     "en": "By extending testing in newly found risk areas and reducing where controls are sound"
+    },
+    {
+     "ar": "بتقليل الجودة",
+     "en": "By lowering quality"
+    },
+    {
+     "ar": "بتغيير الهدف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتائج المبكرة تعيد توزيع الجهد بحسب الخطر المكتشف.",
+    "en": "Early results redistribute effort toward discovered risk."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع عند طلب الإدارة تقليل حجم العينة؟",
+    "en": "What should the auditor do when management asks to reduce sample size?"
+   },
+   "o": [
+    {
+     "ar": "الموافقة",
+     "en": "Agree"
+    },
+    {
+     "ar": "رفض التقليل غير المبرر وتوثيق الطلب وشرح أثر الكفاية",
+     "en": "Refuse an unjustified reduction, document the request and explain the effect on sufficiency"
+    },
+    {
+     "ar": "التقليل بلا توثيق",
+     "en": "Reduce undocumented"
+    },
+    {
+     "ar": "تأجيل المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "كفاية الأدلة قرار مهني لا يُخفَّض بطلب إداري.",
+    "en": "Evidence sufficiency is a professional decision, not reduced on request."
+   },
+   "x": [
+    {
+     "ar": "يخالف المعايير",
+     "en": "Breaches the Standards"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

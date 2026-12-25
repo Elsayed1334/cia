@@ -1,291 +1,1410 @@
 {
  "topic": "c2-02",
  "questions": [
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الغرض من تقييم مخاطر النشاط في المهمة؟","en":"What is the purpose of assessing activity risks in an engagement?"},
-   "o":[{"ar":"تصنيف الإدارة","en":"Grading management"},
-        {"ar":"تحديد ما قد يمنع تحقيق أهداف النشاط لتوجيه الإجراءات","en":"Identifying what could stop the activity meeting its objectives so procedures can be targeted"},
-        {"ar":"تقليل الساعات","en":"Reducing hours"},
-        {"ar":"إعداد الميزانية"}],
-   "a":1,
-   "w":{"ar":"التقييم يربط الإجراءات بأهداف النشاط ومخاطرها.","en":"The assessment links procedures to the activity’s objectives and risks."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"ليس الغرض","en":"Not the purpose"},{"ar":"غير ذي صلة"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما مصادر فهم النشاط في التخطيط؟","en":"What sources build understanding of the activity?"},
-   "o":[{"ar":"رأي المراجع فقط","en":"The auditor’s view only"},
-        {"ar":"سجل المخاطر والسياسات والتقارير السابقة والمقابلات والبيانات","en":"The risk register, policies, prior reports, interviews and data"},
-        {"ar":"الميزانية","en":"The budget"},
-        {"ar":"الإعلام"}],
-   "a":1,
-   "w":{"ar":"الفهم يُبنى من مصادر متعددة: سجل مخاطر وسياسات وتقارير ومقابلات وبيانات.","en":"Understanding comes from multiple sources: register, policies, reports, interviews, data."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير موثوق"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُصنَّف المخاطر لتوجيه الاختبار؟","en":"How are risks classified to guide testing?"},
-   "o":[{"ar":"بالأقدم أولًا","en":"Oldest first"},
-        {"ar":"بحسب الاحتمال والأثر وأهمية العملية","en":"By likelihood, impact and process significance"},
-        {"ar":"بحسب رغبة الإدارة","en":"By management preference"},
-        {"ar":"بالترتيب الأبجدي"}],
-   "a":1,
-   "w":{"ar":"التصنيف بالاحتمال والأثر والأهمية يوجّه الاختبار إلى الأعلى خطرًا.","en":"Ranking by likelihood, impact and significance targets the highest risk."},
-   "x":[{"ar":"غير منطقي","en":"Illogical"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"غير منطقي"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يجعل خطرًا «جوهريًا» في المهمة؟","en":"What makes a risk significant in an engagement?"},
-   "o":[{"ar":"ذكره في اجتماع","en":"Being mentioned in a meeting"},
-        {"ar":"قدرته على التأثير على أهداف النشاط أو القوائم المالية بشكل جوهري","en":"Its ability to materially affect the activity’s objectives or the financial statements"},
-        {"ar":"عدد الشكاوى","en":"Complaint count"},
-        {"ar":"عمر العملية"}],
-   "a":1,
-   "w":{"ar":"الجوهرية تُقاس بالأثر المحتمل على الأهداف أو الأرقام.","en":"Significance is measured by potential effect on objectives or figures."},
-   "x":[{"ar":"ليس معيارًا","en":"Not a test"},{"ar":"","en":""},
-        {"ar":"مؤشر","en":"An indicator"},{"ar":"ليس معيارًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُستخدم خرائط العمليات في تقييم المخاطر؟","en":"How are process maps used in risk assessment?"},
-   "o":[{"ar":"للتزيين","en":"For decoration"},
-        {"ar":"لكشف الخطوات ونقاط التحول ومكامن الخطر والضوابط","en":"To reveal steps, handoffs, risk points and controls"},
-        {"ar":"لتقليل العينة","en":"To reduce samples"},
-        {"ar":"لتحديد الرواتب"}],
-   "a":1,
-   "w":{"ar":"الخريطة تكشف الخطوات والتحولات ونقاط الخطر والضوابط.","en":"A map reveals steps, handoffs, risk points and controls."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يعنيه «الخطر المتأصل» في العملية؟","en":"What does inherent risk mean for a process?"},
-   "o":[{"ar":"الخطر بعد الضوابط","en":"Risk after controls"},
-        {"ar":"الخطر قبل احتساب الضوابط","en":"Risk before considering controls"},
-        {"ar":"الخطر المالي فقط","en":"Financial risk only"},
-        {"ar":"خطر الغش فقط"}],
-   "a":1,
-   "w":{"ar":"المتأصل قبل الضوابط، والمتبقي بعدها؛ الفرق يقيس فعالية الضوابط.","en":"Inherent precedes controls and residual follows; the gap measures control effectiveness."},
-   "x":[{"ar":"هذا المتبقي","en":"That is residual"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"جزئي"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف يتعامل المراجع مع مخاطر الغش في تقييم النشاط؟","en":"How does the auditor treat fraud risk in the assessment?"},
-   "o":[{"ar":"يستثنيها","en":"Excludes it"},
-        {"ar":"يعتبرها جزءًا من التقييم ويحدد مجالات التعرض والحوافز","en":"Includes it and identifies exposure areas and incentives"},
-        {"ar":"يفترض عدم وجودها","en":"Assumes none"},
-        {"ar":"يتركها للإدارة"}],
-   "a":1,
-   "w":{"ar":"خطر الغش جزء لا يتجزأ من تقييم مخاطر النشاط.","en":"Fraud risk is integral to activity risk assessment."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يجعل تقييم المخاطر قابلًا للاختبار؟","en":"What makes a risk assessment testable?"},
-   "o":[{"ar":"طول الوصف","en":"A long description"},
-        {"ar":"ربط كل خطر بضابط أو دليل يمكن فحصه","en":"Linking each risk to a control or evidence that can be examined"},
-        {"ar":"موافقة الإدارة","en":"Management agreement"},
-        {"ar":"عدد المخاطر"}],
-   "a":1,
-   "w":{"ar":"القابلية للاختبار تأتي من ربط الخطر بضابط ودليل.","en":"Testability comes from linking risk to control and evidence."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Not enough"},{"ar":"ليس معيارًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُدار مخاطر التغيير في النشاط؟","en":"How are change-related risks handled?"},
-   "o":[{"ar":"بالتجاهل","en":"Ignored"},
-        {"ar":"بمراجعة التغييرات الأخيرة والخطط القادمة وأثرها على الضوابط","en":"By reviewing recent changes and planned ones and their effect on controls"},
-        {"ar":"بعد التنفيذ فقط","en":"Only after implementation"},
-        {"ar":"برأي المورد"}],
-   "a":1,
-   "w":{"ar":"التغيير مصدر خطر ويُراجع قبل التنفيذ وبعده.","en":"Change is a risk source, reviewed before and after implementation."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"متأخر","en":"Too late"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"أي مما يلي ليس مصدرًا موثوقًا لفهم المخاطر؟","en":"Which is not a reliable source for understanding risk?"},
-   "o":[{"ar":"سجل المخاطر","en":"The risk register"},
-        {"ar":"تقرير سابق للمراجعة","en":"A prior audit report"},
-        {"ar":"شائعات غير موثقة","en":"Unverified rumours"},
-        {"ar":"بيانات النظام"}],
-   "a":2,
-   "w":{"ar":"الشائعات غير موثقة ولا تُبنى عليها إجراءات إلا بعد التحقق.","en":"Rumours are unverified and cannot drive procedures without checking."},
-   "x":[{"ar":"مصدر","en":"A source"},{"ar":"مصدر","en":"A source"},
-        {"ar":"","en":""},{"ar":"مصدر"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف يُستخدم تحليل البيانات في تقييم مخاطر النشاط؟","en":"How is data analytics used in activity risk assessment?"},
-   "o":[{"ar":"للاستغناء عن المقابلات","en":"To replace interviews"},
-        {"ar":"لكشف الشذوذ والأنماط والتركيز على المناطق الأعلى خطرًا","en":"To reveal anomalies and patterns and focus on higher-risk areas"},
-        {"ar":"لتقليل الجودة","en":"To reduce quality"},
-        {"ar":"لتحديد الرواتب"}],
-   "a":1,
-   "w":{"ar":"التحليلات تكشف الشذوذ وتوجّه التركيز، ولا تستبدل الفهم النوعي.","en":"Analytics reveal anomalies and focus effort; they do not replace qualitative understanding."},
-   "x":[{"ar":"مكملة","en":"Complementary"},{"ar":"","en":""},
-        {"ar":"العكس","en":"The opposite"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما المطلوب عند وجود خطر عالٍ لا يوجد له ضابط؟","en":"What is required for a high risk with no control?"},
-   "o":[{"ar":"افتراض وجود ضابط","en":"Assume a control exists"},
-        {"ar":"إدراجه كفجوة جوهرية واختبار التعرض وتقديم توصية","en":"Record it as a material gap, test the exposure and recommend action"},
-        {"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"تأجيله"}],
-   "a":1,
-   "w":{"ar":"الخطر بلا ضابط فجوة تُختبر وتُوصّى، لا تُفترض معالجة.","en":"An uncontrolled high risk is a gap to test and address, not assume away."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"متأخر"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يحدد أولوية الاختبار داخل المهمة؟","en":"What sets testing priority within an engagement?"},
-   "o":[{"ar":"سهولة الاختبار","en":"Ease of testing"},
-        {"ar":"الخطر والأهمية وقابلية الضوابط للفشل","en":"Risk, significance and the likelihood of control failure"},
-        {"ar":"طلب الإدارة","en":"Management request"},
-        {"ar":"عدد الموظفين"}],
-   "a":1,
-   "w":{"ar":"الأولوية للخطر والأهمية واحتمال فشل الضوابط.","en":"Priority follows risk, significance and likelihood of control failure."},
-   "x":[{"ar":"ليس معيارًا","en":"Not the basis"},{"ar":"","en":""},
-        {"ar":"لا يحدد","en":"Does not set it"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُدار مخاطر الاعتماد على أطراف خارجية في النشاط؟","en":"How are risks of third-party dependence managed?"},
-   "o":[{"ar":"بلا تقييم","en":"No assessment"},
-        {"ar":"بتقييم الاعتماد والبدائل والضوابط التعاقدية والمراقبة","en":"By assessing dependence, alternatives, contractual controls and monitoring"},
-        {"ar":"بعد الحادث","en":"After an incident"},
-        {"ar":"بالثقة"}],
-   "a":1,
-   "w":{"ar":"الاعتماد الخارجي يحتاج تقييمًا وبدائل وضوابط ومراقبة.","en":"Third-party dependence needs assessment, alternatives, controls and monitoring."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"متأخر","en":"Too late"},{"ar":"غير مهني"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الفرق بين خطر النشاط وخطر المهمة؟","en":"What is the difference between activity risk and engagement risk?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"خطر النشاط يمس أهداف العملية، وخطر المهمة يمس قدرتنا على إنجازها","en":"Activity risk affects the process’s objectives; engagement risk affects our ability to deliver"},
-        {"ar":"خطر المهمة أهم دائمًا","en":"Engagement risk is always more important"},
-        {"ar":"خطر النشاط مالي فقط"}],
-   "a":1,
-   "w":{"ar":"أحدهما موضوع المراجعة والآخر مخاطر تنفيذها.","en":"One concerns the subject; the other concerns delivering the work."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس دائمًا","en":"Not always"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف يُقيَّم أثر المخاطر على القوائم المالية؟","en":"How is the effect of risks on the financial statements assessed?"},
-   "o":[{"ar":"بلا حساب","en":"No calculation"},
-        {"ar":"بتقدير القيمة المعرضة واحتمال التحريف ومقارنتها بالأهمية النسبية","en":"By estimating exposed value, likelihood of misstatement and comparing with materiality"},
-        {"ar":"بعدد الملاحظات","en":"By findings count"},
-        {"ar":"برأي الإدارة"}],
-   "a":1,
-   "w":{"ar":"الأثر يُقدّر بقيمة معرضة واحتمال ومقارنة بالأهمية النسبية.","en":"Effect is estimated by exposed value, likelihood and comparison with materiality."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يجب فعله عند اختلاف تقييم المراجع للمخاطر مع تقييم الإدارة؟","en":"What should be done when the auditor’s risk assessment differs from management’s?"},
-   "o":[{"ar":"قبول تقييم الإدارة","en":"Accept management’s"},
-        {"ar":"مناقشة الأدلة وتوثيق الاختلاف وتوجيه الإجراءات بحسب حكم المراجع","en":"Discuss evidence, document the difference and direct procedures by the auditor’s judgment"},
-        {"ar":"إلغاء المهمة","en":"Cancel the engagement"},
-        {"ar":"تأجيل المهمة"}],
-   "a":1,
-   "w":{"ar":"الاختلاف يُحل بالأدلة والتوثيق، والحكم المهني للمراجع يوجّه العمل.","en":"Difference is resolved with evidence and documentation; professional judgment guides the work."},
-   "x":[{"ar":"يفقد الاستقلال","en":"Loses independence"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يعنيه «نمط المخاطر» في العملية؟","en":"What does a risk pattern mean in a process?"},
-   "o":[{"ar":"خطر واحد","en":"A single risk"},
-        {"ar":"ترابط مخاطر متكررة تشير إلى سبب جذري مشترك","en":"Clustered recurring risks pointing to a shared root cause"},
-        {"ar":"انخفاض المخاطر","en":"Low risk"},
-        {"ar":"خطر جديد"}],
-   "a":1,
-   "w":{"ar":"تكرار المخاطر في نمط يشير إلى سبب جذري لا إلى حوادث منفصلة.","en":"Recurring risks in a pattern point to a root cause, not isolated events."},
-   "x":[{"ar":"ليس نمطًا","en":"Not a pattern"},{"ar":"","en":""},
-        {"ar":"عكس النمط","en":"The opposite"},{"ar":"ليس نمطًا"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُستخدم نتائج المهام السابقة في التقييم؟","en":"How are prior engagement results used in the assessment?"},
-   "o":[{"ar":"تُهمل","en":"Ignored"},
-        {"ar":"تكشف المخاطر المتكررة وفعالية المعالجة السابقة","en":"They reveal recurring risks and whether prior remediation worked"},
-        {"ar":"تُستخدم للتقرير فقط","en":"Only for the report"},
-        {"ar":"تُستخدم للرواتب"}],
-   "a":1,
-   "w":{"ar":"النتائج السابقة تكشف التكرار وتقيس فعالية المعالجة.","en":"Prior results show recurrence and whether fixes worked."},
-   "x":[{"ar":"خطأ","en":"Wrong"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"أي مما يلي مؤشر على ضعف تقييم المخاطر في المهمة؟","en":"Which indicates a weak risk assessment in the engagement?"},
-   "o":[{"ar":"ربط المخاطر بالضوابط","en":"Linking risks to controls"},
-        {"ar":"قائمة مخاطر عامة بلا ربط بأهداف النشاط","en":"A generic risk list with no link to the activity’s objectives"},
-        {"ar":"استخدام البيانات","en":"Using data"},
-        {"ar":"توثيق الافتراضات","en":"Documenting assumptions"}],
-   "a":1,
-   "w":{"ar":"قائمة عامة بلا ربط بالأهداف لا توجّه الإجراءات.","en":"A generic list unlinked to objectives cannot direct procedures."},
-   "x":[{"ar":"ممارسة جيدة","en":"Good practice"},{"ar":"","en":""},
-        {"ar":"ممارسة جيدة","en":"Good practice"},{"ar":"ممارسة جيدة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف يتعامل المراجع مع مخاطر تتعلق بالامتثال التنظيمي؟","en":"How does the auditor handle regulatory compliance risk?"},
-   "o":[{"ar":"يتجاهلها","en":"Ignore it"},
-        {"ar":"يحدد المتطلبات ويختبر الالتزام ويقيّم التعرض للغرامات","en":"Identify requirements, test compliance and assess exposure to penalties"},
-        {"ar":"يفترض الالتزام","en":"Assume compliance"},
-        {"ar":"يتركها للقانونيين"}],
-   "a":1,
-   "w":{"ar":"مخاطر الامتثال تُختبر مع تقدير التعرض للغرامات والأثر.","en":"Compliance risk is tested with exposure to penalties assessed."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما دور مالك العملية في تقييم المخاطر؟","en":"What is the process owner’s role in risk assessment?"},
-   "o":[{"ar":"اعتماد التقييم","en":"Approving the assessment"},
-        {"ar":"تقديم معلومات وتوضيح الضوابط والسياق، مع بقاء الحكم للمراجع","en":"Providing information and explaining controls and context, with judgment remaining with the auditor"},
-        {"ar":"تحديد النتائج","en":"Determining findings"},
-        {"ar":"إلغاء المهمة"}],
-   "a":1,
-   "w":{"ar":"المالك يوفّر السياق، والحكم المهني للمراجع.","en":"The owner supplies context; professional judgment stays with the auditor."},
-   "x":[{"ar":"ليس اعتمادًا","en":"Not approval"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"كيف تُوثّق افتراضات تقييم المخاطر؟","en":"How are risk assessment assumptions documented?"},
-   "o":[{"ar":"لا تُوثّق","en":"They are not"},
-        {"ar":"بذكر الافتراض ومصدره وأثره على النتائج","en":"By stating each assumption, its source and its effect on conclusions"},
-        {"ar":"بذكر الرقم فقط","en":"Only the number"},
-        {"ar":"بعد التقرير"}],
-   "a":1,
-   "w":{"ar":"توثيق الافتراض ومصدره وأثره يجعل الحكم قابلًا للمراجعة.","en":"Documenting each assumption, source and effect makes the judgment reviewable."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"متأخر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"متى يُعاد تقييم مخاطر النشاط أثناء المهمة؟","en":"When is activity risk reassessed during the engagement?"},
-   "o":[{"ar":"لا يُعاد","en":"Never"},
-        {"ar":"عند ظهور معلومات جديدة أو نتائج غير متوقعة","en":"When new information or unexpected results appear"},
-        {"ar":"في نهاية السنة","en":"At year end"},
-        {"ar":"بطلب الإدارة"}],
-   "a":1,
-   "w":{"ar":"التقييم حيّ ويُحدَّث عند ظهور معلومات جديدة.","en":"Assessment is live and updated as new information appears."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما الذي يجعل خطرًا ما «سريع الأثر» ويستحق أولوية؟","en":"What makes a risk fast-onset and deserving priority?"},
-   "o":[{"ar":"صعوبة قياسه","en":"Difficulty measuring it"},
-        {"ar":"إمكان حدوثه وأثره في فترة قصيرة بلا إشارات مسبقة كافية","en":"It can occur and bite quickly with few warning signs"},
-        {"ar":"ذكره في التقارير","en":"Being in reports"},
-        {"ar":"عمره"}],
-   "a":1,
-   "w":{"ar":"سرعة الأثر تعني وقتًا قصيرًا للتفاعل، فتستحق أولوية أعلى.","en":"Fast onset leaves little time to react, so it earns higher priority."},
-   "x":[{"ar":"ليس معيارًا","en":"Not the test"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not the test"},{"ar":"ليس معيارًا"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-02","d":{"ar":"تقييم مخاطر النشاط محل المراجعة","en":"Assessing the risks of the activity under review"},
-   "q":{"ar":"ما المطلوب إذا كشف التقييم أن الخطر أعلى مما يفترضه سجل المخاطر؟","en":"What is required if assessment shows risk higher than the register assumes?"},
-   "o":[{"ar":"تعديل السجل بنفسك","en":"Amend the register yourself"},
-        {"ar":"إبلاغ الإدارة وتوثيق الفرق وتوجيه الإجراءات بحسب التقييم","en":"Report to management, document the difference and direct procedures by the assessment"},
-        {"ar":"تجاهل الفرق","en":"Ignore the gap"},
-        {"ar":"إلغاء المهمة"}],
-   "a":1,
-   "w":{"ar":"الفرق يُبلَّغ ويُوثّق ويوجّه العمل، وتعديل السجل مسؤولية الإدارة.","en":"The gap is reported, documented and drives work; amending the register is management’s."},
-   "x":[{"ar":"ليس دورك","en":"Not your role"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مبالغة"}],
-   "lv":3,"df":"medium","src":"qbank"}
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الغرض من تقييم مخاطر النشاط في المهمة؟",
+    "en": "What is the purpose of assessing activity risks in an engagement?"
+   },
+   "o": [
+    {
+     "ar": "تصنيف الإدارة",
+     "en": "Grading management"
+    },
+    {
+     "ar": "تحديد ما قد يمنع تحقيق أهداف النشاط لتوجيه الإجراءات",
+     "en": "Identifying what could stop the activity meeting its objectives so procedures can be targeted"
+    },
+    {
+     "ar": "تقليل الساعات",
+     "en": "Reducing hours"
+    },
+    {
+     "ar": "إعداد الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم يربط الإجراءات بأهداف النشاط ومخاطرها.",
+    "en": "The assessment links procedures to the activity’s objectives and risks."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما مصادر فهم النشاط في التخطيط؟",
+    "en": "What sources build understanding of the activity?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع فقط",
+     "en": "The auditor’s view only"
+    },
+    {
+     "ar": "سجل المخاطر والسياسات والتقارير السابقة والمقابلات والبيانات",
+     "en": "The risk register, policies, prior reports, interviews and data"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "The budget"
+    },
+    {
+     "ar": "الإعلام"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفهم يُبنى من مصادر متعددة: سجل مخاطر وسياسات وتقارير ومقابلات وبيانات.",
+    "en": "Understanding comes from multiple sources: register, policies, reports, interviews, data."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير موثوق"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُصنَّف المخاطر لتوجيه الاختبار؟",
+    "en": "How are risks classified to guide testing?"
+   },
+   "o": [
+    {
+     "ar": "بالأقدم أولًا",
+     "en": "Oldest first"
+    },
+    {
+     "ar": "بحسب الاحتمال والأثر وأهمية العملية",
+     "en": "By likelihood, impact and process significance"
+    },
+    {
+     "ar": "بحسب رغبة الإدارة",
+     "en": "By management preference"
+    },
+    {
+     "ar": "بالترتيب الأبجدي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف بالاحتمال والأثر والأهمية يوجّه الاختبار إلى الأعلى خطرًا.",
+    "en": "Ranking by likelihood, impact and significance targets the highest risk."
+   },
+   "x": [
+    {
+     "ar": "غير منطقي",
+     "en": "Illogical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير منطقي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يجعل خطرًا «جوهريًا» في المهمة؟",
+    "en": "What makes a risk significant in an engagement?"
+   },
+   "o": [
+    {
+     "ar": "ذكره في اجتماع",
+     "en": "Being mentioned in a meeting"
+    },
+    {
+     "ar": "قدرته على التأثير على أهداف النشاط أو القوائم المالية بشكل جوهري",
+     "en": "Its ability to materially affect the activity’s objectives or the financial statements"
+    },
+    {
+     "ar": "عدد الشكاوى",
+     "en": "Complaint count"
+    },
+    {
+     "ar": "عمر العملية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجوهرية تُقاس بالأثر المحتمل على الأهداف أو الأرقام.",
+    "en": "Significance is measured by potential effect on objectives or figures."
+   },
+   "x": [
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not a test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مؤشر",
+     "en": "An indicator"
+    },
+    {
+     "ar": "ليس معيارًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُستخدم خرائط العمليات في تقييم المخاطر؟",
+    "en": "How are process maps used in risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "للتزيين",
+     "en": "For decoration"
+    },
+    {
+     "ar": "لكشف الخطوات ونقاط التحول ومكامن الخطر والضوابط",
+     "en": "To reveal steps, handoffs, risk points and controls"
+    },
+    {
+     "ar": "لتقليل العينة",
+     "en": "To reduce samples"
+    },
+    {
+     "ar": "لتحديد الرواتب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخريطة تكشف الخطوات والتحولات ونقاط الخطر والضوابط.",
+    "en": "A map reveals steps, handoffs, risk points and controls."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الخطر المتأصل» في العملية؟",
+    "en": "What does inherent risk mean for a process?"
+   },
+   "o": [
+    {
+     "ar": "الخطر بعد الضوابط",
+     "en": "Risk after controls"
+    },
+    {
+     "ar": "الخطر قبل احتساب الضوابط",
+     "en": "Risk before considering controls"
+    },
+    {
+     "ar": "الخطر المالي فقط",
+     "en": "Financial risk only"
+    },
+    {
+     "ar": "خطر الغش فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتأصل قبل الضوابط، والمتبقي بعدها؛ الفرق يقيس فعالية الضوابط.",
+    "en": "Inherent precedes controls and residual follows; the gap measures control effectiveness."
+   },
+   "x": [
+    {
+     "ar": "هذا المتبقي",
+     "en": "That is residual"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع مخاطر الغش في تقييم النشاط؟",
+    "en": "How does the auditor treat fraud risk in the assessment?"
+   },
+   "o": [
+    {
+     "ar": "يستثنيها",
+     "en": "Excludes it"
+    },
+    {
+     "ar": "يعتبرها جزءًا من التقييم ويحدد مجالات التعرض والحوافز",
+     "en": "Includes it and identifies exposure areas and incentives"
+    },
+    {
+     "ar": "يفترض عدم وجودها",
+     "en": "Assumes none"
+    },
+    {
+     "ar": "يتركها للإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خطر الغش جزء لا يتجزأ من تقييم مخاطر النشاط.",
+    "en": "Fraud risk is integral to activity risk assessment."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يجعل تقييم المخاطر قابلًا للاختبار؟",
+    "en": "What makes a risk assessment testable?"
+   },
+   "o": [
+    {
+     "ar": "طول الوصف",
+     "en": "A long description"
+    },
+    {
+     "ar": "ربط كل خطر بضابط أو دليل يمكن فحصه",
+     "en": "Linking each risk to a control or evidence that can be examined"
+    },
+    {
+     "ar": "موافقة الإدارة",
+     "en": "Management agreement"
+    },
+    {
+     "ar": "عدد المخاطر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القابلية للاختبار تأتي من ربط الخطر بضابط ودليل.",
+    "en": "Testability comes from linking risk to control and evidence."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Not enough"
+    },
+    {
+     "ar": "ليس معيارًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر التغيير في النشاط؟",
+    "en": "How are change-related risks handled?"
+   },
+   "o": [
+    {
+     "ar": "بالتجاهل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "بمراجعة التغييرات الأخيرة والخطط القادمة وأثرها على الضوابط",
+     "en": "By reviewing recent changes and planned ones and their effect on controls"
+    },
+    {
+     "ar": "بعد التنفيذ فقط",
+     "en": "Only after implementation"
+    },
+    {
+     "ar": "برأي المورد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التغيير مصدر خطر ويُراجع قبل التنفيذ وبعده.",
+    "en": "Change is a risk source, reviewed before and after implementation."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس مصدرًا موثوقًا لفهم المخاطر؟",
+    "en": "Which is not a reliable source for understanding risk?"
+   },
+   "o": [
+    {
+     "ar": "سجل المخاطر",
+     "en": "The risk register"
+    },
+    {
+     "ar": "تقرير سابق للمراجعة",
+     "en": "A prior audit report"
+    },
+    {
+     "ar": "شائعات غير موثقة",
+     "en": "Unverified rumours"
+    },
+    {
+     "ar": "بيانات النظام"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الشائعات غير موثقة ولا تُبنى عليها إجراءات إلا بعد التحقق.",
+    "en": "Rumours are unverified and cannot drive procedures without checking."
+   },
+   "x": [
+    {
+     "ar": "مصدر",
+     "en": "A source"
+    },
+    {
+     "ar": "مصدر",
+     "en": "A source"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مصدر"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف يُستخدم تحليل البيانات في تقييم مخاطر النشاط؟",
+    "en": "How is data analytics used in activity risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "للاستغناء عن المقابلات",
+     "en": "To replace interviews"
+    },
+    {
+     "ar": "لكشف الشذوذ والأنماط والتركيز على المناطق الأعلى خطرًا",
+     "en": "To reveal anomalies and patterns and focus on higher-risk areas"
+    },
+    {
+     "ar": "لتقليل الجودة",
+     "en": "To reduce quality"
+    },
+    {
+     "ar": "لتحديد الرواتب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليلات تكشف الشذوذ وتوجّه التركيز، ولا تستبدل الفهم النوعي.",
+    "en": "Analytics reveal anomalies and focus effort; they do not replace qualitative understanding."
+   },
+   "x": [
+    {
+     "ar": "مكملة",
+     "en": "Complementary"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما المطلوب عند وجود خطر عالٍ لا يوجد له ضابط؟",
+    "en": "What is required for a high risk with no control?"
+   },
+   "o": [
+    {
+     "ar": "افتراض وجود ضابط",
+     "en": "Assume a control exists"
+    },
+    {
+     "ar": "إدراجه كفجوة جوهرية واختبار التعرض وتقديم توصية",
+     "en": "Record it as a material gap, test the exposure and recommend action"
+    },
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تأجيله"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر بلا ضابط فجوة تُختبر وتُوصّى، لا تُفترض معالجة.",
+    "en": "An uncontrolled high risk is a gap to test and address, not assume away."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يحدد أولوية الاختبار داخل المهمة؟",
+    "en": "What sets testing priority within an engagement?"
+   },
+   "o": [
+    {
+     "ar": "سهولة الاختبار",
+     "en": "Ease of testing"
+    },
+    {
+     "ar": "الخطر والأهمية وقابلية الضوابط للفشل",
+     "en": "Risk, significance and the likelihood of control failure"
+    },
+    {
+     "ar": "طلب الإدارة",
+     "en": "Management request"
+    },
+    {
+     "ar": "عدد الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأولوية للخطر والأهمية واحتمال فشل الضوابط.",
+    "en": "Priority follows risk, significance and likelihood of control failure."
+   },
+   "x": [
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the basis"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يحدد",
+     "en": "Does not set it"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر الاعتماد على أطراف خارجية في النشاط؟",
+    "en": "How are risks of third-party dependence managed?"
+   },
+   "o": [
+    {
+     "ar": "بلا تقييم",
+     "en": "No assessment"
+    },
+    {
+     "ar": "بتقييم الاعتماد والبدائل والضوابط التعاقدية والمراقبة",
+     "en": "By assessing dependence, alternatives, contractual controls and monitoring"
+    },
+    {
+     "ar": "بعد الحادث",
+     "en": "After an incident"
+    },
+    {
+     "ar": "بالثقة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد الخارجي يحتاج تقييمًا وبدائل وضوابط ومراقبة.",
+    "en": "Third-party dependence needs assessment, alternatives, controls and monitoring."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الفرق بين خطر النشاط وخطر المهمة؟",
+    "en": "What is the difference between activity risk and engagement risk?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "خطر النشاط يمس أهداف العملية، وخطر المهمة يمس قدرتنا على إنجازها",
+     "en": "Activity risk affects the process’s objectives; engagement risk affects our ability to deliver"
+    },
+    {
+     "ar": "خطر المهمة أهم دائمًا",
+     "en": "Engagement risk is always more important"
+    },
+    {
+     "ar": "خطر النشاط مالي فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أحدهما موضوع المراجعة والآخر مخاطر تنفيذها.",
+    "en": "One concerns the subject; the other concerns delivering the work."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس دائمًا",
+     "en": "Not always"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف يُقيَّم أثر المخاطر على القوائم المالية؟",
+    "en": "How is the effect of risks on the financial statements assessed?"
+   },
+   "o": [
+    {
+     "ar": "بلا حساب",
+     "en": "No calculation"
+    },
+    {
+     "ar": "بتقدير القيمة المعرضة واحتمال التحريف ومقارنتها بالأهمية النسبية",
+     "en": "By estimating exposed value, likelihood of misstatement and comparing with materiality"
+    },
+    {
+     "ar": "بعدد الملاحظات",
+     "en": "By findings count"
+    },
+    {
+     "ar": "برأي الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأثر يُقدّر بقيمة معرضة واحتمال ومقارنة بالأهمية النسبية.",
+    "en": "Effect is estimated by exposed value, likelihood and comparison with materiality."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يجب فعله عند اختلاف تقييم المراجع للمخاطر مع تقييم الإدارة؟",
+    "en": "What should be done when the auditor’s risk assessment differs from management’s?"
+   },
+   "o": [
+    {
+     "ar": "قبول تقييم الإدارة",
+     "en": "Accept management’s"
+    },
+    {
+     "ar": "مناقشة الأدلة وتوثيق الاختلاف وتوجيه الإجراءات بحسب حكم المراجع",
+     "en": "Discuss evidence, document the difference and direct procedures by the auditor’s judgment"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    },
+    {
+     "ar": "تأجيل المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختلاف يُحل بالأدلة والتوثيق، والحكم المهني للمراجع يوجّه العمل.",
+    "en": "Difference is resolved with evidence and documentation; professional judgment guides the work."
+   },
+   "x": [
+    {
+     "ar": "يفقد الاستقلال",
+     "en": "Loses independence"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «نمط المخاطر» في العملية؟",
+    "en": "What does a risk pattern mean in a process?"
+   },
+   "o": [
+    {
+     "ar": "خطر واحد",
+     "en": "A single risk"
+    },
+    {
+     "ar": "ترابط مخاطر متكررة تشير إلى سبب جذري مشترك",
+     "en": "Clustered recurring risks pointing to a shared root cause"
+    },
+    {
+     "ar": "انخفاض المخاطر",
+     "en": "Low risk"
+    },
+    {
+     "ar": "خطر جديد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تكرار المخاطر في نمط يشير إلى سبب جذري لا إلى حوادث منفصلة.",
+    "en": "Recurring risks in a pattern point to a root cause, not isolated events."
+   },
+   "x": [
+    {
+     "ar": "ليس نمطًا",
+     "en": "Not a pattern"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عكس النمط",
+     "en": "The opposite"
+    },
+    {
+     "ar": "ليس نمطًا"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُستخدم نتائج المهام السابقة في التقييم؟",
+    "en": "How are prior engagement results used in the assessment?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تكشف المخاطر المتكررة وفعالية المعالجة السابقة",
+     "en": "They reveal recurring risks and whether prior remediation worked"
+    },
+    {
+     "ar": "تُستخدم للتقرير فقط",
+     "en": "Only for the report"
+    },
+    {
+     "ar": "تُستخدم للرواتب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتائج السابقة تكشف التكرار وتقيس فعالية المعالجة.",
+    "en": "Prior results show recurrence and whether fixes worked."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "أي مما يلي مؤشر على ضعف تقييم المخاطر في المهمة؟",
+    "en": "Which indicates a weak risk assessment in the engagement?"
+   },
+   "o": [
+    {
+     "ar": "ربط المخاطر بالضوابط",
+     "en": "Linking risks to controls"
+    },
+    {
+     "ar": "قائمة مخاطر عامة بلا ربط بأهداف النشاط",
+     "en": "A generic risk list with no link to the activity’s objectives"
+    },
+    {
+     "ar": "استخدام البيانات",
+     "en": "Using data"
+    },
+    {
+     "ar": "توثيق الافتراضات",
+     "en": "Documenting assumptions"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قائمة عامة بلا ربط بالأهداف لا توجّه الإجراءات.",
+    "en": "A generic list unlinked to objectives cannot direct procedures."
+   },
+   "x": [
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ممارسة جيدة",
+     "en": "Good practice"
+    },
+    {
+     "ar": "ممارسة جيدة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع مخاطر تتعلق بالامتثال التنظيمي؟",
+    "en": "How does the auditor handle regulatory compliance risk?"
+   },
+   "o": [
+    {
+     "ar": "يتجاهلها",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "يحدد المتطلبات ويختبر الالتزام ويقيّم التعرض للغرامات",
+     "en": "Identify requirements, test compliance and assess exposure to penalties"
+    },
+    {
+     "ar": "يفترض الالتزام",
+     "en": "Assume compliance"
+    },
+    {
+     "ar": "يتركها للقانونيين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مخاطر الامتثال تُختبر مع تقدير التعرض للغرامات والأثر.",
+    "en": "Compliance risk is tested with exposure to penalties assessed."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما دور مالك العملية في تقييم المخاطر؟",
+    "en": "What is the process owner’s role in risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "اعتماد التقييم",
+     "en": "Approving the assessment"
+    },
+    {
+     "ar": "تقديم معلومات وتوضيح الضوابط والسياق، مع بقاء الحكم للمراجع",
+     "en": "Providing information and explaining controls and context, with judgment remaining with the auditor"
+    },
+    {
+     "ar": "تحديد النتائج",
+     "en": "Determining findings"
+    },
+    {
+     "ar": "إلغاء المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المالك يوفّر السياق، والحكم المهني للمراجع.",
+    "en": "The owner supplies context; professional judgment stays with the auditor."
+   },
+   "x": [
+    {
+     "ar": "ليس اعتمادًا",
+     "en": "Not approval"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "كيف تُوثّق افتراضات تقييم المخاطر؟",
+    "en": "How are risk assessment assumptions documented?"
+   },
+   "o": [
+    {
+     "ar": "لا تُوثّق",
+     "en": "They are not"
+    },
+    {
+     "ar": "بذكر الافتراض ومصدره وأثره على النتائج",
+     "en": "By stating each assumption, its source and its effect on conclusions"
+    },
+    {
+     "ar": "بذكر الرقم فقط",
+     "en": "Only the number"
+    },
+    {
+     "ar": "بعد التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توثيق الافتراض ومصدره وأثره يجعل الحكم قابلًا للمراجعة.",
+    "en": "Documenting each assumption, source and effect makes the judgment reviewable."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "متى يُعاد تقييم مخاطر النشاط أثناء المهمة؟",
+    "en": "When is activity risk reassessed during the engagement?"
+   },
+   "o": [
+    {
+     "ar": "لا يُعاد",
+     "en": "Never"
+    },
+    {
+     "ar": "عند ظهور معلومات جديدة أو نتائج غير متوقعة",
+     "en": "When new information or unexpected results appear"
+    },
+    {
+     "ar": "في نهاية السنة",
+     "en": "At year end"
+    },
+    {
+     "ar": "بطلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم حيّ ويُحدَّث عند ظهور معلومات جديدة.",
+    "en": "Assessment is live and updated as new information appears."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يجعل خطرًا ما «سريع الأثر» ويستحق أولوية؟",
+    "en": "What makes a risk fast-onset and deserving priority?"
+   },
+   "o": [
+    {
+     "ar": "صعوبة قياسه",
+     "en": "Difficulty measuring it"
+    },
+    {
+     "ar": "إمكان حدوثه وأثره في فترة قصيرة بلا إشارات مسبقة كافية",
+     "en": "It can occur and bite quickly with few warning signs"
+    },
+    {
+     "ar": "ذكره في التقارير",
+     "en": "Being in reports"
+    },
+    {
+     "ar": "عمره"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "سرعة الأثر تعني وقتًا قصيرًا للتفاعل، فتستحق أولوية أعلى.",
+    "en": "Fast onset leaves little time to react, so it earns higher priority."
+   },
+   "x": [
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "ليس معيارًا"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما المطلوب إذا كشف التقييم أن الخطر أعلى مما يفترضه سجل المخاطر؟",
+    "en": "What is required if assessment shows risk higher than the register assumes?"
+   },
+   "o": [
+    {
+     "ar": "تعديل السجل بنفسك",
+     "en": "Amend the register yourself"
+    },
+    {
+     "ar": "إبلاغ الإدارة وتوثيق الفرق وتوجيه الإجراءات بحسب التقييم",
+     "en": "Report to management, document the difference and direct procedures by the assessment"
+    },
+    {
+     "ar": "تجاهل الفرق",
+     "en": "Ignore the gap"
+    },
+    {
+     "ar": "إلغاء المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفرق يُبلَّغ ويُوثّق ويوجّه العمل، وتعديل السجل مسؤولية الإدارة.",
+    "en": "The gap is reported, documented and drives work; amending the register is management’s."
+   },
+   "x": [
+    {
+     "ar": "ليس دورك",
+     "en": "Not your role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

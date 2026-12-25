@@ -1,302 +1,1467 @@
 {
  "topic": "c2-04",
  "questions": [
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يجعل الدليل «كافيًا»؟","en":"What makes evidence sufficient?"},
-   "o":[{"ar":"طوله","en":"Its length"},
-        {"ar":"كميته الكافية لدعم الاستنتاج بدرجة معقولة من الثقة","en":"Enough of it to support the conclusion with reasonable confidence"},
-        {"ar":"مصدره الداخلي","en":"Being internal"},
-        {"ar":"حداثته"}],
-   "a":1,
-   "w":{"ar":"الكفاية مسألة كمّية: هل يكفي الدليل لدعم الاستنتاج؟","en":"Sufficiency is quantitative: does it support the conclusion?"},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not the test"},{"ar":"عامل مساعد"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يجعل الدليل «ملائمًا»؟","en":"What makes evidence appropriate?"},
-   "o":[{"ar":"أن يكون مكتوبًا","en":"Being written"},
-        {"ar":"صلته بالسؤال المطروح وموثوقيته","en":"Its relevance to the question and its reliability"},
-        {"ar":"أن يكون من الإدارة","en":"Coming from management"},
-        {"ar":"أن يكون حديثًا"}],
-   "a":1,
-   "w":{"ar":"الملاءمة تجمع الصلة بالسؤال والموثوقية.","en":"Appropriateness combines relevance to the question and reliability."},
-   "x":[{"ar":"شكل فقط","en":"Form only"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not the test"},{"ar":"عامل مساعد"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"أي دليل يُعد الأقوى عادة؟","en":"Which evidence is usually strongest?"},
-   "o":[{"ar":"استفسار شفهي من المدير","en":"An oral inquiry of the manager"},
-        {"ar":"فحص المراجع المباشر ومصادقة من طرف مستقل","en":"The auditor’s direct inspection and confirmation from an independent party"},
-        {"ar":"مذكرة داخلية","en":"An internal memo"},
-        {"ar":"عرض تقديمي"}],
-   "a":1,
-   "w":{"ar":"الدليل المباشر من المراجع والمصدر المستقل أقوى من الشفهي والداخلي.","en":"Direct auditor evidence and independent confirmation outrank oral and internal sources."},
-   "x":[{"ar":"أضعف","en":"Weaker"},{"ar":"","en":""},
-        {"ar":"أضعف","en":"Weaker"},{"ar":"أضعف"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما ترتيب موثوقية الأدلة تقريبًا من الأقوى للأضعف؟","en":"What is the rough reliability order from strongest to weakest?"},
-   "o":[{"ar":"استفسار، ملاحظة، فحص، مصادقة","en":"Inquiry, observation, inspection, confirmation"},
-        {"ar":"فحص مباشر ومصادقة، ثم إعادة أداء، ثم ملاحظة، ثم استفسار","en":"Direct inspection and confirmation, then reperformance, then observation, then inquiry"},
-        {"ar":"كلها متساوية","en":"All equal"},
-        {"ar":"المصادقة أضعف دائمًا"}],
-   "a":1,
-   "w":{"ar":"الدليل المباشر والمستقل أقوى، والاستفسار أضعف لأنه يعتمد على إفادة.","en":"Direct independent evidence is strongest; inquiry is weakest as it relies on assertion."},
-   "x":[{"ar":"معكوس","en":"Reversed"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"لماذا يُعد الاستفسار وحده دليلًا ضعيفًا؟","en":"Why is inquiry alone weak evidence?"},
-   "o":[{"ar":"لأنه مكلف","en":"Because it is costly"},
-        {"ar":"لأنه يعتمد على إفادة شخص قد تكون غير دقيقة أو متحيزة","en":"It relies on a person’s assertion, which may be inaccurate or biased"},
-        {"ar":"لأنه سريع","en":"Because it is quick"},
-        {"ar":"لأنه مكتوب"}],
-   "a":1,
-   "w":{"ar":"الاستفسار إفادة تحتاج تدعيمًا بأدلة أخرى.","en":"Inquiry is assertion and needs corroboration."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"السرعة ليست عيبًا","en":"Speed is not the flaw"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف يُتعامل مع أدلة متعارضة؟","en":"How is conflicting evidence handled?"},
-   "o":[{"ar":"اختيار الأنسب","en":"Pick the convenient one"},
-        {"ar":"توسيع الإجراءات والتحقق من المصادر وتوثيق التعارض وأثره","en":"Extend procedures, verify sources, document the conflict and its effect"},
-        {"ar":"تجاهل التعارض","en":"Ignore the conflict"},
-        {"ar":"تأجيل التقرير"}],
-   "a":1,
-   "w":{"ar":"التعارض يُحل بتوسيع العمل والتحقق والتوثيق.","en":"Conflict is resolved by extending work, verification and documentation."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما أهمية التحقق من اكتمال ودقة تقرير تُعدّه الإدارة؟","en":"Why verify completeness and accuracy of a management report?"},
-   "o":[{"ar":"لا أهمية","en":"No importance"},
-        {"ar":"لأن الاعتماد عليه يعتمد على سلامة مصدره وشموله","en":"Because relying on it depends on its source integrity and completeness"},
-        {"ar":"لتقليل التكلفة","en":"To cut cost"},
-        {"ar":"لتسريع العمل","en":"To speed up"}],
-   "a":1,
-   "w":{"ar":"الاعتماد على تقرير داخلي يحتاج التحقق من اكتماله ودقته.","en":"Reliance on an internal report requires verifying completeness and accuracy."},
-   "x":[{"ar":"خطأ","en":"Wrong"},{"ar":"","en":""},
-        {"ar":"ثانوي","en":"Secondary"},{"ar":"ثانوي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"أي مما يلي يزيد موثوقية دليل من نظام؟","en":"Which increases the reliability of system-generated evidence?"},
-   "o":[{"ar":"طباعته","en":"Printing it"},
-        {"ar":"ضوابط الوصول وسجل التدقيق واختبار اكتمال الاستخراج","en":"Access controls, audit trail and testing extraction completeness"},
-        {"ar":"إرساله بالبريد","en":"Emailing it"},
-        {"ar":"قراءته سريعًا","en":"Reading it quickly"}],
-   "a":1,
-   "w":{"ar":"ضوابط الوصول وسجل التدقيق واختبار الاكتمال ترفع موثوقية دليل النظام.","en":"Access controls, audit trail and completeness testing raise reliability."},
-   "x":[{"ar":"لا يزيد","en":"No effect"},{"ar":"","en":""},
-        {"ar":"لا يزيد","en":"No effect"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الفرق بين دليل أصلي وصورة؟","en":"What is the difference between original and copied evidence?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"الأصل أكثر موثوقية لأنه قابل للفحص والتأكد من عدم التعديل","en":"The original is more reliable as it can be examined for alteration"},
-        {"ar":"الصورة أقوى","en":"A copy is stronger"},
-        {"ar":"الصورة كافية دائمًا"}],
-   "a":1,
-   "w":{"ar":"الأصل يسمح بالفحص والتأكد، والصورة قد تُخفى فيها التعديلات.","en":"Originals allow examination; copies can conceal alteration."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف يُستخدم خبير الإدارة كدليل؟","en":"How is management’s expert used as evidence?"},
-   "o":[{"ar":"يُقبل بلا فحص","en":"Accepted without examination"},
-        {"ar":"يُقيَّم كفايته وموضوعيته وافتراضاته ويُتحقق منها","en":"Assess competence, objectivity and assumptions, and verify them"},
-        {"ar":"يُرفض دائمًا","en":"Always rejected"},
-        {"ar":"يُقبل إن كان داخليًا"}],
-   "a":1,
-   "w":{"ar":"خبير الإدارة مصدر يحتاج تقييم كفاءة وموضوعية وافتراضات.","en":"Management’s expert needs competence, objectivity and assumption assessment."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"غير صحيح"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يجعل الملاحظة المباشرة محدودة القيمة؟","en":"What limits the value of direct observation?"},
-   "o":[{"ar":"التكلفة","en":"Cost"},
-        {"ar":"أنها تثبت الحالة في لحظة معينة وقد يتغير السلوك عند الملاحظة","en":"It captures a moment, and behaviour may change when observed"},
-        {"ar":"أنها مكتوبة","en":"It is written"},
-        {"ar":"أنها سريعة","en":"It is quick"}],
-   "a":1,
-   "w":{"ar":"الملاحظة لحظية وقد تتأثر بوجود المراجع.","en":"Observation is a snapshot and can be affected by the observer’s presence."},
-   "x":[{"ar":"ليس القيد الأساسي","en":"Not the main limit"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف يُدعَّم دليل من مصدر داخلي؟","en":"How is internal-source evidence corroborated?"},
-   "o":[{"ar":"بمقابلة أخرى","en":"With another interview"},
-        {"ar":"بمصدر مستقل أو إجراء مباشر أو مستند خارجي","en":"With an independent source, direct procedure or external document"},
-        {"ar":"بتقليل العينة","en":"By reducing the sample"},
-        {"ar":"بتأجيل الفحص"}],
-   "a":1,
-   "w":{"ar":"التدعيم يأتي من مصدر مستقل أو إجراء مباشر أو مستند خارجي.","en":"Corroboration comes from independent sources, direct procedures or external documents."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يعنيه «مخاطر العينة»؟","en":"What is sampling risk?"},
-   "o":[{"ar":"خطأ في التفسير","en":"An interpretation error"},
-        {"ar":"احتمال أن يعطي العينة استنتاجًا مختلفًا عن فحص المجتمع كله","en":"The chance the sample conclusion differs from testing the whole population"},
-        {"ar":"خطأ في الحساب","en":"A calculation error"},
-        {"ar":"نقص البيانات"}],
-   "a":1,
-   "w":{"ar":"مخاطر العينة ناتجة عن عدم فحص المجتمع كاملًا؛ وغير المتعلقة بالعينة أخطاء حكم أو إجراء.","en":"Sampling risk arises from not testing the whole population; non-sampling risk is judgment or procedure error."},
-   "x":[{"ar":"مخاطر غير متعلقة بالعينة","en":"Non-sampling risk"},{"ar":"","en":""},
-        {"ar":"خطأ إجرائي","en":"A procedure error"},{"ar":"قيد بيانات"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف تُدار مخاطر عدم الكشف عند الاعتماد على أدلة أقل؟","en":"How is detection risk managed when relying on weaker evidence?"},
-   "o":[{"ar":"بتقليل الإجراءات","en":"By reducing procedures"},
-        {"ar":"بتوسيع الإجراءات أو الحصول على أدلة أقوى","en":"By extending procedures or obtaining stronger evidence"},
-        {"ar":"بتغيير النتيجة","en":"By changing the conclusion"},
-        {"ar":"بتأجيل المهمة"}],
-   "a":1,
-   "w":{"ar":"الدليل الأضعف يحتاج إجراءات أوسع أو مصدرًا أقوى لخفض مخاطر الكشف.","en":"Weaker evidence needs broader procedures or stronger sources to lower detection risk."},
-   "x":[{"ar":"يزيد الخطر","en":"Increases risk"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما المطلوب عند الاعتماد على بيانات مستخرجة آليًا؟","en":"What is required when relying on extracted data?"},
-   "o":[{"ar":"الثقة بالاستخراج","en":"Trust the extraction"},
-        {"ar":"اختبار الاكتمال والدقة ومطابقة الإجماليات","en":"Test completeness and accuracy and reconcile totals"},
-        {"ar":"استخدام عينة صغيرة","en":"Use a small sample"},
-        {"ar":"لا شيء"}],
-   "a":1,
-   "w":{"ar":"البيانات المستخرجة تحتاج اختبار اكتمال ودقة ومطابقة.","en":"Extracted data needs completeness, accuracy and reconciliation testing."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يجعل الدليل غير ملائم رغم كفايته؟","en":"What makes evidence inappropriate despite sufficiency?"},
-   "o":[{"ar":"أنه كثير","en":"Being abundant"},
-        {"ar":"أنه لا يتصل بالسؤال المطروح أو أنه غير موثوق","en":"Being unrelated to the question or unreliable"},
-        {"ar":"أنه مكتوب","en":"Being written"},
-        {"ar":"أنه من طرف خارجي","en":"Being external"}],
-   "a":1,
-   "w":{"ar":"الكفاية بلا ملاءمة لا تدعم الاستنتاج.","en":"Sufficiency without appropriateness does not support the conclusion."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"يزيد الموثوقية"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"أي مما يلي دليل على الوجود مقابل دليل على التقييم؟","en":"Which is evidence of existence versus valuation?"},
-   "o":[{"ar":"كشف حساب بنكي","en":"A bank statement"},
-        {"ar":"جرد فعلي للأصل مقابل تقييم خبير مستقل لقيمته","en":"Physical count of an asset versus an independent expert valuation"},
-        {"ar":"سياسة محاسبية","en":"An accounting policy"},
-        {"ar":"محضر اجتماع"}],
-   "a":1,
-   "w":{"ar":"الوجود يُثبت بالجرد، والتقييم يحتاج تقديرًا مستقلًا.","en":"Existence is proven by count; valuation needs independent estimation."},
-   "x":[{"ar":"دليل وجود ورصيد","en":"Existence and balance evidence"},{"ar":"","en":""},
-        {"ar":"معيار","en":"Criteria"},{"ar":"غير ذي صلة"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يحدد ما إذا كان الدليل كافيًا لاستنتاج ما؟","en":"What decides whether evidence is enough for a conclusion?"},
-   "o":[{"ar":"رأي الإدارة","en":"Management’s view"},
-        {"ar":"حكم المراجع المهني بناء على المخاطر والأهمية وجودة الدليل","en":"The auditor’s professional judgment based on risk, materiality and evidence quality"},
-        {"ar":"عدد الصفحات","en":"Page count"},
-        {"ar":"الميزانية"}],
-   "a":1,
-   "w":{"ar":"الكفاية حكم مهني يربط المخاطر والأهمية بجودة الدليل.","en":"Sufficiency is professional judgment linking risk and materiality to evidence quality."},
-   "x":[{"ar":"لا","en":"No"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف يتعامل المراجع مع مصدر معلومات رفض تقديم تأكيد مكتوب؟","en":"How does the auditor handle a source refusing written confirmation?"},
-   "o":[{"ar":"افتراض الصحة","en":"Assume it is correct"},
-        {"ar":"البحث عن دليل بديل وتوثيق الرفض وأثره","en":"Seek alternative evidence, document the refusal and its effect"},
-        {"ar":"إلغاء المهمة","en":"Cancel the engagement"},
-        {"ar":"تأجيل الفحص"}],
-   "a":1,
-   "w":{"ar":"الرفض يُدار بالبديل والتوثيق وبيان الأثر.","en":"Refusal is handled with alternatives, documentation and stated effect."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما أهمية تعدد مصادر الدليل؟","en":"Why does evidence from multiple sources matter?"},
-   "o":[{"ar":"لإطالة المهمة","en":"To lengthen the engagement"},
-        {"ar":"لأن التقاطع بين مصادر مستقلة يرفع الموثوقية","en":"Because triangulation across independent sources raises reliability"},
-        {"ar":"لتقليل التكلفة","en":"To reduce cost"},
-        {"ar":"لإرضاء الإدارة"}],
-   "a":1,
-   "w":{"ar":"تقاطع المصادر المستقلة يقوّي الدليل ويكشف التعارض.","en":"Triangulation strengthens evidence and reveals conflict."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"العكس","en":"The opposite"},{"ar":"ليس الغرض"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يجب توثيقه عند استخدام دليل من مصدر غير معتاد؟","en":"What should be documented when using evidence from an unusual source?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"المصدر وسبب اختياره ومدى موثوقيته","en":"The source, why it was chosen and its reliability"},
-        {"ar":"اسم المراجع","en":"The auditor’s name"},
-        {"ar":"التكلفة"}],
-   "a":1,
-   "w":{"ar":"توثيق المصدر وسبب اختياره وموثوقيته يجعل الحكم قابلًا للمراجعة.","en":"Documenting source, rationale and reliability makes the judgment reviewable."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"أي مما يلي يقلل موثوقية دليل إلكتروني؟","en":"Which reduces the reliability of electronic evidence?"},
-   "o":[{"ar":"سجل تدقيق","en":"An audit trail"},
-        {"ar":"إمكان التعديل بلا أثر وغياب ضوابط الوصول","en":"Changeability with no trail and absent access controls"},
-        {"ar":"نسخ احتياطي","en":"Backups"},
-        {"ar":"تشفير"}],
-   "a":1,
-   "w":{"ar":"سهولة التعديل بلا أثر تُفقد الدليل قيمته.","en":"Untraceable changeability destroys evidential value."},
-   "x":[{"ar":"يزيد الموثوقية","en":"Raises reliability"},{"ar":"","en":""},
-        {"ar":"يزيد","en":"Raises"},{"ar":"يزيد"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الذي يحدد كمية الأدلة المطلوبة في منطقة عالية الخطر؟","en":"What sets the amount of evidence needed in a high-risk area?"},
-   "o":[{"ar":"الوقت المتاح","en":"Available time"},
-        {"ar":"المخاطر الأعلى تتطلب أدلة أقوى وأكثر","en":"Higher risk demands stronger and more evidence"},
-        {"ar":"رغبة الإدارة","en":"Management preference"},
-        {"ar":"عدد الموظفين"}],
-   "a":1,
-   "w":{"ar":"الخطر الأعلى يرفع الحاجة إلى كفاية وملاءمة أعلى.","en":"Higher risk raises the need for greater sufficiency and appropriateness."},
-   "x":[{"ar":"قيد","en":"A constraint"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف تُستخدم المصادقات البنكية في إثبات الوجود؟","en":"How are bank confirmations used to prove existence?"},
-   "o":[{"ar":"لا تُستخدم","en":"They are not used"},
-        {"ar":"بإرسالها واستلامها تحت ضبط المراجع من مصدر مستقل","en":"Sent and received under the auditor’s control from an independent source"},
-        {"ar":"بإرسالها من الإدارة","en":"Sent by management"},
-        {"ar":"شفهيًا"}],
-   "a":1,
-   "w":{"ar":"ضبط الإرسال والاستلام من مصدر مستقل هو ما يجعل المصادقة دليلًا قويًا.","en":"Auditor control over sending and receiving from an independent source makes it strong."},
-   "x":[{"ar":"غير صحيح","en":"Incorrect"},{"ar":"","en":""},
-        {"ar":"يفقد الاستقلال","en":"Loses independence"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما المطلوب إذا كانت الأدلة المتاحة غير كافية للاستنتاج؟","en":"What is required when available evidence is insufficient for a conclusion?"},
-   "o":[{"ar":"إصدار استنتاج حذر","en":"Issue a cautious conclusion"},
-        {"ar":"توسيع الإجراءات أو الإفصاح عن قيد النطاق وأثره","en":"Extend procedures or disclose the scope limitation and its effect"},
-        {"ar":"افتراض النتيجة","en":"Assume the result"},
-        {"ar":"تأجيل التقرير بلا إبلاغ"}],
-   "a":1,
-   "w":{"ar":"نقص الدليل يُعالج بالتوسيع أو الإفصاح عن القيد.","en":"Insufficient evidence is met by extension or scope disclosure."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"ما الفرق بين دليل مباشر ودليل استنتاجي؟","en":"What is the difference between direct and inferential evidence?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"المباشر يُلاحظ نفسه، والاستنتاجي يُستدل عليه من قرائن","en":"Direct evidence is observed itself; inferential evidence is reasoned from indicators"},
-        {"ar":"الاستنتاجي أقوى","en":"Inferential is stronger"},
-        {"ar":"المباشر أضعف"}],
-   "a":1,
-   "w":{"ar":"المباشر يُلاحظ والاستنتاجي يُستدل، وقوة كل منهما بحسب السياق.","en":"Direct is observed, inferential is reasoned; strength depends on context."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس دائمًا","en":"Not always"},{"ar":"ليس دائمًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-04","d":{"ar":"مصادر المعلومات وجودة الدليل","en":"Information sources and the quality of evidence"},
-   "q":{"ar":"كيف يُتعامل مع أدلة تقدمها الإدارة متأخرة عن الموعد؟","en":"How is evidence supplied late by management handled?"},
-   "o":[{"ar":"قبولها بلا أثر","en":"Accept with no effect"},
-        {"ar":"تقييم أثر التأخير على التغطية والتوقيت وتوثيقه","en":"Assess and document the delay’s effect on coverage and timing"},
-        {"ar":"رفضها دائمًا","en":"Always reject"},
-        {"ar":"تغيير النتيجة"}],
-   "a":1,
-   "w":{"ar":"التأخير يُقيَّم أثره ويُوثَّق لأنه يمس التغطية والتوقيت.","en":"Delay is assessed and documented as it affects coverage and timing."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"}
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الدليل «كافيًا»؟",
+    "en": "What makes evidence sufficient?"
+   },
+   "o": [
+    {
+     "ar": "طوله",
+     "en": "Its length"
+    },
+    {
+     "ar": "كميته الكافية لدعم الاستنتاج بدرجة معقولة من الثقة",
+     "en": "Enough of it to support the conclusion with reasonable confidence"
+    },
+    {
+     "ar": "مصدره الداخلي",
+     "en": "Being internal"
+    },
+    {
+     "ar": "حداثته"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية مسألة كمّية: هل يكفي الدليل لدعم الاستنتاج؟",
+    "en": "Sufficiency is quantitative: does it support the conclusion?"
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "عامل مساعد"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الدليل «ملائمًا»؟",
+    "en": "What makes evidence appropriate?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون مكتوبًا",
+     "en": "Being written"
+    },
+    {
+     "ar": "صلته بالسؤال المطروح وموثوقيته",
+     "en": "Its relevance to the question and its reliability"
+    },
+    {
+     "ar": "أن يكون من الإدارة",
+     "en": "Coming from management"
+    },
+    {
+     "ar": "أن يكون حديثًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاءمة تجمع الصلة بالسؤال والموثوقية.",
+    "en": "Appropriateness combines relevance to the question and reliability."
+   },
+   "x": [
+    {
+     "ar": "شكل فقط",
+     "en": "Form only"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "عامل مساعد"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "أي دليل يُعد الأقوى عادة؟",
+    "en": "Which evidence is usually strongest?"
+   },
+   "o": [
+    {
+     "ar": "استفسار شفهي من المدير",
+     "en": "An oral inquiry of the manager"
+    },
+    {
+     "ar": "فحص المراجع المباشر ومصادقة من طرف مستقل",
+     "en": "The auditor’s direct inspection and confirmation from an independent party"
+    },
+    {
+     "ar": "مذكرة داخلية",
+     "en": "An internal memo"
+    },
+    {
+     "ar": "عرض تقديمي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدليل المباشر من المراجع والمصدر المستقل أقوى من الشفهي والداخلي.",
+    "en": "Direct auditor evidence and independent confirmation outrank oral and internal sources."
+   },
+   "x": [
+    {
+     "ar": "أضعف",
+     "en": "Weaker"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أضعف",
+     "en": "Weaker"
+    },
+    {
+     "ar": "أضعف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما ترتيب موثوقية الأدلة تقريبًا من الأقوى للأضعف؟",
+    "en": "What is the rough reliability order from strongest to weakest?"
+   },
+   "o": [
+    {
+     "ar": "استفسار، ملاحظة، فحص، مصادقة",
+     "en": "Inquiry, observation, inspection, confirmation"
+    },
+    {
+     "ar": "فحص مباشر ومصادقة، ثم إعادة أداء، ثم ملاحظة، ثم استفسار",
+     "en": "Direct inspection and confirmation, then reperformance, then observation, then inquiry"
+    },
+    {
+     "ar": "كلها متساوية",
+     "en": "All equal"
+    },
+    {
+     "ar": "المصادقة أضعف دائمًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدليل المباشر والمستقل أقوى، والاستفسار أضعف لأنه يعتمد على إفادة.",
+    "en": "Direct independent evidence is strongest; inquiry is weakest as it relies on assertion."
+   },
+   "x": [
+    {
+     "ar": "معكوس",
+     "en": "Reversed"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "لماذا يُعد الاستفسار وحده دليلًا ضعيفًا؟",
+    "en": "Why is inquiry alone weak evidence?"
+   },
+   "o": [
+    {
+     "ar": "لأنه مكلف",
+     "en": "Because it is costly"
+    },
+    {
+     "ar": "لأنه يعتمد على إفادة شخص قد تكون غير دقيقة أو متحيزة",
+     "en": "It relies on a person’s assertion, which may be inaccurate or biased"
+    },
+    {
+     "ar": "لأنه سريع",
+     "en": "Because it is quick"
+    },
+    {
+     "ar": "لأنه مكتوب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستفسار إفادة تحتاج تدعيمًا بأدلة أخرى.",
+    "en": "Inquiry is assertion and needs corroboration."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست عيبًا",
+     "en": "Speed is not the flaw"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف يُتعامل مع أدلة متعارضة؟",
+    "en": "How is conflicting evidence handled?"
+   },
+   "o": [
+    {
+     "ar": "اختيار الأنسب",
+     "en": "Pick the convenient one"
+    },
+    {
+     "ar": "توسيع الإجراءات والتحقق من المصادر وتوثيق التعارض وأثره",
+     "en": "Extend procedures, verify sources, document the conflict and its effect"
+    },
+    {
+     "ar": "تجاهل التعارض",
+     "en": "Ignore the conflict"
+    },
+    {
+     "ar": "تأجيل التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعارض يُحل بتوسيع العمل والتحقق والتوثيق.",
+    "en": "Conflict is resolved by extending work, verification and documentation."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما أهمية التحقق من اكتمال ودقة تقرير تُعدّه الإدارة؟",
+    "en": "Why verify completeness and accuracy of a management report?"
+   },
+   "o": [
+    {
+     "ar": "لا أهمية",
+     "en": "No importance"
+    },
+    {
+     "ar": "لأن الاعتماد عليه يعتمد على سلامة مصدره وشموله",
+     "en": "Because relying on it depends on its source integrity and completeness"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To cut cost"
+    },
+    {
+     "ar": "لتسريع العمل",
+     "en": "To speed up"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على تقرير داخلي يحتاج التحقق من اكتماله ودقته.",
+    "en": "Reliance on an internal report requires verifying completeness and accuracy."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "ثانوي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد موثوقية دليل من نظام؟",
+    "en": "Which increases the reliability of system-generated evidence?"
+   },
+   "o": [
+    {
+     "ar": "طباعته",
+     "en": "Printing it"
+    },
+    {
+     "ar": "ضوابط الوصول وسجل التدقيق واختبار اكتمال الاستخراج",
+     "en": "Access controls, audit trail and testing extraction completeness"
+    },
+    {
+     "ar": "إرساله بالبريد",
+     "en": "Emailing it"
+    },
+    {
+     "ar": "قراءته سريعًا",
+     "en": "Reading it quickly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضوابط الوصول وسجل التدقيق واختبار الاكتمال ترفع موثوقية دليل النظام.",
+    "en": "Access controls, audit trail and completeness testing raise reliability."
+   },
+   "x": [
+    {
+     "ar": "لا يزيد",
+     "en": "No effect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يزيد",
+     "en": "No effect"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الفرق بين دليل أصلي وصورة؟",
+    "en": "What is the difference between original and copied evidence?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الأصل أكثر موثوقية لأنه قابل للفحص والتأكد من عدم التعديل",
+     "en": "The original is more reliable as it can be examined for alteration"
+    },
+    {
+     "ar": "الصورة أقوى",
+     "en": "A copy is stronger"
+    },
+    {
+     "ar": "الصورة كافية دائمًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأصل يسمح بالفحص والتأكد، والصورة قد تُخفى فيها التعديلات.",
+    "en": "Originals allow examination; copies can conceal alteration."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف يُستخدم خبير الإدارة كدليل؟",
+    "en": "How is management’s expert used as evidence?"
+   },
+   "o": [
+    {
+     "ar": "يُقبل بلا فحص",
+     "en": "Accepted without examination"
+    },
+    {
+     "ar": "يُقيَّم كفايته وموضوعيته وافتراضاته ويُتحقق منها",
+     "en": "Assess competence, objectivity and assumptions, and verify them"
+    },
+    {
+     "ar": "يُرفض دائمًا",
+     "en": "Always rejected"
+    },
+    {
+     "ar": "يُقبل إن كان داخليًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خبير الإدارة مصدر يحتاج تقييم كفاءة وموضوعية وافتراضات.",
+    "en": "Management’s expert needs competence, objectivity and assumption assessment."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الملاحظة المباشرة محدودة القيمة؟",
+    "en": "What limits the value of direct observation?"
+   },
+   "o": [
+    {
+     "ar": "التكلفة",
+     "en": "Cost"
+    },
+    {
+     "ar": "أنها تثبت الحالة في لحظة معينة وقد يتغير السلوك عند الملاحظة",
+     "en": "It captures a moment, and behaviour may change when observed"
+    },
+    {
+     "ar": "أنها مكتوبة",
+     "en": "It is written"
+    },
+    {
+     "ar": "أنها سريعة",
+     "en": "It is quick"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاحظة لحظية وقد تتأثر بوجود المراجع.",
+    "en": "Observation is a snapshot and can be affected by the observer’s presence."
+   },
+   "x": [
+    {
+     "ar": "ليس القيد الأساسي",
+     "en": "Not the main limit"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف يُدعَّم دليل من مصدر داخلي؟",
+    "en": "How is internal-source evidence corroborated?"
+   },
+   "o": [
+    {
+     "ar": "بمقابلة أخرى",
+     "en": "With another interview"
+    },
+    {
+     "ar": "بمصدر مستقل أو إجراء مباشر أو مستند خارجي",
+     "en": "With an independent source, direct procedure or external document"
+    },
+    {
+     "ar": "بتقليل العينة",
+     "en": "By reducing the sample"
+    },
+    {
+     "ar": "بتأجيل الفحص"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التدعيم يأتي من مصدر مستقل أو إجراء مباشر أو مستند خارجي.",
+    "en": "Corroboration comes from independent sources, direct procedures or external documents."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «مخاطر العينة»؟",
+    "en": "What is sampling risk?"
+   },
+   "o": [
+    {
+     "ar": "خطأ في التفسير",
+     "en": "An interpretation error"
+    },
+    {
+     "ar": "احتمال أن يعطي العينة استنتاجًا مختلفًا عن فحص المجتمع كله",
+     "en": "The chance the sample conclusion differs from testing the whole population"
+    },
+    {
+     "ar": "خطأ في الحساب",
+     "en": "A calculation error"
+    },
+    {
+     "ar": "نقص البيانات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مخاطر العينة ناتجة عن عدم فحص المجتمع كاملًا؛ وغير المتعلقة بالعينة أخطاء حكم أو إجراء.",
+    "en": "Sampling risk arises from not testing the whole population; non-sampling risk is judgment or procedure error."
+   },
+   "x": [
+    {
+     "ar": "مخاطر غير متعلقة بالعينة",
+     "en": "Non-sampling risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطأ إجرائي",
+     "en": "A procedure error"
+    },
+    {
+     "ar": "قيد بيانات"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر عدم الكشف عند الاعتماد على أدلة أقل؟",
+    "en": "How is detection risk managed when relying on weaker evidence?"
+   },
+   "o": [
+    {
+     "ar": "بتقليل الإجراءات",
+     "en": "By reducing procedures"
+    },
+    {
+     "ar": "بتوسيع الإجراءات أو الحصول على أدلة أقوى",
+     "en": "By extending procedures or obtaining stronger evidence"
+    },
+    {
+     "ar": "بتغيير النتيجة",
+     "en": "By changing the conclusion"
+    },
+    {
+     "ar": "بتأجيل المهمة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدليل الأضعف يحتاج إجراءات أوسع أو مصدرًا أقوى لخفض مخاطر الكشف.",
+    "en": "Weaker evidence needs broader procedures or stronger sources to lower detection risk."
+   },
+   "x": [
+    {
+     "ar": "يزيد الخطر",
+     "en": "Increases risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما المطلوب عند الاعتماد على بيانات مستخرجة آليًا؟",
+    "en": "What is required when relying on extracted data?"
+   },
+   "o": [
+    {
+     "ar": "الثقة بالاستخراج",
+     "en": "Trust the extraction"
+    },
+    {
+     "ar": "اختبار الاكتمال والدقة ومطابقة الإجماليات",
+     "en": "Test completeness and accuracy and reconcile totals"
+    },
+    {
+     "ar": "استخدام عينة صغيرة",
+     "en": "Use a small sample"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البيانات المستخرجة تحتاج اختبار اكتمال ودقة ومطابقة.",
+    "en": "Extracted data needs completeness, accuracy and reconciliation testing."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الدليل غير ملائم رغم كفايته؟",
+    "en": "What makes evidence inappropriate despite sufficiency?"
+   },
+   "o": [
+    {
+     "ar": "أنه كثير",
+     "en": "Being abundant"
+    },
+    {
+     "ar": "أنه لا يتصل بالسؤال المطروح أو أنه غير موثوق",
+     "en": "Being unrelated to the question or unreliable"
+    },
+    {
+     "ar": "أنه مكتوب",
+     "en": "Being written"
+    },
+    {
+     "ar": "أنه من طرف خارجي",
+     "en": "Being external"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية بلا ملاءمة لا تدعم الاستنتاج.",
+    "en": "Sufficiency without appropriateness does not support the conclusion."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "يزيد الموثوقية"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "أي مما يلي دليل على الوجود مقابل دليل على التقييم؟",
+    "en": "Which is evidence of existence versus valuation?"
+   },
+   "o": [
+    {
+     "ar": "كشف حساب بنكي",
+     "en": "A bank statement"
+    },
+    {
+     "ar": "جرد فعلي للأصل مقابل تقييم خبير مستقل لقيمته",
+     "en": "Physical count of an asset versus an independent expert valuation"
+    },
+    {
+     "ar": "سياسة محاسبية",
+     "en": "An accounting policy"
+    },
+    {
+     "ar": "محضر اجتماع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوجود يُثبت بالجرد، والتقييم يحتاج تقديرًا مستقلًا.",
+    "en": "Existence is proven by count; valuation needs independent estimation."
+   },
+   "x": [
+    {
+     "ar": "دليل وجود ورصيد",
+     "en": "Existence and balance evidence"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "معيار",
+     "en": "Criteria"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ما إذا كان الدليل كافيًا لاستنتاج ما؟",
+    "en": "What decides whether evidence is enough for a conclusion?"
+   },
+   "o": [
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management’s view"
+    },
+    {
+     "ar": "حكم المراجع المهني بناء على المخاطر والأهمية وجودة الدليل",
+     "en": "The auditor’s professional judgment based on risk, materiality and evidence quality"
+    },
+    {
+     "ar": "عدد الصفحات",
+     "en": "Page count"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية حكم مهني يربط المخاطر والأهمية بجودة الدليل.",
+    "en": "Sufficiency is professional judgment linking risk and materiality to evidence quality."
+   },
+   "x": [
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع مصدر معلومات رفض تقديم تأكيد مكتوب؟",
+    "en": "How does the auditor handle a source refusing written confirmation?"
+   },
+   "o": [
+    {
+     "ar": "افتراض الصحة",
+     "en": "Assume it is correct"
+    },
+    {
+     "ar": "البحث عن دليل بديل وتوثيق الرفض وأثره",
+     "en": "Seek alternative evidence, document the refusal and its effect"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    },
+    {
+     "ar": "تأجيل الفحص"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرفض يُدار بالبديل والتوثيق وبيان الأثر.",
+    "en": "Refusal is handled with alternatives, documentation and stated effect."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما أهمية تعدد مصادر الدليل؟",
+    "en": "Why does evidence from multiple sources matter?"
+   },
+   "o": [
+    {
+     "ar": "لإطالة المهمة",
+     "en": "To lengthen the engagement"
+    },
+    {
+     "ar": "لأن التقاطع بين مصادر مستقلة يرفع الموثوقية",
+     "en": "Because triangulation across independent sources raises reliability"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To reduce cost"
+    },
+    {
+     "ar": "لإرضاء الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقاطع المصادر المستقلة يقوّي الدليل ويكشف التعارض.",
+    "en": "Triangulation strengthens evidence and reveals conflict."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "ليس الغرض"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه عند استخدام دليل من مصدر غير معتاد؟",
+    "en": "What should be documented when using evidence from an unusual source?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "المصدر وسبب اختياره ومدى موثوقيته",
+     "en": "The source, why it was chosen and its reliability"
+    },
+    {
+     "ar": "اسم المراجع",
+     "en": "The auditor’s name"
+    },
+    {
+     "ar": "التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توثيق المصدر وسبب اختياره وموثوقيته يجعل الحكم قابلًا للمراجعة.",
+    "en": "Documenting source, rationale and reliability makes the judgment reviewable."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "أي مما يلي يقلل موثوقية دليل إلكتروني؟",
+    "en": "Which reduces the reliability of electronic evidence?"
+   },
+   "o": [
+    {
+     "ar": "سجل تدقيق",
+     "en": "An audit trail"
+    },
+    {
+     "ar": "إمكان التعديل بلا أثر وغياب ضوابط الوصول",
+     "en": "Changeability with no trail and absent access controls"
+    },
+    {
+     "ar": "نسخ احتياطي",
+     "en": "Backups"
+    },
+    {
+     "ar": "تشفير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "سهولة التعديل بلا أثر تُفقد الدليل قيمته.",
+    "en": "Untraceable changeability destroys evidential value."
+   },
+   "x": [
+    {
+     "ar": "يزيد الموثوقية",
+     "en": "Raises reliability"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يزيد",
+     "en": "Raises"
+    },
+    {
+     "ar": "يزيد"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يحدد كمية الأدلة المطلوبة في منطقة عالية الخطر؟",
+    "en": "What sets the amount of evidence needed in a high-risk area?"
+   },
+   "o": [
+    {
+     "ar": "الوقت المتاح",
+     "en": "Available time"
+    },
+    {
+     "ar": "المخاطر الأعلى تتطلب أدلة أقوى وأكثر",
+     "en": "Higher risk demands stronger and more evidence"
+    },
+    {
+     "ar": "رغبة الإدارة",
+     "en": "Management preference"
+    },
+    {
+     "ar": "عدد الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر الأعلى يرفع الحاجة إلى كفاية وملاءمة أعلى.",
+    "en": "Higher risk raises the need for greater sufficiency and appropriateness."
+   },
+   "x": [
+    {
+     "ar": "قيد",
+     "en": "A constraint"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف تُستخدم المصادقات البنكية في إثبات الوجود؟",
+    "en": "How are bank confirmations used to prove existence?"
+   },
+   "o": [
+    {
+     "ar": "لا تُستخدم",
+     "en": "They are not used"
+    },
+    {
+     "ar": "بإرسالها واستلامها تحت ضبط المراجع من مصدر مستقل",
+     "en": "Sent and received under the auditor’s control from an independent source"
+    },
+    {
+     "ar": "بإرسالها من الإدارة",
+     "en": "Sent by management"
+    },
+    {
+     "ar": "شفهيًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضبط الإرسال والاستلام من مصدر مستقل هو ما يجعل المصادقة دليلًا قويًا.",
+    "en": "Auditor control over sending and receiving from an independent source makes it strong."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يفقد الاستقلال",
+     "en": "Loses independence"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما المطلوب إذا كانت الأدلة المتاحة غير كافية للاستنتاج؟",
+    "en": "What is required when available evidence is insufficient for a conclusion?"
+   },
+   "o": [
+    {
+     "ar": "إصدار استنتاج حذر",
+     "en": "Issue a cautious conclusion"
+    },
+    {
+     "ar": "توسيع الإجراءات أو الإفصاح عن قيد النطاق وأثره",
+     "en": "Extend procedures or disclose the scope limitation and its effect"
+    },
+    {
+     "ar": "افتراض النتيجة",
+     "en": "Assume the result"
+    },
+    {
+     "ar": "تأجيل التقرير بلا إبلاغ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقص الدليل يُعالج بالتوسيع أو الإفصاح عن القيد.",
+    "en": "Insufficient evidence is met by extension or scope disclosure."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الفرق بين دليل مباشر ودليل استنتاجي؟",
+    "en": "What is the difference between direct and inferential evidence?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "المباشر يُلاحظ نفسه، والاستنتاجي يُستدل عليه من قرائن",
+     "en": "Direct evidence is observed itself; inferential evidence is reasoned from indicators"
+    },
+    {
+     "ar": "الاستنتاجي أقوى",
+     "en": "Inferential is stronger"
+    },
+    {
+     "ar": "المباشر أضعف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المباشر يُلاحظ والاستنتاجي يُستدل، وقوة كل منهما بحسب السياق.",
+    "en": "Direct is observed, inferential is reasoned; strength depends on context."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس دائمًا",
+     "en": "Not always"
+    },
+    {
+     "ar": "ليس دائمًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "كيف يُتعامل مع أدلة تقدمها الإدارة متأخرة عن الموعد؟",
+    "en": "How is evidence supplied late by management handled?"
+   },
+   "o": [
+    {
+     "ar": "قبولها بلا أثر",
+     "en": "Accept with no effect"
+    },
+    {
+     "ar": "تقييم أثر التأخير على التغطية والتوقيت وتوثيقه",
+     "en": "Assess and document the delay’s effect on coverage and timing"
+    },
+    {
+     "ar": "رفضها دائمًا",
+     "en": "Always reject"
+    },
+    {
+     "ar": "تغيير النتيجة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأخير يُقيَّم أثره ويُوثَّق لأنه يمس التغطية والتوقيت.",
+    "en": "Delay is assessed and documented as it affects coverage and timing."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

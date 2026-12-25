@@ -1,300 +1,1500 @@
 {
  "topic": "c1-05",
  "questions": [
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما معنى الكفاءة في المعايير؟","en":"What does competency mean under the Standards?"},
-   "o":[{"ar":"الحصول على شهادة CIA","en":"Holding the CIA designation"},
-        {"ar":"امتلاك المعرفة والمهارات اللازمة لأداء المسؤوليات الموكلة","en":"Possessing the knowledge and skills needed to perform assigned responsibilities"},
-        {"ar":"سنوات الخبرة فقط","en":"Years of experience alone"},
-        {"ar":"إتمام التدريب السنوي","en":"Completing annual training"}],
-   "a":1,
-   "w":{"ar":"الكفاءة هي ملاءمة المعرفة والمهارات للمسؤولية الموكلة، والشهادة والتدريب وسيلتان لا تعريف.","en":"Competency is the fit of knowledge and skills to the assigned work; certification and training are means, not the definition."},
-   "x":[{"ar":"وسيلة لا تعريف","en":"A means, not the definition"},{"ar":"","en":""},
-        {"ar":"الخبرة لا تكفي","en":"Experience alone is not enough"},{"ar":"وسيلة","en":"A means"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"المراجع مكلّف بمهمة في مجال لا يعرفه. ما الإجراء الصحيح؟","en":"An auditor is assigned work in a field they do not know. What is the right action?"},
-   "o":[{"ar":"التنفيذ والتعلّم أثناء العمل","en":"Proceed and learn on the job"},
-        {"ar":"إبلاغ CAE والحصول على تدريب أو خبير أو إعادة توزيع المهمة","en":"Inform the CAE and get training, an expert, or reassignment"},
-        {"ar":"رفض المهمة نهائيًا","en":"Refuse the engagement outright"},
-        {"ar":"الاعتماد على الإدارة","en":"Rely on management"}],
-   "a":1,
-   "w":{"ar":"الكفاءة شرط مسبق؛ تُعالج بالتدريب أو الخبير أو إعادة التوزيع، لا بالتجربة على العمل.","en":"Competency is a precondition, met by training, an expert or reassignment, not by on-the-job experiment."},
-   "x":[{"ar":"مخاطرة غير مبررة","en":"Unjustified risk"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"يفقد الاستقلال","en":"Loses independence"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما مضمون العناية المهنية الواجبة؟","en":"What does due professional care require?"},
-   "o":[{"ar":"ضمان عدم وجود أخطاء","en":"Guaranteeing no errors"},
-        {"ar":"بذل العناية التي يبذلها مراجع حكيم مماثل في الظروف نفسها","en":"The care a prudent, competent auditor would exercise in the same circumstances"},
-        {"ar":"إنهاء المهمة بسرعة","en":"Finishing quickly"},
-        {"ar":"اتباع تعليمات الإدارة","en":"Following management instructions"}],
-   "a":1,
-   "w":{"ar":"العناية الواجبة معيار سلوك مهني لا ضمان نتيجة، ويُقاس بالحكيم المماثل.","en":"Due care is a standard of conduct, not a guarantee, measured against a prudent peer."},
-   "x":[{"ar":"لا ضمان","en":"No guarantee"},{"ar":"","en":""},
-        {"ar":"السرعة ليست عناية","en":"Speed is not care"},{"ar":"ليس مطلوبًا"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي لا تدخل في العناية الواجبة؟","en":"What is not part of due professional care?"},
-   "o":[{"ar":"تقييم المخاطر وتخطيط العمل","en":"Assessing risk and planning the work"},
-        {"ar":"ضمان أن جميع المخالفات مكتشفة","en":"Guaranteeing that every violation is detected"},
-        {"ar":"استخدام أدلة كافية","en":"Using sufficient evidence"},
-        {"ar":"الإشراف ومراجعة العمل","en":"Supervision and review"}],
-   "a":1,
-   "w":{"ar":"العناية الواجبة لا تصل إلى ضمان اكتشاف كل مخالفة؛ الامتحان يميز بين العناية والضمان.","en":"Due care does not guarantee detecting every violation; the exam tests this distinction."},
-   "x":[{"ar":"داخل العناية","en":"Part of care"},{"ar":"","en":""},
-        {"ar":"داخل العناية","en":"Part of care"},{"ar":"داخل العناية","en":"Part of care"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"متى يُطلب خبير خارجي في مهمة؟","en":"When is an external expert needed on an engagement?"},
-   "o":[{"ar":"عندما تكون المهمة كبيرة","en":"When the engagement is large"},
-        {"ar":"عندما تتطلب المهمة مهارة تخصصية غير متوفرة في الفريق","en":"When the work needs specialist skill not available in the team"},
-        {"ar":"عندما يطلب مالك العملية","en":"When the process owner asks"},
-        {"ar":"عندما يقل الوقت","en":"When time is short"}],
-   "a":1,
-   "w":{"ar":"الحاجة إلى تخصص غير متوفر هي المعيار، لا الحجم أو الطلب أو الوقت.","en":"A missing specialist skill is the test, not size, request or time."},
-   "x":[{"ar":"الحجم ليس معيارًا","en":"Size is not the test"},{"ar":"","en":""},
-        {"ar":"الطلب لا يكفي","en":"A request is not enough"},{"ar":"الوقت ليس معيارًا","en":"Time is not the test"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"من يبقى مسؤولًا عن جودة المهمة عند استخدام خبير؟","en":"Who remains responsible for engagement quality when an expert is used?"},
-   "o":[{"ar":"الخبير","en":"The expert"},{"ar":"المراجعة الداخلية","en":"Internal audit"},
-        {"ar":"الإدارة","en":"Management"},{"ar":"المراجع الخارجي","en":"The external auditor"}],
-   "a":1,
-   "w":{"ar":"الخبير يضيف مهارة، والمسؤولية عن الجودة والاستنتاج تبقى للوظيفة.","en":"The expert adds skill; responsibility for quality and conclusion stays with the function."},
-   "x":[{"ar":"مسؤول عن تخصصه فقط","en":"Responsible only for their specialty"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا","en":"No"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما المطلوب قبل الاعتماد على عمل خبير؟","en":"What is required before relying on an expert’s work?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"تقييم كفايته وموضوعيته وملاءمة عمله وتوثيق ذلك","en":"Assess competence, objectivity and adequacy of the work and document it"},
-        {"ar":"موافقته الشفهية","en":"Their oral agreement"},
-        {"ar":"دفع أتعابه","en":"Paying the fee"}],
-   "a":1,
-   "w":{"ar":"الاعتماد قرار مهني يحتاج تقييمًا وتوثيقًا.","en":"Reliance is a professional judgment needing assessment and documentation."},
-   "x":[{"ar":"مطلوب تقييم","en":"Assessment required"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Insufficient"},{"ar":"لا علاقة","en":"Unrelated"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما المضمون العملي للسرية؟","en":"What is the practical meaning of confidentiality?"},
-   "o":[{"ar":"عدم مشاركة المعلومات خارج الوظيفة أبدًا","en":"Never sharing information outside the function"},
-        {"ar":"حماية المعلومات واستخدامها بما يتوافق مع المسؤولية والقانون وسياسة المنشأة","en":"Protecting information and using it consistently with responsibility, law and policy"},
-        {"ar":"إخفاء المعلومات عن المجلس","en":"Withholding information from the board"},
-        {"ar":"تشفير كل شيء","en":"Encrypting everything"}],
-   "a":1,
-   "w":{"ar":"السرية ليست صمتًا مطلقًا، بل استخدامًا مصرّحًا وحمايةً للمعلومات.","en":"Confidentiality is authorised use and protection, not absolute silence."},
-   "x":[{"ar":"مبالغة","en":"Excessive"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"وسيلة تقنية فقط","en":"A technical means only"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"طلب المدير المالي نسخة من أوراق عمل مهمة سرية جارية. القرار؟","en":"The CFO asks for a copy of workpapers from a confidential live engagement. The decision?"},
-   "o":[{"ar":"التسليم","en":"Hand them over"},
-        {"ar":"تقييم الصلاحية والسياسة والموافقة المناسبة قبل أي مشاركة","en":"Assess authority, policy and appropriate approval before any sharing"},
-        {"ar":"التسليم بعد حذف الاسم","en":"Hand over with names removed"},
-        {"ar":"التسليم للمدير التنفيذي فقط","en":"Hand them to the CEO only"}],
-   "a":1,
-   "w":{"ar":"المشاركة تحتاج صلاحية وسياسة وموافقة، لا مجرد طلب إداري.","en":"Sharing requires authority, policy and approval, not merely a management request."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"لا يحمي","en":"Does not protect"},{"ar":"لا يغيّر الأساس"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"كيف تُخطَّط الكفاءة على مستوى الوظيفة؟","en":"How is competency planned at function level?"},
-   "o":[{"ar":"بالتوظيف العشوائي","en":"By ad hoc hiring"},
-        {"ar":"بإطار كفاءات ومصفوفة مهارات وخطة تطوير وسنة خلافة","en":"A competency framework, skills matrix, development plan and succession"},
-        {"ar":"بعدد الشهادات فقط","en":"By counting certifications"},
-        {"ar":"بتقليل المهام","en":"By cutting engagements"}],
-   "a":1,
-   "w":{"ar":"التخطيط يبدأ من إطار الكفاءات ومصفوفة المهارات وخطة التطوير والخلافة.","en":"Planning starts from a competency framework, skills matrix, development plan and succession."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"مؤشر جزئي","en":"A partial indicator"},{"ar":"لا يبني كفاءة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي يجب فعله عند اكتشاف نقص كفاءة داخل الفريق أثناء المهمة؟","en":"What should be done on discovering a capability gap in the team mid-engagement?"},
-   "o":[{"ar":"الاستمرار بلا معالجة","en":"Continue without action"},
-        {"ar":"إبلاغ المشرف وإعادة توزيع العمل أو توفير تدريب أو خبير","en":"Inform the supervisor and reassign work or provide training or an expert"},
-        {"ar":"إخفاء النقص","en":"Hide the gap"},
-        {"ar":"إلغاء المهمة","en":"Cancel the engagement"}],
-   "a":1,
-   "w":{"ar":"إدارة الكفاءة مستمرة وتُعالج بإعادة التوزيع أو الدعم.","en":"Competency management is continuous, handled by reassignment or support."},
-   "x":[{"ar":"يخالف العناية","en":"Breaches due care"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مبالغة","en":"Excessive"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"أي مما يلي يعتبر استخدامًا غير مصرح به للمعلومات؟","en":"Which is unauthorised use of information?"},
-   "o":[{"ar":"استخدام بيانات مهمة سابقة لتحليل مخاطر جديدة بموافقة","en":"Using prior engagement data for a new risk analysis with approval"},
-        {"ar":"استخدام بيانات المنشأة لتحقيق شخصي","en":"Using organizational data for personal gain"},
-        {"ar":"مشاركة نتائج مع المراجع الخارجي وفق سياسة","en":"Sharing results with the external auditor under policy"},
-        {"ar":"حفظ أوراق العمل","en":"Storing workpapers"}],
-   "a":1,
-   "w":{"ar":"الاستخدام الشخصي للمعلومات مخالفة سرية وأمانة.","en":"Personal use of information breaches confidentiality and integrity."},
-   "x":[{"ar":"مصرح به","en":"Authorised"},{"ar":"","en":""},
-        {"ar":"مصرح به","en":"Authorised"},{"ar":"مطلوب","en":"Required"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما المطلوب في سياسة الاحتفاظ بأوراق العمل؟","en":"What is required of a workpaper retention policy?"},
-   "o":[{"ar":"حذف الأوراق بعد التقرير","en":"Delete after the report"},
-        {"ar":"مدة احتفاظ وضوابط وصول ونسخ احتياطي وحماية","en":"Retention periods, access controls, backups and protection"},
-        {"ar":"الاحتفاظ بلا ضوابط وصول","en":"Retain with no access controls"},
-        {"ar":"الاحتفاظ الورقي فقط","en":"Paper only"}],
-   "a":1,
-   "w":{"ar":"السياسة تحدد المدة والوصول والحماية والنسخ الاحتياطي.","en":"The policy sets retention, access, protection and backup."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"خطر تسريب","en":"Leakage risk"},{"ar":"غير عملي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي يعنيه التطوير المهني المستمر في المعايير؟","en":"What does continuing professional development require?"},
-   "o":[{"ar":"دورة سنوية واحدة","en":"One annual course"},
-        {"ar":"تعلّم مستمر يحفظ الكفاءة ويواكب التغيرات","en":"Continuous learning that maintains competence and keeps pace with change"},
-        {"ar":"قراءة التقارير","en":"Reading reports"},
-        {"ar":"لا شيء محدد","en":"Nothing specific"}],
-   "a":1,
-   "w":{"ar":"المعايير تطلب تطويرًا مستمرًا يحفظ الكفاءة مع تغيّر البيئة.","en":"The Standards require continuous development maintaining competence as the environment changes."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"جزئي","en":"Partial"},{"ar":"مطلوب"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"المراجع استخدم برنامجًا للتحليلات بلا تدريب ونتجت نتائج غير دقيقة. ما الخطأ الأساسي؟","en":"An auditor used analytics software without training and produced inaccurate results. What is the core failure?"},
-   "o":[{"ar":"البرنامج سيئ","en":"Bad software"},
-        {"ar":"نقص الكفاءة والعناية في استخدام الأداة","en":"A competency and due care gap in using the tool"},
-        {"ar":"الإدارة مسؤولة","en":"Management is responsible"},
-        {"ar":"قلة الوقت","en":"Lack of time"}],
-   "a":1,
-   "w":{"ar":"الأداة بلا كفاءة تُنتج خطأً؛ المسؤولية عن الكفاءة والعناية للمراجع.","en":"A tool without competence produces error; competence and care are the auditor’s responsibility."},
-   "x":[{"ar":"ليست السبب","en":"Not the cause"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"عَرَض"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما المطلوب عند نقل معلومات سرية عبر البريد الإلكتروني؟","en":"What is required when sending confidential information by email?"},
-   "o":[{"ar":"الإرسال بلا ضوابط","en":"Send freely"},
-        {"ar":"استخدام وسائل محمية وتقييد المستلمين وفق السياسة","en":"Use protected channels and restrict recipients under policy"},
-        {"ar":"الإرسال من حساب شخصي","en":"Send from a personal account"},
-        {"ar":"الإرسال بعد ساعات العمل","en":"Send after hours"}],
-   "a":1,
-   "w":{"ar":"حماية النقل وتقييد المستلمين جزء من السرية.","en":"Protecting transmission and limiting recipients are part of confidentiality."},
-   "x":[{"ar":"خطر","en":"A risk"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يغيّر شيئًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"أي مما يلي يمثل شكًا مهنيًا مناسبًا في تقدير محاسبي؟","en":"Which shows appropriate professional scepticism about an accounting estimate?"},
-   "o":[{"ar":"قبول التقدير لأن الإدارة خبيرة","en":"Accepting the estimate because management is expert"},
-        {"ar":"فحص الافتراضات والبيانات البديلة والتحقق من الاتساق","en":"Testing assumptions, alternative data and consistency"},
-        {"ar":"رفض التقدير دائمًا","en":"Always rejecting the estimate"},
-        {"ar":"تأجيل الفحص","en":"Deferring the test"}],
-   "a":1,
-   "w":{"ar":"الشك المهني يفحص الافتراضات ويطلب دليلًا بديلًا.","en":"Scepticism tests assumptions and seeks corroborating evidence."},
-   "x":[{"ar":"يفقد الشك","en":"Loses scepticism"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"ليس شكًا"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي يحدد كفاية الدليل؟","en":"What determines whether evidence is sufficient?"},
-   "o":[{"ar":"حجم الملف","en":"File size"},
-        {"ar":"كميته ونوعيته وملاءمته للسؤال المطروح وموثوقيته","en":"Its quantity, quality, relevance to the question and reliability"},
-        {"ar":"عدد المراجعين","en":"Number of auditors"},
-        {"ar":"موافقة الإدارة","en":"Management agreement"}],
-   "a":1,
-   "w":{"ar":"الكفاية تجمع الكم والنوع والملاءمة والموثوقية.","en":"Sufficiency combines quantity, quality, relevance and reliability."},
-   "x":[{"ar":"شكل","en":"Form"},{"ar":"","en":""},
-        {"ar":"لا علاقة","en":"Unrelated"},{"ar":"لا علاقة","en":"Unrelated"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما التصرف عند طلب جهة خارجية معلومات عن منشأة العميل؟","en":"What is the response to an external party requesting information about the client?"},
-   "o":[{"ar":"المشاركة بحرية","en":"Share freely"},
-        {"ar":"الامتناع إلا بإذن مناسب أو التزام قانوني","en":"Decline without appropriate permission or legal obligation"},
-        {"ar":"المشاركة بعد الحذف الجزئي","en":"Share with partial redaction"},
-        {"ar":"تحويل الطلب للإدارة بلا إبلاغ","en":"Forward without telling anyone"}],
-   "a":1,
-   "w":{"ar":"السرية تمنع المشاركة بلا إذن أو التزام قانوني.","en":"Confidentiality bars sharing without permission or legal duty."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Insufficient"},{"ar":"لا يحل"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"كيف تُقاس كفاءة الوظيفة ككل؟","en":"How is the function’s overall competence measured?"},
-   "o":[{"ar":"بعدد الموظفين","en":"By headcount"},
-        {"ar":"بمطابقة المهارات المطلوبة مع المتاحة وبنتائج الجودة والأداء","en":"By matching required to available skills and by quality and performance results"},
-        {"ar":"بالميزانية","en":"By budget"},
-        {"ar":"بعدد المهام","en":"By engagement count"}],
-   "a":1,
-   "w":{"ar":"الكفاءة تُقاس بفجوة المهارات وبنتائج الجودة والأداء.","en":"Competence is measured by the skills gap and by quality and performance results."},
-   "x":[{"ar":"ليس مقياسًا","en":"Not a measure"},{"ar":"","en":""},
-        {"ar":"ليس مقياسًا","en":"Not a measure"},{"ar":"مخرج"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي يخالف العناية الواجبة في إدارة المهمة؟","en":"What breaches due care in managing an engagement?"},
-   "o":[{"ar":"تخطيط الوقت","en":"Planning time"},
-        {"ar":"قبول مهمة بموارد غير كافية وموعد غير واقعي","en":"Accepting an engagement with insufficient resources and an unrealistic deadline"},
-        {"ar":"الإشراف على الفريق","en":"Supervising the team"},
-        {"ar":"توثيق العمل","en":"Documenting work"}],
-   "a":1,
-   "w":{"ar":"قبول مهمة بلا موارد كافية يخالف العناية الواجبة.","en":"Accepting work without adequate resources breaches due care."},
-   "x":[{"ar":"سليم","en":"Sound"},{"ar":"","en":""},
-        {"ar":"سليم","en":"Sound"},{"ar":"سليم","en":"Sound"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما المطلوب عند الاستعانة بمترجم أو مساعد خارجي لمهمة سرية؟","en":"What is required when using an outside translator or assistant on confidential work?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"اتفاق سرية وتقييد الوصول والإشراف على العمل","en":"A confidentiality agreement, restricted access and supervision of the work"},
-        {"ar":"إخفاء اسم المنشأة","en":"Hide the organization’s name"},
-        {"ar":"تأجيل العمل","en":"Defer the work"}],
-   "a":1,
-   "w":{"ar":"الأطراف المساندة تحتاج اتفاق سرية وتقييد وصول وإشرافًا.","en":"Support parties need a confidentiality agreement, restricted access and supervision."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Insufficient"},{"ar":"ليس حلًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"أي مما يلي يعد استجابة صحيحة لفجوة مهارة تحليلات في الفريق؟","en":"Which is a correct response to an analytics skills gap?"},
-   "o":[{"ar":"تجاهل التحليلات","en":"Ignore analytics"},
-        {"ar":"تدريب الفريق أو الاستعانة بخبير مع إشراف داخلي","en":"Train the team or bring an expert with internal supervision"},
-        {"ar":"الاعتماد على الإدارة","en":"Rely on management"},
-        {"ar":"تأجيل كل المهام","en":"Defer all engagements"}],
-   "a":1,
-   "w":{"ar":"الفجوة تُعالج بالتدريب أو الخبير، لا بالتجاهل أو التأجيل الشامل.","en":"The gap is closed by training or an expert, not by ignoring or deferring."},
-   "x":[{"ar":"يفقد التغطية","en":"Loses coverage"},{"ar":"","en":""},
-        {"ar":"يفقد الاستقلال","en":"Loses independence"},{"ar":"مبالغة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الذي يجب فعله عند استخدام بيانات حساسة في تحليلات؟","en":"What should be done when using sensitive data for analytics?"},
-   "o":[{"ar":"نسخها على جهاز شخصي","en":"Copy it to a personal device"},
-        {"ar":"تقييد الوصول وإخفاء الهوية عند الإمكان وتوثيق الاستخدام","en":"Restrict access, anonymise where possible and document the use"},
-        {"ar":"مشاركتها مع الفريق كله","en":"Share with the whole team"},
-        {"ar":"إرسالها للخارج","en":"Send it outside"}],
-   "a":1,
-   "w":{"ar":"الحد الأدنى من البيانات وتقييد الوصول والتوثيق هي الممارسة الصحيحة.","en":"Data minimisation, restricted access and documentation are correct practice."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"خطر","en":"A risk"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما الفرق بين الكفاءة والعناية الواجبة؟","en":"What is the difference between competency and due professional care?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"الكفاءة ما تعرفه وتستطيعه، والعناية كيف تؤدي العمل بجدية ويقظة","en":"Competency is what you know and can do; due care is how diligently and vigilantly you do it"},
-        {"ar":"العناية للمديرين فقط","en":"Due care applies only to managers"},
-        {"ar":"الكفاءة للخبراء فقط","en":"Competency applies only to experts"}],
-   "a":1,
-   "w":{"ar":"الكفاءة قدرة، والعناية سلوك أداء؛ كلتاهما مطلوبة.","en":"Competency is capability; due care is conduct. Both are required."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"للجميع","en":"For everyone"},{"ar":"للجميع"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"ما التصرف عند طلب الإدارة تسريع المهمة بما يقلل الأدلة؟","en":"What is the response when management asks to speed up the work by cutting evidence?"},
-   "o":[{"ar":"الموافقة","en":"Agree"},
-        {"ar":"رفض تقليل الأدلة؛ ويُعاد تقدير النطاق والموعد مع الإبلاغ","en":"Refuse cutting evidence; re-plan scope and timing and report"},
-        {"ar":"تقليل العينة بلا توثيق","en":"Cut the sample undocumented"},
-        {"ar":"تأجيل التقرير"}],
-   "a":1,
-   "w":{"ar":"كفاية الدليل غير قابلة للتنازل، والموعد يُدار بالتخطيط والإبلاغ.","en":"Evidence sufficiency is not negotiable; timing is managed by planning and reporting."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-05","d":{"ar":"الكفاءة والعناية المهنية الواجبة والسرية","en":"Competency, due professional care and confidentiality"},
-   "q":{"ar":"أي مما يلي يعد مؤشرًا على كفاءة عالية في الوظيفة؟","en":"Which indicates high functional competency?"},
-   "o":[{"ar":"كثرة العمل المتأخر","en":"Frequent late work"},
-        {"ar":"نتائج جودة متسقة وقدرة على تغطية موضوعات متنوعة بدعم مناسب","en":"Consistent quality results and the ability to cover varied topics with appropriate support"},
-        {"ar":"قلة التدريب","en":"Little training"},
-        {"ar":"الاعتماد على خبير دائمًا","en":"Always relying on an expert"}],
-   "a":1,
-   "w":{"ar":"الكفاءة تظهر في اتساق الجودة والقدرة على التنوع بدعم مناسب.","en":"Competence shows in consistent quality and varied coverage with appropriate support."},
-   "x":[{"ar":"مؤشر سلبي","en":"A negative signal"},{"ar":"","en":""},
-        {"ar":"سلبي","en":"Negative"},{"ar":"ليس مؤشرًا"}],
-   "lv":2,"df":"medium","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما معنى الكفاءة في المعايير؟",
+    "en": "What does competency mean under the Standards?"
+   },
+   "o": [
+    {
+     "ar": "الحصول على شهادة CIA",
+     "en": "Holding the CIA designation"
+    },
+    {
+     "ar": "امتلاك المعرفة والمهارات اللازمة لأداء المسؤوليات الموكلة",
+     "en": "Possessing the knowledge and skills needed to perform assigned responsibilities"
+    },
+    {
+     "ar": "سنوات الخبرة فقط",
+     "en": "Years of experience alone"
+    },
+    {
+     "ar": "إتمام التدريب السنوي",
+     "en": "Completing annual training"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة هي ملاءمة المعرفة والمهارات للمسؤولية الموكلة، والشهادة والتدريب وسيلتان لا تعريف.",
+    "en": "Competency is the fit of knowledge and skills to the assigned work; certification and training are means, not the definition."
+   },
+   "x": [
+    {
+     "ar": "وسيلة لا تعريف",
+     "en": "A means, not the definition"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخبرة لا تكفي",
+     "en": "Experience alone is not enough"
+    },
+    {
+     "ar": "وسيلة",
+     "en": "A means"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "المراجع مكلّف بمهمة في مجال لا يعرفه. ما الإجراء الصحيح؟",
+    "en": "An auditor is assigned work in a field they do not know. What is the right action?"
+   },
+   "o": [
+    {
+     "ar": "التنفيذ والتعلّم أثناء العمل",
+     "en": "Proceed and learn on the job"
+    },
+    {
+     "ar": "إبلاغ CAE والحصول على تدريب أو خبير أو إعادة توزيع المهمة",
+     "en": "Inform the CAE and get training, an expert, or reassignment"
+    },
+    {
+     "ar": "رفض المهمة نهائيًا",
+     "en": "Refuse the engagement outright"
+    },
+    {
+     "ar": "الاعتماد على الإدارة",
+     "en": "Rely on management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة شرط مسبق؛ تُعالج بالتدريب أو الخبير أو إعادة التوزيع، لا بالتجربة على العمل.",
+    "en": "Competency is a precondition, met by training, an expert or reassignment, not by on-the-job experiment."
+   },
+   "x": [
+    {
+     "ar": "مخاطرة غير مبررة",
+     "en": "Unjustified risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "يفقد الاستقلال",
+     "en": "Loses independence"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما مضمون العناية المهنية الواجبة؟",
+    "en": "What does due professional care require?"
+   },
+   "o": [
+    {
+     "ar": "ضمان عدم وجود أخطاء",
+     "en": "Guaranteeing no errors"
+    },
+    {
+     "ar": "بذل العناية التي يبذلها مراجع حكيم مماثل في الظروف نفسها",
+     "en": "The care a prudent, competent auditor would exercise in the same circumstances"
+    },
+    {
+     "ar": "إنهاء المهمة بسرعة",
+     "en": "Finishing quickly"
+    },
+    {
+     "ar": "اتباع تعليمات الإدارة",
+     "en": "Following management instructions"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العناية الواجبة معيار سلوك مهني لا ضمان نتيجة، ويُقاس بالحكيم المماثل.",
+    "en": "Due care is a standard of conduct, not a guarantee, measured against a prudent peer."
+   },
+   "x": [
+    {
+     "ar": "لا ضمان",
+     "en": "No guarantee"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست عناية",
+     "en": "Speed is not care"
+    },
+    {
+     "ar": "ليس مطلوبًا"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي لا تدخل في العناية الواجبة؟",
+    "en": "What is not part of due professional care?"
+   },
+   "o": [
+    {
+     "ar": "تقييم المخاطر وتخطيط العمل",
+     "en": "Assessing risk and planning the work"
+    },
+    {
+     "ar": "ضمان أن جميع المخالفات مكتشفة",
+     "en": "Guaranteeing that every violation is detected"
+    },
+    {
+     "ar": "استخدام أدلة كافية",
+     "en": "Using sufficient evidence"
+    },
+    {
+     "ar": "الإشراف ومراجعة العمل",
+     "en": "Supervision and review"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العناية الواجبة لا تصل إلى ضمان اكتشاف كل مخالفة؛ الامتحان يميز بين العناية والضمان.",
+    "en": "Due care does not guarantee detecting every violation; the exam tests this distinction."
+   },
+   "x": [
+    {
+     "ar": "داخل العناية",
+     "en": "Part of care"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "داخل العناية",
+     "en": "Part of care"
+    },
+    {
+     "ar": "داخل العناية",
+     "en": "Part of care"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "متى يُطلب خبير خارجي في مهمة؟",
+    "en": "When is an external expert needed on an engagement?"
+   },
+   "o": [
+    {
+     "ar": "عندما تكون المهمة كبيرة",
+     "en": "When the engagement is large"
+    },
+    {
+     "ar": "عندما تتطلب المهمة مهارة تخصصية غير متوفرة في الفريق",
+     "en": "When the work needs specialist skill not available in the team"
+    },
+    {
+     "ar": "عندما يطلب مالك العملية",
+     "en": "When the process owner asks"
+    },
+    {
+     "ar": "عندما يقل الوقت",
+     "en": "When time is short"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحاجة إلى تخصص غير متوفر هي المعيار، لا الحجم أو الطلب أو الوقت.",
+    "en": "A missing specialist skill is the test, not size, request or time."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس معيارًا",
+     "en": "Size is not the test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطلب لا يكفي",
+     "en": "A request is not enough"
+    },
+    {
+     "ar": "الوقت ليس معيارًا",
+     "en": "Time is not the test"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "من يبقى مسؤولًا عن جودة المهمة عند استخدام خبير؟",
+    "en": "Who remains responsible for engagement quality when an expert is used?"
+   },
+   "o": [
+    {
+     "ar": "الخبير",
+     "en": "The expert"
+    },
+    {
+     "ar": "المراجعة الداخلية",
+     "en": "Internal audit"
+    },
+    {
+     "ar": "الإدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخبير يضيف مهارة، والمسؤولية عن الجودة والاستنتاج تبقى للوظيفة.",
+    "en": "The expert adds skill; responsibility for quality and conclusion stays with the function."
+   },
+   "x": [
+    {
+     "ar": "مسؤول عن تخصصه فقط",
+     "en": "Responsible only for their specialty"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما المطلوب قبل الاعتماد على عمل خبير؟",
+    "en": "What is required before relying on an expert’s work?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "تقييم كفايته وموضوعيته وملاءمة عمله وتوثيق ذلك",
+     "en": "Assess competence, objectivity and adequacy of the work and document it"
+    },
+    {
+     "ar": "موافقته الشفهية",
+     "en": "Their oral agreement"
+    },
+    {
+     "ar": "دفع أتعابه",
+     "en": "Paying the fee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد قرار مهني يحتاج تقييمًا وتوثيقًا.",
+    "en": "Reliance is a professional judgment needing assessment and documentation."
+   },
+   "x": [
+    {
+     "ar": "مطلوب تقييم",
+     "en": "Assessment required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "Unrelated"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما المضمون العملي للسرية؟",
+    "en": "What is the practical meaning of confidentiality?"
+   },
+   "o": [
+    {
+     "ar": "عدم مشاركة المعلومات خارج الوظيفة أبدًا",
+     "en": "Never sharing information outside the function"
+    },
+    {
+     "ar": "حماية المعلومات واستخدامها بما يتوافق مع المسؤولية والقانون وسياسة المنشأة",
+     "en": "Protecting information and using it consistently with responsibility, law and policy"
+    },
+    {
+     "ar": "إخفاء المعلومات عن المجلس",
+     "en": "Withholding information from the board"
+    },
+    {
+     "ar": "تشفير كل شيء",
+     "en": "Encrypting everything"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية ليست صمتًا مطلقًا، بل استخدامًا مصرّحًا وحمايةً للمعلومات.",
+    "en": "Confidentiality is authorised use and protection, not absolute silence."
+   },
+   "x": [
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "وسيلة تقنية فقط",
+     "en": "A technical means only"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "طلب المدير المالي نسخة من أوراق عمل مهمة سرية جارية. القرار؟",
+    "en": "The CFO asks for a copy of workpapers from a confidential live engagement. The decision?"
+   },
+   "o": [
+    {
+     "ar": "التسليم",
+     "en": "Hand them over"
+    },
+    {
+     "ar": "تقييم الصلاحية والسياسة والموافقة المناسبة قبل أي مشاركة",
+     "en": "Assess authority, policy and appropriate approval before any sharing"
+    },
+    {
+     "ar": "التسليم بعد حذف الاسم",
+     "en": "Hand over with names removed"
+    },
+    {
+     "ar": "التسليم للمدير التنفيذي فقط",
+     "en": "Hand them to the CEO only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشاركة تحتاج صلاحية وسياسة وموافقة، لا مجرد طلب إداري.",
+    "en": "Sharing requires authority, policy and approval, not merely a management request."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يحمي",
+     "en": "Does not protect"
+    },
+    {
+     "ar": "لا يغيّر الأساس"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "كيف تُخطَّط الكفاءة على مستوى الوظيفة؟",
+    "en": "How is competency planned at function level?"
+   },
+   "o": [
+    {
+     "ar": "بالتوظيف العشوائي",
+     "en": "By ad hoc hiring"
+    },
+    {
+     "ar": "بإطار كفاءات ومصفوفة مهارات وخطة تطوير وسنة خلافة",
+     "en": "A competency framework, skills matrix, development plan and succession"
+    },
+    {
+     "ar": "بعدد الشهادات فقط",
+     "en": "By counting certifications"
+    },
+    {
+     "ar": "بتقليل المهام",
+     "en": "By cutting engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط يبدأ من إطار الكفاءات ومصفوفة المهارات وخطة التطوير والخلافة.",
+    "en": "Planning starts from a competency framework, skills matrix, development plan and succession."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مؤشر جزئي",
+     "en": "A partial indicator"
+    },
+    {
+     "ar": "لا يبني كفاءة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي يجب فعله عند اكتشاف نقص كفاءة داخل الفريق أثناء المهمة؟",
+    "en": "What should be done on discovering a capability gap in the team mid-engagement?"
+   },
+   "o": [
+    {
+     "ar": "الاستمرار بلا معالجة",
+     "en": "Continue without action"
+    },
+    {
+     "ar": "إبلاغ المشرف وإعادة توزيع العمل أو توفير تدريب أو خبير",
+     "en": "Inform the supervisor and reassign work or provide training or an expert"
+    },
+    {
+     "ar": "إخفاء النقص",
+     "en": "Hide the gap"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إدارة الكفاءة مستمرة وتُعالج بإعادة التوزيع أو الدعم.",
+    "en": "Competency management is continuous, handled by reassignment or support."
+   },
+   "x": [
+    {
+     "ar": "يخالف العناية",
+     "en": "Breaches due care"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "أي مما يلي يعتبر استخدامًا غير مصرح به للمعلومات؟",
+    "en": "Which is unauthorised use of information?"
+   },
+   "o": [
+    {
+     "ar": "استخدام بيانات مهمة سابقة لتحليل مخاطر جديدة بموافقة",
+     "en": "Using prior engagement data for a new risk analysis with approval"
+    },
+    {
+     "ar": "استخدام بيانات المنشأة لتحقيق شخصي",
+     "en": "Using organizational data for personal gain"
+    },
+    {
+     "ar": "مشاركة نتائج مع المراجع الخارجي وفق سياسة",
+     "en": "Sharing results with the external auditor under policy"
+    },
+    {
+     "ar": "حفظ أوراق العمل",
+     "en": "Storing workpapers"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستخدام الشخصي للمعلومات مخالفة سرية وأمانة.",
+    "en": "Personal use of information breaches confidentiality and integrity."
+   },
+   "x": [
+    {
+     "ar": "مصرح به",
+     "en": "Authorised"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مصرح به",
+     "en": "Authorised"
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما المطلوب في سياسة الاحتفاظ بأوراق العمل؟",
+    "en": "What is required of a workpaper retention policy?"
+   },
+   "o": [
+    {
+     "ar": "حذف الأوراق بعد التقرير",
+     "en": "Delete after the report"
+    },
+    {
+     "ar": "مدة احتفاظ وضوابط وصول ونسخ احتياطي وحماية",
+     "en": "Retention periods, access controls, backups and protection"
+    },
+    {
+     "ar": "الاحتفاظ بلا ضوابط وصول",
+     "en": "Retain with no access controls"
+    },
+    {
+     "ar": "الاحتفاظ الورقي فقط",
+     "en": "Paper only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السياسة تحدد المدة والوصول والحماية والنسخ الاحتياطي.",
+    "en": "The policy sets retention, access, protection and backup."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر تسريب",
+     "en": "Leakage risk"
+    },
+    {
+     "ar": "غير عملي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه التطوير المهني المستمر في المعايير؟",
+    "en": "What does continuing professional development require?"
+   },
+   "o": [
+    {
+     "ar": "دورة سنوية واحدة",
+     "en": "One annual course"
+    },
+    {
+     "ar": "تعلّم مستمر يحفظ الكفاءة ويواكب التغيرات",
+     "en": "Continuous learning that maintains competence and keeps pace with change"
+    },
+    {
+     "ar": "قراءة التقارير",
+     "en": "Reading reports"
+    },
+    {
+     "ar": "لا شيء محدد",
+     "en": "Nothing specific"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير تطلب تطويرًا مستمرًا يحفظ الكفاءة مع تغيّر البيئة.",
+    "en": "The Standards require continuous development maintaining competence as the environment changes."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "المراجع استخدم برنامجًا للتحليلات بلا تدريب ونتجت نتائج غير دقيقة. ما الخطأ الأساسي؟",
+    "en": "An auditor used analytics software without training and produced inaccurate results. What is the core failure?"
+   },
+   "o": [
+    {
+     "ar": "البرنامج سيئ",
+     "en": "Bad software"
+    },
+    {
+     "ar": "نقص الكفاءة والعناية في استخدام الأداة",
+     "en": "A competency and due care gap in using the tool"
+    },
+    {
+     "ar": "الإدارة مسؤولة",
+     "en": "Management is responsible"
+    },
+    {
+     "ar": "قلة الوقت",
+     "en": "Lack of time"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأداة بلا كفاءة تُنتج خطأً؛ المسؤولية عن الكفاءة والعناية للمراجع.",
+    "en": "A tool without competence produces error; competence and care are the auditor’s responsibility."
+   },
+   "x": [
+    {
+     "ar": "ليست السبب",
+     "en": "Not the cause"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "عَرَض"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما المطلوب عند نقل معلومات سرية عبر البريد الإلكتروني؟",
+    "en": "What is required when sending confidential information by email?"
+   },
+   "o": [
+    {
+     "ar": "الإرسال بلا ضوابط",
+     "en": "Send freely"
+    },
+    {
+     "ar": "استخدام وسائل محمية وتقييد المستلمين وفق السياسة",
+     "en": "Use protected channels and restrict recipients under policy"
+    },
+    {
+     "ar": "الإرسال من حساب شخصي",
+     "en": "Send from a personal account"
+    },
+    {
+     "ar": "الإرسال بعد ساعات العمل",
+     "en": "Send after hours"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "حماية النقل وتقييد المستلمين جزء من السرية.",
+    "en": "Protecting transmission and limiting recipients are part of confidentiality."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "A risk"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يغيّر شيئًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل شكًا مهنيًا مناسبًا في تقدير محاسبي؟",
+    "en": "Which shows appropriate professional scepticism about an accounting estimate?"
+   },
+   "o": [
+    {
+     "ar": "قبول التقدير لأن الإدارة خبيرة",
+     "en": "Accepting the estimate because management is expert"
+    },
+    {
+     "ar": "فحص الافتراضات والبيانات البديلة والتحقق من الاتساق",
+     "en": "Testing assumptions, alternative data and consistency"
+    },
+    {
+     "ar": "رفض التقدير دائمًا",
+     "en": "Always rejecting the estimate"
+    },
+    {
+     "ar": "تأجيل الفحص",
+     "en": "Deferring the test"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشك المهني يفحص الافتراضات ويطلب دليلًا بديلًا.",
+    "en": "Scepticism tests assumptions and seeks corroborating evidence."
+   },
+   "x": [
+    {
+     "ar": "يفقد الشك",
+     "en": "Loses scepticism"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "ليس شكًا"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي يحدد كفاية الدليل؟",
+    "en": "What determines whether evidence is sufficient?"
+   },
+   "o": [
+    {
+     "ar": "حجم الملف",
+     "en": "File size"
+    },
+    {
+     "ar": "كميته ونوعيته وملاءمته للسؤال المطروح وموثوقيته",
+     "en": "Its quantity, quality, relevance to the question and reliability"
+    },
+    {
+     "ar": "عدد المراجعين",
+     "en": "Number of auditors"
+    },
+    {
+     "ar": "موافقة الإدارة",
+     "en": "Management agreement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تجمع الكم والنوع والملاءمة والموثوقية.",
+    "en": "Sufficiency combines quantity, quality, relevance and reliability."
+   },
+   "x": [
+    {
+     "ar": "شكل",
+     "en": "Form"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "Unrelated"
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "Unrelated"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما التصرف عند طلب جهة خارجية معلومات عن منشأة العميل؟",
+    "en": "What is the response to an external party requesting information about the client?"
+   },
+   "o": [
+    {
+     "ar": "المشاركة بحرية",
+     "en": "Share freely"
+    },
+    {
+     "ar": "الامتناع إلا بإذن مناسب أو التزام قانوني",
+     "en": "Decline without appropriate permission or legal obligation"
+    },
+    {
+     "ar": "المشاركة بعد الحذف الجزئي",
+     "en": "Share with partial redaction"
+    },
+    {
+     "ar": "تحويل الطلب للإدارة بلا إبلاغ",
+     "en": "Forward without telling anyone"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تمنع المشاركة بلا إذن أو التزام قانوني.",
+    "en": "Confidentiality bars sharing without permission or legal duty."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "كيف تُقاس كفاءة الوظيفة ككل؟",
+    "en": "How is the function’s overall competence measured?"
+   },
+   "o": [
+    {
+     "ar": "بعدد الموظفين",
+     "en": "By headcount"
+    },
+    {
+     "ar": "بمطابقة المهارات المطلوبة مع المتاحة وبنتائج الجودة والأداء",
+     "en": "By matching required to available skills and by quality and performance results"
+    },
+    {
+     "ar": "بالميزانية",
+     "en": "By budget"
+    },
+    {
+     "ar": "بعدد المهام",
+     "en": "By engagement count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة تُقاس بفجوة المهارات وبنتائج الجودة والأداء.",
+    "en": "Competence is measured by the skills gap and by quality and performance results."
+   },
+   "x": [
+    {
+     "ar": "ليس مقياسًا",
+     "en": "Not a measure"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مقياسًا",
+     "en": "Not a measure"
+    },
+    {
+     "ar": "مخرج"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي يخالف العناية الواجبة في إدارة المهمة؟",
+    "en": "What breaches due care in managing an engagement?"
+   },
+   "o": [
+    {
+     "ar": "تخطيط الوقت",
+     "en": "Planning time"
+    },
+    {
+     "ar": "قبول مهمة بموارد غير كافية وموعد غير واقعي",
+     "en": "Accepting an engagement with insufficient resources and an unrealistic deadline"
+    },
+    {
+     "ar": "الإشراف على الفريق",
+     "en": "Supervising the team"
+    },
+    {
+     "ar": "توثيق العمل",
+     "en": "Documenting work"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قبول مهمة بلا موارد كافية يخالف العناية الواجبة.",
+    "en": "Accepting work without adequate resources breaches due care."
+   },
+   "x": [
+    {
+     "ar": "سليم",
+     "en": "Sound"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سليم",
+     "en": "Sound"
+    },
+    {
+     "ar": "سليم",
+     "en": "Sound"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما المطلوب عند الاستعانة بمترجم أو مساعد خارجي لمهمة سرية؟",
+    "en": "What is required when using an outside translator or assistant on confidential work?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "اتفاق سرية وتقييد الوصول والإشراف على العمل",
+     "en": "A confidentiality agreement, restricted access and supervision of the work"
+    },
+    {
+     "ar": "إخفاء اسم المنشأة",
+     "en": "Hide the organization’s name"
+    },
+    {
+     "ar": "تأجيل العمل",
+     "en": "Defer the work"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأطراف المساندة تحتاج اتفاق سرية وتقييد وصول وإشرافًا.",
+    "en": "Support parties need a confidentiality agreement, restricted access and supervision."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "ليس حلًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد استجابة صحيحة لفجوة مهارة تحليلات في الفريق؟",
+    "en": "Which is a correct response to an analytics skills gap?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل التحليلات",
+     "en": "Ignore analytics"
+    },
+    {
+     "ar": "تدريب الفريق أو الاستعانة بخبير مع إشراف داخلي",
+     "en": "Train the team or bring an expert with internal supervision"
+    },
+    {
+     "ar": "الاعتماد على الإدارة",
+     "en": "Rely on management"
+    },
+    {
+     "ar": "تأجيل كل المهام",
+     "en": "Defer all engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة تُعالج بالتدريب أو الخبير، لا بالتجاهل أو التأجيل الشامل.",
+    "en": "The gap is closed by training or an expert, not by ignoring or deferring."
+   },
+   "x": [
+    {
+     "ar": "يفقد التغطية",
+     "en": "Loses coverage"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يفقد الاستقلال",
+     "en": "Loses independence"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الذي يجب فعله عند استخدام بيانات حساسة في تحليلات؟",
+    "en": "What should be done when using sensitive data for analytics?"
+   },
+   "o": [
+    {
+     "ar": "نسخها على جهاز شخصي",
+     "en": "Copy it to a personal device"
+    },
+    {
+     "ar": "تقييد الوصول وإخفاء الهوية عند الإمكان وتوثيق الاستخدام",
+     "en": "Restrict access, anonymise where possible and document the use"
+    },
+    {
+     "ar": "مشاركتها مع الفريق كله",
+     "en": "Share with the whole team"
+    },
+    {
+     "ar": "إرسالها للخارج",
+     "en": "Send it outside"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحد الأدنى من البيانات وتقييد الوصول والتوثيق هي الممارسة الصحيحة.",
+    "en": "Data minimisation, restricted access and documentation are correct practice."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "A risk"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما الفرق بين الكفاءة والعناية الواجبة؟",
+    "en": "What is the difference between competency and due professional care?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الكفاءة ما تعرفه وتستطيعه، والعناية كيف تؤدي العمل بجدية ويقظة",
+     "en": "Competency is what you know and can do; due care is how diligently and vigilantly you do it"
+    },
+    {
+     "ar": "العناية للمديرين فقط",
+     "en": "Due care applies only to managers"
+    },
+    {
+     "ar": "الكفاءة للخبراء فقط",
+     "en": "Competency applies only to experts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة قدرة، والعناية سلوك أداء؛ كلتاهما مطلوبة.",
+    "en": "Competency is capability; due care is conduct. Both are required."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "للجميع",
+     "en": "For everyone"
+    },
+    {
+     "ar": "للجميع"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "ما التصرف عند طلب الإدارة تسريع المهمة بما يقلل الأدلة؟",
+    "en": "What is the response when management asks to speed up the work by cutting evidence?"
+   },
+   "o": [
+    {
+     "ar": "الموافقة",
+     "en": "Agree"
+    },
+    {
+     "ar": "رفض تقليل الأدلة؛ ويُعاد تقدير النطاق والموعد مع الإبلاغ",
+     "en": "Refuse cutting evidence; re-plan scope and timing and report"
+    },
+    {
+     "ar": "تقليل العينة بلا توثيق",
+     "en": "Cut the sample undocumented"
+    },
+    {
+     "ar": "تأجيل التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "كفاية الدليل غير قابلة للتنازل، والموعد يُدار بالتخطيط والإبلاغ.",
+    "en": "Evidence sufficiency is not negotiable; timing is managed by planning and reporting."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد مؤشرًا على كفاءة عالية في الوظيفة؟",
+    "en": "Which indicates high functional competency?"
+   },
+   "o": [
+    {
+     "ar": "كثرة العمل المتأخر",
+     "en": "Frequent late work"
+    },
+    {
+     "ar": "نتائج جودة متسقة وقدرة على تغطية موضوعات متنوعة بدعم مناسب",
+     "en": "Consistent quality results and the ability to cover varied topics with appropriate support"
+    },
+    {
+     "ar": "قلة التدريب",
+     "en": "Little training"
+    },
+    {
+     "ar": "الاعتماد على خبير دائمًا",
+     "en": "Always relying on an expert"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة تظهر في اتساق الجودة والقدرة على التنوع بدعم مناسب.",
+    "en": "Competence shows in consistent quality and varied coverage with appropriate support."
+   },
+   "x": [
+    {
+     "ar": "مؤشر سلبي",
+     "en": "A negative signal"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سلبي",
+     "en": "Negative"
+    },
+    {
+     "ar": "ليس مؤشرًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

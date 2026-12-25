@@ -1,0 +1,1410 @@
+{
+ "topic": "c3-01",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المسؤولية النهائية عن العمل المنفَّذ بواسطة مقدم خدمة خارجي؟",
+    "en": "Who holds ultimate responsibility for work performed by an external provider?"
+   },
+   "o": [
+    {
+     "ar": "مقدم الخدمة",
+     "en": "The provider"
+    },
+    {
+     "ar": "رئيس المراجعة الداخلية التنفيذي",
+     "en": "The chief audit executive"
+    },
+    {
+     "ar": "الإدارة التنفيذية",
+     "en": "Executive management"
+    },
+    {
+     "ar": "المجلس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعانة بمصدر خارجي لا تنقل المسؤولية عن رئيس المراجعة الداخلية التنفيذي.",
+    "en": "Outsourcing does not transfer the CAE’s responsibility."
+   },
+   "x": [
+    {
+     "ar": "منفّذ لا مسؤول",
+     "en": "Performer, not owner"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مستفيد",
+     "en": "Beneficiary"
+    },
+    {
+     "ar": "يشرف"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "قبل التعاقد مع مقدم خدمة خارجي، ما الذي يجب تقييمه؟",
+    "en": "Before engaging an external provider, what must be evaluated?"
+   },
+   "o": [
+    {
+     "ar": "السعر فقط",
+     "en": "Price only"
+    },
+    {
+     "ar": "الكفاءة والاستقلال والموضوعية والسمعة والقدرة",
+     "en": "Competence, independence, objectivity, reputation and capacity"
+    },
+    {
+     "ar": "حجم الشركة",
+     "en": "Company size"
+    },
+    {
+     "ar": "الموقع الجغرافي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختيار المقدم يقوم على الكفاءة والاستقلال والموضوعية والقدرة.",
+    "en": "Provider selection rests on competence, independence, objectivity and capacity."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عامل ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "عامل ثانوي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه عقد مقدم الخدمة؟",
+    "en": "What should a provider contract include?"
+   },
+   "o": [
+    {
+     "ar": "السعر فقط",
+     "en": "Only price"
+    },
+    {
+     "ar": "النطاق والتسليمات والمعايير والملكية والسرية والمراجعة والأداء",
+     "en": "Scope, deliverables, standards, ownership, confidentiality, review and performance"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "مدة العقد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العقد يحدد النطاق والتسليمات والمعايير والملكية والسرية والأداء.",
+    "en": "The contract sets scope, deliverables, standards, ownership, confidentiality and performance."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "كيف يشرف رئيس المراجعة الداخلية التنفيذي على عمل المقدم؟",
+    "en": "How does the CAE oversee provider work?"
+   },
+   "o": [
+    {
+     "ar": "لا يشرف",
+     "en": "It does not"
+    },
+    {
+     "ar": "بمراجعة الخطط والملفات والتقارير واجتماعات المتابعة",
+     "en": "By reviewing plans, workpapers, reports and holding progress meetings"
+    },
+    {
+     "ar": "بعد التسليم فقط",
+     "en": "Only after delivery"
+    },
+    {
+     "ar": "بالتوقيع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف مستمر عبر الخطط والملفات والتقارير والاجتماعات.",
+    "en": "Oversight is continuous through plans, files, reports and meetings."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الفرق بين الاستعانة الكاملة (outsourcing) والمشاركة (co-sourcing)؟",
+    "en": "How does full outsourcing differ from co-sourcing?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الكاملة تنقل الوظيفة للمقدم، والمشاركة تدمج خبرة خارجية مع فريق داخلي",
+     "en": "Full outsourcing transfers the function; co-sourcing blends external expertise with an internal team"
+    },
+    {
+     "ar": "المشاركة أرخص دائمًا",
+     "en": "Co-sourcing is always cheaper"
+    },
+    {
+     "ar": "الكاملة للمخاطر فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكاملة تنقل الوظيفة، والمشاركة تدمج الخبرة مع الفريق الداخلي.",
+    "en": "Full outsourcing transfers the function; co-sourcing blends expertise with the internal team."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المطلوب من مقدم الخدمة فيما يتعلق بالمعايير؟",
+    "en": "What is required of the provider regarding the Standards?"
+   },
+   "o": [
+    {
+     "ar": "معايير المقدم",
+     "en": "The provider’s own standards"
+    },
+    {
+     "ar": "الالتزام بمعايير المراجعة الداخلية العالمية",
+     "en": "Conformance with the Global Internal Audit Standards"
+    },
+    {
+     "ar": "معايير الجودة فقط",
+     "en": "Quality standards only"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العمل المنفَّذ للمراجعة الداخلية يتبع المعايير العالمية.",
+    "en": "Work performed for internal audit follows the Global Standards."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يحدد جدول أعمال المراجعة الداخلية؟",
+    "en": "What drives the internal audit work schedule?"
+   },
+   "o": [
+    {
+     "ar": "طلبات الإدارة العشوائية",
+     "en": "Ad hoc management requests"
+    },
+    {
+     "ar": "الخطة القائمة على المخاطر والموارد المتاحة",
+     "en": "The risk-based plan and available resources"
+    },
+    {
+     "ar": "التقويم المالي",
+     "en": "The fiscal calendar"
+    },
+    {
+     "ar": "عدد الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجدول يتبع الخطة القائمة على المخاطر وقدرة الموارد.",
+    "en": "Scheduling follows the risk-based plan and resource capacity."
+   },
+   "x": [
+    {
+     "ar": "غير منهجي",
+     "en": "Not systematic"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "توقيت فقط",
+     "en": "Timing only"
+    },
+    {
+     "ar": "عامل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تنسيق العمل مع المراجع الخارجي؟",
+    "en": "What is required when coordinating with the external auditor?"
+   },
+   "o": [
+    {
+     "ar": "لا تنسيق",
+     "en": "No coordination"
+    },
+    {
+     "ar": "تخطيط مشترك لتقليل التكرار مع الحفاظ على الاستقلال",
+     "en": "Joint planning to reduce duplication while preserving independence"
+    },
+    {
+     "ar": "تكرار كل العمل",
+     "en": "Duplicate all work"
+    },
+    {
+     "ar": "تبادل الملفات كاملة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنسيق يقلل التكرار ويحفظ الاستقلال.",
+    "en": "Coordination reduces duplication and preserves independence."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "هدر",
+     "en": "Wasteful"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يجب على رئيس المراجعة الداخلية التنفيذي مراجعته عند الاعتماد على عمل المقدم؟",
+    "en": "What must the CAE review when relying on provider work?"
+   },
+   "o": [
+    {
+     "ar": "السعر",
+     "en": "Price"
+    },
+    {
+     "ar": "كفاية العمل والأدلة والاستنتاجات والالتزام بالمعايير",
+     "en": "Sufficiency of work, evidence, conclusions and conformance"
+    },
+    {
+     "ar": "الموقع",
+     "en": "Location"
+    },
+    {
+     "ar": "الحجم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد يتطلب تقييم كفاية العمل والدليل والاستنتاج والالتزام.",
+    "en": "Reliance needs assessment of sufficiency, evidence, conclusions and conformance."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "كيف يُدار تعارض المصالح مع مقدم الخدمة؟",
+    "en": "How is a conflict of interest with a provider managed?"
+   },
+   "o": [
+    {
+     "ar": "يُتجاهل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "بالكشف والتقييم والضمانات أو استبعاد المقدم",
+     "en": "Disclose, assess, apply safeguards or exclude the provider"
+    },
+    {
+     "ar": "بخفض السعر",
+     "en": "By discounting"
+    },
+    {
+     "ar": "بالتأجيل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تعارض المصالح يُكشف ويُقيَّم ويُدار أو يُستبعد المقدم.",
+    "en": "Conflicts are disclosed, assessed and managed or the provider excluded."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما أهمية قياس أداء مقدم الخدمة؟",
+    "en": "Why measure provider performance?"
+   },
+   "o": [
+    {
+     "ar": "للتقارير",
+     "en": "For reporting"
+    },
+    {
+     "ar": "للتحقق من الالتزام بالجودة والمواعيد ودعم قرار التجديد",
+     "en": "To verify quality and timeliness and support renewal decisions"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To reduce cost"
+    },
+    {
+     "ar": "بلا أهمية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قياس الأداء يتحقق من الجودة والالتزام ويدعم قرار التجديد.",
+    "en": "Performance measurement verifies quality, timeliness and renewal decisions."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المطلوب في توزيع العمل داخل فريق المراجعة؟",
+    "en": "What is required when assigning work within the audit team?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بحسب الكفاءة والخبرة ومتطلبات الاستقلال",
+     "en": "Based on competence, experience and independence requirements"
+    },
+    {
+     "ar": "بالأقدمية",
+     "en": "By seniority"
+    },
+    {
+     "ar": "عشوائيًا",
+     "en": "Randomly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع يتبع الكفاءة والخبرة ومتطلبات الاستقلال.",
+    "en": "Assignment follows competence, experience and independence."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "كيف تُدار ميزانية المراجعة الداخلية؟",
+    "en": "How is the internal audit budget managed?"
+   },
+   "o": [
+    {
+     "ar": "بلا متابعة",
+     "en": "Without tracking"
+    },
+    {
+     "ar": "بمتابعة الساعات والتكاليف وإعادة التوزيع عند الحاجة",
+     "en": "Tracking hours and costs and reallocating as needed"
+    },
+    {
+     "ar": "بالتقدير السنوي فقط",
+     "en": "Annual estimate only"
+    },
+    {
+     "ar": "بقرار الإدارة فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميزانية تُتابع بالساعات والتكاليف وتُعاد توزيعها.",
+    "en": "The budget is tracked by hours and cost and reallocated."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يوثّق في مذكرة التخطيط للمهمة؟",
+    "en": "What is documented in an engagement planning memo?"
+   },
+   "o": [
+    {
+     "ar": "النتائج",
+     "en": "Results"
+    },
+    {
+     "ar": "الأهداف والنطاق والمخاطر والموارد والجدول",
+     "en": "Objectives, scope, risks, resources and schedule"
+    },
+    {
+     "ar": "أسماء الفريق فقط",
+     "en": "Team names only"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مذكرة التخطيط تحدد الأهداف والنطاق والمخاطر والموارد والجدول.",
+    "en": "The planning memo sets objectives, scope, risks, resources and schedule."
+   },
+   "x": [
+    {
+     "ar": "لاحق",
+     "en": "Later"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المطلوب عند نقص الخبرة الداخلية في موضوع متخصص؟",
+    "en": "What is done when internal expertise is lacking on a specialist topic?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الموضوع",
+     "en": "Skip the topic"
+    },
+    {
+     "ar": "الاستعانة بخبير مع تقييم كفاءته واستقلاله",
+     "en": "Use a specialist after assessing competence and independence"
+    },
+    {
+     "ar": "تكليف غير مختص",
+     "en": "Assign anyone"
+    },
+    {
+     "ar": "تأجيل دائم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعانة بخبير تتطلب تقييم الكفاءة والاستقلال.",
+    "en": "Using a specialist requires assessing competence and independence."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "من يملك أوراق العمل التي أعدها مقدم الخدمة؟",
+    "en": "Who owns workpapers produced by the provider?"
+   },
+   "o": [
+    {
+     "ar": "المقدم",
+     "en": "The provider"
+    },
+    {
+     "ar": "المنشأة، بحسب ما ينص عليه العقد",
+     "en": "The organization, as set in the contract"
+    },
+    {
+     "ar": "المراجع الخارجي",
+     "en": "The external auditor"
+    },
+    {
+     "ar": "المجلس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملكية للمنشأة وفق العقد، مع ضمان الوصول للملفات.",
+    "en": "Ownership sits with the organization per contract, with assured file access."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الاستعانة بمصدر خارجي مقبولة تنظيميًا؟",
+    "en": "What makes outsourcing acceptable to regulators?"
+   },
+   "o": [
+    {
+     "ar": "السعر المنخفض",
+     "en": "Low price"
+    },
+    {
+     "ar": "الالتزام بالمتطلبات التنظيمية والإفصاح والإشراف الكافي",
+     "en": "Meeting regulatory requirements, disclosure and adequate oversight"
+    },
+    {
+     "ar": "السرعة",
+     "en": "Speed"
+    },
+    {
+     "ar": "حجم المقدم"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول التنظيمي يعتمد على الالتزام والإفصاح والإشراف.",
+    "en": "Regulatory acceptance depends on compliance, disclosure and oversight."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "كيف يُدار انتقال العمل عند تغيير مقدم الخدمة؟",
+    "en": "How is transition managed when a provider changes?"
+   },
+   "o": [
+    {
+     "ar": "بلا خطة",
+     "en": "Without a plan"
+    },
+    {
+     "ar": "بخطة انتقال تشمل تسليم الملفات والمعرفة والصلاحيات",
+     "en": "A transition plan covering files, knowledge and access handover"
+    },
+    {
+     "ar": "بالبريد",
+     "en": "By email"
+    },
+    {
+     "ar": "بعد انتهاء العقد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانتقال يحتاج خطة تسليم ملفات ومعرفة وصلاحيات.",
+    "en": "Transition needs a plan for files, knowledge and access."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يضمن كفاية الإشراف على المهمة داخل الفريق؟",
+    "en": "What ensures adequate engagement supervision?"
+   },
+   "o": [
+    {
+     "ar": "حضور الجميع",
+     "en": "Everyone attending"
+    },
+    {
+     "ar": "مراجعة المشرف للعمل وتوجيه الفريق وتوثيق المراجعة",
+     "en": "Supervisor review of work, direction of the team and documented review"
+    },
+    {
+     "ar": "التقارير فقط",
+     "en": "Reports only"
+    },
+    {
+     "ar": "الاجتماعات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف يشمل التوجيه والمراجعة والتوثيق.",
+    "en": "Supervision covers direction, review and documentation."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما المطلوب من رئيس المراجعة الداخلية التنفيذي عند الاستعانة بمقدم خدمة لأول مرة؟",
+    "en": "What is required the first time a provider is used?"
+   },
+   "o": [
+    {
+     "ar": "قرار فردي",
+     "en": "A solo decision"
+    },
+    {
+     "ar": "تقييم مبرر وتوثيق وإبلاغ المجلس عند الجوهرية",
+     "en": "Justified assessment, documentation and board communication where material"
+    },
+    {
+     "ar": "إبلاغ الإدارة فقط",
+     "en": "Inform management only"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القرار يحتاج تقييمًا موثقًا وإبلاغًا للمجلس عند الجوهرية.",
+    "en": "The decision needs documented assessment and board communication where material."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يقيّد وصول مقدم الخدمة إلى بيانات المنشأة؟",
+    "en": "What limits provider access to organizational data?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "صلاحيات محددة واتفاقية سرية وسجل وصول",
+     "en": "Defined access rights, confidentiality agreement and access logging"
+    },
+    {
+     "ar": "الثقة",
+     "en": "Trust"
+    },
+    {
+     "ar": "العقد الشفهي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوصول محدود بالصلاحيات والسرية والسجل.",
+    "en": "Access is limited by rights, confidentiality and logging."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخبير (specialist) ومقدم خدمة المراجعة؟",
+    "en": "How does a specialist differ from an audit service provider?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الخبير يقدم معرفة متخصصة، والمقدم ينفّذ عمل مراجعة كامل",
+     "en": "A specialist supplies subject expertise; a provider performs full audit work"
+    },
+    {
+     "ar": "الخبير أرخص",
+     "en": "Specialists are cheaper"
+    },
+    {
+     "ar": "المقدم لا يوثّق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخبير معرفة متخصصة، والمقدم ينفّذ عمل المراجعة.",
+    "en": "A specialist provides expertise; a provider performs the audit work."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "خطأ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "كيف تُضمن جودة عمل المقدم قبل الاعتماد عليه في تقرير؟",
+    "en": "How is provider quality assured before relying on its work?"
+   },
+   "o": [
+    {
+     "ar": "بالثقة",
+     "en": "By trust"
+    },
+    {
+     "ar": "بمراجعة عينة من الملفات والاستنتاجات ومطابقتها للمعايير",
+     "en": "Reviewing a sample of files and conclusions against the Standards"
+    },
+    {
+     "ar": "بالتوقيع",
+     "en": "By signature"
+    },
+    {
+     "ar": "بعد النشر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضمان الجودة يتم بمراجعة عينة من العمل والاستنتاجات.",
+    "en": "Quality assurance reviews a sample of work and conclusions."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "متأخر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يُبلَّغ للمجلس حول الاستعانة بمصادر خارجية؟",
+    "en": "What should the board be told about outsourcing?"
+   },
+   "o": [
+    {
+     "ar": "السعر",
+     "en": "Price"
+    },
+    {
+     "ar": "الأثر على التغطية والاستقلال والمخاطر والموارد",
+     "en": "Effect on coverage, independence, risk and resources"
+    },
+    {
+     "ar": "أسماء الأفراد",
+     "en": "Individual names"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ يركز على التغطية والاستقلال والمخاطر والموارد.",
+    "en": "Reporting focuses on coverage, independence, risk and resources."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الإشراف الكافي» على مقدم خدمة؟",
+    "en": "What does adequate oversight of a provider mean?"
+   },
+   "o": [
+    {
+     "ar": "الاطلاع على التقرير النهائي",
+     "en": "Reading the final report"
+    },
+    {
+     "ar": "متابعة مستمرة للخطة والتنفيذ والجودة والقرارات",
+     "en": "Ongoing involvement in plan, execution, quality and decisions"
+    },
+    {
+     "ar": "توقيع العقد",
+     "en": "Signing the contract"
+    },
+    {
+     "ar": "الدفع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف الكافي متابعة مستمرة لا اطلاع متأخر.",
+    "en": "Adequate oversight is continuous, not after the fact."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-01",
+   "d": {
+    "ar": "إدارة عمليات المراجعة الداخلية ومقدمي الخدمة الخارجيين",
+    "en": "Managing internal audit operations and external providers"
+   },
+   "q": {
+    "ar": "ماذا يحدث إذا لم يستوفِ المقدم معايير الجودة؟",
+    "en": "What if the provider does not meet quality standards?"
+   },
+   "o": [
+    {
+     "ar": "القبول",
+     "en": "Accept it"
+    },
+    {
+     "ar": "التصحيح أو استبدال المقدم مع توثيق الأثر",
+     "en": "Correction or replacement, with documented effect"
+    },
+    {
+     "ar": "إخفاء الأمر",
+     "en": "Conceal it"
+    },
+    {
+     "ar": "الدفع كاملًا"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القصور يُعالج بالتصحيح أو الاستبدال مع توثيق الأثر.",
+    "en": "Shortfalls are corrected or the provider replaced, with documented effect."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

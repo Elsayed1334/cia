@@ -1,312 +1,1573 @@
 {
  "topic": "c1-04",
  "questions": [
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما مضمون مبدأ النزاهة في سلوك المراجع الداخلي؟","en":"What does integrity require of an internal auditor’s conduct?"},
-   "o":[{"ar":"الالتزام برأي الإدارة","en":"Following management’s view"},
-        {"ar":"الصدق والأمانة والاستقامة في العمل والعلاقات والاتصالات","en":"Honesty, fairness and candour in work, relationships and communications"},
-        {"ar":"الحياد التام","en":"Complete neutrality"},
-        {"ar":"الصمت عند الخطأ","en":"Silence about errors"}],
-   "a":1,
-   "w":{"ar":"النزاهة تُبنى على الصدق والاستقامة والصراحة في كل تواصل.","en":"Integrity rests on honesty, fairness and candour in all communication."},
-   "x":[{"ar":"ليس نزاهة","en":"Not integrity"},{"ar":"","en":""},
-        {"ar":"ليس الحياد","en":"Not neutrality"},{"ar":"مخالف","en":"A breach"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يمثل تهديدًا للموضوعية؟","en":"Which is a threat to objectivity?"},
-   "o":[{"ar":"مراجعة إدارة مختلفة","en":"Auditing a different department"},
-        {"ar":"وجود مصلحة مالية في الجهة المراجَعة","en":"A financial interest in the audited entity"},
-        {"ar":"استخدام قوالب موحدة","en":"Using standard templates"},
-        {"ar":"التدريب المستمر","en":"Continuing training"}],
-   "a":1,
-   "w":{"ar":"المصلحة المالية تُدخل المراجع في نتيجة الحكم وتُفقد الموضوعية.","en":"A financial interest puts the auditor inside the outcome and destroys objectivity."},
-   "x":[{"ar":"عادي","en":"Normal"},{"ar":"","en":""},
-        {"ar":"أداة","en":"A tool"},{"ar":"مطلوب","en":"Required"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الإجراء الأول عند وجود تهديد للموضوعية؟","en":"What is the first step when an objectivity threat exists?"},
-   "o":[{"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"تحديد التهديد وتقييم أهميته ثم تطبيق حماية أو التنحي","en":"Identify and assess the threat, then apply safeguards or step aside"},
-        {"ar":"إخفاء المهمة","en":"Hide the engagement"},
-        {"ar":"الاستقالة","en":"Resign"}],
-   "a":1,
-   "w":{"ar":"الترتيب: تحديد وتقييم ثم حماية أو تنحٍّ، مع الإفصاح.","en":"Identify and assess, then safeguard or withdraw, with disclosure."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"ليس الخطوة الأولى","en":"Not the first step"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يُعد حماية مقبولة للموضوعية؟","en":"Which is an acceptable objectivity safeguard?"},
-   "o":[{"ar":"إشراف مراجع آخر على المهمة","en":"Supervision of the engagement by another auditor"},
-        {"ar":"إخفاء العلاقة عن الإدارة","en":"Hiding the relationship from management"},
-        {"ar":"تغيير النتيجة","en":"Changing the conclusion"},
-        {"ar":"تقليل العينة","en":"Reducing the sample"}],
-   "a":0,
-   "w":{"ar":"الإشراف المستقل ومراجعة العمل حماية معترف بها.","en":"Independent supervision and review is a recognised safeguard."},
-   "x":[{"ar":"","en":""},{"ar":"مخالف","en":"A breach"},
-        {"ar":"مخالف","en":"A breach"},{"ar":"لا يحمي","en":"No safeguard"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"المراجع مطلوب منه تقييم نظام صمّمه سابقًا. ما التصنيف؟","en":"The auditor must assess a system they previously designed. How is this classified?"},
-   "o":[{"ar":"لا مشكلة","en":"No issue"},
-        {"ar":"تهديد ناتج عن المراجعة الذاتية يستدعي التنحي أو إشرافًا مستقلًا","en":"A self-review threat requiring withdrawal or independent oversight"},
-        {"ar":"تهديد مالي","en":"A financial threat"},
-        {"ar":"تهديد علاقات","en":"A relationship threat"}],
-   "a":1,
-   "w":{"ar":"مراجعة عمل قام به المراجع نفسه تهديد مراجعة ذاتية.","en":"Assessing one’s own prior work is a self-review threat."},
-   "x":[{"ar":"مشكلة","en":"It is an issue"},{"ar":"","en":""},
-        {"ar":"ليس ماليًا","en":"Not financial"},{"ar":"ليس علاقة شخصية","en":"Not a personal relationship"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"كيف تُدار الهدية الرمزية الصغيرة من مالك العملية؟","en":"How is a small token gift from a process owner handled?"},
-   "o":[{"ar":"تُقبل دائمًا","en":"Always accepted"},
-        {"ar":"تُقيّم مقابل سياسة المنشأة وتُرفض إن كانت تخلق التزامًا أو مظهر تأثير","en":"Assessed against organizational policy and declined if it creates obligation or appearance of influence"},
-        {"ar":"تُرفض كل هدية بلا استثناء","en":"Every gift refused without exception"},
-        {"ar":"تُقبل سرًّا","en":"Accepted quietly"}],
-   "a":1,
-   "w":{"ar":"التقييم مقابل السياسة والمظهر هو المعيار، لا القبول أو الرفض المطلق.","en":"Policy and appearance are the test, not blanket acceptance or refusal."},
-   "x":[{"ar":"غير مطلق","en":"Not absolute"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"مخالف","en":"A breach"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الذي يجب على المراجع فعله عند اكتشاف خطأ في تقرير صادر؟","en":"What must the auditor do on discovering an error in an issued report?"},
-   "o":[{"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"تصحيح وتوزيع النسخة المصححة على كل المستلمين وتوثيق التغيير","en":"Correct it, distribute to every recipient and document the change"},
-        {"ar":"إبلاغ الإدارة فقط","en":"Tell management only"},
-        {"ar":"حذف التقرير من الأرشيف","en":"Delete the report from the archive"}],
-   "a":1,
-   "w":{"ar":"النزاهة تقتضي تصحيحًا موزعًا وتوثيقًا، لا إخفاءً ولا حذفًا.","en":"Integrity requires correction, distribution and documentation, not concealment or deletion."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"مخالف","en":"A breach"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يُعد تهديدًا ناتجًا عن علاقة عمل طويلة مع الإدارة؟","en":"Which is a familiarity threat from a long working relationship with management?"},
-   "o":[{"ar":"قبول النتائج بلا فحص لأن الإدارة «موثوقة»","en":"Accepting results unexamined because management is “trusted”"},
-        {"ar":"مراجعة سجلات إضافية","en":"Reviewing additional records"},
-        {"ar":"إجراء مقابلات متعددة","en":"Holding several interviews"},
-        {"ar":"استخدام عينات","en":"Using samples"}],
-   "a":0,
-   "w":{"ar":"الألفة تُضعف الشك المهني وتُعد تهديدًا يجب إدارته.","en":"Familiarity weakens professional scepticism and must be managed."},
-   "x":[{"ar":"","en":""},{"ar":"إجراء سليم","en":"Sound procedure"},
-        {"ar":"إجراء سليم","en":"Sound procedure"},{"ar":"إجراء سليم","en":"Sound procedure"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما المطلوب عند قبول مهمة في إدارة عمل بها المراجع سابقًا؟","en":"What is required when accepting an engagement in a function the auditor previously worked in?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"تقييم فترة الانتقال وتوثيق الإفصاح وإمكانية التنحي","en":"Assess the cooling-off period, document disclosure and consider stepping aside"},
-        {"ar":"تأكيد شفهي","en":"Oral assurance"},
-        {"ar":"تغيير الفريق بلا توثيق","en":"Change the team without documentation"}],
-   "a":1,
-   "w":{"ar":"الانتقال القريب من التنفيذ إلى المراجعة يحتاج تقييمًا وإفصاحًا وتوثيقًا.","en":"A recent move from execution to audit needs assessment, disclosure and documentation."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"لا يكفي","en":"Insufficient"},{"ar":"التوثيق مطلوب","en":"Documentation is required"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يخالف السرية؟","en":"Which breaches confidentiality?"},
-   "o":[{"ar":"مشاركة نتائج مع المراجع الخارجي وفق سياسة","en":"Sharing results with the external auditor under policy"},
-        {"ar":"ذكر تفاصيل مهمة في حديث اجتماعي","en":"Mentioning engagement details in social conversation"},
-        {"ar":"حفظ أوراق العمل في نظام آمن","en":"Storing workpapers in a secure system"},
-        {"ar":"إبلاغ المجلس بنتيجة جوهرية","en":"Reporting a significant finding to the board"}],
-   "a":1,
-   "w":{"ar":"الكشف في سياق غير مهني يخالف حماية المعلومات.","en":"Disclosure in a non-professional setting breaches information protection."},
-   "x":[{"ar":"مسموح","en":"Permitted"},{"ar":"","en":""},
-        {"ar":"مطلوب","en":"Required"},{"ar":"مطلوب","en":"Required"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الذي يعنيه «الشك المهني» في العمل؟","en":"What does professional scepticism mean in practice?"},
-   "o":[{"ar":"رفض كل ما تقوله الإدارة","en":"Rejecting everything management says"},
-        {"ar":"عدم قبول المعلومات بلا تحقق وموازنة الدليل بالاحتمال","en":"Not accepting information without verification, weighing evidence against possibility"},
-        {"ar":"افتراض الغش دائمًا","en":"Always assuming fraud"},
-        {"ar":"الاعتماد على الخبرة السابقة","en":"Relying on past experience"}],
-   "a":1,
-   "w":{"ar":"الشك المهني موقف متوازن: تحقق ومساءلة بلا افتراض سوء دائم.","en":"Scepticism is a balanced posture: verify and question without permanent suspicion."},
-   "x":[{"ar":"مبالغة","en":"Excessive"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"لا يكفي","en":"Not enough"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"المراجع يعمل بدوام جزئي مستشارًا لجهة تتعامل مع منشأته. ما القرار؟","en":"The auditor consults part-time for a party dealing with the organization. The decision?"},
-   "o":[{"ar":"مقبول","en":"Acceptable"},
-        {"ar":"تعارض مصالح يجب الإفصاح عنه ومعالجته أو التوقف عنه","en":"A conflict of interest to disclose and resolve or stop"},
-        {"ar":"مقبول إذا كان مساءً","en":"Acceptable if done in the evening"},
-        {"ar":"مقبول إذا لم يُعرف","en":"Acceptable if undiscovered"}],
-   "a":1,
-   "w":{"ar":"العمل الخارجي مع طرف متعامل يخلق تعارضًا يجب الإفصاح عنه ومعالجته.","en":"Outside work with a counterparty creates a conflict to disclose and resolve."},
-   "x":[{"ar":"تعارض","en":"A conflict"},{"ar":"","en":""},
-        {"ar":"التوقيت لا يغيّر","en":"Timing does not change it"},{"ar":"الإخفاء مخالف","en":"Concealment is a breach"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما التصرف عند طلب الإدارة تغيير صياغة نتيجة بشكل يخفف الخطر الفعلي؟","en":"What is the response to a request to reword a finding so the actual risk is softened?"},
-   "o":[{"ar":"الموافقة","en":"Agree"},
-        {"ar":"رفض التخفيف؛ يجوز تحسين الوضوح بلا تغيير الجوهر، مع توثيق الطلب","en":"Refuse the softening; clarity may improve without changing substance, documenting the request"},
-        {"ar":"حذف النتيجة","en":"Delete the finding"},
-        {"ar":"تأجيلها","en":"Defer it"}],
-   "a":1,
-   "w":{"ar":"الصياغة تُحسَّن والجوهر لا يُخفَّف، والطلب يُوثّق.","en":"Wording may improve, substance may not be softened, and the request is documented."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"تأجيل بلا مبرر","en":"Unjustified deferral"}],
-   "lv":3,"df":"hard","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يمثل تهديدًا ناتجًا عن الضغط؟","en":"Which represents an intimidation threat?"},
-   "o":[{"ar":"طلب مدير تقليل النطاق بتهديد بالإبلاغ عن المراجع","en":"A manager threatening to report the auditor unless scope is reduced"},
-        {"ar":"طلب معلومات إضافية","en":"A request for more information"},
-        {"ar":"اعتراض على وقائع","en":"A factual objection"},
-        {"ar":"طلب اجتماع توضيحي","en":"A request for a clarification meeting"}],
-   "a":0,
-   "w":{"ar":"التهديد بتقليل النطاق أو تغيير النتيجة تهديد ضغط يُوثّق ويُصعّد.","en":"Threats to force scope reduction or a changed result are intimidation to document and escalate."},
-   "x":[{"ar":"","en":""},{"ar":"مشروع","en":"Legitimate"},
-        {"ar":"مشروع","en":"Legitimate"},{"ar":"مشروع","en":"Legitimate"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الذي يجعل الإفصاح عن الإعاقة مفيدًا؟","en":"What makes an impairment disclosure useful?"},
-   "o":[{"ar":"الاختصار","en":"Brevity"},
-        {"ar":"تحديد الطبيعة والأثر وإجراء الحماية والجهة المبلغة","en":"Stating nature, effect, safeguard and the party informed"},
-        {"ar":"الإفصاح الشفهي","en":"Oral disclosure"},
-        {"ar":"الإفصاح بعد سنة","en":"Disclosure a year later"}],
-   "a":1,
-   "w":{"ar":"الإفصاح المفيد يحدد الطبيعة والأثر والحماية والجهة المبلغة.","en":"Useful disclosure states nature, effect, safeguard and recipient."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير موثق","en":"Undocumented"},{"ar":"متأخر","en":"Too late"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"كيف تتعامل الوظيفة مع ضغط لتحسين صورة المنشأة أمام المستثمرين؟","en":"How should the function handle pressure to improve the organization’s image with investors?"},
-   "o":[{"ar":"تجميل التقارير","en":"Polish the reports"},
-        {"ar":"الالتزام بالدقة والصراحة وتوثيق الضغط وإبلاغ المجلس","en":"Stay accurate and candid, document the pressure and report to the board"},
-        {"ar":"تأجيل التقارير","en":"Delay reports"},
-        {"ar":"تغيير المعايير","en":"Change the criteria"}],
-   "a":1,
-   "w":{"ar":"الدقة والصراحة والإبلاغ تحمي المصداقية أمام المستثمرين أنفسهم.","en":"Accuracy, candour and reporting protect credibility with investors themselves."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"لا يحل","en":"Does not resolve"},{"ar":"غير مقبول","en":"Not acceptable"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي لا يعد من الحماية الفعّالة؟","en":"Which is not an effective safeguard?"},
-   "o":[{"ar":"إشراف مستقل","en":"Independent supervision"},
-        {"ar":"إفصاح موثق","en":"Documented disclosure"},
-        {"ar":"إخفاء العلاقة عن لجنة المراجعة","en":"Concealing the relationship from the audit committee"},
-        {"ar":"إعادة توزيع المهمة","en":"Reassigning the engagement"}],
-   "a":2,
-   "w":{"ar":"الإخفاء يزيد الخطر ولا يعد حماية.","en":"Concealment increases risk and is not a safeguard."},
-   "x":[{"ar":"حماية","en":"A safeguard"},{"ar":"حماية","en":"A safeguard"},{"ar":"","en":""},{"ar":"حماية","en":"A safeguard"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما مضمون مبدأ السلوك المهني في التعامل مع الآخرين؟","en":"What does professional behaviour require in dealing with others?"},
-   "o":[{"ar":"اللطف دائمًا","en":"Always being agreeable"},
-        {"ar":"الاحترام والموضوعية وتجنب السلوك الذي يضعف مصداقية المهنة","en":"Respect, objectivity and avoiding conduct that discredits the profession"},
-        {"ar":"الصرامة في كل حال","en":"Rigidity in all cases"},
-        {"ar":"الصمت","en":"Silence"}],
-   "a":1,
-   "w":{"ar":"السلوك المهني يحفظ مصداقية المهنة بالاحترام والموضوعية.","en":"Professional behaviour protects the profession’s credibility through respect and objectivity."},
-   "x":[{"ar":"ليس المطلوب","en":"Not the requirement"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"غير مهني","en":"Unprofessional"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما التصرف عند وجود شك في سلامة أحد أعضاء الفريق؟","en":"What is the response to doubts about a team member’s integrity?"},
-   "o":[{"ar":"تجاهل الشك","en":"Ignore the doubt"},
-        {"ar":"إبلاغ CAE وتوثيق الوقائع واتخاذ إجراء مهني مناسب","en":"Report to the CAE, document facts and take appropriate professional action"},
-        {"ar":"نقله إلى مهمة أخرى بصمت","en":"Move them quietly"},
-        {"ar":"إبلاغ الإدارة قبل CAE","en":"Tell management before the CAE"}],
-   "a":1,
-   "w":{"ar":"المسار المهني إبلاغ CAE وتوثيق الوقائع، لا الصمت ولا التصرف الفردي.","en":"The professional route is reporting to the CAE and documenting facts."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"يتجاهل المشكلة","en":"Buries the problem"},{"ar":"مسار معكوس","en":"Wrong order"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"كيف تتعامل مع معلومات سرية تحتاجها مهمة أخرى في منشأة أخرى؟","en":"How should confidential information needed by another engagement in a different entity be handled?"},
-   "o":[{"ar":"مشاركتها بحرية","en":"Share it freely"},
-        {"ar":"عدم مشاركتها إلا بموافقة مناسبة وبما يسمح به القانون والسياسة","en":"Do not share it without appropriate approval and legal or policy permission"},
-        {"ar":"بيعها","en":"Sell it"},
-        {"ar":"نشرها للتعليم","en":"Publish it for training"}],
-   "a":1,
-   "w":{"ar":"السرية تمنع المشاركة بلا إذن مناسب، حتى داخل شبكة الوظيفة.","en":"Confidentiality bars sharing without appropriate authorisation, even inside the function."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مخالف","en":"A breach"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يميز الحكم غير المتحيز؟","en":"Which distinguishes an unbiased judgment?"},
-   "o":[{"ar":"الاتفاق مع الإدارة","en":"Agreement with management"},
-        {"ar":"أن يكون مبنيًا على دليل كافٍ وأن يصمد أمام تفسير بديل","en":"It rests on sufficient evidence and withstands a plausible alternative explanation"},
-        {"ar":"أن يكون سريعًا","en":"It is quick"},
-        {"ar":"أن يوافق عليه الجميع","en":"Everyone agrees with it"}],
-   "a":1,
-   "w":{"ar":"الحكم غير المتحيز يُبنى على الدليل ويصمد أمام التفسير البديل.","en":"Unbiased judgment rests on evidence and survives alternative explanation."},
-   "x":[{"ar":"ليس معيارًا","en":"Not a test"},{"ar":"","en":""},
-        {"ar":"ليست معيارًا","en":"Not a test"},{"ar":"الإجماع ليس دليلًا","en":"Consensus is not evidence"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع إذا شكّ في نزاهة دليل قدّمته الإدارة؟","en":"What should the auditor do on doubting the integrity of evidence management provided?"},
-   "o":[{"ar":"قبوله","en":"Accept it"},
-        {"ar":"التحقق من المصدر والأصالة والحصول على دليل بديل، وتوثيق الشك","en":"Verify source and authenticity, obtain corroborating evidence and document the doubt"},
-        {"ar":"رفض التقرير كله","en":"Reject the whole report"},
-        {"ar":"تأجيل المهمة","en":"Defer the engagement"}],
-   "a":1,
-   "w":{"ar":"الشك يُعالج بالتحقق والدليل البديل والتوثيق لا بالقبول أو الرفض الشامل.","en":"Doubt is resolved by verification, corroboration and documentation."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"لا يحل","en":"Does not resolve"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الأثر المتوقع لتجاهل تهديدات الموضوعية المتكررة في وظيفة المراجعة؟","en":"What is the expected effect of repeatedly ignoring objectivity threats?"},
-   "o":[{"ar":"تحسين العلاقات","en":"Better relationships"},
-        {"ar":"تآكل مصداقية الوظيفة وتراجع قيمة التأكيد أمام المجلس","en":"Erosion of the function’s credibility and the value of assurance before the board"},
-        {"ar":"زيادة الساعات","en":"More hours"},
-        {"ar":"لا أثر","en":"No effect"}],
-   "a":1,
-   "w":{"ar":"التجاهل المتكرر يُفقد التأكيد قيمته ويهدد ثقة المجلس.","en":"Repeatedly ignoring threats destroys assurance value and board trust."},
-   "x":[{"ar":"العكس","en":"The opposite"},{"ar":"","en":""},
-        {"ar":"غير مرتبط","en":"Unrelated"},{"ar":"أثر جوهري","en":"A material effect"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يعد إفصاحًا غير كافٍ عن إعاقة؟","en":"Which is an inadequate impairment disclosure?"},
-   "o":[{"ar":"ذكر الطبيعة والأثر","en":"Stating nature and effect"},
-        {"ar":"قول «لا مشكلة» بلا تفصيل","en":"Saying “no issue” with no detail"},
-        {"ar":"تحديد الجهة المبلغة","en":"Naming the party informed"},
-        {"ar":"ذكر إجراء الحماية","en":"Describing the safeguard"}],
-   "a":1,
-   "w":{"ar":"النفي المجرد لا يُعد إفصاحًا، والمطلوب طبيعة وأثر وحماية وجهة.","en":"A bare denial is not disclosure; nature, effect, safeguard and recipient are needed."},
-   "x":[{"ar":"كافٍ","en":"Adequate"},{"ar":"","en":""},
-        {"ar":"كافٍ","en":"Adequate"},{"ar":"كافٍ","en":"Adequate"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما التصرف الصحيح عند طلب الإدارة من المراجع الإشراف على تنفيذ توصيته؟","en":"What is the right response when management asks the auditor to oversee implementation of their own recommendation?"},
-   "o":[{"ar":"قبول لأنه يسرّع التنفيذ","en":"Accept to speed up delivery"},
-        {"ar":"رفض الإشراف التنفيذي، مع إمكانية تقديم توضيح للمعايير","en":"Decline executive oversight, while clarifying the criteria is acceptable"},
-        {"ar":"قبول بلا توثيق","en":"Accept without documentation"},
-        {"ar":"إلغاء التوصية","en":"Withdraw the recommendation"}],
-   "a":1,
-   "w":{"ar":"الإشراف التنفيذي يخلق إعاقة؛ التوضيح والمشورة يبقيان مقبولين.","en":"Executive oversight creates an impairment; clarification and advice remain acceptable."},
-   "x":[{"ar":"إعاقة","en":"An impairment"},{"ar":"","en":""},
-        {"ar":"الإخفاء مخالف","en":"Concealment is a breach"},{"ar":"غير مبرر","en":"Unjustified"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما أفضل وصف للعلاقة بين النزاهة والموضوعية؟","en":"What best describes the relationship between integrity and objectivity?"},
-   "o":[{"ar":"مترادفان","en":"Synonyms"},
-        {"ar":"النزاهة أساس الثقة، والموضوعية تحمي عدالة الحكم","en":"Integrity builds trust; objectivity protects the fairness of judgment"},
-        {"ar":"الموضوعية تسبق النزاهة","en":"Objectivity precedes integrity"},
-        {"ar":"لا علاقة","en":"No relation"}],
-   "a":1,
-   "w":{"ar":"النزاهة تُنشئ الثقة، والموضوعية تحمي عدالة الحكم في التفاصيل.","en":"Integrity creates trust; objectivity protects fair judgment in detail."},
-   "x":[{"ar":"مختلفان","en":"Different"},{"ar":"","en":""},
-        {"ar":"علاقة تكامل","en":"Complementary"},{"ar":"مرتبطان","en":"Related"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"ما الذي يجب توثيقه عند التنحي عن مهمة بسبب إعاقة؟","en":"What should be documented when stepping aside from an engagement for an impairment?"},
-   "o":[{"ar":"لا شيء","en":"Nothing"},
-        {"ar":"سبب التنحي والجهة المبلغة والمهمة البديلة أو إعادة التوزيع","en":"The reason, the party informed and the replacement or reassignment"},
-        {"ar":"اسم المراجع فقط","en":"Only the auditor’s name"},
-        {"ar":"التكلفة","en":"The cost"}],
-   "a":1,
-   "w":{"ar":"التوثيق يشرح السبب والجهة والبديل ليُفهم القرار لاحقًا.","en":"Documentation explains reason, recipient and replacement so the decision is understandable later."},
-   "x":[{"ar":"مطلوب","en":"Required"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير ذي صلة","en":"Irrelevant"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-04","d":{"ar":"النزاهة والموضوعية وحماية الموضوعية","en":"Integrity, objectivity and safeguarding objectivity"},
-   "q":{"ar":"أي مما يلي يعد سببًا مشروعًا لعدم قبول مهمة؟","en":"Which is a legitimate reason to decline an engagement?"},
-   "o":[{"ar":"طول المهمة","en":"Its length"},
-        {"ar":"وجود إعاقة موضوعية لا يمكن حمايتها","en":"An objectivity impairment that cannot be safeguarded"},
-        {"ar":"صعوبة الوصول للموقع","en":"Difficult site access"},
-        {"ar":"قلة خبرة مالك العملية","en":"The process owner’s inexperience"}],
-   "a":1,
-   "w":{"ar":"الإعاقة غير القابلة للحماية سبب مهني للرفض.","en":"An unmanageable impairment is a professional reason to decline."},
-   "x":[{"ar":"ليس سببًا","en":"Not a reason"},{"ar":"","en":""},
-        {"ar":"يُدار تخطيطيًا","en":"Managed by planning"},{"ar":"ليس سببًا","en":"Not a reason"}],
-   "lv":2,"df":"medium","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما مضمون مبدأ النزاهة في سلوك المراجع الداخلي؟",
+    "en": "What does integrity require of an internal auditor’s conduct?"
+   },
+   "o": [
+    {
+     "ar": "الالتزام برأي الإدارة",
+     "en": "Following management’s view"
+    },
+    {
+     "ar": "الصدق والأمانة والاستقامة في العمل والعلاقات والاتصالات",
+     "en": "Honesty, fairness and candour in work, relationships and communications"
+    },
+    {
+     "ar": "الحياد التام",
+     "en": "Complete neutrality"
+    },
+    {
+     "ar": "الصمت عند الخطأ",
+     "en": "Silence about errors"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النزاهة تُبنى على الصدق والاستقامة والصراحة في كل تواصل.",
+    "en": "Integrity rests on honesty, fairness and candour in all communication."
+   },
+   "x": [
+    {
+     "ar": "ليس نزاهة",
+     "en": "Not integrity"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس الحياد",
+     "en": "Not neutrality"
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل تهديدًا للموضوعية؟",
+    "en": "Which is a threat to objectivity?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة إدارة مختلفة",
+     "en": "Auditing a different department"
+    },
+    {
+     "ar": "وجود مصلحة مالية في الجهة المراجَعة",
+     "en": "A financial interest in the audited entity"
+    },
+    {
+     "ar": "استخدام قوالب موحدة",
+     "en": "Using standard templates"
+    },
+    {
+     "ar": "التدريب المستمر",
+     "en": "Continuing training"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المصلحة المالية تُدخل المراجع في نتيجة الحكم وتُفقد الموضوعية.",
+    "en": "A financial interest puts the auditor inside the outcome and destroys objectivity."
+   },
+   "x": [
+    {
+     "ar": "عادي",
+     "en": "Normal"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أداة",
+     "en": "A tool"
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الإجراء الأول عند وجود تهديد للموضوعية؟",
+    "en": "What is the first step when an objectivity threat exists?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تحديد التهديد وتقييم أهميته ثم تطبيق حماية أو التنحي",
+     "en": "Identify and assess the threat, then apply safeguards or step aside"
+    },
+    {
+     "ar": "إخفاء المهمة",
+     "en": "Hide the engagement"
+    },
+    {
+     "ar": "الاستقالة",
+     "en": "Resign"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الترتيب: تحديد وتقييم ثم حماية أو تنحٍّ، مع الإفصاح.",
+    "en": "Identify and assess, then safeguard or withdraw, with disclosure."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "ليس الخطوة الأولى",
+     "en": "Not the first step"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد حماية مقبولة للموضوعية؟",
+    "en": "Which is an acceptable objectivity safeguard?"
+   },
+   "o": [
+    {
+     "ar": "إشراف مراجع آخر على المهمة",
+     "en": "Supervision of the engagement by another auditor"
+    },
+    {
+     "ar": "إخفاء العلاقة عن الإدارة",
+     "en": "Hiding the relationship from management"
+    },
+    {
+     "ar": "تغيير النتيجة",
+     "en": "Changing the conclusion"
+    },
+    {
+     "ar": "تقليل العينة",
+     "en": "Reducing the sample"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الإشراف المستقل ومراجعة العمل حماية معترف بها.",
+    "en": "Independent supervision and review is a recognised safeguard."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "لا يحمي",
+     "en": "No safeguard"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "المراجع مطلوب منه تقييم نظام صمّمه سابقًا. ما التصنيف؟",
+    "en": "The auditor must assess a system they previously designed. How is this classified?"
+   },
+   "o": [
+    {
+     "ar": "لا مشكلة",
+     "en": "No issue"
+    },
+    {
+     "ar": "تهديد ناتج عن المراجعة الذاتية يستدعي التنحي أو إشرافًا مستقلًا",
+     "en": "A self-review threat requiring withdrawal or independent oversight"
+    },
+    {
+     "ar": "تهديد مالي",
+     "en": "A financial threat"
+    },
+    {
+     "ar": "تهديد علاقات",
+     "en": "A relationship threat"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مراجعة عمل قام به المراجع نفسه تهديد مراجعة ذاتية.",
+    "en": "Assessing one’s own prior work is a self-review threat."
+   },
+   "x": [
+    {
+     "ar": "مشكلة",
+     "en": "It is an issue"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس ماليًا",
+     "en": "Not financial"
+    },
+    {
+     "ar": "ليس علاقة شخصية",
+     "en": "Not a personal relationship"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "كيف تُدار الهدية الرمزية الصغيرة من مالك العملية؟",
+    "en": "How is a small token gift from a process owner handled?"
+   },
+   "o": [
+    {
+     "ar": "تُقبل دائمًا",
+     "en": "Always accepted"
+    },
+    {
+     "ar": "تُقيّم مقابل سياسة المنشأة وتُرفض إن كانت تخلق التزامًا أو مظهر تأثير",
+     "en": "Assessed against organizational policy and declined if it creates obligation or appearance of influence"
+    },
+    {
+     "ar": "تُرفض كل هدية بلا استثناء",
+     "en": "Every gift refused without exception"
+    },
+    {
+     "ar": "تُقبل سرًّا",
+     "en": "Accepted quietly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم مقابل السياسة والمظهر هو المعيار، لا القبول أو الرفض المطلق.",
+    "en": "Policy and appearance are the test, not blanket acceptance or refusal."
+   },
+   "x": [
+    {
+     "ar": "غير مطلق",
+     "en": "Not absolute"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يجب على المراجع فعله عند اكتشاف خطأ في تقرير صادر؟",
+    "en": "What must the auditor do on discovering an error in an issued report?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تصحيح وتوزيع النسخة المصححة على كل المستلمين وتوثيق التغيير",
+     "en": "Correct it, distribute to every recipient and document the change"
+    },
+    {
+     "ar": "إبلاغ الإدارة فقط",
+     "en": "Tell management only"
+    },
+    {
+     "ar": "حذف التقرير من الأرشيف",
+     "en": "Delete the report from the archive"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النزاهة تقتضي تصحيحًا موزعًا وتوثيقًا، لا إخفاءً ولا حذفًا.",
+    "en": "Integrity requires correction, distribution and documentation, not concealment or deletion."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تهديدًا ناتجًا عن علاقة عمل طويلة مع الإدارة؟",
+    "en": "Which is a familiarity threat from a long working relationship with management?"
+   },
+   "o": [
+    {
+     "ar": "قبول النتائج بلا فحص لأن الإدارة «موثوقة»",
+     "en": "Accepting results unexamined because management is “trusted”"
+    },
+    {
+     "ar": "مراجعة سجلات إضافية",
+     "en": "Reviewing additional records"
+    },
+    {
+     "ar": "إجراء مقابلات متعددة",
+     "en": "Holding several interviews"
+    },
+    {
+     "ar": "استخدام عينات",
+     "en": "Using samples"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الألفة تُضعف الشك المهني وتُعد تهديدًا يجب إدارته.",
+    "en": "Familiarity weakens professional scepticism and must be managed."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إجراء سليم",
+     "en": "Sound procedure"
+    },
+    {
+     "ar": "إجراء سليم",
+     "en": "Sound procedure"
+    },
+    {
+     "ar": "إجراء سليم",
+     "en": "Sound procedure"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما المطلوب عند قبول مهمة في إدارة عمل بها المراجع سابقًا؟",
+    "en": "What is required when accepting an engagement in a function the auditor previously worked in?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "تقييم فترة الانتقال وتوثيق الإفصاح وإمكانية التنحي",
+     "en": "Assess the cooling-off period, document disclosure and consider stepping aside"
+    },
+    {
+     "ar": "تأكيد شفهي",
+     "en": "Oral assurance"
+    },
+    {
+     "ar": "تغيير الفريق بلا توثيق",
+     "en": "Change the team without documentation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانتقال القريب من التنفيذ إلى المراجعة يحتاج تقييمًا وإفصاحًا وتوثيقًا.",
+    "en": "A recent move from execution to audit needs assessment, disclosure and documentation."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "التوثيق مطلوب",
+     "en": "Documentation is required"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يخالف السرية؟",
+    "en": "Which breaches confidentiality?"
+   },
+   "o": [
+    {
+     "ar": "مشاركة نتائج مع المراجع الخارجي وفق سياسة",
+     "en": "Sharing results with the external auditor under policy"
+    },
+    {
+     "ar": "ذكر تفاصيل مهمة في حديث اجتماعي",
+     "en": "Mentioning engagement details in social conversation"
+    },
+    {
+     "ar": "حفظ أوراق العمل في نظام آمن",
+     "en": "Storing workpapers in a secure system"
+    },
+    {
+     "ar": "إبلاغ المجلس بنتيجة جوهرية",
+     "en": "Reporting a significant finding to the board"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكشف في سياق غير مهني يخالف حماية المعلومات.",
+    "en": "Disclosure in a non-professional setting breaches information protection."
+   },
+   "x": [
+    {
+     "ar": "مسموح",
+     "en": "Permitted"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الشك المهني» في العمل؟",
+    "en": "What does professional scepticism mean in practice?"
+   },
+   "o": [
+    {
+     "ar": "رفض كل ما تقوله الإدارة",
+     "en": "Rejecting everything management says"
+    },
+    {
+     "ar": "عدم قبول المعلومات بلا تحقق وموازنة الدليل بالاحتمال",
+     "en": "Not accepting information without verification, weighing evidence against possibility"
+    },
+    {
+     "ar": "افتراض الغش دائمًا",
+     "en": "Always assuming fraud"
+    },
+    {
+     "ar": "الاعتماد على الخبرة السابقة",
+     "en": "Relying on past experience"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشك المهني موقف متوازن: تحقق ومساءلة بلا افتراض سوء دائم.",
+    "en": "Scepticism is a balanced posture: verify and question without permanent suspicion."
+   },
+   "x": [
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "لا يكفي",
+     "en": "Not enough"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "المراجع يعمل بدوام جزئي مستشارًا لجهة تتعامل مع منشأته. ما القرار؟",
+    "en": "The auditor consults part-time for a party dealing with the organization. The decision?"
+   },
+   "o": [
+    {
+     "ar": "مقبول",
+     "en": "Acceptable"
+    },
+    {
+     "ar": "تعارض مصالح يجب الإفصاح عنه ومعالجته أو التوقف عنه",
+     "en": "A conflict of interest to disclose and resolve or stop"
+    },
+    {
+     "ar": "مقبول إذا كان مساءً",
+     "en": "Acceptable if done in the evening"
+    },
+    {
+     "ar": "مقبول إذا لم يُعرف",
+     "en": "Acceptable if undiscovered"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العمل الخارجي مع طرف متعامل يخلق تعارضًا يجب الإفصاح عنه ومعالجته.",
+    "en": "Outside work with a counterparty creates a conflict to disclose and resolve."
+   },
+   "x": [
+    {
+     "ar": "تعارض",
+     "en": "A conflict"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيت لا يغيّر",
+     "en": "Timing does not change it"
+    },
+    {
+     "ar": "الإخفاء مخالف",
+     "en": "Concealment is a breach"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما التصرف عند طلب الإدارة تغيير صياغة نتيجة بشكل يخفف الخطر الفعلي؟",
+    "en": "What is the response to a request to reword a finding so the actual risk is softened?"
+   },
+   "o": [
+    {
+     "ar": "الموافقة",
+     "en": "Agree"
+    },
+    {
+     "ar": "رفض التخفيف؛ يجوز تحسين الوضوح بلا تغيير الجوهر، مع توثيق الطلب",
+     "en": "Refuse the softening; clarity may improve without changing substance, documenting the request"
+    },
+    {
+     "ar": "حذف النتيجة",
+     "en": "Delete the finding"
+    },
+    {
+     "ar": "تأجيلها",
+     "en": "Defer it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصياغة تُحسَّن والجوهر لا يُخفَّف، والطلب يُوثّق.",
+    "en": "Wording may improve, substance may not be softened, and the request is documented."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "تأجيل بلا مبرر",
+     "en": "Unjustified deferral"
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل تهديدًا ناتجًا عن الضغط؟",
+    "en": "Which represents an intimidation threat?"
+   },
+   "o": [
+    {
+     "ar": "طلب مدير تقليل النطاق بتهديد بالإبلاغ عن المراجع",
+     "en": "A manager threatening to report the auditor unless scope is reduced"
+    },
+    {
+     "ar": "طلب معلومات إضافية",
+     "en": "A request for more information"
+    },
+    {
+     "ar": "اعتراض على وقائع",
+     "en": "A factual objection"
+    },
+    {
+     "ar": "طلب اجتماع توضيحي",
+     "en": "A request for a clarification meeting"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التهديد بتقليل النطاق أو تغيير النتيجة تهديد ضغط يُوثّق ويُصعّد.",
+    "en": "Threats to force scope reduction or a changed result are intimidation to document and escalate."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مشروع",
+     "en": "Legitimate"
+    },
+    {
+     "ar": "مشروع",
+     "en": "Legitimate"
+    },
+    {
+     "ar": "مشروع",
+     "en": "Legitimate"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الإفصاح عن الإعاقة مفيدًا؟",
+    "en": "What makes an impairment disclosure useful?"
+   },
+   "o": [
+    {
+     "ar": "الاختصار",
+     "en": "Brevity"
+    },
+    {
+     "ar": "تحديد الطبيعة والأثر وإجراء الحماية والجهة المبلغة",
+     "en": "Stating nature, effect, safeguard and the party informed"
+    },
+    {
+     "ar": "الإفصاح الشفهي",
+     "en": "Oral disclosure"
+    },
+    {
+     "ar": "الإفصاح بعد سنة",
+     "en": "Disclosure a year later"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح المفيد يحدد الطبيعة والأثر والحماية والجهة المبلغة.",
+    "en": "Useful disclosure states nature, effect, safeguard and recipient."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير موثق",
+     "en": "Undocumented"
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "كيف تتعامل الوظيفة مع ضغط لتحسين صورة المنشأة أمام المستثمرين؟",
+    "en": "How should the function handle pressure to improve the organization’s image with investors?"
+   },
+   "o": [
+    {
+     "ar": "تجميل التقارير",
+     "en": "Polish the reports"
+    },
+    {
+     "ar": "الالتزام بالدقة والصراحة وتوثيق الضغط وإبلاغ المجلس",
+     "en": "Stay accurate and candid, document the pressure and report to the board"
+    },
+    {
+     "ar": "تأجيل التقارير",
+     "en": "Delay reports"
+    },
+    {
+     "ar": "تغيير المعايير",
+     "en": "Change the criteria"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدقة والصراحة والإبلاغ تحمي المصداقية أمام المستثمرين أنفسهم.",
+    "en": "Accuracy, candour and reporting protect credibility with investors themselves."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يحل",
+     "en": "Does not resolve"
+    },
+    {
+     "ar": "غير مقبول",
+     "en": "Not acceptable"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي لا يعد من الحماية الفعّالة؟",
+    "en": "Which is not an effective safeguard?"
+   },
+   "o": [
+    {
+     "ar": "إشراف مستقل",
+     "en": "Independent supervision"
+    },
+    {
+     "ar": "إفصاح موثق",
+     "en": "Documented disclosure"
+    },
+    {
+     "ar": "إخفاء العلاقة عن لجنة المراجعة",
+     "en": "Concealing the relationship from the audit committee"
+    },
+    {
+     "ar": "إعادة توزيع المهمة",
+     "en": "Reassigning the engagement"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الإخفاء يزيد الخطر ولا يعد حماية.",
+    "en": "Concealment increases risk and is not a safeguard."
+   },
+   "x": [
+    {
+     "ar": "حماية",
+     "en": "A safeguard"
+    },
+    {
+     "ar": "حماية",
+     "en": "A safeguard"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حماية",
+     "en": "A safeguard"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما مضمون مبدأ السلوك المهني في التعامل مع الآخرين؟",
+    "en": "What does professional behaviour require in dealing with others?"
+   },
+   "o": [
+    {
+     "ar": "اللطف دائمًا",
+     "en": "Always being agreeable"
+    },
+    {
+     "ar": "الاحترام والموضوعية وتجنب السلوك الذي يضعف مصداقية المهنة",
+     "en": "Respect, objectivity and avoiding conduct that discredits the profession"
+    },
+    {
+     "ar": "الصرامة في كل حال",
+     "en": "Rigidity in all cases"
+    },
+    {
+     "ar": "الصمت",
+     "en": "Silence"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السلوك المهني يحفظ مصداقية المهنة بالاحترام والموضوعية.",
+    "en": "Professional behaviour protects the profession’s credibility through respect and objectivity."
+   },
+   "x": [
+    {
+     "ar": "ليس المطلوب",
+     "en": "Not the requirement"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما التصرف عند وجود شك في سلامة أحد أعضاء الفريق؟",
+    "en": "What is the response to doubts about a team member’s integrity?"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الشك",
+     "en": "Ignore the doubt"
+    },
+    {
+     "ar": "إبلاغ CAE وتوثيق الوقائع واتخاذ إجراء مهني مناسب",
+     "en": "Report to the CAE, document facts and take appropriate professional action"
+    },
+    {
+     "ar": "نقله إلى مهمة أخرى بصمت",
+     "en": "Move them quietly"
+    },
+    {
+     "ar": "إبلاغ الإدارة قبل CAE",
+     "en": "Tell management before the CAE"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسار المهني إبلاغ CAE وتوثيق الوقائع، لا الصمت ولا التصرف الفردي.",
+    "en": "The professional route is reporting to the CAE and documenting facts."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يتجاهل المشكلة",
+     "en": "Buries the problem"
+    },
+    {
+     "ar": "مسار معكوس",
+     "en": "Wrong order"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "كيف تتعامل مع معلومات سرية تحتاجها مهمة أخرى في منشأة أخرى؟",
+    "en": "How should confidential information needed by another engagement in a different entity be handled?"
+   },
+   "o": [
+    {
+     "ar": "مشاركتها بحرية",
+     "en": "Share it freely"
+    },
+    {
+     "ar": "عدم مشاركتها إلا بموافقة مناسبة وبما يسمح به القانون والسياسة",
+     "en": "Do not share it without appropriate approval and legal or policy permission"
+    },
+    {
+     "ar": "بيعها",
+     "en": "Sell it"
+    },
+    {
+     "ar": "نشرها للتعليم",
+     "en": "Publish it for training"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تمنع المشاركة بلا إذن مناسب، حتى داخل شبكة الوظيفة.",
+    "en": "Confidentiality bars sharing without appropriate authorisation, even inside the function."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يميز الحكم غير المتحيز؟",
+    "en": "Which distinguishes an unbiased judgment?"
+   },
+   "o": [
+    {
+     "ar": "الاتفاق مع الإدارة",
+     "en": "Agreement with management"
+    },
+    {
+     "ar": "أن يكون مبنيًا على دليل كافٍ وأن يصمد أمام تفسير بديل",
+     "en": "It rests on sufficient evidence and withstands a plausible alternative explanation"
+    },
+    {
+     "ar": "أن يكون سريعًا",
+     "en": "It is quick"
+    },
+    {
+     "ar": "أن يوافق عليه الجميع",
+     "en": "Everyone agrees with it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم غير المتحيز يُبنى على الدليل ويصمد أمام التفسير البديل.",
+    "en": "Unbiased judgment rests on evidence and survives alternative explanation."
+   },
+   "x": [
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not a test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست معيارًا",
+     "en": "Not a test"
+    },
+    {
+     "ar": "الإجماع ليس دليلًا",
+     "en": "Consensus is not evidence"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع إذا شكّ في نزاهة دليل قدّمته الإدارة؟",
+    "en": "What should the auditor do on doubting the integrity of evidence management provided?"
+   },
+   "o": [
+    {
+     "ar": "قبوله",
+     "en": "Accept it"
+    },
+    {
+     "ar": "التحقق من المصدر والأصالة والحصول على دليل بديل، وتوثيق الشك",
+     "en": "Verify source and authenticity, obtain corroborating evidence and document the doubt"
+    },
+    {
+     "ar": "رفض التقرير كله",
+     "en": "Reject the whole report"
+    },
+    {
+     "ar": "تأجيل المهمة",
+     "en": "Defer the engagement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشك يُعالج بالتحقق والدليل البديل والتوثيق لا بالقبول أو الرفض الشامل.",
+    "en": "Doubt is resolved by verification, corroboration and documentation."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "لا يحل",
+     "en": "Does not resolve"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الأثر المتوقع لتجاهل تهديدات الموضوعية المتكررة في وظيفة المراجعة؟",
+    "en": "What is the expected effect of repeatedly ignoring objectivity threats?"
+   },
+   "o": [
+    {
+     "ar": "تحسين العلاقات",
+     "en": "Better relationships"
+    },
+    {
+     "ar": "تآكل مصداقية الوظيفة وتراجع قيمة التأكيد أمام المجلس",
+     "en": "Erosion of the function’s credibility and the value of assurance before the board"
+    },
+    {
+     "ar": "زيادة الساعات",
+     "en": "More hours"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التجاهل المتكرر يُفقد التأكيد قيمته ويهدد ثقة المجلس.",
+    "en": "Repeatedly ignoring threats destroys assurance value and board trust."
+   },
+   "x": [
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مرتبط",
+     "en": "Unrelated"
+    },
+    {
+     "ar": "أثر جوهري",
+     "en": "A material effect"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد إفصاحًا غير كافٍ عن إعاقة؟",
+    "en": "Which is an inadequate impairment disclosure?"
+   },
+   "o": [
+    {
+     "ar": "ذكر الطبيعة والأثر",
+     "en": "Stating nature and effect"
+    },
+    {
+     "ar": "قول «لا مشكلة» بلا تفصيل",
+     "en": "Saying “no issue” with no detail"
+    },
+    {
+     "ar": "تحديد الجهة المبلغة",
+     "en": "Naming the party informed"
+    },
+    {
+     "ar": "ذكر إجراء الحماية",
+     "en": "Describing the safeguard"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النفي المجرد لا يُعد إفصاحًا، والمطلوب طبيعة وأثر وحماية وجهة.",
+    "en": "A bare denial is not disclosure; nature, effect, safeguard and recipient are needed."
+   },
+   "x": [
+    {
+     "ar": "كافٍ",
+     "en": "Adequate"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كافٍ",
+     "en": "Adequate"
+    },
+    {
+     "ar": "كافٍ",
+     "en": "Adequate"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما التصرف الصحيح عند طلب الإدارة من المراجع الإشراف على تنفيذ توصيته؟",
+    "en": "What is the right response when management asks the auditor to oversee implementation of their own recommendation?"
+   },
+   "o": [
+    {
+     "ar": "قبول لأنه يسرّع التنفيذ",
+     "en": "Accept to speed up delivery"
+    },
+    {
+     "ar": "رفض الإشراف التنفيذي، مع إمكانية تقديم توضيح للمعايير",
+     "en": "Decline executive oversight, while clarifying the criteria is acceptable"
+    },
+    {
+     "ar": "قبول بلا توثيق",
+     "en": "Accept without documentation"
+    },
+    {
+     "ar": "إلغاء التوصية",
+     "en": "Withdraw the recommendation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإشراف التنفيذي يخلق إعاقة؛ التوضيح والمشورة يبقيان مقبولين.",
+    "en": "Executive oversight creates an impairment; clarification and advice remain acceptable."
+   },
+   "x": [
+    {
+     "ar": "إعاقة",
+     "en": "An impairment"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإخفاء مخالف",
+     "en": "Concealment is a breach"
+    },
+    {
+     "ar": "غير مبرر",
+     "en": "Unjustified"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما أفضل وصف للعلاقة بين النزاهة والموضوعية؟",
+    "en": "What best describes the relationship between integrity and objectivity?"
+   },
+   "o": [
+    {
+     "ar": "مترادفان",
+     "en": "Synonyms"
+    },
+    {
+     "ar": "النزاهة أساس الثقة، والموضوعية تحمي عدالة الحكم",
+     "en": "Integrity builds trust; objectivity protects the fairness of judgment"
+    },
+    {
+     "ar": "الموضوعية تسبق النزاهة",
+     "en": "Objectivity precedes integrity"
+    },
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النزاهة تُنشئ الثقة، والموضوعية تحمي عدالة الحكم في التفاصيل.",
+    "en": "Integrity creates trust; objectivity protects fair judgment in detail."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "Different"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "علاقة تكامل",
+     "en": "Complementary"
+    },
+    {
+     "ar": "مرتبطان",
+     "en": "Related"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه عند التنحي عن مهمة بسبب إعاقة؟",
+    "en": "What should be documented when stepping aside from an engagement for an impairment?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "سبب التنحي والجهة المبلغة والمهمة البديلة أو إعادة التوزيع",
+     "en": "The reason, the party informed and the replacement or reassignment"
+    },
+    {
+     "ar": "اسم المراجع فقط",
+     "en": "Only the auditor’s name"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "The cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يشرح السبب والجهة والبديل ليُفهم القرار لاحقًا.",
+    "en": "Documentation explains reason, recipient and replacement so the decision is understandable later."
+   },
+   "x": [
+    {
+     "ar": "مطلوب",
+     "en": "Required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد سببًا مشروعًا لعدم قبول مهمة؟",
+    "en": "Which is a legitimate reason to decline an engagement?"
+   },
+   "o": [
+    {
+     "ar": "طول المهمة",
+     "en": "Its length"
+    },
+    {
+     "ar": "وجود إعاقة موضوعية لا يمكن حمايتها",
+     "en": "An objectivity impairment that cannot be safeguarded"
+    },
+    {
+     "ar": "صعوبة الوصول للموقع",
+     "en": "Difficult site access"
+    },
+    {
+     "ar": "قلة خبرة مالك العملية",
+     "en": "The process owner’s inexperience"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإعاقة غير القابلة للحماية سبب مهني للرفض.",
+    "en": "An unmanageable impairment is a professional reason to decline."
+   },
+   "x": [
+    {
+     "ar": "ليس سببًا",
+     "en": "Not a reason"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يُدار تخطيطيًا",
+     "en": "Managed by planning"
+    },
+    {
+     "ar": "ليس سببًا",
+     "en": "Not a reason"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

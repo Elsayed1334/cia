@@ -1,300 +1,1465 @@
 {
  "topic": "c1-09",
  "questions": [
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما أضلاع مثلث الغش؟","en":"What are the sides of the fraud triangle?"},
-   "o":[{"ar":"الضغط والفرصة والتبرير","en":"Pressure, opportunity and rationalization"},
-        {"ar":"النية والقدرة والضرر","en":"Intent, capability and harm"},
-        {"ar":"الرقابة والمخاطر والامتثال","en":"Control, risk and compliance"},
-        {"ar":"السرية والنزاهة والكفاءة","en":"Confidentiality, integrity and competency"}],
-   "a":0,
-   "w":{"ar":"المثلث: ضغط يدفع، وفرصة تسمح، وتبرير يخفف الإحساس بالخطأ.","en":"The triangle is pressure to act, opportunity to act and rationalization to justify."},
-   "x":[{"ar":"","en":""},{"ar":"مفاهيم أخرى","en":"Other concepts"},
-        {"ar":"إطار مختلف","en":"A different framework"},{"ar":"قيم مهنية"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي ضلع من أضلاع المثلث تستطيع المنشأة التأثير عليه مباشرة بالضوابط؟","en":"Which element can the organization most directly affect through controls?"},
-   "o":[{"ar":"الضغط","en":"Pressure"},{"ar":"الفرصة","en":"Opportunity"},
-        {"ar":"التبرير","en":"Rationalization"},{"ar":"النية","en":"Intent"}],
-   "a":1,
-   "w":{"ar":"الضوابط تُغلق الفرصة، أما الضغط والتبرير فصعبان التحكم من المنشأة.","en":"Controls close opportunity; pressure and rationalization are harder for the organization to control."},
-   "x":[{"ar":"صعب التحكم","en":"Hard to control"},{"ar":"","en":""},
-        {"ar":"صعب التحكم","en":"Hard to control"},{"ar":"داخلي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما المقصود بمؤشر الخطر (Red Flag) في الغش؟","en":"What is a fraud red flag?"},
-   "o":[{"ar":"دليل قاطع على الغش","en":"Conclusive proof of fraud"},
-        {"ar":"علامة أو نمط يستدعي فحصًا إضافيًا","en":"A sign or pattern warranting further examination"},
-        {"ar":"حكم قضائي","en":"A court ruling"},
-        {"ar":"إجراء تصحيحي"}],
-   "a":1,
-   "w":{"ar":"المؤشر إشارة توجب التحقق، وليس دليلًا على الغش.","en":"A red flag signals the need to look further; it is not proof."},
-   "x":[{"ar":"ليس دليلًا","en":"Not proof"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"إجراء"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي مثال على غش في التقارير المالية؟","en":"Which is an example of financial statement fraud?"},
-   "o":[{"ar":"سرقة نقد من الصندوق","en":"Stealing cash from the till"},
-        {"ar":"تسجيل إيراد وهمي لتحسين النتائج","en":"Recording fictitious revenue to improve results"},
-        {"ar":"استخدام سيارة الشركة في رحلة شخصية","en":"Using a company car for a personal trip"},
-        {"ar":"تأخير تسليم مورد"}],
-   "a":1,
-   "w":{"ar":"غش التقارير يحرّف الأرقام المعلنة، بخلاف اختلاس الأصول.","en":"Financial statement fraud distorts reported figures, unlike asset misappropriation."},
-   "x":[{"ar":"اختلاس أصول","en":"Asset misappropriation"},{"ar":"","en":""},
-        {"ar":"إساءة استخدام أصول","en":"Misuse of assets"},{"ar":"ليس غشًا"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما نمط الغش الأكثر شيوعًا في المنشآت عادة؟","en":"Which fraud type is usually most common?"},
-   "o":[{"ar":"غش التقارير المالية","en":"Financial statement fraud"},
-        {"ar":"اختلاس الأصول","en":"Asset misappropriation"},
-        {"ar":"الفساد وتضارب المصالح","en":"Corruption and conflicts of interest"},
-        {"ar":"غش التأمين"}],
-   "a":1,
-   "w":{"ar":"اختلاس الأصول هو الأكثر تكرارًا وإن كان أقل خسارةً لكل حادثة.","en":"Asset misappropriation is most frequent, though smaller per case."},
-   "x":[{"ar":"أقل تكرارًا","en":"Less frequent"},{"ar":"","en":""},
-        {"ar":"شائع لكن أقل","en":"Common but less so"},{"ar":"خارج النطاق"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي مؤشر خطر على غش في المشتريات؟","en":"Which is a red flag for purchasing fraud?"},
-   "o":[{"ar":"وجود ثلاثة عروض لكل عملية","en":"Three quotes for every purchase"},
-        {"ar":"موردون جدد بأسماء متشابهة وعناوين متطابقة وتكرار الفوز","en":"New vendors with similar names, shared addresses and repeated wins"},
-        {"ar":"اعتماد إلكتروني","en":"Electronic approval"},
-        {"ar":"مطابقة شهرية"}],
-   "a":1,
-   "w":{"ar":"تشابه الأسماء والعناوين وتكرار الفوز مؤشرات على موردين وهميين أو تواطؤ.","en":"Similar names, shared addresses and repeated wins suggest shell vendors or collusion."},
-   "x":[{"ar":"ضابط سليم","en":"A sound control"},{"ar":"","en":""},
-        {"ar":"ضابط سليم","en":"A sound control"},{"ar":"ضابط سليم"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يعنيه «التبرير» في سياق الغش؟","en":"What does rationalization mean in fraud?"},
-   "o":[{"ar":"إثبات براءة المتهم","en":"Proving innocence"},
-        {"ar":"تبرير داخلي يجعل الفعل مقبولًا لدى مرتكبه","en":"An internal justification making the act acceptable to the perpetrator"},
-        {"ar":"تسوية قانونية","en":"A legal settlement"},
-        {"ar":"إجراء محاسبي"}],
-   "a":1,
-   "w":{"ar":"التبرير يخفف وطأة الفعل في نظر مرتكبه («استحقاق» أو «سداد مؤقت»).","en":"Rationalization softens the act in the perpetrator’s mind, as entitlement or a temporary loan."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"كيف يختلف «مثلث الغش» عن «ماسة الغش»؟","en":"How does the fraud diamond differ from the triangle?"},
-   "o":[{"ar":"لا يختلف","en":"It does not"},
-        {"ar":"يضيف عنصر القدرة الذي يمكّن من تنفيذ الغش","en":"It adds capability, the ability to execute the fraud"},
-        {"ar":"يحذف الضغط","en":"It removes pressure"},
-        {"ar":"يضيف الضحية"}],
-   "a":1,
-   "w":{"ar":"الماسة تضيف القدرة: الفرصة بلا قدرة لا تكفي لتنفيذ الغش.","en":"The diamond adds capability: opportunity without ability is not enough."},
-   "x":[{"ar":"يختلف","en":"It differs"},{"ar":"","en":""},
-        {"ar":"يحتفظ به","en":"It keeps it"},{"ar":"غير دقيق"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يجعل الموظف في وضع ضغط مالي؟","en":"What puts an employee under financial pressure?"},
-   "o":[{"ar":"زيادة الراتب","en":"A pay rise"},
-        {"ar":"ديون شخصية أو نمط حياة يتجاوز الدخل","en":"Personal debt or a lifestyle beyond income"},
-        {"ar":"ترقية","en":"A promotion"},
-        {"ar":"إجازة"}],
-   "a":1,
-   "w":{"ar":"الضغط المالي كالديون أو نمط حياة غير مبرر من أشهر دوافع الغش.","en":"Financial pressure such as debt or unexplained lifestyle is a common driver."},
-   "x":[{"ar":"إيجابي","en":"Positive"},{"ar":"","en":""},
-        {"ar":"إيجابي","en":"Positive"},{"ar":"محايد"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي يعد مؤشرًا على غش في الرواتب؟","en":"Which suggests payroll fraud?"},
-   "o":[{"ar":"ربط الرواتب بالحضور","en":"Linking payroll to attendance"},
-        {"ar":"موظفون في كشف الرواتب بلا سجلات موارد بشرية مطابقة","en":"Employees on the payroll with no matching HR records"},
-        {"ar":"تحويل بنكي مباشر","en":"Direct bank transfer"},
-        {"ar":"مراجعة سنوية"}],
-   "a":1,
-   "w":{"ar":"الموظفون الوهميون أو غير المطابقين لسجلات الموارد البشرية مؤشر كلاسيكي.","en":"Ghost or unmatched employees are a classic payroll fraud indicator."},
-   "x":[{"ar":"ضابط","en":"A control"},{"ar":"","en":""},
-        {"ar":"إجراء","en":"A procedure"},{"ar":"ضابط"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما مسؤولية المراجع الداخلي عند وجود مؤشر غش؟","en":"What is the internal auditor’s responsibility on a fraud indicator?"},
-   "o":[{"ar":"تجاهله حتى يتأكد","en":"Ignore it until certain"},
-        {"ar":"تقييم المؤشر وتوسيع الإجراءات والإبلاغ بحسب السياسة","en":"Assess the indicator, extend procedures and report per policy"},
-        {"ar":"إبلاغ الشرطة","en":"Call the police"},
-        {"ar":"مواجهة المشتبه به"}],
-   "a":1,
-   "w":{"ar":"المراجع يقيّم ويوسّع الإجراءات ويُبلّغ؛ المواجهة والتحقيق مسؤولية محددة.","en":"Audit assesses, extends work and reports; confrontation and investigation sit elsewhere."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"ليس دوره","en":"Not the role"},{"ar":"خطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يجعل الغش أكثر احتمالًا في المنشأة؟","en":"What makes fraud more likely in an organization?"},
-   "o":[{"ar":"رقابة قوية","en":"Strong controls"},
-        {"ar":"ضعف فصل المهام وتجاوزات إدارية متكررة","en":"Weak segregation and repeated management overrides"},
-        {"ar":"سياسة إبلاغ","en":"A reporting policy"},
-        {"ar":"تدريب"}],
-   "a":1,
-   "w":{"ar":"ضعف الفصل والتجاوزات المتكررة تُنشئ فرصة وثقافة تسمح بالغش.","en":"Weak segregation and repeated overrides create opportunity and permissive culture."},
-   "x":[{"ar":"يقلل","en":"Reduces it"},{"ar":"","en":""},
-        {"ar":"يقلل","en":"Reduces it"},{"ar":"يقلل"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي يعد غشًا في الأصول وليس في التقارير؟","en":"Which is asset misappropriation rather than reporting fraud?"},
-   "o":[{"ar":"تأخير الاعتراف بالمصروف","en":"Deferring expense recognition"},
-        {"ar":"تحويل مدفوعات مورد إلى حساب شخصي","en":"Diverting vendor payments to a personal account"},
-        {"ar":"تضخيم المخزون","en":"Overstating inventory"},
-        {"ar":"إخفاء التزام"}],
-   "a":1,
-   "w":{"ar":"تحويل الأموال لاستخدام شخصي اختلاس أصول؛ الباقي تحريف تقارير.","en":"Diverting funds is misappropriation; the rest are reporting misstatements."},
-   "x":[{"ar":"تقارير","en":"Reporting"},{"ar":"","en":""},
-        {"ar":"تقارير","en":"Reporting"},{"ar":"تقارير"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"كيف يمكن استخدام تحليل البيانات للكشف عن الغش؟","en":"How can data analytics detect fraud?"},
-   "o":[{"ar":"بقراءة التقارير الشهرية","en":"By reading monthly reports"},
-        {"ar":"بالبحث عن أنماط: تكرار المبالغ، مدفوعات خارج أوقات العمل، موردون مكررون، فجوات في التسلسل","en":"By searching patterns: repeated amounts, off-hours payments, duplicate vendors, sequence gaps"},
-        {"ar":"بمقابلة الموظفين","en":"By interviewing staff"},
-        {"ar":"بمراجعة الميزانية"}],
-   "a":1,
-   "w":{"ar":"التحليلات تكشف الأنماط غير الطبيعية التي لا تظهر في العينات الصغيرة.","en":"Analytics surface anomalous patterns invisible in small samples."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"مكمل","en":"Complementary"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يميز الغش عن الخطأ؟","en":"What distinguishes fraud from error?"},
-   "o":[{"ar":"حجم المبلغ","en":"The amount"},
-        {"ar":"النية والخداع","en":"Intent and deception"},
-        {"ar":"عدد الأشخاص","en":"The number of people"},
-        {"ar":"التوقيت"}],
-   "a":1,
-   "w":{"ar":"الفارق الجوهري النية والخداع، لا المبلغ.","en":"The essential difference is intent and deception, not size."},
-   "x":[{"ar":"ليس المعيار","en":"Not the test"},{"ar":"","en":""},
-        {"ar":"ليس المعيار","en":"Not the test"},{"ar":"ليس المعيار"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي مؤشر على غش في المصروفات؟","en":"Which indicates expense fraud?"},
-   "o":[{"ar":"فواتير مطابقة لأوامر الشراء","en":"Invoices matching purchase orders"},
-        {"ar":"مطالبات مصروفات متكررة بمبالغ قريبة من حد الاعتماد","en":"Repeated expense claims just below the approval threshold"},
-        {"ar":"اعتماد مسبق","en":"Prior approval"},
-        {"ar":"دفع إلكتروني"}],
-   "a":1,
-   "w":{"ar":"المبالغ تحت الحد مباشرة نمط شائع لتجنب اعتماد أعلى.","en":"Amounts just under the threshold are a common pattern to avoid higher approval."},
-   "x":[{"ar":"سليم","en":"Sound"},{"ar":"","en":""},
-        {"ar":"سليم","en":"Sound"},{"ar":"سليم"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"كيف يتعامل المراجع مع مؤشر غش يخص عضوًا في الإدارة العليا؟","en":"How does the auditor handle a fraud indicator involving senior management?"},
-   "o":[{"ar":"إبلاغه مباشرة","en":"Tell them directly"},
-        {"ar":"الإبلاغ للمستوى المخوّل (لجنة المراجعة) وتوثيق المؤشر","en":"Report to the authorized level (audit committee) and document the indicator"},
-        {"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"إبلاغ بقية الفريق"}],
-   "a":1,
-   "w":{"ar":"مؤشرات الإدارة العليا تُبلَّغ للمجلس مباشرة مع التوثيق.","en":"Indicators involving senior management go to the board with documentation."},
-   "x":[{"ar":"خطر إخفاء","en":"Risk of concealment"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"خطر"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يجعل مؤشرات الخطر مفيدة في التخطيط؟","en":"What makes red flags useful in planning?"},
-   "o":[{"ar":"إثباتها للغش","en":"They prove fraud"},
-        {"ar":"توجيه الإجراءات إلى المناطق الأعلى احتمالًا","en":"They direct procedures to higher-probability areas"},
-        {"ar":"تقليل عدد المهام","en":"They reduce engagement counts"},
-        {"ar":"إرضاء الإدارة"}],
-   "a":1,
-   "w":{"ar":"المؤشرات تُستخدم لتوجيه الاختبار لا لإثبات الغش.","en":"Flags guide testing; they do not prove fraud."},
-   "x":[{"ar":"لا تثبت","en":"They do not prove"},{"ar":"","en":""},
-        {"ar":"ليس غرضها","en":"Not the purpose"},{"ar":"ليس غرضها"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما نمط غش يعتمد على تسجيل مورد وهمي وصرف دفعات له؟","en":"What scheme registers a fictitious vendor and pays it?"},
-   "o":[{"ar":"غش الرواتب","en":"Payroll fraud"},
-        {"ar":"مورد وهمي (shell vendor)","en":"Shell vendor scheme"},
-        {"ar":"تضخيم المخزون","en":"Inventory inflation"},
-        {"ar":"غش التأمين"}],
-   "a":1,
-   "w":{"ar":"المورد الوهمي يُنشأ لصرف دفعات لمصلحة المرتكب.","en":"A shell vendor exists to divert payments to the perpetrator."},
-   "x":[{"ar":"نمط آخر","en":"Another scheme"},{"ar":"","en":""},
-        {"ar":"تقارير","en":"Reporting"},{"ar":"خارج النطاق"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يعنيه تضارب المصالح في سياق الغش والفساد؟","en":"What does conflict of interest mean in corruption?"},
-   "o":[{"ar":"اختلاف رأي","en":"A difference of opinion"},
-        {"ar":"مصلحة شخصية غير مفصح عنها تؤثر على قرار","en":"An undisclosed personal interest influencing a decision"},
-        {"ar":"خطأ محاسبي","en":"An accounting error"},
-        {"ar":"نقص خبرة"}],
-   "a":1,
-   "w":{"ar":"تضارب المصالح غير المفصح عنه بوابة للفساد والتواطؤ.","en":"Undisclosed conflicts open the door to corruption and collusion."},
-   "x":[{"ar":"ليس تضاربًا","en":"Not a conflict"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"كيف تؤثر ثقافة المنشأة على احتمالية الغش؟","en":"How does culture affect the likelihood of fraud?"},
-   "o":[{"ar":"لا تؤثر","en":"It does not"},
-        {"ar":"ثقافة متسامحة مع التجاوزات ترفع الاحتمال حتى مع ضوابط جيدة على الورق","en":"A culture tolerant of overrides raises likelihood even with good written controls"},
-        {"ar":"الثقافة تقلل دائمًا","en":"Culture always reduces it"},
-        {"ar":"الثقافة تخص الموظفين فقط"}],
-   "a":1,
-   "w":{"ar":"الثقافة تحدّد إن كانت الضوابط تُطبّق فعليًا أم تُلتف.","en":"Culture decides whether controls are applied or circumvented."},
-   "x":[{"ar":"تؤثر","en":"It does"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"تشمل القيادة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما المطلوب عند اكتشاف مؤشرات متعددة في نفس المنطقة؟","en":"What is required when several indicators cluster in one area?"},
-   "o":[{"ar":"معالجتها كل واحدة على حدة","en":"Treat each separately"},
-        {"ar":"تقييم النمط ككل وتوسيع نطاق الفحص وتقدير الأثر المالي","en":"Assess the pattern, extend the work and estimate the financial effect"},
-        {"ar":"تأجيلها","en":"Defer"},
-        {"ar":"إبلاغ الجهة التنظيمية"}],
-   "a":1,
-   "w":{"ar":"تجمّع المؤشرات نمط يستدعي فحصًا أوسع وتقديرًا للأثر.","en":"Clustered indicators form a pattern needing wider work and quantification."},
-   "x":[{"ar":"يفوّت النمط","en":"Misses the pattern"},{"ar":"","en":""},
-        {"ar":"متأخر","en":"Too late"},{"ar":"متسرع"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"أي مما يلي ليس من مؤشرات الخطر في تقنية المعلومات؟","en":"Which is not an IT red flag?"},
-   "o":[{"ar":"صلاحيات إدارية زائدة","en":"Excessive administrative rights"},
-        {"ar":"تعديلات مباشرة على قاعدة البيانات","en":"Direct database changes"},
-        {"ar":"تشفير البيانات","en":"Data encryption"},
-        {"ar":"حسابات مشتركة"}],
-   "a":2,
-   "w":{"ar":"التشفير ضابط حماية، أما الصلاحيات الزائدة والتعديلات والحسابات المشتركة فمؤشرات خطر.","en":"Encryption is a safeguard; excess rights, direct changes and shared accounts are red flags."},
-   "x":[{"ar":"مؤشر","en":"A flag"},{"ar":"مؤشر","en":"A flag"},
-        {"ar":"","en":""},{"ar":"مؤشر"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يجب توثيقه عند تقييم مؤشر غش؟","en":"What should be documented when evaluating a fraud indicator?"},
-   "o":[{"ar":"اسم المشتبه به فقط","en":"Only the suspect’s name"},
-        {"ar":"المؤشر والإجراء المتخذ والنتيجة والجهة المبلغة","en":"The indicator, the action taken, the result and the party informed"},
-        {"ar":"التكلفة","en":"The cost"},
-        {"ar":"لا شيء"}],
-   "a":1,
-   "w":{"ar":"التوثيق يجعل التقييم قابلًا للتتبع ويحمي المراجع.","en":"Documentation makes the evaluation traceable and protects the auditor."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"مطلوب"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الفرق بين الغش والفساد؟","en":"How does corruption differ from fraud?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"الفساد يستخدم السلطة أو النفوذ للحصول على منفعة، والغش خداع للحصول على منفعة","en":"Corruption uses authority or influence for benefit; fraud uses deception"},
-        {"ar":"الفساد أصغر","en":"Corruption is smaller"},
-        {"ar":"الغش قانوني"}],
-   "a":1,
-   "w":{"ar":"الفساد يستغل النفوذ (رشوة، تضارب)، والغش يستغل الخداع.","en":"Corruption exploits influence (bribery, conflicts); fraud exploits deception."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not a criterion"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"كيف يُقدّر المراجع أثر غش محتمل قبل التحقيق؟","en":"How does the auditor estimate a potential fraud’s effect before investigation?"},
-   "o":[{"ar":"بالتخمين","en":"By guessing"},
-        {"ar":"بتحليل البيانات المتاحة وتقدير القيمة المعرضة ونطاق الفترة","en":"By analysing available data and estimating the exposed value and period"},
-        {"ar":"بسؤال المشتبه به","en":"By asking the suspect"},
-        {"ar":"بلا تقدير"}],
-   "a":1,
-   "w":{"ar":"التقدير يعتمد على بيانات ونطاق فترة، ويُوضّح أنه تقديري.","en":"Estimation relies on data and period, disclosed as an estimate."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"غير كافٍ"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-09","d":{"ar":"مثلث الغش وأنماط الغش ومؤشرات الخطر","en":"The fraud triangle, fraud schemes and red flags"},
-   "q":{"ar":"ما الذي يجعل الموظف يتردد في الإبلاغ عن غش؟","en":"What deters an employee from reporting fraud?"},
-   "o":[{"ar":"وجود قناة آمنة","en":"A safe channel"},
-        {"ar":"الخوف من الانتقام وغياب الحماية","en":"Fear of retaliation and lack of protection"},
-        {"ar":"سياسة واضحة","en":"A clear policy"},
-        {"ar":"تدريب"}],
-   "a":1,
-   "w":{"ar":"غياب الحماية من الانتقام أكبر مثبط للإبلاغ.","en":"Lack of protection from retaliation is the biggest deterrent."},
-   "x":[{"ar":"يشجع","en":"Encourages"},{"ar":"","en":""},
-        {"ar":"يشجع","en":"Encourages"},{"ar":"يشجع"}],
-   "lv":2,"df":"easy","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما أضلاع مثلث الغش؟",
+    "en": "What are the sides of the fraud triangle?"
+   },
+   "o": [
+    {
+     "ar": "الضغط والفرصة والتبرير",
+     "en": "Pressure, opportunity and rationalization"
+    },
+    {
+     "ar": "النية والقدرة والضرر",
+     "en": "Intent, capability and harm"
+    },
+    {
+     "ar": "الرقابة والمخاطر والامتثال",
+     "en": "Control, risk and compliance"
+    },
+    {
+     "ar": "السرية والنزاهة والكفاءة",
+     "en": "Confidentiality, integrity and competency"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المثلث: ضغط يدفع، وفرصة تسمح، وتبرير يخفف الإحساس بالخطأ.",
+    "en": "The triangle is pressure to act, opportunity to act and rationalization to justify."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مفاهيم أخرى",
+     "en": "Other concepts"
+    },
+    {
+     "ar": "إطار مختلف",
+     "en": "A different framework"
+    },
+    {
+     "ar": "قيم مهنية"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي ضلع من أضلاع المثلث تستطيع المنشأة التأثير عليه مباشرة بالضوابط؟",
+    "en": "Which element can the organization most directly affect through controls?"
+   },
+   "o": [
+    {
+     "ar": "الضغط",
+     "en": "Pressure"
+    },
+    {
+     "ar": "الفرصة",
+     "en": "Opportunity"
+    },
+    {
+     "ar": "التبرير",
+     "en": "Rationalization"
+    },
+    {
+     "ar": "النية",
+     "en": "Intent"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضوابط تُغلق الفرصة، أما الضغط والتبرير فصعبان التحكم من المنشأة.",
+    "en": "Controls close opportunity; pressure and rationalization are harder for the organization to control."
+   },
+   "x": [
+    {
+     "ar": "صعب التحكم",
+     "en": "Hard to control"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "صعب التحكم",
+     "en": "Hard to control"
+    },
+    {
+     "ar": "داخلي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما المقصود بمؤشر الخطر (Red Flag) في الغش؟",
+    "en": "What is a fraud red flag?"
+   },
+   "o": [
+    {
+     "ar": "دليل قاطع على الغش",
+     "en": "Conclusive proof of fraud"
+    },
+    {
+     "ar": "علامة أو نمط يستدعي فحصًا إضافيًا",
+     "en": "A sign or pattern warranting further examination"
+    },
+    {
+     "ar": "حكم قضائي",
+     "en": "A court ruling"
+    },
+    {
+     "ar": "إجراء تصحيحي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر إشارة توجب التحقق، وليس دليلًا على الغش.",
+    "en": "A red flag signals the need to look further; it is not proof."
+   },
+   "x": [
+    {
+     "ar": "ليس دليلًا",
+     "en": "Not proof"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "إجراء"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي مثال على غش في التقارير المالية؟",
+    "en": "Which is an example of financial statement fraud?"
+   },
+   "o": [
+    {
+     "ar": "سرقة نقد من الصندوق",
+     "en": "Stealing cash from the till"
+    },
+    {
+     "ar": "تسجيل إيراد وهمي لتحسين النتائج",
+     "en": "Recording fictitious revenue to improve results"
+    },
+    {
+     "ar": "استخدام سيارة الشركة في رحلة شخصية",
+     "en": "Using a company car for a personal trip"
+    },
+    {
+     "ar": "تأخير تسليم مورد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غش التقارير يحرّف الأرقام المعلنة، بخلاف اختلاس الأصول.",
+    "en": "Financial statement fraud distorts reported figures, unlike asset misappropriation."
+   },
+   "x": [
+    {
+     "ar": "اختلاس أصول",
+     "en": "Asset misappropriation"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إساءة استخدام أصول",
+     "en": "Misuse of assets"
+    },
+    {
+     "ar": "ليس غشًا"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما نمط الغش الأكثر شيوعًا في المنشآت عادة؟",
+    "en": "Which fraud type is usually most common?"
+   },
+   "o": [
+    {
+     "ar": "غش التقارير المالية",
+     "en": "Financial statement fraud"
+    },
+    {
+     "ar": "اختلاس الأصول",
+     "en": "Asset misappropriation"
+    },
+    {
+     "ar": "الفساد وتضارب المصالح",
+     "en": "Corruption and conflicts of interest"
+    },
+    {
+     "ar": "غش التأمين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختلاس الأصول هو الأكثر تكرارًا وإن كان أقل خسارةً لكل حادثة.",
+    "en": "Asset misappropriation is most frequent, though smaller per case."
+   },
+   "x": [
+    {
+     "ar": "أقل تكرارًا",
+     "en": "Less frequent"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شائع لكن أقل",
+     "en": "Common but less so"
+    },
+    {
+     "ar": "خارج النطاق"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي مؤشر خطر على غش في المشتريات؟",
+    "en": "Which is a red flag for purchasing fraud?"
+   },
+   "o": [
+    {
+     "ar": "وجود ثلاثة عروض لكل عملية",
+     "en": "Three quotes for every purchase"
+    },
+    {
+     "ar": "موردون جدد بأسماء متشابهة وعناوين متطابقة وتكرار الفوز",
+     "en": "New vendors with similar names, shared addresses and repeated wins"
+    },
+    {
+     "ar": "اعتماد إلكتروني",
+     "en": "Electronic approval"
+    },
+    {
+     "ar": "مطابقة شهرية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تشابه الأسماء والعناوين وتكرار الفوز مؤشرات على موردين وهميين أو تواطؤ.",
+    "en": "Similar names, shared addresses and repeated wins suggest shell vendors or collusion."
+   },
+   "x": [
+    {
+     "ar": "ضابط سليم",
+     "en": "A sound control"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ضابط سليم",
+     "en": "A sound control"
+    },
+    {
+     "ar": "ضابط سليم"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «التبرير» في سياق الغش؟",
+    "en": "What does rationalization mean in fraud?"
+   },
+   "o": [
+    {
+     "ar": "إثبات براءة المتهم",
+     "en": "Proving innocence"
+    },
+    {
+     "ar": "تبرير داخلي يجعل الفعل مقبولًا لدى مرتكبه",
+     "en": "An internal justification making the act acceptable to the perpetrator"
+    },
+    {
+     "ar": "تسوية قانونية",
+     "en": "A legal settlement"
+    },
+    {
+     "ar": "إجراء محاسبي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التبرير يخفف وطأة الفعل في نظر مرتكبه («استحقاق» أو «سداد مؤقت»).",
+    "en": "Rationalization softens the act in the perpetrator’s mind, as entitlement or a temporary loan."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "كيف يختلف «مثلث الغش» عن «ماسة الغش»؟",
+    "en": "How does the fraud diamond differ from the triangle?"
+   },
+   "o": [
+    {
+     "ar": "لا يختلف",
+     "en": "It does not"
+    },
+    {
+     "ar": "يضيف عنصر القدرة الذي يمكّن من تنفيذ الغش",
+     "en": "It adds capability, the ability to execute the fraud"
+    },
+    {
+     "ar": "يحذف الضغط",
+     "en": "It removes pressure"
+    },
+    {
+     "ar": "يضيف الضحية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الماسة تضيف القدرة: الفرصة بلا قدرة لا تكفي لتنفيذ الغش.",
+    "en": "The diamond adds capability: opportunity without ability is not enough."
+   },
+   "x": [
+    {
+     "ar": "يختلف",
+     "en": "It differs"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يحتفظ به",
+     "en": "It keeps it"
+    },
+    {
+     "ar": "غير دقيق"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الموظف في وضع ضغط مالي؟",
+    "en": "What puts an employee under financial pressure?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الراتب",
+     "en": "A pay rise"
+    },
+    {
+     "ar": "ديون شخصية أو نمط حياة يتجاوز الدخل",
+     "en": "Personal debt or a lifestyle beyond income"
+    },
+    {
+     "ar": "ترقية",
+     "en": "A promotion"
+    },
+    {
+     "ar": "إجازة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضغط المالي كالديون أو نمط حياة غير مبرر من أشهر دوافع الغش.",
+    "en": "Financial pressure such as debt or unexplained lifestyle is a common driver."
+   },
+   "x": [
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "محايد"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد مؤشرًا على غش في الرواتب؟",
+    "en": "Which suggests payroll fraud?"
+   },
+   "o": [
+    {
+     "ar": "ربط الرواتب بالحضور",
+     "en": "Linking payroll to attendance"
+    },
+    {
+     "ar": "موظفون في كشف الرواتب بلا سجلات موارد بشرية مطابقة",
+     "en": "Employees on the payroll with no matching HR records"
+    },
+    {
+     "ar": "تحويل بنكي مباشر",
+     "en": "Direct bank transfer"
+    },
+    {
+     "ar": "مراجعة سنوية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموظفون الوهميون أو غير المطابقين لسجلات الموارد البشرية مؤشر كلاسيكي.",
+    "en": "Ghost or unmatched employees are a classic payroll fraud indicator."
+   },
+   "x": [
+    {
+     "ar": "ضابط",
+     "en": "A control"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إجراء",
+     "en": "A procedure"
+    },
+    {
+     "ar": "ضابط"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما مسؤولية المراجع الداخلي عند وجود مؤشر غش؟",
+    "en": "What is the internal auditor’s responsibility on a fraud indicator?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله حتى يتأكد",
+     "en": "Ignore it until certain"
+    },
+    {
+     "ar": "تقييم المؤشر وتوسيع الإجراءات والإبلاغ بحسب السياسة",
+     "en": "Assess the indicator, extend procedures and report per policy"
+    },
+    {
+     "ar": "إبلاغ الشرطة",
+     "en": "Call the police"
+    },
+    {
+     "ar": "مواجهة المشتبه به"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجع يقيّم ويوسّع الإجراءات ويُبلّغ؛ المواجهة والتحقيق مسؤولية محددة.",
+    "en": "Audit assesses, extends work and reports; confrontation and investigation sit elsewhere."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس دوره",
+     "en": "Not the role"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الغش أكثر احتمالًا في المنشأة؟",
+    "en": "What makes fraud more likely in an organization?"
+   },
+   "o": [
+    {
+     "ar": "رقابة قوية",
+     "en": "Strong controls"
+    },
+    {
+     "ar": "ضعف فصل المهام وتجاوزات إدارية متكررة",
+     "en": "Weak segregation and repeated management overrides"
+    },
+    {
+     "ar": "سياسة إبلاغ",
+     "en": "A reporting policy"
+    },
+    {
+     "ar": "تدريب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضعف الفصل والتجاوزات المتكررة تُنشئ فرصة وثقافة تسمح بالغش.",
+    "en": "Weak segregation and repeated overrides create opportunity and permissive culture."
+   },
+   "x": [
+    {
+     "ar": "يقلل",
+     "en": "Reduces it"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يقلل",
+     "en": "Reduces it"
+    },
+    {
+     "ar": "يقلل"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد غشًا في الأصول وليس في التقارير؟",
+    "en": "Which is asset misappropriation rather than reporting fraud?"
+   },
+   "o": [
+    {
+     "ar": "تأخير الاعتراف بالمصروف",
+     "en": "Deferring expense recognition"
+    },
+    {
+     "ar": "تحويل مدفوعات مورد إلى حساب شخصي",
+     "en": "Diverting vendor payments to a personal account"
+    },
+    {
+     "ar": "تضخيم المخزون",
+     "en": "Overstating inventory"
+    },
+    {
+     "ar": "إخفاء التزام"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تحويل الأموال لاستخدام شخصي اختلاس أصول؛ الباقي تحريف تقارير.",
+    "en": "Diverting funds is misappropriation; the rest are reporting misstatements."
+   },
+   "x": [
+    {
+     "ar": "تقارير",
+     "en": "Reporting"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقارير",
+     "en": "Reporting"
+    },
+    {
+     "ar": "تقارير"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "كيف يمكن استخدام تحليل البيانات للكشف عن الغش؟",
+    "en": "How can data analytics detect fraud?"
+   },
+   "o": [
+    {
+     "ar": "بقراءة التقارير الشهرية",
+     "en": "By reading monthly reports"
+    },
+    {
+     "ar": "بالبحث عن أنماط: تكرار المبالغ، مدفوعات خارج أوقات العمل، موردون مكررون، فجوات في التسلسل",
+     "en": "By searching patterns: repeated amounts, off-hours payments, duplicate vendors, sequence gaps"
+    },
+    {
+     "ar": "بمقابلة الموظفين",
+     "en": "By interviewing staff"
+    },
+    {
+     "ar": "بمراجعة الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليلات تكشف الأنماط غير الطبيعية التي لا تظهر في العينات الصغيرة.",
+    "en": "Analytics surface anomalous patterns invisible in small samples."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مكمل",
+     "en": "Complementary"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يميز الغش عن الخطأ؟",
+    "en": "What distinguishes fraud from error?"
+   },
+   "o": [
+    {
+     "ar": "حجم المبلغ",
+     "en": "The amount"
+    },
+    {
+     "ar": "النية والخداع",
+     "en": "Intent and deception"
+    },
+    {
+     "ar": "عدد الأشخاص",
+     "en": "The number of people"
+    },
+    {
+     "ar": "التوقيت"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفارق الجوهري النية والخداع، لا المبلغ.",
+    "en": "The essential difference is intent and deception, not size."
+   },
+   "x": [
+    {
+     "ar": "ليس المعيار",
+     "en": "Not the test"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس المعيار",
+     "en": "Not the test"
+    },
+    {
+     "ar": "ليس المعيار"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي مؤشر على غش في المصروفات؟",
+    "en": "Which indicates expense fraud?"
+   },
+   "o": [
+    {
+     "ar": "فواتير مطابقة لأوامر الشراء",
+     "en": "Invoices matching purchase orders"
+    },
+    {
+     "ar": "مطالبات مصروفات متكررة بمبالغ قريبة من حد الاعتماد",
+     "en": "Repeated expense claims just below the approval threshold"
+    },
+    {
+     "ar": "اعتماد مسبق",
+     "en": "Prior approval"
+    },
+    {
+     "ar": "دفع إلكتروني"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبالغ تحت الحد مباشرة نمط شائع لتجنب اعتماد أعلى.",
+    "en": "Amounts just under the threshold are a common pattern to avoid higher approval."
+   },
+   "x": [
+    {
+     "ar": "سليم",
+     "en": "Sound"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سليم",
+     "en": "Sound"
+    },
+    {
+     "ar": "سليم"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع مؤشر غش يخص عضوًا في الإدارة العليا؟",
+    "en": "How does the auditor handle a fraud indicator involving senior management?"
+   },
+   "o": [
+    {
+     "ar": "إبلاغه مباشرة",
+     "en": "Tell them directly"
+    },
+    {
+     "ar": "الإبلاغ للمستوى المخوّل (لجنة المراجعة) وتوثيق المؤشر",
+     "en": "Report to the authorized level (audit committee) and document the indicator"
+    },
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "إبلاغ بقية الفريق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مؤشرات الإدارة العليا تُبلَّغ للمجلس مباشرة مع التوثيق.",
+    "en": "Indicators involving senior management go to the board with documentation."
+   },
+   "x": [
+    {
+     "ar": "خطر إخفاء",
+     "en": "Risk of concealment"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مؤشرات الخطر مفيدة في التخطيط؟",
+    "en": "What makes red flags useful in planning?"
+   },
+   "o": [
+    {
+     "ar": "إثباتها للغش",
+     "en": "They prove fraud"
+    },
+    {
+     "ar": "توجيه الإجراءات إلى المناطق الأعلى احتمالًا",
+     "en": "They direct procedures to higher-probability areas"
+    },
+    {
+     "ar": "تقليل عدد المهام",
+     "en": "They reduce engagement counts"
+    },
+    {
+     "ar": "إرضاء الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشرات تُستخدم لتوجيه الاختبار لا لإثبات الغش.",
+    "en": "Flags guide testing; they do not prove fraud."
+   },
+   "x": [
+    {
+     "ar": "لا تثبت",
+     "en": "They do not prove"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس غرضها",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "ليس غرضها"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما نمط غش يعتمد على تسجيل مورد وهمي وصرف دفعات له؟",
+    "en": "What scheme registers a fictitious vendor and pays it?"
+   },
+   "o": [
+    {
+     "ar": "غش الرواتب",
+     "en": "Payroll fraud"
+    },
+    {
+     "ar": "مورد وهمي (shell vendor)",
+     "en": "Shell vendor scheme"
+    },
+    {
+     "ar": "تضخيم المخزون",
+     "en": "Inventory inflation"
+    },
+    {
+     "ar": "غش التأمين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المورد الوهمي يُنشأ لصرف دفعات لمصلحة المرتكب.",
+    "en": "A shell vendor exists to divert payments to the perpetrator."
+   },
+   "x": [
+    {
+     "ar": "نمط آخر",
+     "en": "Another scheme"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقارير",
+     "en": "Reporting"
+    },
+    {
+     "ar": "خارج النطاق"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه تضارب المصالح في سياق الغش والفساد؟",
+    "en": "What does conflict of interest mean in corruption?"
+   },
+   "o": [
+    {
+     "ar": "اختلاف رأي",
+     "en": "A difference of opinion"
+    },
+    {
+     "ar": "مصلحة شخصية غير مفصح عنها تؤثر على قرار",
+     "en": "An undisclosed personal interest influencing a decision"
+    },
+    {
+     "ar": "خطأ محاسبي",
+     "en": "An accounting error"
+    },
+    {
+     "ar": "نقص خبرة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تضارب المصالح غير المفصح عنه بوابة للفساد والتواطؤ.",
+    "en": "Undisclosed conflicts open the door to corruption and collusion."
+   },
+   "x": [
+    {
+     "ar": "ليس تضاربًا",
+     "en": "Not a conflict"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "كيف تؤثر ثقافة المنشأة على احتمالية الغش؟",
+    "en": "How does culture affect the likelihood of fraud?"
+   },
+   "o": [
+    {
+     "ar": "لا تؤثر",
+     "en": "It does not"
+    },
+    {
+     "ar": "ثقافة متسامحة مع التجاوزات ترفع الاحتمال حتى مع ضوابط جيدة على الورق",
+     "en": "A culture tolerant of overrides raises likelihood even with good written controls"
+    },
+    {
+     "ar": "الثقافة تقلل دائمًا",
+     "en": "Culture always reduces it"
+    },
+    {
+     "ar": "الثقافة تخص الموظفين فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثقافة تحدّد إن كانت الضوابط تُطبّق فعليًا أم تُلتف.",
+    "en": "Culture decides whether controls are applied or circumvented."
+   },
+   "x": [
+    {
+     "ar": "تؤثر",
+     "en": "It does"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "تشمل القيادة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اكتشاف مؤشرات متعددة في نفس المنطقة؟",
+    "en": "What is required when several indicators cluster in one area?"
+   },
+   "o": [
+    {
+     "ar": "معالجتها كل واحدة على حدة",
+     "en": "Treat each separately"
+    },
+    {
+     "ar": "تقييم النمط ككل وتوسيع نطاق الفحص وتقدير الأثر المالي",
+     "en": "Assess the pattern, extend the work and estimate the financial effect"
+    },
+    {
+     "ar": "تأجيلها",
+     "en": "Defer"
+    },
+    {
+     "ar": "إبلاغ الجهة التنظيمية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تجمّع المؤشرات نمط يستدعي فحصًا أوسع وتقديرًا للأثر.",
+    "en": "Clustered indicators form a pattern needing wider work and quantification."
+   },
+   "x": [
+    {
+     "ar": "يفوّت النمط",
+     "en": "Misses the pattern"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "متسرع"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس من مؤشرات الخطر في تقنية المعلومات؟",
+    "en": "Which is not an IT red flag?"
+   },
+   "o": [
+    {
+     "ar": "صلاحيات إدارية زائدة",
+     "en": "Excessive administrative rights"
+    },
+    {
+     "ar": "تعديلات مباشرة على قاعدة البيانات",
+     "en": "Direct database changes"
+    },
+    {
+     "ar": "تشفير البيانات",
+     "en": "Data encryption"
+    },
+    {
+     "ar": "حسابات مشتركة"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "التشفير ضابط حماية، أما الصلاحيات الزائدة والتعديلات والحسابات المشتركة فمؤشرات خطر.",
+    "en": "Encryption is a safeguard; excess rights, direct changes and shared accounts are red flags."
+   },
+   "x": [
+    {
+     "ar": "مؤشر",
+     "en": "A flag"
+    },
+    {
+     "ar": "مؤشر",
+     "en": "A flag"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مؤشر"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه عند تقييم مؤشر غش؟",
+    "en": "What should be documented when evaluating a fraud indicator?"
+   },
+   "o": [
+    {
+     "ar": "اسم المشتبه به فقط",
+     "en": "Only the suspect’s name"
+    },
+    {
+     "ar": "المؤشر والإجراء المتخذ والنتيجة والجهة المبلغة",
+     "en": "The indicator, the action taken, the result and the party informed"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "The cost"
+    },
+    {
+     "ar": "لا شيء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يجعل التقييم قابلًا للتتبع ويحمي المراجع.",
+    "en": "Documentation makes the evaluation traceable and protects the auditor."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "مطلوب"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الفرق بين الغش والفساد؟",
+    "en": "How does corruption differ from fraud?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الفساد يستخدم السلطة أو النفوذ للحصول على منفعة، والغش خداع للحصول على منفعة",
+     "en": "Corruption uses authority or influence for benefit; fraud uses deception"
+    },
+    {
+     "ar": "الفساد أصغر",
+     "en": "Corruption is smaller"
+    },
+    {
+     "ar": "الغش قانوني"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفساد يستغل النفوذ (رشوة، تضارب)، والغش يستغل الخداع.",
+    "en": "Corruption exploits influence (bribery, conflicts); fraud exploits deception."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not a criterion"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "كيف يُقدّر المراجع أثر غش محتمل قبل التحقيق؟",
+    "en": "How does the auditor estimate a potential fraud’s effect before investigation?"
+   },
+   "o": [
+    {
+     "ar": "بالتخمين",
+     "en": "By guessing"
+    },
+    {
+     "ar": "بتحليل البيانات المتاحة وتقدير القيمة المعرضة ونطاق الفترة",
+     "en": "By analysing available data and estimating the exposed value and period"
+    },
+    {
+     "ar": "بسؤال المشتبه به",
+     "en": "By asking the suspect"
+    },
+    {
+     "ar": "بلا تقدير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير يعتمد على بيانات ونطاق فترة، ويُوضّح أنه تقديري.",
+    "en": "Estimation relies on data and period, disclosed as an estimate."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماط الغش ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الموظف يتردد في الإبلاغ عن غش؟",
+    "en": "What deters an employee from reporting fraud?"
+   },
+   "o": [
+    {
+     "ar": "وجود قناة آمنة",
+     "en": "A safe channel"
+    },
+    {
+     "ar": "الخوف من الانتقام وغياب الحماية",
+     "en": "Fear of retaliation and lack of protection"
+    },
+    {
+     "ar": "سياسة واضحة",
+     "en": "A clear policy"
+    },
+    {
+     "ar": "تدريب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب الحماية من الانتقام أكبر مثبط للإبلاغ.",
+    "en": "Lack of protection from retaliation is the biggest deterrent."
+   },
+   "x": [
+    {
+     "ar": "يشجع",
+     "en": "Encourages"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يشجع",
+     "en": "Encourages"
+    },
+    {
+     "ar": "يشجع"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  }
  ]
 }

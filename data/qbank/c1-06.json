@@ -1,323 +1,1585 @@
 {
  "topic": "c1-06",
  "questions": [
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الهدف الأساسي من الحوكمة؟","en":"What is the primary purpose of governance?"},
-   "o":[{"ar":"زيادة الأرباح","en":"Maximizing profit"},
-        {"ar":"توجيه المنشأة والرقابة عليها لتحقيق أهدافها بما يحقق المساءلة والشفافية","en":"Directing and controlling the organization toward its objectives with accountability and transparency"},
-        {"ar":"تقليل عدد الموظفين","en":"Reducing headcount"},
-        {"ar":"إعداد القوائم المالية","en":"Preparing the financial statements"}],
-   "a":1,
-   "w":{"ar":"الحوكمة إطار توجيه ورقابة يوازن الأهداف والمساءلة والشفافية.","en":"Governance is the directing and controlling framework balancing objectives, accountability and transparency."},
-   "x":[{"ar":"هدف جزئي","en":"A partial aim"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"عمل مالي"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي من مسؤوليات المجلس في الحوكمة؟","en":"Which is a board governance responsibility?"},
-   "o":[{"ar":"تنفيذ العمليات اليومية","en":"Running daily operations"},
-        {"ar":"اعتماد الاستراتيجية والإشراف على المخاطر وتعيين القيادة","en":"Approving strategy, overseeing risk and appointing leadership"},
-        {"ar":"إعداد أوراق العمل","en":"Preparing workpapers"},
-        {"ar":"مراجعة كل قيد يومي","en":"Reviewing every journal entry"}],
-   "a":1,
-   "w":{"ar":"المجلس يشرف ويوجه، والتنفيذ للإدارة.","en":"The board directs and oversees; execution is management’s."},
-   "x":[{"ar":"إدارة","en":"Management"},{"ar":"","en":""},
-        {"ar":"مراجعة","en":"Audit"},{"ar":"تفصيل تشغيلي"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي تشير إليه «نغمة القمة»؟","en":"What does “tone at the top” refer to?"},
-   "o":[{"ar":"أسلوب الإعلانات","en":"Advertising style"},
-        {"ar":"سلوك القيادة وقيمها الذي يشكّل ثقافة الرقابة","en":"Leadership conduct and values that shape control culture"},
-        {"ar":"لهجة التقارير","en":"Report wording"},
-        {"ar":"سياسة الرواتب","en":"Remuneration policy"}],
-   "a":1,
-   "w":{"ar":"القيادة تُرسل إشارات سلوكية تشكّل الثقافة أكثر من السياسات المكتوبة.","en":"Leadership behaviour signals culture more than written policy."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف يُقيّم المراجع الثقافة؟","en":"How does an auditor assess culture?"},
-   "o":[{"ar":"بالاستبيانات فقط","en":"By questionnaires alone"},
-        {"ar":"بمؤشرات سلوكية: الحوافز، التصعيد، الدوران الوظيفي، الاستثناءات، نتائج الشكاوى","en":"Through behavioural indicators: incentives, escalation, turnover, exceptions, complaint outcomes"},
-        {"ar":"بعدد السياسات","en":"By counting policies"},
-        {"ar":"برأي الإدارة","en":"By management’s opinion"}],
-   "a":1,
-   "w":{"ar":"الثقافة تُقرأ من السلوك والحوافز والاستثناءات، لا من الوثائق.","en":"Culture is read from behaviour, incentives and exceptions, not documents."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"مؤشر شكلي","en":"A formal metric"},{"ar":"غير موضوعي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يعنيه «الامتثال» في إطار الحوكمة؟","en":"What does compliance mean in a governance framework?"},
-   "o":[{"ar":"الالتزام بالقوانين واللوائح والسياسات الداخلية","en":"Conformance with laws, regulations and internal policies"},
-        {"ar":"الالتزام برأي الإدارة","en":"Following management’s view"},
-        {"ar":"تحقيق الأرباح","en":"Achieving profit"},
-        {"ar":"تقليل التكاليف","en":"Cutting costs"}],
-   "a":0,
-   "w":{"ar":"الامتثال التزام بالقوانين واللوائح والسياسات.","en":"Compliance is conformance with law, regulation and policy."},
-   "x":[{"ar":"","en":""},{"ar":"ليس امتثالًا","en":"Not compliance"},
-        {"ar":"هدف","en":"An objective"},{"ar":"هدف"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي يعد مؤشرًا على ثقافة رقابة ضعيفة؟","en":"Which signals a weak control culture?"},
-   "o":[{"ar":"تشجيع الإبلاغ عن المخاطر","en":"Encouraging risk reporting"},
-        {"ar":"معاقبة من يبلّغ عن مشكلة، وتجاوز الضوابط لمصلحة الأداء","en":"Punishing those who raise issues and overriding controls for performance"},
-        {"ar":"تدريب دوري","en":"Periodic training"},
-        {"ar":"مراجعة داخلية نشطة","en":"An active internal audit"}],
-   "a":1,
-   "w":{"ar":"معاقبة الإبلاغ وتجاوز الضوابط مؤشران واضحان على ثقافة ضعيفة.","en":"Punishing reporting and overriding controls clearly signal a weak culture."},
-   "x":[{"ar":"إيجابي","en":"Positive"},{"ar":"","en":""},
-        {"ar":"إيجابي","en":"Positive"},{"ar":"إيجابي"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما دور لجنة المراجعة في الحوكمة؟","en":"What is the audit committee’s governance role?"},
-   "o":[{"ar":"إدارة العمليات","en":"Managing operations"},
-        {"ar":"الإشراف على التقارير المالية والرقابة والمخاطر والمراجعة الداخلية والخارجية","en":"Overseeing financial reporting, control, risk and internal and external audit"},
-        {"ar":"اعتماد الميزانية التشغيلية","en":"Approving the operating budget"},
-        {"ar":"تعيين الموظفين","en":"Hiring staff"}],
-   "a":1,
-   "w":{"ar":"اللجنة تُشرف على التقارير والرقابة والمخاطر ووظائف المراجعة.","en":"The committee oversees reporting, control, risk and the audit functions."},
-   "x":[{"ar":"إدارة","en":"Management"},{"ar":"","en":""},
-        {"ar":"إدارة","en":"Management"},{"ar":"إدارة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يحدث عادة عند غياب استقلال أعضاء المجلس؟","en":"What typically happens when board members lack independence?"},
-   "o":[{"ar":"تحسين الرقابة","en":"Better control"},
-        {"ar":"ضعف الإشراف وزيادة خطر القرارات المتحيزة","en":"Weaker oversight and greater risk of biased decisions"},
-        {"ar":"زيادة الشفافية","en":"More transparency"},
-        {"ar":"لا أثر","en":"No effect"}],
-   "a":1,
-   "w":{"ar":"غياب الاستقلال يُضعف الإشراف ويزيد القرارات المتحيزة.","en":"Lack of independence weakens oversight and increases biased decisions."},
-   "x":[{"ar":"العكس","en":"The opposite"},{"ar":"","en":""},
-        {"ar":"العكس","en":"The opposite"},{"ar":"أثر جوهري"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف يستخدم المراجع مؤشرات الأداء في تقييم الحوكمة؟","en":"How does an auditor use performance indicators in assessing governance?"},
-   "o":[{"ar":"كأدلة نهائية","en":"As conclusive evidence"},
-        {"ar":"كمؤشرات تحتاج تحققًا للكشف عن حوافز مشوّهة أو ضغط على السلوك","en":"As indicators needing verification for distorted incentives or behavioural pressure"},
-        {"ar":"لا يستخدمها","en":"They are not used"},
-        {"ar":"لتقييم الموظفين","en":"To evaluate staff"}],
-   "a":1,
-   "w":{"ar":"المؤشرات تُوجّه الفحص، والحوافز المشوّهة قد تُنتج سلوكًا خطرًا.","en":"Indicators direct inquiry; distorted incentives can produce risky behaviour."},
-   "x":[{"ar":"ليست نهائية","en":"Not conclusive"},{"ar":"","en":""},
-        {"ar":"تُستخدم","en":"They are used"},{"ar":"ليس دورها"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما المطلوب عند اكتشاف تجاوز ضابط لأغراض الأداء؟","en":"What is required on discovering a control override for performance reasons?"},
-   "o":[{"ar":"تجاهله لأنه يحقق نتائج","en":"Ignore it because results improve"},
-        {"ar":"توثيقه وتقييم أثره وإبلاغ الإدارة والمجلس عند الجوهرية","en":"Document it, assess its effect and report to management and the board where material"},
-        {"ar":"إبلاغ الجهة التنظيمية مباشرة","en":"Notify the regulator directly"},
-        {"ar":"حذف السجل","en":"Delete the record"}],
-   "a":1,
-   "w":{"ar":"التجاوز يُوثّق ويُقيّم ويُبلَّغ بحسب الجوهرية.","en":"Overrides are documented, assessed and reported by materiality."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"متسرع","en":"Premature"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يعنيه تضارب المصالح على مستوى المجلس؟","en":"What does a board-level conflict of interest mean?"},
-   "o":[{"ar":"اختلاف في الرأي","en":"A difference of opinion"},
-        {"ar":"مصلحة شخصية لعضو تؤثر أو تبدو مؤثرة في قراره","en":"A member’s personal interest that affects or appears to affect their decision"},
-        {"ar":"نقص خبرة","en":"Lack of experience"},
-        {"ar":"تأخر الاجتماعات","en":"Late meetings"}],
-   "a":1,
-   "w":{"ar":"تضارب المصالح مصلحة شخصية تُدار بالإفصاح والتنحي.","en":"A conflict is a personal interest managed by disclosure and recusal."},
-   "x":[{"ar":"ليس تضاربًا","en":"Not a conflict"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف تُدار مخاطر الامتثال في المنشآت متعددة الدول؟","en":"How is compliance risk managed in multi-country organizations?"},
-   "o":[{"ar":"بتطبيق قوانين الدولة الأم فقط","en":"Apply only home-country law"},
-        {"ar":"بتحديد المتطلبات المحلية وتقييم الفروق والسياسات الموحدة مع تكييف محلي","en":"Identify local requirements, assess differences and set common policies with local adaptation"},
-        {"ar":"بلا سياسات","en":"No policies"},
-        {"ar":"بترك القرار للفروع"}],
-   "a":1,
-   "w":{"ar":"الامتثال يحتاج تحديد المتطلبات المحلية وتكييف السياسات مع إطار موحد.","en":"Compliance needs local requirements mapped onto a common framework."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"خطر","en":"Risky"},{"ar":"يفقد الاتساق"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما العلاقة بين الحوكمة وإدارة المخاطر؟","en":"How do governance and risk management relate?"},
-   "o":[{"ar":"منفصلتان","en":"Separate"},
-        {"ar":"الحوكمة تحدد الشهية والمسؤوليات، وإدارة المخاطر تنفّذها","en":"Governance sets appetite and responsibilities; risk management executes them"},
-        {"ar":"إدارة المخاطر تحل محل الحوكمة","en":"Risk management replaces governance"},
-        {"ar":"الحوكمة تفصيل تشغيلي","en":"Governance is operational detail"}],
-   "a":1,
-   "w":{"ar":"الحوكمة تُقرر الشهية والمساءلة، وإدارة المخاطر تُنفّذ داخل الإطار.","en":"Governance decides appetite and accountability; risk management operates inside it."},
-   "x":[{"ar":"متكاملتان","en":"Integrated"},{"ar":"","en":""},
-        {"ar":"لا تحل","en":"Does not replace"},{"ar":"إطار أعلى"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي يعد وسيلة فعّالة لتعزيز ثقافة الامتثال؟","en":"Which effectively strengthens a compliance culture?"},
-   "o":[{"ar":"سياسة مكتوبة فقط","en":"A written policy only"},
-        {"ar":"قيادة تُطبّق القواعد على نفسها وقنوات إبلاغ آمنة وعواقب واضحة","en":"Leadership applying rules to itself, safe reporting channels and clear consequences"},
-        {"ar":"زيادة عدد الدورات بلا تطبيق","en":"More courses without application"},
-        {"ar":"إخفاء المخالفات"}],
-   "a":1,
-   "w":{"ar":"السلوك القيادي والمسارات الآمنة والعواقب تصنع الامتثال.","en":"Leadership behaviour, safe channels and consequences create compliance."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"شكلي","en":"Formal"},{"ar":"مخالف"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يجب أن يفعله المراجع عند وجود مؤشر على تدخل سياسي في قرارات المنشأة؟","en":"What should the auditor do on signs of political interference in decisions?"},
-   "o":[{"ar":"تجاهله","en":"Ignore it"},
-        {"ar":"تقييم الأثر على المخاطر والإبلاغ بحسب الجوهرية","en":"Assess the risk effect and report by materiality"},
-        {"ar":"إبلاغ الإعلام","en":"Tell the media"},
-        {"ar":"الانسحاب"}],
-   "a":1,
-   "w":{"ar":"التدخل يُقيّم أثره ويُبلَّغ للمستوى المخوّل.","en":"Interference is assessed and escalated to the right level."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"خارج الدور","en":"Outside the role"},{"ar":"مبالغة"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يجعل هيكل الحوكمة فعّالًا في مجموعة معقدة؟","en":"What makes governance effective in a complex group?"},
-   "o":[{"ar":"مركزية كل القرارات","en":"Centralizing every decision"},
-        {"ar":"وضوح الأدوار بين المجلس واللجان والإدارة والوظائف المساندة","en":"Clear roles among board, committees, management and support functions"},
-        {"ar":"تكرار اللجان","en":"Duplicating committees"},
-        {"ar":"إلغاء الإشراف"}],
-   "a":1,
-   "w":{"ar":"وضوح الأدوار والحدود هو ما يجعل الحوكمة فعّالة.","en":"Clear roles and boundaries make governance effective."},
-   "x":[{"ar":"غير عملي","en":"Impractical"},{"ar":"","en":""},
-        {"ar":"يزيد الغموض","en":"Adds confusion"},{"ar":"خطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما مضمون «المساءلة» في الحوكمة؟","en":"What does accountability mean in governance?"},
-   "o":[{"ar":"محاسبة الموظفين ماليًا","en":"Financial penalties for staff"},
-        {"ar":"وجود من يُسأل عن القرار وأثره ووضوح ذلك مسبقًا","en":"Someone answerable for the decision and its effect, defined in advance"},
-        {"ar":"التوقيع على المستندات","en":"Signing documents"},
-        {"ar":"الإبلاغ السنوي","en":"Annual reporting"}],
-   "a":1,
-   "w":{"ar":"المساءلة تعني مسؤولية محددة مسبقًا لمن يُسأل عن القرار.","en":"Accountability means a predefined party answerable for the decision."},
-   "x":[{"ar":"ليس تعريفًا","en":"Not the definition"},{"ar":"","en":""},
-        {"ar":"شكل","en":"Form"},{"ar":"مخرج"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف يتعامل المراجع مع إدارة تعتبر المراجعة «عقبة إدارية»؟","en":"How does the auditor handle management viewing audit as an administrative obstacle?"},
-   "o":[{"ar":"تقليل العمل لإرضائها","en":"Reduce work to please them"},
-        {"ar":"توضيح الدور والقيمة والاحتفاظ بالاستقلال وإبلاغ المجلس عند الحاجة","en":"Clarify the role and value, keep independence and report to the board when needed"},
-        {"ar":"الانسحاب","en":"Withdraw"},
-        {"ar":"تغيير النتائج"}],
-   "a":1,
-   "w":{"ar":"الدور يُوضّح والقيمة تُبرهن، والاستقلال لا يُتنازل عنه.","en":"The role is explained and value demonstrated; independence is not traded."},
-   "x":[{"ar":"يفقد القيمة","en":"Loses value"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي يمثل ممارسة حوكمة جيدة للمخاطر؟","en":"Which is good risk governance practice?"},
-   "o":[{"ar":"إدارة المخاطر تقرر الشهية","en":"Risk management decides appetite"},
-        {"ar":"المجلس يعتمد شهية المخاطر وإطارها ويُشرف على تنفيذها","en":"The board approves risk appetite and framework and oversees execution"},
-        {"ar":"الإدارة تُخفي المخاطر عن المجلس","en":"Management hides risks from the board"},
-        {"ar":"لا إطار مكتوب"}],
-   "a":1,
-   "w":{"ar":"اعتماد الشهية والإطار من المجلس والإشراف على التنفيذ ممارسة سليمة.","en":"Board approval of appetite and framework with oversight is sound practice."},
-   "x":[{"ar":"دور مجلس","en":"A board role"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"ضعف"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يعنيه «الشفافية» عمليًا؟","en":"What does transparency mean in practice?"},
-   "o":[{"ar":"نشر كل شيء","en":"Publishing everything"},
-        {"ar":"إفصاح مناسب وفي الوقت المناسب للمعنيين بما يمكّنهم من الحكم","en":"Timely, appropriate disclosure enabling stakeholders to judge"},
-        {"ar":"إخفاء القرارات","en":"Hiding decisions"},
-        {"ar":"إبلاغ الإدارة فقط","en":"Reporting to management only"}],
-   "a":1,
-   "w":{"ar":"الشفافية إفصاح ملائم ومبني على احتياج الحكم لا نشر كل شيء.","en":"Transparency is appropriate disclosure for judgment, not publishing everything."},
-   "x":[{"ar":"مبالغة","en":"Excessive"},{"ar":"","en":""},
-        {"ar":"عكسها","en":"The opposite"},{"ar":"غير كافٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما التصرف عند اكتشاف أن أحد أعضاء لجنة المراجعة له مصلحة في معاملة تُعرض عليها؟","en":"What is the action when an audit committee member has an interest in a transaction before the committee?"},
-   "o":[{"ar":"المناقشة معه","en":"Discuss it with them"},
-        {"ar":"الإفصاح والتنحي عن القرار وتوثيق ذلك","en":"Disclose, recuse from the decision and document it"},
-        {"ar":"تجاهل الأمر","en":"Ignore it"},
-        {"ar":"إلغاء اللجنة"}],
-   "a":1,
-   "w":{"ar":"الإفصاح والتنحي يحفظان موضوعية اللجنة.","en":"Disclosure and recusal protect the committee’s objectivity."},
-   "x":[{"ar":"لا يحمي","en":"Does not protect"},{"ar":"","en":""},
-        {"ar":"مخالف","en":"A breach"},{"ar":"مبالغة"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف تُقاس فعالية الحوكمة؟","en":"How is governance effectiveness measured?"},
-   "o":[{"ar":"بعدد الاجتماعات","en":"By meeting count"},
-        {"ar":"بجودة القرارات والالتزام بها وجودة الإفصاح ومعالجة المخاطر","en":"By decision quality, adherence, disclosure quality and risk handling"},
-        {"ar":"بحجم المجلس","en":"By board size"},
-        {"ar":"بعدد اللجان"}],
-   "a":1,
-   "w":{"ar":"الفعالية تُقاس بجودة القرار والالتزام والإفصاح ومعالجة المخاطر.","en":"Effectiveness is measured by decision quality, adherence, disclosure and risk handling."},
-   "x":[{"ar":"مخرج","en":"Output"},{"ar":"","en":""},
-        {"ar":"شكل","en":"Form"},{"ar":"شكل"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما الذي يجعل سياسة الإبلاغ عن المخالفات فعّالة؟","en":"What makes a whistleblowing policy effective?"},
-   "o":[{"ar":"إلزام الإبلاغ بالاسم فقط","en":"Requiring named reporting only"},
-        {"ar":"إتاحة الإبلاغ المجهول والحماية من الانتقام والمتابعة الموثقة","en":"Anonymous reporting, protection from retaliation and documented follow-up"},
-        {"ar":"إدارة البلاغات بيد المتهم","en":"Handling reports by the accused"},
-        {"ar":"عدم وجود سياسة"}],
-   "a":1,
-   "w":{"ar":"الفعالية تحتاج سرية وحماية ومتابعة مستقلة.","en":"Effectiveness needs anonymity, protection and independent follow-up."},
-   "x":[{"ar":"يثبط الإبلاغ","en":"Discourages reporting"},{"ar":"","en":""},
-        {"ar":"تعارض","en":"A conflict"},{"ar":"خطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي يعد فجوة حوكمة في منشأة عائلية؟","en":"Which is a governance gap in a family business?"},
-   "o":[{"ar":"وجود مجلس مستقل","en":"An independent board"},
-        {"ar":"تداخل الملكية والإدارة بلا ضوابط معاملات مع الأطراف ذات العلاقة","en":"Overlap of ownership and management without related-party controls"},
-        {"ar":"سياسة إفصاح","en":"A disclosure policy"},
-        {"ar":"مراجعة داخلية"}],
-   "a":1,
-   "w":{"ar":"تداخل الملكية والإدارة بلا ضوابط معاملات يخلق مخاطر حوكمة جوهرية.","en":"Owner-management overlap without related-party controls creates material governance risk."},
-   "x":[{"ar":"إيجابي","en":"Positive"},{"ar":"","en":""},
-        {"ar":"إيجابي","en":"Positive"},{"ar":"إيجابي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما المطلوب من المراجع في تقييم الحوكمة في منشأة صغيرة بلا مجلس؟","en":"What does the auditor do when assessing governance in a small organization with no board?"},
-   "o":[{"ar":"إهمال الحوكمة","en":"Skip governance"},
-        {"ar":"تقييم من يمارس الإشراف فعليًا وهل توجد ضوابط بديلة للموازنة","en":"Assess who actually oversees and whether compensating checks exist"},
-        {"ar":"افتراض ضعف دائم","en":"Assume weakness always"},
-        {"ar":"إصدار رأي قانوني"}],
-   "a":1,
-   "w":{"ar":"التقييم يتبع الواقع: من يشرف فعليًا وأي ضوابط بديلة.","en":"Assessment follows reality: who oversees in practice and what compensating checks exist."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"خارج الدور"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما العلاقة بين الثقافة والأداء المالي على المدى الطويل؟","en":"How do culture and long-term financial performance relate?"},
-   "o":[{"ar":"لا علاقة","en":"No relation"},
-        {"ar":"ثقافة قوية تقلل مخاطر السلوك والمخالفات وتحمي الأداء المستدام","en":"A strong culture reduces conduct and compliance risk and protects sustainable performance"},
-        {"ar":"الثقافة ترف","en":"Culture is a luxury"},
-        {"ar":"الثقافة تعيق الأرباح"}],
-   "a":1,
-   "w":{"ar":"الثقافة تحمي الأداء المستدام بخفض مخاطر السلوك والمخالفات.","en":"Culture protects sustainable performance by lowering conduct and compliance risk."},
-   "x":[{"ar":"مرتبطان","en":"Related"},{"ar":"","en":""},
-        {"ar":"أساس","en":"Foundational"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"أي مما يلي ليس من أدوار الخط الثاني في إطار الحوكمة؟","en":"Which is not a second-line role in a governance framework?"},
-   "o":[{"ar":"إطار إدارة المخاطر","en":"The risk management framework"},
-        {"ar":"مراقبة الامتثال","en":"Compliance monitoring"},
-        {"ar":"تأكيد مستقل للمجلس","en":"Independent assurance to the board"},
-        {"ar":"سياسات وحدود مخاطر"}],
-   "a":2,
-   "w":{"ar":"التأكيد المستقل دور الخط الثالث، لا الثاني.","en":"Independent assurance is the third line’s role."},
-   "x":[{"ar":"دور ثانٍ","en":"Second line"},{"ar":"دور ثانٍ","en":"Second line"},{"ar":"","en":""},{"ar":"دور ثانٍ"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"ما المطلوب عند وجود ضغط من مالك العملية لإخفاء مخالفة تنظيمية صغيرة؟","en":"What is required when a process owner pressures to hide a minor regulatory breach?"},
-   "o":[{"ar":"الإخفاء لأنها صغيرة","en":"Hide it because it is minor"},
-        {"ar":"تقييم الجوهرية والإبلاغ بحسب السياسة والقانون مع توثيق الطلب","en":"Assess materiality and report per policy and law, documenting the request"},
-        {"ar":"إبلاغ الجهة التنظيمية فورًا","en":"Notify the regulator at once"},
-        {"ar":"تأجيل"}],
-   "a":1,
-   "w":{"ar":"التقييم والتوثيق والإبلاغ وفق السياسة والقانون هو المسار المهني.","en":"Assessment, documentation and policy-based reporting is the professional route."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"متسرع","en":"Premature"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":1,"s":"c1-06","d":{"ar":"حوكمة المنشأة وثقافة الرقابة والامتثال","en":"Organizational governance, culture and compliance"},
-   "q":{"ar":"كيف يُقنع المراجع المجلس بأهمية الاستثمار في الحوكمة؟","en":"How does the auditor make the case for investing in governance?"},
-   "o":[{"ar":"بشكوى","en":"By complaining"},
-        {"ar":"بأدلة على مخاطر محددة وتكلفة محتملة ومقارنة بالاستثمار المطلوب","en":"With evidence of specific risks, potential cost and comparison with the investment"},
-        {"ar":"بمقارنة مع شركات أخرى فقط","en":"By peer comparison alone"},
-        {"ar":"بطلب مباشر بلا مبرر"}],
-   "a":1,
-   "w":{"ar":"الحجة تُبنى على مخاطر محددة وتكلفتها مقابل الاستثمار.","en":"The case rests on specific risks, their cost and the investment."},
-   "x":[{"ar":"غير فعّال","en":"Ineffective"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير مقنع"}],
-   "lv":2,"df":"medium","src":"qbank"}
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الهدف الأساسي من الحوكمة؟",
+    "en": "What is the primary purpose of governance?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الأرباح",
+     "en": "Maximizing profit"
+    },
+    {
+     "ar": "توجيه المنشأة والرقابة عليها لتحقيق أهدافها بما يحقق المساءلة والشفافية",
+     "en": "Directing and controlling the organization toward its objectives with accountability and transparency"
+    },
+    {
+     "ar": "تقليل عدد الموظفين",
+     "en": "Reducing headcount"
+    },
+    {
+     "ar": "إعداد القوائم المالية",
+     "en": "Preparing the financial statements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحوكمة إطار توجيه ورقابة يوازن الأهداف والمساءلة والشفافية.",
+    "en": "Governance is the directing and controlling framework balancing objectives, accountability and transparency."
+   },
+   "x": [
+    {
+     "ar": "هدف جزئي",
+     "en": "A partial aim"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "عمل مالي"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي من مسؤوليات المجلس في الحوكمة؟",
+    "en": "Which is a board governance responsibility?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ العمليات اليومية",
+     "en": "Running daily operations"
+    },
+    {
+     "ar": "اعتماد الاستراتيجية والإشراف على المخاطر وتعيين القيادة",
+     "en": "Approving strategy, overseeing risk and appointing leadership"
+    },
+    {
+     "ar": "إعداد أوراق العمل",
+     "en": "Preparing workpapers"
+    },
+    {
+     "ar": "مراجعة كل قيد يومي",
+     "en": "Reviewing every journal entry"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المجلس يشرف ويوجه، والتنفيذ للإدارة.",
+    "en": "The board directs and oversees; execution is management’s."
+   },
+   "x": [
+    {
+     "ar": "إدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مراجعة",
+     "en": "Audit"
+    },
+    {
+     "ar": "تفصيل تشغيلي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي تشير إليه «نغمة القمة»؟",
+    "en": "What does “tone at the top” refer to?"
+   },
+   "o": [
+    {
+     "ar": "أسلوب الإعلانات",
+     "en": "Advertising style"
+    },
+    {
+     "ar": "سلوك القيادة وقيمها الذي يشكّل ثقافة الرقابة",
+     "en": "Leadership conduct and values that shape control culture"
+    },
+    {
+     "ar": "لهجة التقارير",
+     "en": "Report wording"
+    },
+    {
+     "ar": "سياسة الرواتب",
+     "en": "Remuneration policy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيادة تُرسل إشارات سلوكية تشكّل الثقافة أكثر من السياسات المكتوبة.",
+    "en": "Leadership behaviour signals culture more than written policy."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف يُقيّم المراجع الثقافة؟",
+    "en": "How does an auditor assess culture?"
+   },
+   "o": [
+    {
+     "ar": "بالاستبيانات فقط",
+     "en": "By questionnaires alone"
+    },
+    {
+     "ar": "بمؤشرات سلوكية: الحوافز، التصعيد، الدوران الوظيفي، الاستثناءات، نتائج الشكاوى",
+     "en": "Through behavioural indicators: incentives, escalation, turnover, exceptions, complaint outcomes"
+    },
+    {
+     "ar": "بعدد السياسات",
+     "en": "By counting policies"
+    },
+    {
+     "ar": "برأي الإدارة",
+     "en": "By management’s opinion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثقافة تُقرأ من السلوك والحوافز والاستثناءات، لا من الوثائق.",
+    "en": "Culture is read from behaviour, incentives and exceptions, not documents."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مؤشر شكلي",
+     "en": "A formal metric"
+    },
+    {
+     "ar": "غير موضوعي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الامتثال» في إطار الحوكمة؟",
+    "en": "What does compliance mean in a governance framework?"
+   },
+   "o": [
+    {
+     "ar": "الالتزام بالقوانين واللوائح والسياسات الداخلية",
+     "en": "Conformance with laws, regulations and internal policies"
+    },
+    {
+     "ar": "الالتزام برأي الإدارة",
+     "en": "Following management’s view"
+    },
+    {
+     "ar": "تحقيق الأرباح",
+     "en": "Achieving profit"
+    },
+    {
+     "ar": "تقليل التكاليف",
+     "en": "Cutting costs"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الامتثال التزام بالقوانين واللوائح والسياسات.",
+    "en": "Compliance is conformance with law, regulation and policy."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس امتثالًا",
+     "en": "Not compliance"
+    },
+    {
+     "ar": "هدف",
+     "en": "An objective"
+    },
+    {
+     "ar": "هدف"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد مؤشرًا على ثقافة رقابة ضعيفة؟",
+    "en": "Which signals a weak control culture?"
+   },
+   "o": [
+    {
+     "ar": "تشجيع الإبلاغ عن المخاطر",
+     "en": "Encouraging risk reporting"
+    },
+    {
+     "ar": "معاقبة من يبلّغ عن مشكلة، وتجاوز الضوابط لمصلحة الأداء",
+     "en": "Punishing those who raise issues and overriding controls for performance"
+    },
+    {
+     "ar": "تدريب دوري",
+     "en": "Periodic training"
+    },
+    {
+     "ar": "مراجعة داخلية نشطة",
+     "en": "An active internal audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "معاقبة الإبلاغ وتجاوز الضوابط مؤشران واضحان على ثقافة ضعيفة.",
+    "en": "Punishing reporting and overriding controls clearly signal a weak culture."
+   },
+   "x": [
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "إيجابي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما دور لجنة المراجعة في الحوكمة؟",
+    "en": "What is the audit committee’s governance role?"
+   },
+   "o": [
+    {
+     "ar": "إدارة العمليات",
+     "en": "Managing operations"
+    },
+    {
+     "ar": "الإشراف على التقارير المالية والرقابة والمخاطر والمراجعة الداخلية والخارجية",
+     "en": "Overseeing financial reporting, control, risk and internal and external audit"
+    },
+    {
+     "ar": "اعتماد الميزانية التشغيلية",
+     "en": "Approving the operating budget"
+    },
+    {
+     "ar": "تعيين الموظفين",
+     "en": "Hiring staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اللجنة تُشرف على التقارير والرقابة والمخاطر ووظائف المراجعة.",
+    "en": "The committee oversees reporting, control, risk and the audit functions."
+   },
+   "x": [
+    {
+     "ar": "إدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "إدارة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يحدث عادة عند غياب استقلال أعضاء المجلس؟",
+    "en": "What typically happens when board members lack independence?"
+   },
+   "o": [
+    {
+     "ar": "تحسين الرقابة",
+     "en": "Better control"
+    },
+    {
+     "ar": "ضعف الإشراف وزيادة خطر القرارات المتحيزة",
+     "en": "Weaker oversight and greater risk of biased decisions"
+    },
+    {
+     "ar": "زيادة الشفافية",
+     "en": "More transparency"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب الاستقلال يُضعف الإشراف ويزيد القرارات المتحيزة.",
+    "en": "Lack of independence weakens oversight and increases biased decisions."
+   },
+   "x": [
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس",
+     "en": "The opposite"
+    },
+    {
+     "ar": "أثر جوهري"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف يستخدم المراجع مؤشرات الأداء في تقييم الحوكمة؟",
+    "en": "How does an auditor use performance indicators in assessing governance?"
+   },
+   "o": [
+    {
+     "ar": "كأدلة نهائية",
+     "en": "As conclusive evidence"
+    },
+    {
+     "ar": "كمؤشرات تحتاج تحققًا للكشف عن حوافز مشوّهة أو ضغط على السلوك",
+     "en": "As indicators needing verification for distorted incentives or behavioural pressure"
+    },
+    {
+     "ar": "لا يستخدمها",
+     "en": "They are not used"
+    },
+    {
+     "ar": "لتقييم الموظفين",
+     "en": "To evaluate staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشرات تُوجّه الفحص، والحوافز المشوّهة قد تُنتج سلوكًا خطرًا.",
+    "en": "Indicators direct inquiry; distorted incentives can produce risky behaviour."
+   },
+   "x": [
+    {
+     "ar": "ليست نهائية",
+     "en": "Not conclusive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تُستخدم",
+     "en": "They are used"
+    },
+    {
+     "ar": "ليس دورها"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اكتشاف تجاوز ضابط لأغراض الأداء؟",
+    "en": "What is required on discovering a control override for performance reasons?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله لأنه يحقق نتائج",
+     "en": "Ignore it because results improve"
+    },
+    {
+     "ar": "توثيقه وتقييم أثره وإبلاغ الإدارة والمجلس عند الجوهرية",
+     "en": "Document it, assess its effect and report to management and the board where material"
+    },
+    {
+     "ar": "إبلاغ الجهة التنظيمية مباشرة",
+     "en": "Notify the regulator directly"
+    },
+    {
+     "ar": "حذف السجل",
+     "en": "Delete the record"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التجاوز يُوثّق ويُقيّم ويُبلَّغ بحسب الجوهرية.",
+    "en": "Overrides are documented, assessed and reported by materiality."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متسرع",
+     "en": "Premature"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه تضارب المصالح على مستوى المجلس؟",
+    "en": "What does a board-level conflict of interest mean?"
+   },
+   "o": [
+    {
+     "ar": "اختلاف في الرأي",
+     "en": "A difference of opinion"
+    },
+    {
+     "ar": "مصلحة شخصية لعضو تؤثر أو تبدو مؤثرة في قراره",
+     "en": "A member’s personal interest that affects or appears to affect their decision"
+    },
+    {
+     "ar": "نقص خبرة",
+     "en": "Lack of experience"
+    },
+    {
+     "ar": "تأخر الاجتماعات",
+     "en": "Late meetings"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تضارب المصالح مصلحة شخصية تُدار بالإفصاح والتنحي.",
+    "en": "A conflict is a personal interest managed by disclosure and recusal."
+   },
+   "x": [
+    {
+     "ar": "ليس تضاربًا",
+     "en": "Not a conflict"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر الامتثال في المنشآت متعددة الدول؟",
+    "en": "How is compliance risk managed in multi-country organizations?"
+   },
+   "o": [
+    {
+     "ar": "بتطبيق قوانين الدولة الأم فقط",
+     "en": "Apply only home-country law"
+    },
+    {
+     "ar": "بتحديد المتطلبات المحلية وتقييم الفروق والسياسات الموحدة مع تكييف محلي",
+     "en": "Identify local requirements, assess differences and set common policies with local adaptation"
+    },
+    {
+     "ar": "بلا سياسات",
+     "en": "No policies"
+    },
+    {
+     "ar": "بترك القرار للفروع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الامتثال يحتاج تحديد المتطلبات المحلية وتكييف السياسات مع إطار موحد.",
+    "en": "Compliance needs local requirements mapped onto a common framework."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "يفقد الاتساق"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما العلاقة بين الحوكمة وإدارة المخاطر؟",
+    "en": "How do governance and risk management relate?"
+   },
+   "o": [
+    {
+     "ar": "منفصلتان",
+     "en": "Separate"
+    },
+    {
+     "ar": "الحوكمة تحدد الشهية والمسؤوليات، وإدارة المخاطر تنفّذها",
+     "en": "Governance sets appetite and responsibilities; risk management executes them"
+    },
+    {
+     "ar": "إدارة المخاطر تحل محل الحوكمة",
+     "en": "Risk management replaces governance"
+    },
+    {
+     "ar": "الحوكمة تفصيل تشغيلي",
+     "en": "Governance is operational detail"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحوكمة تُقرر الشهية والمساءلة، وإدارة المخاطر تُنفّذ داخل الإطار.",
+    "en": "Governance decides appetite and accountability; risk management operates inside it."
+   },
+   "x": [
+    {
+     "ar": "متكاملتان",
+     "en": "Integrated"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا تحل",
+     "en": "Does not replace"
+    },
+    {
+     "ar": "إطار أعلى"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد وسيلة فعّالة لتعزيز ثقافة الامتثال؟",
+    "en": "Which effectively strengthens a compliance culture?"
+   },
+   "o": [
+    {
+     "ar": "سياسة مكتوبة فقط",
+     "en": "A written policy only"
+    },
+    {
+     "ar": "قيادة تُطبّق القواعد على نفسها وقنوات إبلاغ آمنة وعواقب واضحة",
+     "en": "Leadership applying rules to itself, safe reporting channels and clear consequences"
+    },
+    {
+     "ar": "زيادة عدد الدورات بلا تطبيق",
+     "en": "More courses without application"
+    },
+    {
+     "ar": "إخفاء المخالفات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السلوك القيادي والمسارات الآمنة والعواقب تصنع الامتثال.",
+    "en": "Leadership behaviour, safe channels and consequences create compliance."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شكلي",
+     "en": "Formal"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المراجع عند وجود مؤشر على تدخل سياسي في قرارات المنشأة؟",
+    "en": "What should the auditor do on signs of political interference in decisions?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم الأثر على المخاطر والإبلاغ بحسب الجوهرية",
+     "en": "Assess the risk effect and report by materiality"
+    },
+    {
+     "ar": "إبلاغ الإعلام",
+     "en": "Tell the media"
+    },
+    {
+     "ar": "الانسحاب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التدخل يُقيّم أثره ويُبلَّغ للمستوى المخوّل.",
+    "en": "Interference is assessed and escalated to the right level."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خارج الدور",
+     "en": "Outside the role"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يجعل هيكل الحوكمة فعّالًا في مجموعة معقدة؟",
+    "en": "What makes governance effective in a complex group?"
+   },
+   "o": [
+    {
+     "ar": "مركزية كل القرارات",
+     "en": "Centralizing every decision"
+    },
+    {
+     "ar": "وضوح الأدوار بين المجلس واللجان والإدارة والوظائف المساندة",
+     "en": "Clear roles among board, committees, management and support functions"
+    },
+    {
+     "ar": "تكرار اللجان",
+     "en": "Duplicating committees"
+    },
+    {
+     "ar": "إلغاء الإشراف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "وضوح الأدوار والحدود هو ما يجعل الحوكمة فعّالة.",
+    "en": "Clear roles and boundaries make governance effective."
+   },
+   "x": [
+    {
+     "ar": "غير عملي",
+     "en": "Impractical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يزيد الغموض",
+     "en": "Adds confusion"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما مضمون «المساءلة» في الحوكمة؟",
+    "en": "What does accountability mean in governance?"
+   },
+   "o": [
+    {
+     "ar": "محاسبة الموظفين ماليًا",
+     "en": "Financial penalties for staff"
+    },
+    {
+     "ar": "وجود من يُسأل عن القرار وأثره ووضوح ذلك مسبقًا",
+     "en": "Someone answerable for the decision and its effect, defined in advance"
+    },
+    {
+     "ar": "التوقيع على المستندات",
+     "en": "Signing documents"
+    },
+    {
+     "ar": "الإبلاغ السنوي",
+     "en": "Annual reporting"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المساءلة تعني مسؤولية محددة مسبقًا لمن يُسأل عن القرار.",
+    "en": "Accountability means a predefined party answerable for the decision."
+   },
+   "x": [
+    {
+     "ar": "ليس تعريفًا",
+     "en": "Not the definition"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شكل",
+     "en": "Form"
+    },
+    {
+     "ar": "مخرج"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع إدارة تعتبر المراجعة «عقبة إدارية»؟",
+    "en": "How does the auditor handle management viewing audit as an administrative obstacle?"
+   },
+   "o": [
+    {
+     "ar": "تقليل العمل لإرضائها",
+     "en": "Reduce work to please them"
+    },
+    {
+     "ar": "توضيح الدور والقيمة والاحتفاظ بالاستقلال وإبلاغ المجلس عند الحاجة",
+     "en": "Clarify the role and value, keep independence and report to the board when needed"
+    },
+    {
+     "ar": "الانسحاب",
+     "en": "Withdraw"
+    },
+    {
+     "ar": "تغيير النتائج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدور يُوضّح والقيمة تُبرهن، والاستقلال لا يُتنازل عنه.",
+    "en": "The role is explained and value demonstrated; independence is not traded."
+   },
+   "x": [
+    {
+     "ar": "يفقد القيمة",
+     "en": "Loses value"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل ممارسة حوكمة جيدة للمخاطر؟",
+    "en": "Which is good risk governance practice?"
+   },
+   "o": [
+    {
+     "ar": "إدارة المخاطر تقرر الشهية",
+     "en": "Risk management decides appetite"
+    },
+    {
+     "ar": "المجلس يعتمد شهية المخاطر وإطارها ويُشرف على تنفيذها",
+     "en": "The board approves risk appetite and framework and oversees execution"
+    },
+    {
+     "ar": "الإدارة تُخفي المخاطر عن المجلس",
+     "en": "Management hides risks from the board"
+    },
+    {
+     "ar": "لا إطار مكتوب"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اعتماد الشهية والإطار من المجلس والإشراف على التنفيذ ممارسة سليمة.",
+    "en": "Board approval of appetite and framework with oversight is sound practice."
+   },
+   "x": [
+    {
+     "ar": "دور مجلس",
+     "en": "A board role"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "ضعف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الشفافية» عمليًا؟",
+    "en": "What does transparency mean in practice?"
+   },
+   "o": [
+    {
+     "ar": "نشر كل شيء",
+     "en": "Publishing everything"
+    },
+    {
+     "ar": "إفصاح مناسب وفي الوقت المناسب للمعنيين بما يمكّنهم من الحكم",
+     "en": "Timely, appropriate disclosure enabling stakeholders to judge"
+    },
+    {
+     "ar": "إخفاء القرارات",
+     "en": "Hiding decisions"
+    },
+    {
+     "ar": "إبلاغ الإدارة فقط",
+     "en": "Reporting to management only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشفافية إفصاح ملائم ومبني على احتياج الحكم لا نشر كل شيء.",
+    "en": "Transparency is appropriate disclosure for judgment, not publishing everything."
+   },
+   "x": [
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عكسها",
+     "en": "The opposite"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما التصرف عند اكتشاف أن أحد أعضاء لجنة المراجعة له مصلحة في معاملة تُعرض عليها؟",
+    "en": "What is the action when an audit committee member has an interest in a transaction before the committee?"
+   },
+   "o": [
+    {
+     "ar": "المناقشة معه",
+     "en": "Discuss it with them"
+    },
+    {
+     "ar": "الإفصاح والتنحي عن القرار وتوثيق ذلك",
+     "en": "Disclose, recuse from the decision and document it"
+    },
+    {
+     "ar": "تجاهل الأمر",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "إلغاء اللجنة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح والتنحي يحفظان موضوعية اللجنة.",
+    "en": "Disclosure and recusal protect the committee’s objectivity."
+   },
+   "x": [
+    {
+     "ar": "لا يحمي",
+     "en": "Does not protect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "مبالغة"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف تُقاس فعالية الحوكمة؟",
+    "en": "How is governance effectiveness measured?"
+   },
+   "o": [
+    {
+     "ar": "بعدد الاجتماعات",
+     "en": "By meeting count"
+    },
+    {
+     "ar": "بجودة القرارات والالتزام بها وجودة الإفصاح ومعالجة المخاطر",
+     "en": "By decision quality, adherence, disclosure quality and risk handling"
+    },
+    {
+     "ar": "بحجم المجلس",
+     "en": "By board size"
+    },
+    {
+     "ar": "بعدد اللجان"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفعالية تُقاس بجودة القرار والالتزام والإفصاح ومعالجة المخاطر.",
+    "en": "Effectiveness is measured by decision quality, adherence, disclosure and risk handling."
+   },
+   "x": [
+    {
+     "ar": "مخرج",
+     "en": "Output"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "شكل",
+     "en": "Form"
+    },
+    {
+     "ar": "شكل"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما الذي يجعل سياسة الإبلاغ عن المخالفات فعّالة؟",
+    "en": "What makes a whistleblowing policy effective?"
+   },
+   "o": [
+    {
+     "ar": "إلزام الإبلاغ بالاسم فقط",
+     "en": "Requiring named reporting only"
+    },
+    {
+     "ar": "إتاحة الإبلاغ المجهول والحماية من الانتقام والمتابعة الموثقة",
+     "en": "Anonymous reporting, protection from retaliation and documented follow-up"
+    },
+    {
+     "ar": "إدارة البلاغات بيد المتهم",
+     "en": "Handling reports by the accused"
+    },
+    {
+     "ar": "عدم وجود سياسة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفعالية تحتاج سرية وحماية ومتابعة مستقلة.",
+    "en": "Effectiveness needs anonymity, protection and independent follow-up."
+   },
+   "x": [
+    {
+     "ar": "يثبط الإبلاغ",
+     "en": "Discourages reporting"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تعارض",
+     "en": "A conflict"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد فجوة حوكمة في منشأة عائلية؟",
+    "en": "Which is a governance gap in a family business?"
+   },
+   "o": [
+    {
+     "ar": "وجود مجلس مستقل",
+     "en": "An independent board"
+    },
+    {
+     "ar": "تداخل الملكية والإدارة بلا ضوابط معاملات مع الأطراف ذات العلاقة",
+     "en": "Overlap of ownership and management without related-party controls"
+    },
+    {
+     "ar": "سياسة إفصاح",
+     "en": "A disclosure policy"
+    },
+    {
+     "ar": "مراجعة داخلية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تداخل الملكية والإدارة بلا ضوابط معاملات يخلق مخاطر حوكمة جوهرية.",
+    "en": "Owner-management overlap without related-party controls creates material governance risk."
+   },
+   "x": [
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "إيجابي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما المطلوب من المراجع في تقييم الحوكمة في منشأة صغيرة بلا مجلس؟",
+    "en": "What does the auditor do when assessing governance in a small organization with no board?"
+   },
+   "o": [
+    {
+     "ar": "إهمال الحوكمة",
+     "en": "Skip governance"
+    },
+    {
+     "ar": "تقييم من يمارس الإشراف فعليًا وهل توجد ضوابط بديلة للموازنة",
+     "en": "Assess who actually oversees and whether compensating checks exist"
+    },
+    {
+     "ar": "افتراض ضعف دائم",
+     "en": "Assume weakness always"
+    },
+    {
+     "ar": "إصدار رأي قانوني"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم يتبع الواقع: من يشرف فعليًا وأي ضوابط بديلة.",
+    "en": "Assessment follows reality: who oversees in practice and what compensating checks exist."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "خارج الدور"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما العلاقة بين الثقافة والأداء المالي على المدى الطويل؟",
+    "en": "How do culture and long-term financial performance relate?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    },
+    {
+     "ar": "ثقافة قوية تقلل مخاطر السلوك والمخالفات وتحمي الأداء المستدام",
+     "en": "A strong culture reduces conduct and compliance risk and protects sustainable performance"
+    },
+    {
+     "ar": "الثقافة ترف",
+     "en": "Culture is a luxury"
+    },
+    {
+     "ar": "الثقافة تعيق الأرباح"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثقافة تحمي الأداء المستدام بخفض مخاطر السلوك والمخالفات.",
+    "en": "Culture protects sustainable performance by lowering conduct and compliance risk."
+   },
+   "x": [
+    {
+     "ar": "مرتبطان",
+     "en": "Related"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أساس",
+     "en": "Foundational"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس من أدوار الخط الثاني في إطار الحوكمة؟",
+    "en": "Which is not a second-line role in a governance framework?"
+   },
+   "o": [
+    {
+     "ar": "إطار إدارة المخاطر",
+     "en": "The risk management framework"
+    },
+    {
+     "ar": "مراقبة الامتثال",
+     "en": "Compliance monitoring"
+    },
+    {
+     "ar": "تأكيد مستقل للمجلس",
+     "en": "Independent assurance to the board"
+    },
+    {
+     "ar": "سياسات وحدود مخاطر"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "التأكيد المستقل دور الخط الثالث، لا الثاني.",
+    "en": "Independent assurance is the third line’s role."
+   },
+   "x": [
+    {
+     "ar": "دور ثانٍ",
+     "en": "Second line"
+    },
+    {
+     "ar": "دور ثانٍ",
+     "en": "Second line"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "دور ثانٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "ما المطلوب عند وجود ضغط من مالك العملية لإخفاء مخالفة تنظيمية صغيرة؟",
+    "en": "What is required when a process owner pressures to hide a minor regulatory breach?"
+   },
+   "o": [
+    {
+     "ar": "الإخفاء لأنها صغيرة",
+     "en": "Hide it because it is minor"
+    },
+    {
+     "ar": "تقييم الجوهرية والإبلاغ بحسب السياسة والقانون مع توثيق الطلب",
+     "en": "Assess materiality and report per policy and law, documenting the request"
+    },
+    {
+     "ar": "إبلاغ الجهة التنظيمية فورًا",
+     "en": "Notify the regulator at once"
+    },
+    {
+     "ar": "تأجيل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم والتوثيق والإبلاغ وفق السياسة والقانون هو المسار المهني.",
+    "en": "Assessment, documentation and policy-based reporting is the professional route."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متسرع",
+     "en": "Premature"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-06",
+   "d": {
+    "ar": "حوكمة المنشأة وثقافة الرقابة والامتثال",
+    "en": "Organizational governance, culture and compliance"
+   },
+   "q": {
+    "ar": "كيف يُقنع المراجع المجلس بأهمية الاستثمار في الحوكمة؟",
+    "en": "How does the auditor make the case for investing in governance?"
+   },
+   "o": [
+    {
+     "ar": "بشكوى",
+     "en": "By complaining"
+    },
+    {
+     "ar": "بأدلة على مخاطر محددة وتكلفة محتملة ومقارنة بالاستثمار المطلوب",
+     "en": "With evidence of specific risks, potential cost and comparison with the investment"
+    },
+    {
+     "ar": "بمقارنة مع شركات أخرى فقط",
+     "en": "By peer comparison alone"
+    },
+    {
+     "ar": "بطلب مباشر بلا مبرر"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحجة تُبنى على مخاطر محددة وتكلفتها مقابل الاستثمار.",
+    "en": "The case rests on specific risks, their cost and the investment."
+   },
+   "x": [
+    {
+     "ar": "غير فعّال",
+     "en": "Ineffective"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير مقنع"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

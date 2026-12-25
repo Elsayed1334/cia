@@ -1,324 +1,1573 @@
 {
  "topic": "c2-01",
  "questions": [
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما أول ما يُحدَّد في تخطيط المهمة؟","en":"What is established first in engagement planning?"},
-   "o":[{"ar":"عدد أفراد الفريق","en":"Team size"},
-        {"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-        {"ar":"صيغة التقرير","en":"Report format"},
-        {"ar":"موعد التقرير"}],
-   "a":1,
-   "w":{"ar":"الأهداف والنطاق والمعايير هي الأساس الذي يُبنى عليه البرنامج والموارد.","en":"Objectives, scope and criteria are the foundation for the programme and resources."},
-   "x":[{"ar":"يأتي بعد","en":"Comes later"},{"ar":"","en":""},
-        {"ar":"لاحق","en":"Later"},{"ar":"لاحق"}],
-   "lv":1,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما معيار التقييم في مهمة مراجعة؟","en":"What are evaluation criteria in an audit engagement?"},
-   "o":[{"ar":"رأي المراجع","en":"The auditor’s opinion"},
-        {"ar":"المعايير التي يُقاس بها الموضوع: سياسات، لوائح، معايير مهنية، أفضل ممارسة","en":"The benchmarks the subject matter is measured against: policies, regulations, professional standards, good practice"},
-        {"ar":"توقعات الإدارة","en":"Management expectations"},
-        {"ar":"الميزانية"}],
-   "a":1,
-   "w":{"ar":"المعايير هي المرجع الذي يُحكم به على الموضوع، وتُتفق مع الإدارة قبل البدء.","en":"Criteria are the reference used to judge the subject matter, agreed with management upfront."},
-   "x":[{"ar":"ليس معيارًا","en":"Not criteria"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف يُصاغ هدف المهمة؟","en":"How is an engagement objective written?"},
-   "o":[{"ar":"بعبارة عامة مثل «تحسين الرقابة»","en":"Generally, such as “improve controls”"},
-        {"ar":"بعبارة محددة قابلة للقياس تشير إلى ما سيُقيّم","en":"Specifically and measurably, stating what will be assessed"},
-        {"ar":"بذكر عدد الملاحظات المتوقعة","en":"By stating expected findings count"},
-        {"ar":"بذكر الموعد"}],
-   "a":1,
-   "w":{"ar":"الهدف المحدد القابل للقياس يوجّه البرنامج ويجعل النتيجة قابلة للحكم.","en":"A specific, measurable objective guides the programme and makes the conclusion judgeable."},
-   "x":[{"ar":"غامض","en":"Vague"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"ليس هدفًا"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يجب أن يوضّحه نطاق المهمة؟","en":"What must the engagement scope state?"},
-   "o":[{"ar":"أسماء المراجعين","en":"Auditor names"},
-        {"ar":"الحدود: العمليات والمواقع والفترة الزمنية وما يستثنى","en":"Boundaries: processes, locations, period and exclusions"},
-        {"ar":"التكلفة","en":"Cost"},
-        {"ar":"رأي الإدارة"}],
-   "a":1,
-   "w":{"ar":"النطاق يحدد الحدود والاستثناءات لتفادي توقعات غير واقعية.","en":"Scope sets boundaries and exclusions to avoid unrealistic expectations."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"لماذا تُبلَّغ الإدارة بأهداف المهمة ونطاقها قبل البدء؟","en":"Why is the engagement objective and scope communicated before starting?"},
-   "o":[{"ar":"لأخذ موافقتها على النتائج","en":"To get agreement on the findings"},
-        {"ar":"لضمان الفهم والتعاون وتقليل المفاجآت","en":"To secure understanding, cooperation and fewer surprises"},
-        {"ar":"لتقليل الساعات","en":"To reduce hours"},
-        {"ar":"لتحديد الرأي"}],
-   "a":1,
-   "w":{"ar":"الإبلاغ المبكر يبني التعاون ويمنع الاعتراض على النطاق لاحقًا.","en":"Early communication builds cooperation and prevents later scope objections."},
-   "x":[{"ar":"النتائج لا تُتفق","en":"Findings are not agreed"},{"ar":"","en":""},
-        {"ar":"لا","en":"No"},{"ar":"لا"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ماذا يحدث إذا لم تكن معايير التقييم متفقًا عليها؟","en":"What happens if evaluation criteria are not agreed?"},
-   "o":[{"ar":"لا أثر","en":"No effect"},
-        {"ar":"خطر جدال على النتائج وعدم قبول التقرير","en":"Risk of disputed findings and rejected reports"},
-        {"ar":"تسريع المهمة","en":"Faster engagement"},
-        {"ar":"تقليل التكلفة"}],
-   "a":1,
-   "w":{"ar":"غياب معايير متفق عليها يجعل الحكم قابلًا للجدال ويُضعف التقرير.","en":"Without agreed criteria the judgment is contestable and the report weakens."},
-   "x":[{"ar":"أثر جوهري","en":"A material effect"},{"ar":"","en":""},
-        {"ar":"غير صحيح","en":"Incorrect"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يحدد الموارد اللازمة للمهمة؟","en":"What determines the resources an engagement needs?"},
-   "o":[{"ar":"عدد الموظفين في الإدارة","en":"The department’s headcount"},
-        {"ar":"حجم المخاطر وتعقيد الموضوع والمهارات المطلوبة","en":"Risk level, subject complexity and required skills"},
-        {"ar":"ميزانية الوظيفة","en":"The function’s budget"},
-        {"ar":"طلب الإدارة"}],
-   "a":1,
-   "w":{"ar":"الموارد تُقدَّر بحسب المخاطر والتعقيد والمهارات المطلوبة.","en":"Resources follow risk, complexity and required skills."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"قيد لا معيار","en":"A constraint, not the basis"},{"ar":"ليس المعيار"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"متى يُعدّل نطاق المهمة؟","en":"When is engagement scope amended?"},
-   "o":[{"ar":"عند كل اكتشاف","en":"On every finding"},
-        {"ar":"عند تغيّر جوهري في المخاطر أو المعلومات يبرر التعديل، باعتماد وتوثيق","en":"When a material change in risk or information justifies it, approved and documented"},
-        {"ar":"عند طلب مالك العملية","en":"Whenever the process owner asks"},
-        {"ar":"لا يُعدّل أبدًا","en":"Never"}],
-   "a":1,
-   "w":{"ar":"التعديل يحتاج مبررًا جوهريًا واعتمادًا وتوثيقًا، لا مجرد طلب.","en":"Amendment needs a material basis, approval and documentation."},
-   "x":[{"ar":"مبالغة","en":"Excessive"},{"ar":"","en":""},
-        {"ar":"لا يكفي الطلب","en":"A request is not enough"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما فائدة المسح الأولي (preliminary survey)؟","en":"What is the purpose of a preliminary survey?"},
-   "o":[{"ar":"إطالة المهمة","en":"Lengthen the engagement"},
-        {"ar":"فهم النشاط والمخاطر وتحديد مجالات التركيز","en":"Understanding the activity and risks and focusing the work"},
-        {"ar":"إعداد التقرير","en":"Preparing the report"},
-        {"ar":"تقييم الفريق"}],
-   "a":1,
-   "w":{"ar":"المسح الأولي يبني الفهم ويوجّه تركيز البرنامج قبل التفصيل.","en":"The preliminary survey builds understanding and focuses the programme."},
-   "x":[{"ar":"ليس غرضه","en":"Not its purpose"},{"ar":"","en":""},
-        {"ar":"مرحلة لاحقة","en":"A later stage"},{"ar":"مرحلة لاحقة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف تُستخدم مقابلات الإدارة في التخطيط؟","en":"How are management interviews used in planning?"},
-   "o":[{"ar":"لتحديد النتائج","en":"To determine findings"},
-        {"ar":"لفهم المخاطر والضوابط والتوقعات وتحديد مجالات التركيز","en":"To understand risks, controls, expectations and focus areas"},
-        {"ar":"لتقليل الساعات","en":"To cut hours"},
-        {"ar":"لتقييم الموظفين"}],
-   "a":1,
-   "w":{"ar":"المقابلات مصدر فهم وتوجيه، لا مصدر حكم نهائي.","en":"Interviews inform understanding and direction, not final judgment."},
-   "x":[{"ar":"لا تُحدد النتائج","en":"They do not determine findings"},{"ar":"","en":""},
-        {"ar":"ثانوي","en":"Secondary"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما المطلوب عند اكتشاف أن هدف المهمة غير قابل للتحقيق بالموارد المتاحة؟","en":"What is required when the objective cannot be met with available resources?"},
-   "o":[{"ar":"الاستمرار","en":"Proceed"},
-        {"ar":"إعادة تحديد النطاق أو طلب موارد وإبلاغ المستوى المخوّل","en":"Re-scope or request resources and inform the authorized level"},
-        {"ar":"إلغاء التقرير","en":"Cancel the report"},
-        {"ar":"تغيير النتائج"}],
-   "a":1,
-   "w":{"ar":"الموارد تُطابق الطموح بتعديل النطاق أو دعم إضافي مع إبلاغ.","en":"Match ambition to resources by re-scoping or support, with disclosure."},
-   "x":[{"ar":"يخالف العناية","en":"Breaches due care"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يجب أن يتضمنه برنامج العمل؟","en":"What must a work programme contain?"},
-   "o":[{"ar":"أسماء المراجعين فقط","en":"Auditor names only"},
-        {"ar":"الإجراءات المطلوبة والأدلة المتوقعة والوقت والمهارة المطلوبة","en":"Procedures, expected evidence, timing and required skill"},
-        {"ar":"التقرير النهائي","en":"The final report"},
-        {"ar":"الميزانية"}],
-   "a":1,
-   "w":{"ar":"البرنامج يحدد الإجراءات والدليل والوقت والمهارة لكل خطوة.","en":"The programme sets procedures, evidence, time and skill per step."},
-   "x":[{"ar":"غير كافٍ","en":"Insufficient"},{"ar":"","en":""},
-        {"ar":"مخرج لاحق","en":"A later output"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"أي مما يلي ليس من عناصر خطة المهمة؟","en":"Which is not an engagement plan element?"},
-   "o":[{"ar":"الأهداف والنطاق","en":"Objectives and scope"},
-        {"ar":"تقييم مخاطر المهمة","en":"Engagement risk assessment"},
-        {"ar":"رواتب الفريق","en":"Team salaries"},
-        {"ar":"الموارد والمواعيد"}],
-   "a":2,
-   "w":{"ar":"الرواتب ليست عنصرًا في خطة المهمة، بل في ميزانية الوظيفة.","en":"Salaries belong to the function budget, not the engagement plan."},
-   "x":[{"ar":"عنصر","en":"An element"},{"ar":"عنصر","en":"An element"},
-        {"ar":"","en":""},{"ar":"عنصر"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف تُدار مخاطر المهمة نفسها؟","en":"How is engagement risk itself managed?"},
-   "o":[{"ar":"بالتجاهل","en":"By ignoring it"},
-        {"ar":"بتحديد مخاطر عدم تحقيق الهدف وضبط الموارد والوقت والمهارات","en":"By identifying risks to meeting the objective and adjusting resources, time and skills"},
-        {"ar":"بزيادة عدد الملاحظات","en":"By increasing findings"},
-        {"ar":"بتقليل العينة"}],
-   "a":1,
-   "w":{"ar":"مخاطر المهمة تُدار بضبط النطاق والموارد والمهارات والوقت.","en":"Engagement risk is managed by adjusting scope, resources, skills and time."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"يزيد الخطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يعنيه «تقييم مخاطر النشاط محل المراجعة» في التخطيط؟","en":"What does assessing the risks of the activity mean in planning?"},
-   "o":[{"ar":"تقييم أداء الموظفين","en":"Assessing staff performance"},
-        {"ar":"تحديد ما قد يعرقل أهداف النشاط وأين تُركّز الإجراءات","en":"Identifying what could obstruct the activity’s objectives and where procedures should focus"},
-        {"ar":"تقييم التكلفة","en":"Assessing cost"},
-        {"ar":"تقييم الإدارة"}],
-   "a":1,
-   "w":{"ar":"تقييم مخاطر النشاط يحدد مواطن الخطر ويوجّه تركيز البرنامج.","en":"Activity risk assessment locates risk and focuses the programme."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"ثانوي","en":"Secondary"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف يُدار الوقت داخل المهمة؟","en":"How is time managed inside an engagement?"},
-   "o":[{"ar":"بلا خطة","en":"Without a plan"},
-        {"ar":"بميزانية ساعات لكل إجراء ومتابعة الانحراف وتعديل الأولويات","en":"With an hour budget per procedure, variance monitoring and reprioritisation"},
-        {"ar":"بعدد الأيام فقط","en":"By days only"},
-        {"ar":"برأي الإدارة"}],
-   "a":1,
-   "w":{"ar":"ميزانية الساعات ومتابعة الانحراف تمنع التجاوز وتحمي التغطية.","en":"Hour budgets and variance tracking prevent overruns and protect coverage."},
-   "x":[{"ar":"خطر","en":"Risky"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"غير مهني"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما المطلوب عند رفض الإدارة توفير بيانات جوهرية للتخطيط؟","en":"What is required when management refuses essential planning data?"},
-   "o":[{"ar":"إكمال المهمة بلا ذكر","en":"Complete without mention"},
-        {"ar":"توثيق القيد وإبلاغ المستوى المخوّل وتقدير أثره على الهدف","en":"Document the restriction, report it upward and assess its effect on the objective"},
-        {"ar":"إلغاء المهمة فورًا","en":"Cancel immediately"},
-        {"ar":"تغيير الهدف"}],
-   "a":1,
-   "w":{"ar":"القيد يُوثّق ويُبلَّغ ويُقيَّم أثره، ولا يُخفى ولا يُلغي المهمة تلقائيًا.","en":"A restriction is documented, escalated and assessed; it is neither hidden nor an automatic cancellation."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"متسرع","en":"Premature"},{"ar":"مخالف"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الفرق بين هدف المهمة ونطاقها؟","en":"What is the difference between an engagement objective and its scope?"},
-   "o":[{"ar":"لا فرق","en":"No difference"},
-        {"ar":"الهدف ما نريد معرفته، والنطاق حدود ما سنفحصه","en":"The objective is what we want to know; the scope is the boundary of what we examine"},
-        {"ar":"النطاق أوسع دائمًا","en":"Scope is always wider"},
-        {"ar":"الهدف زمني"}],
-   "a":1,
-   "w":{"ar":"الهدف سؤال والحكم المطلوب، والنطاق حدود الفحص.","en":"The objective is the question and judgment; the scope is the examination boundary."},
-   "x":[{"ar":"مختلفان","en":"They differ"},{"ar":"","en":""},
-        {"ar":"ليس دائمًا","en":"Not always"},{"ar":"غير صحيح"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف تُختار عينة المواقع في مهمة متعددة الفروع؟","en":"How are locations sampled in a multi-branch engagement?"},
-   "o":[{"ar":"بالتساوي","en":"Equally"},
-        {"ar":"بحسب المخاطر والحجم وأهمية النتائج السابقة","en":"By risk, size and significance of prior results"},
-        {"ar":"بحسب رغبة المدير","en":"By management preference"},
-        {"ar":"بأول خمسة فروع"}],
-   "a":1,
-   "w":{"ar":"الاختيار مخاطري قائم على الحجم والأهمية والتاريخ.","en":"Selection is risk-based, using size, significance and history."},
-   "x":[{"ar":"غير مخاطري","en":"Not risk-based"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"غير مهني"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يجعل معايير التقييم مقبولة؟","en":"What makes evaluation criteria acceptable?"},
-   "o":[{"ar":"أن تكون من وضع المراجع","en":"Being written by the auditor"},
-        {"ar":"أن تكون ملائمة وموثوقة ومفهومة ومتفقًا عليها مع الإدارة","en":"Being relevant, reliable, understandable and agreed with management"},
-        {"ar":"أن تكون صارمة","en":"Being strict"},
-        {"ar":"أن تكون سرية"}],
-   "a":1,
-   "w":{"ar":"المعايير تحتاج ملاءمة وموثوقية ووضوحًا واتفاقًا مسبقًا.","en":"Criteria need relevance, reliability, clarity and prior agreement."},
-   "x":[{"ar":"غير مهني","en":"Unprofessional"},{"ar":"","en":""},
-        {"ar":"ليست معيارًا","en":"Not the test"},{"ar":"خطر"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"متى تُطلب استشارة خبير في مرحلة التخطيط؟","en":"When is expert input sought during planning?"},
-   "o":[{"ar":"بعد التقرير","en":"After the report"},
-        {"ar":"عندما يتطلب الهدف مهارة أو معرفة تخصصية لتعريف النطاق والمعايير","en":"When the objective needs specialist skill or knowledge to define scope and criteria"},
-        {"ar":"عندما يقل الوقت","en":"When time is short"},
-        {"ar":"عندما يطلب مالك العملية"}],
-   "a":1,
-   "w":{"ar":"الحاجة التخصصية لتعريف النطاق والمعايير هي المبرر.","en":"A specialist need in defining scope and criteria is the basis."},
-   "x":[{"ar":"متأخر","en":"Too late"},{"ar":"","en":""},
-        {"ar":"ليس مبررًا","en":"Not a basis"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما مضمون «إبلاغ المهمة» (engagement communication)؟","en":"What does engagement communication mean?"},
-   "o":[{"ar":"التقرير النهائي","en":"The final report"},
-        {"ar":"إبلاغ مكتوب مسبق عن الأهداف والنطاق والمواعيد والمسؤوليات","en":"Prior written communication of objectives, scope, timing and responsibilities"},
-        {"ar":"مكالمة هاتفية","en":"A phone call"},
-        {"ar":"لا إبلاغ"}],
-   "a":1,
-   "w":{"ar":"الإبلاغ المسبق المكتوب يوضح الأهداف والنطاق والمواعيد والمسؤوليات.","en":"Prior written communication sets objectives, scope, timing and responsibilities."},
-   "x":[{"ar":"مخرج لاحق","en":"A later output"},{"ar":"","en":""},
-        {"ar":"غير كافٍ","en":"Insufficient"},{"ar":"مخالف"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يحدد عمق الاختبار المطلوب؟","en":"What determines the depth of testing required?"},
-   "o":[{"ar":"عدد المراجعين","en":"Team size"},
-        {"ar":"مستوى المخاطر وأهمية الموضوع وجودة الضوابط","en":"Risk level, significance of the subject and control quality"},
-        {"ar":"رغبة الإدارة","en":"Management preference"},
-        {"ar":"الميزانية فقط"}],
-   "a":1,
-   "w":{"ar":"العمق يتبع المخاطر والأهمية وجودة الضوابط.","en":"Depth follows risk, significance and control quality."},
-   "x":[{"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"","en":""},
-        {"ar":"لا يحدد","en":"Does not determine"},{"ar":"قيد"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف يتعامل المراجع مع هدف مهمة يتعارض مع خطة المراجعة المعتمدة؟","en":"How does the auditor handle an objective conflicting with the approved plan?"},
-   "o":[{"ar":"تنفيذ الطلب بلا اعتماد","en":"Deliver without approval"},
-        {"ar":"إبلاغ CAE وإعادة النظر في الأولوية واعتماد التعديل إن لزم","en":"Inform the CAE, revisit priority and approve the change if needed"},
-        {"ar":"رفض الطلب دائمًا","en":"Always refuse"},
-        {"ar":"تأجيله"}],
-   "a":1,
-   "w":{"ar":"التعارض مع الخطة يُحل بإبلاغ CAE واعتماد تعديل الأولوية.","en":"Conflict with the plan is resolved by CAE involvement and approved reprioritisation."},
-   "x":[{"ar":"مخالف","en":"A breach"},{"ar":"","en":""},
-        {"ar":"مبالغة","en":"Excessive"},{"ar":"لا يحل"}],
-   "lv":3,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يجب أن يعرفه الفريق قبل بدء العمل الميداني؟","en":"What must the team know before fieldwork starts?"},
-   "o":[{"ar":"النتائج المتوقعة","en":"Expected findings"},
-        {"ar":"الأهداف والنطاق والمعايير والبرنامج والمخاطر","en":"Objectives, scope, criteria, programme and risks"},
-        {"ar":"رواتب الفريق","en":"Team salaries"},
-        {"ar":"رأي المجلس"}],
-   "a":1,
-   "w":{"ar":"الفريق يحتاج الأهداف والنطاق والمعايير والبرنامج والمخاطر قبل البدء.","en":"The team needs objectives, scope, criteria, programme and risks first."},
-   "x":[{"ar":"لا تُفترض","en":"Not presumed"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"غير ذي صلة"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"أي مما يلي يعد خطرًا على تحقيق هدف المهمة؟","en":"Which is a risk to achieving the engagement objective?"},
-   "o":[{"ar":"وضوح المعايير","en":"Clear criteria"},
-        {"ar":"قيد الوصول إلى البيانات وضيق الوقت ونقص المهارة","en":"Data access restrictions, tight time and missing skills"},
-        {"ar":"تعاون الإدارة","en":"Management cooperation"},
-        {"ar":"وجود البرنامج"}],
-   "a":1,
-   "w":{"ar":"قيد الوصول والوقت والمهارة تُهدد تحقيق الهدف.","en":"Access, time and skill constraints threaten the objective."},
-   "x":[{"ar":"إيجابي","en":"Positive"},{"ar":"","en":""},
-        {"ar":"إيجابي","en":"Positive"},{"ar":"إيجابي"}],
-   "lv":2,"df":"easy","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"كيف يُستخدم فهم العملية في تحديد المعايير؟","en":"How does understanding the process inform criteria?"},
-   "o":[{"ar":"لا يُستخدم","en":"It does not"},
-        {"ar":"يكشف الضوابط والسياسات المعتمدة التي تصبح مرجعًا للحكم","en":"It reveals approved policies and controls that become the reference for judgment"},
-        {"ar":"يُستخدم لتحديد الرواتب","en":"To set salaries"},
-        {"ar":"لتقليل الساعات"}],
-   "a":1,
-   "w":{"ar":"فهم العملية يكشف المعايير المعتمدة التي يُقاس بها الأداء.","en":"Process understanding reveals the approved criteria against which performance is measured."},
-   "x":[{"ar":"يُستخدم","en":"It is used"},{"ar":"","en":""},
-        {"ar":"غير ذي صلة","en":"Irrelevant"},{"ar":"ليس الغرض"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما الذي يعنيه أن يكون النطاق «كافيًا»؟","en":"What does it mean for scope to be sufficient?"},
-   "o":[{"ar":"أن يشمل كل شيء في المنشأة","en":"Covering everything in the organization"},
-        {"ar":"أن يغطي ما يلزم للإجابة على الهدف بدرجة معقولة من التأكيد","en":"Covering what is needed to answer the objective with reasonable assurance"},
-        {"ar":"أن يكون سريعًا","en":"Being quick"},
-        {"ar":"أن يوافق عليه مالك العملية","en":"Being approved by the process owner"}],
-   "a":1,
-   "w":{"ar":"الكفاية تعني تغطية ما يلزم للإجابة على الهدف، لا كل شيء.","en":"Sufficiency means covering what answers the objective, not everything."},
-   "x":[{"ar":"غير عملي","en":"Impractical"},{"ar":"","en":""},
-        {"ar":"ليس معيارًا","en":"Not the test"},{"ar":"لا يكفي"}],
-   "lv":2,"df":"medium","src":"qbank"},
-  {"p":2,"s":"c2-01","d":{"ar":"أهداف المهمة ونطاقها ومعايير التقييم","en":"Engagement objectives, scope and evaluation criteria"},
-   "q":{"ar":"ما المطلوب عند عدم وجود معيار معتمد لموضوع المهمة؟","en":"What is required when no approved criteria exist for the subject?"},
-   "o":[{"ar":"إلغاء المهمة","en":"Cancel the engagement"},
-        {"ar":"الاتفاق على معيار مناسب (أفضل ممارسة أو إطار معترف به) وتوثيقه والإفصاح عنه","en":"Agree suitable criteria (good practice or a recognised framework), document and disclose them"},
-        {"ar":"استخدام رأي المراجع","en":"Use the auditor’s opinion"},
-        {"ar":"استخدام رأي الإدارة"}],
-   "a":1,
-   "w":{"ar":"عند غياب معيار معتمد يُتفق على معيار مناسب ويُوثّق ويُفصح.","en":"Without approved criteria, suitable criteria are agreed, documented and disclosed."},
-   "x":[{"ar":"مبالغة","en":"Excessive"},{"ar":"","en":""},
-        {"ar":"غير مهني","en":"Unprofessional"},{"ar":"غير كافٍ"}],
-   "lv":3,"df":"medium","src":"qbank"}
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما أول ما يُحدَّد في تخطيط المهمة؟",
+    "en": "What is established first in engagement planning?"
+   },
+   "o": [
+    {
+     "ar": "عدد أفراد الفريق",
+     "en": "Team size"
+    },
+    {
+     "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+     "en": "Engagement objectives, scope and evaluation criteria"
+    },
+    {
+     "ar": "صيغة التقرير",
+     "en": "Report format"
+    },
+    {
+     "ar": "موعد التقرير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأهداف والنطاق والمعايير هي الأساس الذي يُبنى عليه البرنامج والموارد.",
+    "en": "Objectives, scope and criteria are the foundation for the programme and resources."
+   },
+   "x": [
+    {
+     "ar": "يأتي بعد",
+     "en": "Comes later"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لاحق",
+     "en": "Later"
+    },
+    {
+     "ar": "لاحق"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما معيار التقييم في مهمة مراجعة؟",
+    "en": "What are evaluation criteria in an audit engagement?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع",
+     "en": "The auditor’s opinion"
+    },
+    {
+     "ar": "المعايير التي يُقاس بها الموضوع: سياسات، لوائح، معايير مهنية، أفضل ممارسة",
+     "en": "The benchmarks the subject matter is measured against: policies, regulations, professional standards, good practice"
+    },
+    {
+     "ar": "توقعات الإدارة",
+     "en": "Management expectations"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير هي المرجع الذي يُحكم به على الموضوع، وتُتفق مع الإدارة قبل البدء.",
+    "en": "Criteria are the reference used to judge the subject matter, agreed with management upfront."
+   },
+   "x": [
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not criteria"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف يُصاغ هدف المهمة؟",
+    "en": "How is an engagement objective written?"
+   },
+   "o": [
+    {
+     "ar": "بعبارة عامة مثل «تحسين الرقابة»",
+     "en": "Generally, such as “improve controls”"
+    },
+    {
+     "ar": "بعبارة محددة قابلة للقياس تشير إلى ما سيُقيّم",
+     "en": "Specifically and measurably, stating what will be assessed"
+    },
+    {
+     "ar": "بذكر عدد الملاحظات المتوقعة",
+     "en": "By stating expected findings count"
+    },
+    {
+     "ar": "بذكر الموعد"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدف المحدد القابل للقياس يوجّه البرنامج ويجعل النتيجة قابلة للحكم.",
+    "en": "A specific, measurable objective guides the programme and makes the conclusion judgeable."
+   },
+   "x": [
+    {
+     "ar": "غامض",
+     "en": "Vague"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "ليس هدفًا"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يوضّحه نطاق المهمة؟",
+    "en": "What must the engagement scope state?"
+   },
+   "o": [
+    {
+     "ar": "أسماء المراجعين",
+     "en": "Auditor names"
+    },
+    {
+     "ar": "الحدود: العمليات والمواقع والفترة الزمنية وما يستثنى",
+     "en": "Boundaries: processes, locations, period and exclusions"
+    },
+    {
+     "ar": "التكلفة",
+     "en": "Cost"
+    },
+    {
+     "ar": "رأي الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النطاق يحدد الحدود والاستثناءات لتفادي توقعات غير واقعية.",
+    "en": "Scope sets boundaries and exclusions to avoid unrealistic expectations."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "لماذا تُبلَّغ الإدارة بأهداف المهمة ونطاقها قبل البدء؟",
+    "en": "Why is the engagement objective and scope communicated before starting?"
+   },
+   "o": [
+    {
+     "ar": "لأخذ موافقتها على النتائج",
+     "en": "To get agreement on the findings"
+    },
+    {
+     "ar": "لضمان الفهم والتعاون وتقليل المفاجآت",
+     "en": "To secure understanding, cooperation and fewer surprises"
+    },
+    {
+     "ar": "لتقليل الساعات",
+     "en": "To reduce hours"
+    },
+    {
+     "ar": "لتحديد الرأي"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ المبكر يبني التعاون ويمنع الاعتراض على النطاق لاحقًا.",
+    "en": "Early communication builds cooperation and prevents later scope objections."
+   },
+   "x": [
+    {
+     "ar": "النتائج لا تُتفق",
+     "en": "Findings are not agreed"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا",
+     "en": "No"
+    },
+    {
+     "ar": "لا"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ماذا يحدث إذا لم تكن معايير التقييم متفقًا عليها؟",
+    "en": "What happens if evaluation criteria are not agreed?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "خطر جدال على النتائج وعدم قبول التقرير",
+     "en": "Risk of disputed findings and rejected reports"
+    },
+    {
+     "ar": "تسريع المهمة",
+     "en": "Faster engagement"
+    },
+    {
+     "ar": "تقليل التكلفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب معايير متفق عليها يجعل الحكم قابلًا للجدال ويُضعف التقرير.",
+    "en": "Without agreed criteria the judgment is contestable and the report weakens."
+   },
+   "x": [
+    {
+     "ar": "أثر جوهري",
+     "en": "A material effect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يحدد الموارد اللازمة للمهمة؟",
+    "en": "What determines the resources an engagement needs?"
+   },
+   "o": [
+    {
+     "ar": "عدد الموظفين في الإدارة",
+     "en": "The department’s headcount"
+    },
+    {
+     "ar": "حجم المخاطر وتعقيد الموضوع والمهارات المطلوبة",
+     "en": "Risk level, subject complexity and required skills"
+    },
+    {
+     "ar": "ميزانية الوظيفة",
+     "en": "The function’s budget"
+    },
+    {
+     "ar": "طلب الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموارد تُقدَّر بحسب المخاطر والتعقيد والمهارات المطلوبة.",
+    "en": "Resources follow risk, complexity and required skills."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "قيد لا معيار",
+     "en": "A constraint, not the basis"
+    },
+    {
+     "ar": "ليس المعيار"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "متى يُعدّل نطاق المهمة؟",
+    "en": "When is engagement scope amended?"
+   },
+   "o": [
+    {
+     "ar": "عند كل اكتشاف",
+     "en": "On every finding"
+    },
+    {
+     "ar": "عند تغيّر جوهري في المخاطر أو المعلومات يبرر التعديل، باعتماد وتوثيق",
+     "en": "When a material change in risk or information justifies it, approved and documented"
+    },
+    {
+     "ar": "عند طلب مالك العملية",
+     "en": "Whenever the process owner asks"
+    },
+    {
+     "ar": "لا يُعدّل أبدًا",
+     "en": "Never"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعديل يحتاج مبررًا جوهريًا واعتمادًا وتوثيقًا، لا مجرد طلب.",
+    "en": "Amendment needs a material basis, approval and documentation."
+   },
+   "x": [
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يكفي الطلب",
+     "en": "A request is not enough"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما فائدة المسح الأولي (preliminary survey)؟",
+    "en": "What is the purpose of a preliminary survey?"
+   },
+   "o": [
+    {
+     "ar": "إطالة المهمة",
+     "en": "Lengthen the engagement"
+    },
+    {
+     "ar": "فهم النشاط والمخاطر وتحديد مجالات التركيز",
+     "en": "Understanding the activity and risks and focusing the work"
+    },
+    {
+     "ar": "إعداد التقرير",
+     "en": "Preparing the report"
+    },
+    {
+     "ar": "تقييم الفريق"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسح الأولي يبني الفهم ويوجّه تركيز البرنامج قبل التفصيل.",
+    "en": "The preliminary survey builds understanding and focuses the programme."
+   },
+   "x": [
+    {
+     "ar": "ليس غرضه",
+     "en": "Not its purpose"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مرحلة لاحقة",
+     "en": "A later stage"
+    },
+    {
+     "ar": "مرحلة لاحقة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف تُستخدم مقابلات الإدارة في التخطيط؟",
+    "en": "How are management interviews used in planning?"
+   },
+   "o": [
+    {
+     "ar": "لتحديد النتائج",
+     "en": "To determine findings"
+    },
+    {
+     "ar": "لفهم المخاطر والضوابط والتوقعات وتحديد مجالات التركيز",
+     "en": "To understand risks, controls, expectations and focus areas"
+    },
+    {
+     "ar": "لتقليل الساعات",
+     "en": "To cut hours"
+    },
+    {
+     "ar": "لتقييم الموظفين"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقابلات مصدر فهم وتوجيه، لا مصدر حكم نهائي.",
+    "en": "Interviews inform understanding and direction, not final judgment."
+   },
+   "x": [
+    {
+     "ar": "لا تُحدد النتائج",
+     "en": "They do not determine findings"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما المطلوب عند اكتشاف أن هدف المهمة غير قابل للتحقيق بالموارد المتاحة؟",
+    "en": "What is required when the objective cannot be met with available resources?"
+   },
+   "o": [
+    {
+     "ar": "الاستمرار",
+     "en": "Proceed"
+    },
+    {
+     "ar": "إعادة تحديد النطاق أو طلب موارد وإبلاغ المستوى المخوّل",
+     "en": "Re-scope or request resources and inform the authorized level"
+    },
+    {
+     "ar": "إلغاء التقرير",
+     "en": "Cancel the report"
+    },
+    {
+     "ar": "تغيير النتائج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموارد تُطابق الطموح بتعديل النطاق أو دعم إضافي مع إبلاغ.",
+    "en": "Match ambition to resources by re-scoping or support, with disclosure."
+   },
+   "x": [
+    {
+     "ar": "يخالف العناية",
+     "en": "Breaches due care"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه برنامج العمل؟",
+    "en": "What must a work programme contain?"
+   },
+   "o": [
+    {
+     "ar": "أسماء المراجعين فقط",
+     "en": "Auditor names only"
+    },
+    {
+     "ar": "الإجراءات المطلوبة والأدلة المتوقعة والوقت والمهارة المطلوبة",
+     "en": "Procedures, expected evidence, timing and required skill"
+    },
+    {
+     "ar": "التقرير النهائي",
+     "en": "The final report"
+    },
+    {
+     "ar": "الميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يحدد الإجراءات والدليل والوقت والمهارة لكل خطوة.",
+    "en": "The programme sets procedures, evidence, time and skill per step."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخرج لاحق",
+     "en": "A later output"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس من عناصر خطة المهمة؟",
+    "en": "Which is not an engagement plan element?"
+   },
+   "o": [
+    {
+     "ar": "الأهداف والنطاق",
+     "en": "Objectives and scope"
+    },
+    {
+     "ar": "تقييم مخاطر المهمة",
+     "en": "Engagement risk assessment"
+    },
+    {
+     "ar": "رواتب الفريق",
+     "en": "Team salaries"
+    },
+    {
+     "ar": "الموارد والمواعيد"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الرواتب ليست عنصرًا في خطة المهمة، بل في ميزانية الوظيفة.",
+    "en": "Salaries belong to the function budget, not the engagement plan."
+   },
+   "x": [
+    {
+     "ar": "عنصر",
+     "en": "An element"
+    },
+    {
+     "ar": "عنصر",
+     "en": "An element"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عنصر"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف تُدار مخاطر المهمة نفسها؟",
+    "en": "How is engagement risk itself managed?"
+   },
+   "o": [
+    {
+     "ar": "بالتجاهل",
+     "en": "By ignoring it"
+    },
+    {
+     "ar": "بتحديد مخاطر عدم تحقيق الهدف وضبط الموارد والوقت والمهارات",
+     "en": "By identifying risks to meeting the objective and adjusting resources, time and skills"
+    },
+    {
+     "ar": "بزيادة عدد الملاحظات",
+     "en": "By increasing findings"
+    },
+    {
+     "ar": "بتقليل العينة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مخاطر المهمة تُدار بضبط النطاق والموارد والمهارات والوقت.",
+    "en": "Engagement risk is managed by adjusting scope, resources, skills and time."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "يزيد الخطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «تقييم مخاطر النشاط محل المراجعة» في التخطيط؟",
+    "en": "What does assessing the risks of the activity mean in planning?"
+   },
+   "o": [
+    {
+     "ar": "تقييم أداء الموظفين",
+     "en": "Assessing staff performance"
+    },
+    {
+     "ar": "تحديد ما قد يعرقل أهداف النشاط وأين تُركّز الإجراءات",
+     "en": "Identifying what could obstruct the activity’s objectives and where procedures should focus"
+    },
+    {
+     "ar": "تقييم التكلفة",
+     "en": "Assessing cost"
+    },
+    {
+     "ar": "تقييم الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقييم مخاطر النشاط يحدد مواطن الخطر ويوجّه تركيز البرنامج.",
+    "en": "Activity risk assessment locates risk and focuses the programme."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ثانوي",
+     "en": "Secondary"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف يُدار الوقت داخل المهمة؟",
+    "en": "How is time managed inside an engagement?"
+   },
+   "o": [
+    {
+     "ar": "بلا خطة",
+     "en": "Without a plan"
+    },
+    {
+     "ar": "بميزانية ساعات لكل إجراء ومتابعة الانحراف وتعديل الأولويات",
+     "en": "With an hour budget per procedure, variance monitoring and reprioritisation"
+    },
+    {
+     "ar": "بعدد الأيام فقط",
+     "en": "By days only"
+    },
+    {
+     "ar": "برأي الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ميزانية الساعات ومتابعة الانحراف تمنع التجاوز وتحمي التغطية.",
+    "en": "Hour budgets and variance tracking prevent overruns and protect coverage."
+   },
+   "x": [
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما المطلوب عند رفض الإدارة توفير بيانات جوهرية للتخطيط؟",
+    "en": "What is required when management refuses essential planning data?"
+   },
+   "o": [
+    {
+     "ar": "إكمال المهمة بلا ذكر",
+     "en": "Complete without mention"
+    },
+    {
+     "ar": "توثيق القيد وإبلاغ المستوى المخوّل وتقدير أثره على الهدف",
+     "en": "Document the restriction, report it upward and assess its effect on the objective"
+    },
+    {
+     "ar": "إلغاء المهمة فورًا",
+     "en": "Cancel immediately"
+    },
+    {
+     "ar": "تغيير الهدف"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيد يُوثّق ويُبلَّغ ويُقيَّم أثره، ولا يُخفى ولا يُلغي المهمة تلقائيًا.",
+    "en": "A restriction is documented, escalated and assessed; it is neither hidden nor an automatic cancellation."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متسرع",
+     "en": "Premature"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الفرق بين هدف المهمة ونطاقها؟",
+    "en": "What is the difference between an engagement objective and its scope?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الهدف ما نريد معرفته، والنطاق حدود ما سنفحصه",
+     "en": "The objective is what we want to know; the scope is the boundary of what we examine"
+    },
+    {
+     "ar": "النطاق أوسع دائمًا",
+     "en": "Scope is always wider"
+    },
+    {
+     "ar": "الهدف زمني"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدف سؤال والحكم المطلوب، والنطاق حدود الفحص.",
+    "en": "The objective is the question and judgment; the scope is the examination boundary."
+   },
+   "x": [
+    {
+     "ar": "مختلفان",
+     "en": "They differ"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس دائمًا",
+     "en": "Not always"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف تُختار عينة المواقع في مهمة متعددة الفروع؟",
+    "en": "How are locations sampled in a multi-branch engagement?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بحسب المخاطر والحجم وأهمية النتائج السابقة",
+     "en": "By risk, size and significance of prior results"
+    },
+    {
+     "ar": "بحسب رغبة المدير",
+     "en": "By management preference"
+    },
+    {
+     "ar": "بأول خمسة فروع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختيار مخاطري قائم على الحجم والأهمية والتاريخ.",
+    "en": "Selection is risk-based, using size, significance and history."
+   },
+   "x": [
+    {
+     "ar": "غير مخاطري",
+     "en": "Not risk-based"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يجعل معايير التقييم مقبولة؟",
+    "en": "What makes evaluation criteria acceptable?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون من وضع المراجع",
+     "en": "Being written by the auditor"
+    },
+    {
+     "ar": "أن تكون ملائمة وموثوقة ومفهومة ومتفقًا عليها مع الإدارة",
+     "en": "Being relevant, reliable, understandable and agreed with management"
+    },
+    {
+     "ar": "أن تكون صارمة",
+     "en": "Being strict"
+    },
+    {
+     "ar": "أن تكون سرية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير تحتاج ملاءمة وموثوقية ووضوحًا واتفاقًا مسبقًا.",
+    "en": "Criteria need relevance, reliability, clarity and prior agreement."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "خطر"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "متى تُطلب استشارة خبير في مرحلة التخطيط؟",
+    "en": "When is expert input sought during planning?"
+   },
+   "o": [
+    {
+     "ar": "بعد التقرير",
+     "en": "After the report"
+    },
+    {
+     "ar": "عندما يتطلب الهدف مهارة أو معرفة تخصصية لتعريف النطاق والمعايير",
+     "en": "When the objective needs specialist skill or knowledge to define scope and criteria"
+    },
+    {
+     "ar": "عندما يقل الوقت",
+     "en": "When time is short"
+    },
+    {
+     "ar": "عندما يطلب مالك العملية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحاجة التخصصية لتعريف النطاق والمعايير هي المبرر.",
+    "en": "A specialist need in defining scope and criteria is the basis."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مبررًا",
+     "en": "Not a basis"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما مضمون «إبلاغ المهمة» (engagement communication)؟",
+    "en": "What does engagement communication mean?"
+   },
+   "o": [
+    {
+     "ar": "التقرير النهائي",
+     "en": "The final report"
+    },
+    {
+     "ar": "إبلاغ مكتوب مسبق عن الأهداف والنطاق والمواعيد والمسؤوليات",
+     "en": "Prior written communication of objectives, scope, timing and responsibilities"
+    },
+    {
+     "ar": "مكالمة هاتفية",
+     "en": "A phone call"
+    },
+    {
+     "ar": "لا إبلاغ"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ المسبق المكتوب يوضح الأهداف والنطاق والمواعيد والمسؤوليات.",
+    "en": "Prior written communication sets objectives, scope, timing and responsibilities."
+   },
+   "x": [
+    {
+     "ar": "مخرج لاحق",
+     "en": "A later output"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يحدد عمق الاختبار المطلوب؟",
+    "en": "What determines the depth of testing required?"
+   },
+   "o": [
+    {
+     "ar": "عدد المراجعين",
+     "en": "Team size"
+    },
+    {
+     "ar": "مستوى المخاطر وأهمية الموضوع وجودة الضوابط",
+     "en": "Risk level, significance of the subject and control quality"
+    },
+    {
+     "ar": "رغبة الإدارة",
+     "en": "Management preference"
+    },
+    {
+     "ar": "الميزانية فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العمق يتبع المخاطر والأهمية وجودة الضوابط.",
+    "en": "Depth follows risk, significance and control quality."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يحدد",
+     "en": "Does not determine"
+    },
+    {
+     "ar": "قيد"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف يتعامل المراجع مع هدف مهمة يتعارض مع خطة المراجعة المعتمدة؟",
+    "en": "How does the auditor handle an objective conflicting with the approved plan?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ الطلب بلا اعتماد",
+     "en": "Deliver without approval"
+    },
+    {
+     "ar": "إبلاغ CAE وإعادة النظر في الأولوية واعتماد التعديل إن لزم",
+     "en": "Inform the CAE, revisit priority and approve the change if needed"
+    },
+    {
+     "ar": "رفض الطلب دائمًا",
+     "en": "Always refuse"
+    },
+    {
+     "ar": "تأجيله"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعارض مع الخطة يُحل بإبلاغ CAE واعتماد تعديل الأولوية.",
+    "en": "Conflict with the plan is resolved by CAE involvement and approved reprioritisation."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "لا يحل"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يعرفه الفريق قبل بدء العمل الميداني؟",
+    "en": "What must the team know before fieldwork starts?"
+   },
+   "o": [
+    {
+     "ar": "النتائج المتوقعة",
+     "en": "Expected findings"
+    },
+    {
+     "ar": "الأهداف والنطاق والمعايير والبرنامج والمخاطر",
+     "en": "Objectives, scope, criteria, programme and risks"
+    },
+    {
+     "ar": "رواتب الفريق",
+     "en": "Team salaries"
+    },
+    {
+     "ar": "رأي المجلس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفريق يحتاج الأهداف والنطاق والمعايير والبرنامج والمخاطر قبل البدء.",
+    "en": "The team needs objectives, scope, criteria, programme and risks first."
+   },
+   "x": [
+    {
+     "ar": "لا تُفترض",
+     "en": "Not presumed"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد خطرًا على تحقيق هدف المهمة؟",
+    "en": "Which is a risk to achieving the engagement objective?"
+   },
+   "o": [
+    {
+     "ar": "وضوح المعايير",
+     "en": "Clear criteria"
+    },
+    {
+     "ar": "قيد الوصول إلى البيانات وضيق الوقت ونقص المهارة",
+     "en": "Data access restrictions, tight time and missing skills"
+    },
+    {
+     "ar": "تعاون الإدارة",
+     "en": "Management cooperation"
+    },
+    {
+     "ar": "وجود البرنامج"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قيد الوصول والوقت والمهارة تُهدد تحقيق الهدف.",
+    "en": "Access, time and skill constraints threaten the objective."
+   },
+   "x": [
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إيجابي",
+     "en": "Positive"
+    },
+    {
+     "ar": "إيجابي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "كيف يُستخدم فهم العملية في تحديد المعايير؟",
+    "en": "How does understanding the process inform criteria?"
+   },
+   "o": [
+    {
+     "ar": "لا يُستخدم",
+     "en": "It does not"
+    },
+    {
+     "ar": "يكشف الضوابط والسياسات المعتمدة التي تصبح مرجعًا للحكم",
+     "en": "It reveals approved policies and controls that become the reference for judgment"
+    },
+    {
+     "ar": "يُستخدم لتحديد الرواتب",
+     "en": "To set salaries"
+    },
+    {
+     "ar": "لتقليل الساعات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فهم العملية يكشف المعايير المعتمدة التي يُقاس بها الأداء.",
+    "en": "Process understanding reveals the approved criteria against which performance is measured."
+   },
+   "x": [
+    {
+     "ar": "يُستخدم",
+     "en": "It is used"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "ليس الغرض"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه أن يكون النطاق «كافيًا»؟",
+    "en": "What does it mean for scope to be sufficient?"
+   },
+   "o": [
+    {
+     "ar": "أن يشمل كل شيء في المنشأة",
+     "en": "Covering everything in the organization"
+    },
+    {
+     "ar": "أن يغطي ما يلزم للإجابة على الهدف بدرجة معقولة من التأكيد",
+     "en": "Covering what is needed to answer the objective with reasonable assurance"
+    },
+    {
+     "ar": "أن يكون سريعًا",
+     "en": "Being quick"
+    },
+    {
+     "ar": "أن يوافق عليه مالك العملية",
+     "en": "Being approved by the process owner"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تعني تغطية ما يلزم للإجابة على الهدف، لا كل شيء.",
+    "en": "Sufficiency means covering what answers the objective, not everything."
+   },
+   "x": [
+    {
+     "ar": "غير عملي",
+     "en": "Impractical"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس معيارًا",
+     "en": "Not the test"
+    },
+    {
+     "ar": "لا يكفي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-01",
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "ما المطلوب عند عدم وجود معيار معتمد لموضوع المهمة؟",
+    "en": "What is required when no approved criteria exist for the subject?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    },
+    {
+     "ar": "الاتفاق على معيار مناسب (أفضل ممارسة أو إطار معترف به) وتوثيقه والإفصاح عنه",
+     "en": "Agree suitable criteria (good practice or a recognised framework), document and disclose them"
+    },
+    {
+     "ar": "استخدام رأي المراجع",
+     "en": "Use the auditor’s opinion"
+    },
+    {
+     "ar": "استخدام رأي الإدارة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "عند غياب معيار معتمد يُتفق على معيار مناسب ويُوثّق ويُفصح.",
+    "en": "Without approved criteria, suitable criteria are agreed, documented and disclosed."
+   },
+   "x": [
+    {
+     "ar": "مبالغة",
+     "en": "Excessive"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 3,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }
