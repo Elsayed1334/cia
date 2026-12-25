@@ -1,0 +1,684 @@
+{
+ "topic": "mixed-c1b",
+ "questions": [
+  {
+   "p": 1,
+   "s": "c1-01",
+   "ex": true,
+   "d": {
+    "ar": "طبيعة المراجعة الداخلية ورسالتها وميثاقها",
+    "en": "The purpose of internal auditing, its mandate and its charter"
+   },
+   "q": {
+    "ar": "طلب مجلس الإدارة من المراجع الداخلي إعداد سياسات الرقابة الداخلية للإدارات وتشغيلها، مع الاستمرار في مراجعتها لاحقًا. وما القرار الصحيح؟",
+    "en": "The board asks internal audit to write and operate departmental control policies, then audit them later. What is the correct decision?"
+   },
+   "o": [
+    {
+     "ar": "القبول لأن الطلب من المجلس",
+     "en": "Accept, as the board asked"
+    },
+    {
+     "ar": "الرفض وتوضيح أن تصميم الضوابط وتشغيلها عمل إداري يفسد التأكيد اللاحق",
+     "en": "Decline and explain that designing and operating controls is management work that impairs later assurance"
+    },
+    {
+     "ar": "القبول مع الإفصاح فقط",
+     "en": "Accept with disclosure only"
+    },
+    {
+     "ar": "القبول وتفويض العمل لطرف ثالث",
+     "en": "Accept and outsource it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة الداخلية لا تتولى مسؤوليات إدارية، وإلا صارت تراجع عملها؛ والطلب من المجلس لا يغيّر طبيعة التعارض.",
+    "en": "Internal audit does not take management responsibilities or it would audit its own work, and a board request does not remove the conflict."
+   },
+   "x": [
+    {
+     "ar": "مصدر الطلب لا يزيل التعارض.",
+     "en": "The requester does not remove the conflict."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح لا يحل التعارض الجوهري.",
+     "en": "Disclosure does not cure a material conflict."
+    },
+    {
+     "ar": "التفويض لا يغيّر المسؤولية.",
+     "en": "Outsourcing does not change the responsibility."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-04",
+   "ex": true,
+   "d": {
+    "ar": "النزاهة والموضوعية وحماية الموضوعية",
+    "en": "Integrity, objectivity and safeguarding objectivity"
+   },
+   "q": {
+    "ar": "مراجع داخلي يملك حسابًا استثماريًا في صندوق يستثمر في شركة تابعة لمجموعة يراجعها، والقيمة غير جوهرية له. وما الأنسب؟",
+    "en": "An internal auditor holds a small investment in a fund investing in a subsidiary of a group he audits; the amount is immaterial to him. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "لا إجراء لأن المبلغ غير جوهري",
+     "en": "No action as the amount is immaterial"
+    },
+    {
+     "ar": "الإفصاح عن الملكية وتقييم أثرها مع الإدارة المختصة وتطبيق ضمانة كإعادة التكليف",
+     "en": "Disclose the holding, assess its effect with the appropriate level and apply a safeguard such as reassignment"
+    },
+    {
+     "ar": "البيع بعد انتهاء المهمة",
+     "en": "Sell after the engagement"
+    },
+    {
+     "ar": "إخفاء الملكية",
+     "en": "Conceal the holding"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملكية غير المباشرة قد لا تُسقط الاستقلالية لكنها تستوجب إفصاحًا وتقييمًا وضمانة تحمي الموضوعية.",
+    "en": "An indirect holding may not destroy independence but requires disclosure, assessment and a safeguard."
+   },
+   "x": [
+    {
+     "ar": "العدم إجراء يتجاهل الالتزام بالإفصاح.",
+     "en": "No action ignores the disclosure duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البيع اللاحق لا يعالج مهمة جارية.",
+     "en": "A later sale does not cure a live engagement."
+    },
+    {
+     "ar": "الإخفاء مخالفة.",
+     "en": "Concealment is a breach."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-05",
+   "ex": true,
+   "d": {
+    "ar": "الكفاءة والعناية المهنية الواجبة والسرية",
+    "en": "Competency, due professional care and confidentiality"
+   },
+   "q": {
+    "ar": "طلب مدير إدارة الاستفسار عن محتوى أوراق عمل مهمة جارية عن إدارته. وما الأنسب؟",
+    "en": "A department head asks about the content of workpapers from a live engagement on his department. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تسليم الأوراق كاملة",
+     "en": "Hand over the workpapers"
+    },
+    {
+     "ar": "الرجوع إلى رئيس المراجعة الداخلية لتقرير ما يجوز مشاركته وحماية السرية",
+     "en": "Refer to the chief audit executive to decide what may be shared while protecting confidentiality"
+    },
+    {
+     "ar": "الرفض دون تفسير",
+     "en": "Refuse without explanation"
+    },
+    {
+     "ar": "نشر الملاحظات للجميع",
+     "en": "Circulate the notes widely"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشاركة تُقرر بحسب الميثاق والسياسات وبإشراف الرئيس، لأن التسليم الكامل يخالف السرية والنشر يخالف الموضوعية.",
+    "en": "Sharing is decided under the charter and policies with chief audit executive oversight, since full handover breaches confidentiality."
+   },
+   "x": [
+    {
+     "ar": "التسليم الكامل يخالف السرية.",
+     "en": "Full handover breaches confidentiality."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض الصامت يضعف العلاقة.",
+     "en": "Silent refusal damages relationships."
+    },
+    {
+     "ar": "النشر مخالفة.",
+     "en": "Circulation is a breach."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-08",
+   "d": {
+    "ar": "الضوابط الداخلية: الأنواع والتصميم والفعالية",
+    "en": "Internal controls: types, design and effectiveness"
+   },
+   "q": {
+    "ar": "ما الضابط الوقائي في دورة المشتريات؟",
+    "en": "What is a preventive control in the purchasing cycle?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة تقرير المصروفات شهريًا",
+     "en": "Monthly expense review"
+    },
+    {
+     "ar": "فصل المهام بين الطلب والاعتماد والدفع",
+     "en": "Segregating request, approval and payment duties"
+    },
+    {
+     "ar": "مطابقة الحساب سنويًا",
+     "en": "Annual reconciliation"
+    },
+    {
+     "ar": "تحليل الانحرافات بعد نهاية السنة",
+     "en": "Post-year variance analysis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فصل المهام يمنع الخطأ أو التلاعب قبل حدوثه، أما المراجعة والمطابقة والتحليل فكشفية.",
+    "en": "Segregation prevents error or manipulation before it occurs, while reviews and reconciliations are detective."
+   },
+   "x": [
+    {
+     "ar": "المراجعة الشهرية كشفية.",
+     "en": "Monthly review is detective."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المطابقة كشفية.",
+     "en": "Reconciliation is detective."
+    },
+    {
+     "ar": "التحليل اللاحق كشفي.",
+     "en": "Later analysis is detective."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-08",
+   "ex": true,
+   "d": {
+    "ar": "الضوابط الداخلية: الأنواع والتصميم والفعالية",
+    "en": "Internal controls: types, design and effectiveness"
+   },
+   "q": {
+    "ar": "ضابط آلي يمنع ترحيل قيد دون مركز تكلفة، لكن ٣٪ من المراكز غير محدثة في النظام، فترحّل قيود بمراكز قديمة. وما التصنيف الأنسب؟",
+    "en": "An automated control blocks postings without a cost centre, but 3% of centres are outdated in the system, allowing postings to stale centres. What is the best classification?"
+   },
+   "o": [
+    {
+     "ar": "ضابط مصمم وفعّال",
+     "en": "Designed and operating"
+    },
+    {
+     "ar": "ضعف في التصميم لأن الضابط لا يعالج الخطر كاملًا",
+     "en": "A design deficiency because the control does not fully address the risk"
+    },
+    {
+     "ar": "خطر غير جوهري يُهمل",
+     "en": "An immaterial risk to ignore"
+    },
+    {
+     "ar": "مخالفة أخلاقية",
+     "en": "An ethical breach"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط يعمل تقنيًا لكنه لا يمنع الخطر المقصود بسبب بيانات مرجعية قديمة، فالعيب في التصميم قبل التشغيل.",
+    "en": "The control runs technically but cannot prevent the intended risk owing to stale reference data, so the gap is in design."
+   },
+   "x": [
+    {
+     "ar": "الفعالية لا تُقرر مع عيب التصميم.",
+     "en": "Effectiveness cannot stand with a design flaw."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التصنيف المادي قرار منفصل.",
+     "en": "Materiality is a separate judgment."
+    },
+    {
+     "ar": "الأخلاق ليست الموضوع.",
+     "en": "Ethics is not the issue."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماطه ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "ما العناصر الثلاثة لمثلث الغش؟",
+    "en": "What are the three elements of the fraud triangle?"
+   },
+   "o": [
+    {
+     "ar": "الضغط والفرصة والتبرير",
+     "en": "Pressure, opportunity and rationalization"
+    },
+    {
+     "ar": "النقد والمخزون والأصول",
+     "en": "Cash, inventory and assets"
+    },
+    {
+     "ar": "الإدارة والموظف والمدقق",
+     "en": "Management, employee and auditor"
+    },
+    {
+     "ar": "الخطأ والإهمال والمخالفة",
+     "en": "Error, negligence and breach"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الغش ينشأ عند وجود دافع مالي أو ضغط، وفرصة من ضعف الرقابة، وتبرير يسمح للفاعل بفعله.",
+    "en": "Fraud arises with a pressure or motive, an opportunity from weak control and a rationalization."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول موضوعات لا عناصر.",
+     "en": "Assets are subjects, not elements."
+    },
+    {
+     "ar": "الأطراف ليست المثلث.",
+     "en": "Parties are not the triangle."
+    },
+    {
+     "ar": "الخطأ والإهمال مختلفان عن الغش.",
+     "en": "Error and negligence differ from fraud."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "d": {
+    "ar": "مثلث الغش وأنماطه ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "أي مما يلي مؤشر خطر على غش في المبيعات؟",
+    "en": "Which is a red flag for sales fraud?"
+   },
+   "o": [
+    {
+     "ar": "انخفاض المبيعات الموسمي",
+     "en": "Seasonal sales decline"
+    },
+    {
+     "ar": "ارتفاع المبيعات في آخر أيام الفترة مع مردودات كبيرة بعدها",
+     "en": "Sales spiking at period end with large returns afterwards"
+    },
+    {
+     "ar": "زيادة عدد العملاء الجدد",
+     "en": "More new customers"
+    },
+    {
+     "ar": "تحسن هامش الربح تدريجيًا",
+     "en": "Gradually improving margin"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبيعات المتأخرة مع مردودات لاحقة تشير إلى الاعتراف بإيراد غير مستحق أو قنوات بيع صورية.",
+    "en": "Late-period sales with later returns suggest premature revenue or fictitious channels."
+   },
+   "x": [
+    {
+     "ar": "الموسمية ظاهرة عادية.",
+     "en": "Seasonality is normal."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عملاء جدد مؤشر إيجابي.",
+     "en": "New customers are positive."
+    },
+    {
+     "ar": "تحسن الهامش مؤشر أداء.",
+     "en": "Margin improvement is performance."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-09",
+   "ex": true,
+   "d": {
+    "ar": "مثلث الغش وأنماطه ومؤشرات الخطر",
+    "en": "The fraud triangle, fraud schemes and red flags"
+   },
+   "q": {
+    "ar": "مورد واحد يستلم ٤٥٪ من مشتريات قسم، وعنوانه يطابق عنوان موظف في القسم، وأسعاره أعلى من السوق بـ١٨٪. وما الإجراء الأنسب؟",
+    "en": "One supplier receives 45% of a department’s purchases, shares an address with a department employee and prices 18% above market. What is the most appropriate action?"
+   },
+   "o": [
+    {
+     "ar": "متابعة الاختبار العادي دون إجراء خاص",
+     "en": "Continue normal testing"
+    },
+    {
+     "ar": "رفع المؤشرات كخطر غش مرتفع وتنفيذ إجراءات تحقيق تشمل التحقق من العلاقة ومقارنة الأسعار",
+     "en": "Treat it as elevated fraud risk and perform investigative procedures including relationship and price verification"
+    },
+    {
+     "ar": "إبلاغ المورد مباشرة",
+     "en": "Inform the supplier directly"
+    },
+    {
+     "ar": "إغلاق الملف لأن الأسعار قد ترتفع لأسباب جودة",
+     "en": "Close the file as quality may explain price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اجتماع التركّز وتطابق العنوان وفرق السعر يشكل مؤشرات مترابطة ترفع خطر الغش وتستوجب إجراءات تحقيق موثقة.",
+    "en": "Concentration, shared address and a price premium together raise fraud risk and require documented investigative procedures."
+   },
+   "x": [
+    {
+     "ar": "الاختبار العادي لا يعالج الخطر المرتفع.",
+     "en": "Normal testing does not address elevated risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إبلاغ المورد يفسد التحقيق.",
+     "en": "Tipping the supplier ruins the inquiry."
+    },
+    {
+     "ar": "الإغلاق يتجاهل ترابط المؤشرات.",
+     "en": "Closing ignores the combined indicators."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-10",
+   "d": {
+    "ar": "إدارة مخاطر الغش والضوابط الوقائية والكشفية",
+    "en": "Fraud risk management, preventive and detective controls"
+   },
+   "q": {
+    "ar": "ما الضابط الكشفي الأكثر فاعلية في المدفوعات؟",
+    "en": "Which is the most effective detective control over payments?"
+   },
+   "o": [
+    {
+     "ar": "توقيع المدير المالي على الشيكات",
+     "en": "CFO signature on cheques"
+    },
+    {
+     "ar": "مطابقة دورية بين المدفوعات وكشوف الموردين والطلبات",
+     "en": "Periodic reconciliation of payments to supplier statements and orders"
+    },
+    {
+     "ar": "تدريب الموظفين",
+     "en": "Staff training"
+    },
+    {
+     "ar": "سياسة إجازات",
+     "en": "A leave policy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة تكشف الفروق بعد حدوثها، وهي ضابط كشفي مباشر على المدفوعات، بينما التوقيع وقائي والتدريب توعوي.",
+    "en": "Reconciliation detects discrepancies after they occur and directly covers payments, while signatures are preventive and training is awareness."
+   },
+   "x": [
+    {
+     "ar": "التوقيع وقائي.",
+     "en": "Signature is preventive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التدريب توعوي.",
+     "en": "Training is awareness."
+    },
+    {
+     "ar": "الإجازات ضابط وقائي مساند.",
+     "en": "Leave is a supporting preventive control."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-10",
+   "d": {
+    "ar": "إدارة مخاطر الغش والضوابط الوقائية والكشفية",
+    "en": "Fraud risk management, preventive and detective controls"
+   },
+   "q": {
+    "ar": "ما الغرض من خط الإبلاغ عن المخالفات؟",
+    "en": "What is the purpose of a whistleblowing line?"
+   },
+   "o": [
+    {
+     "ar": "تقليل عدد الموظفين",
+     "en": "Reducing headcount"
+    },
+    {
+     "ar": "توفير قناة مستقلة للإبلاغ تتيح كشف المخالفات دون خوف من الانتقام",
+     "en": "Providing an independent channel that enables reporting without fear of retaliation"
+    },
+    {
+     "ar": "زيادة الإنتاجية",
+     "en": "Raising productivity"
+    },
+    {
+     "ar": "استبدال المراجعة الداخلية",
+     "en": "Replacing internal audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القناة المستقلة تقلل فرص إخفاء المخالفات وتدعم ثقافة الرقابة، وتحتاج حماية من الانتقام ومتابعة جدية.",
+    "en": "An independent channel reduces concealment and supports control culture, requiring retaliation protection and follow-through."
+   },
+   "x": [
+    {
+     "ar": "عدد الموظفين غير ذي صلة.",
+     "en": "Headcount is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإنتاجية ليست الغرض.",
+     "en": "Productivity is not the aim."
+    },
+    {
+     "ar": "المراجعة لا تُستبدل.",
+     "en": "Audit is not replaced."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-10",
+   "ex": true,
+   "d": {
+    "ar": "إدارة مخاطر الغش والضوابط الوقائية والكشفية",
+    "en": "Fraud risk management, preventive and detective controls"
+   },
+   "q": {
+    "ar": "موظف مسؤول عن إنشاء الموردين واعتماد فواتيرهم وترحيل المدفوعات. أنشأ ١٢ موردًا وهميًا ودفع لهم ٩٠,٠٠٠ خلال سنة. وما الضابط الذي كان يمنع ذلك بأقل تكلفة؟",
+    "en": "An employee can create suppliers, approve their invoices and post payments. He created 12 fictitious suppliers and paid them 90,000 in a year. What control would have prevented it at least cost?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد المدققين",
+     "en": "Hiring more auditors"
+    },
+    {
+     "ar": "فصل المهام بين إنشاء المورد واعتماد الفاتورة والدفع",
+     "en": "Segregating supplier creation, invoice approval and payment"
+    },
+    {
+     "ar": "تشفير قاعدة البيانات",
+     "en": "Encrypting the database"
+    },
+    {
+     "ar": "تأمين ضد الغش",
+     "en": "Fraud insurance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تركيز القدرات في يد واحدة هو سبب الغش، وفصل المهام يمنعه قبل الحدوث بتكلفة تنظيمية منخفضة.",
+    "en": "Concentrated duties enabled the fraud, and segregation prevents it beforehand at low organizational cost."
+   },
+   "x": [
+    {
+     "ar": "زيادة المدققين كشفية ومكلفة.",
+     "en": "More auditors is detective and costly."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التشفير لا يمنع صلاحيات مشروعة.",
+     "en": "Encryption does not stop authorized misuse."
+    },
+    {
+     "ar": "التأمين يعوّض لا يمنع.",
+     "en": "Insurance compensates, not prevents."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "c1-10",
+   "ex": true,
+   "d": {
+    "ar": "إدارة مخاطر الغش والضوابط الوقائية والكشفية",
+    "en": "Fraud risk management, preventive and detective controls"
+   },
+   "q": {
+    "ar": "شركة رصدت ٢٥٠ محاولة دفع مشبوهة سنويًا، وضابط تحقق يكتشف ٨٠٪ منها بتكلفة ٤٠,٠٠٠، ومتوسط الخسارة لكل محاولة ناجحة ٣,٠٠٠. ما الوفر الصافي المتوقع؟",
+    "en": "A company sees 250 suspicious payment attempts a year; a verification control detects 80% at a cost of 40,000, with average loss of 3,000 per successful attempt. What is the expected net saving?"
+   },
+   "o": [
+    {
+     "ar": "٥٦٠,٠٠٠",
+     "en": "560,000"
+    },
+    {
+     "ar": "٦٠٠,٠٠٠",
+     "en": "600,000"
+    },
+    {
+     "ar": "٥٢٠,٠٠٠",
+     "en": "520,000"
+    },
+    {
+     "ar": "١٤٠,٠٠٠",
+     "en": "140,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المحاولات الممنوعة = ٢٥٠ × ٨٠٪ = ٢٠٠، والخسارة المتجنبة = ٢٠٠ × ٣,٠٠٠ = ٦٠٠,٠٠٠، ناقص التكلفة ٤٠,٠٠٠ = ٥٦٠,٠٠٠.",
+    "en": "Attempts blocked = 250 × 80% = 200, avoiding 200 × 3,000 = 600,000, less 40,000 cost, giving 560,000."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٦٠٠,٠٠٠ يتجاهل التكلفة.",
+     "en": "600,000 ignores the cost."
+    },
+    {
+     "ar": "٥٢٠,٠٠٠ يخطئ في النسبة.",
+     "en": "520,000 misstates the rate."
+    },
+    {
+     "ar": "١٤٠,٠٠٠ يحسب ٢٥ محاولة فقط.",
+     "en": "140,000 counts only 25 attempts."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
