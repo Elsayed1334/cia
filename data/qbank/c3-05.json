@@ -1,0 +1,1308 @@
+{
+ "topic": "c3-05",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الغرض من برنامج تحسين الجودة وتقييمها (QAIP)؟",
+    "en": "What is the purpose of the quality assurance and improvement program?"
+   },
+   "o": [
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    },
+    {
+     "ar": "تقييم مدى التزام المراجعة بالمعايير وتحسين الأداء باستمرار",
+     "en": "Assessing conformance with the Standards and driving continuous improvement"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Cutting cost"
+    },
+    {
+     "ar": "زيادة عدد المهام",
+     "en": "More engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يقيس الالتزام بالمعايير ويقود التحسين المستمر.",
+    "en": "The programme measures conformance and drives continuous improvement."
+   },
+   "x": [
+    {
+     "ar": "ليس الغرض",
+     "en": "Not the purpose"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما مكونات البرنامج؟",
+    "en": "What are the components of the programme?"
+   },
+   "o": [
+    {
+     "ar": "التقييم الخارجي فقط",
+     "en": "External assessment only"
+    },
+    {
+     "ar": "تقييمات داخلية مستمرة ودورية وتقييم خارجي",
+     "en": "Ongoing and periodic internal assessments plus an external assessment"
+    },
+    {
+     "ar": "استبيانات",
+     "en": "Surveys"
+    },
+    {
+     "ar": "المراجعة الإشرافية فقط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يشمل تقييمات داخلية مستمرة ودورية وتقييمًا خارجيًا.",
+    "en": "It includes ongoing and periodic internal assessments and an external assessment."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كم مرة يُجرى التقييم الخارجي؟",
+    "en": "How often is the external assessment performed?"
+   },
+   "o": [
+    {
+     "ar": "كل سنة",
+     "en": "Every year"
+    },
+    {
+     "ar": "كل خمس سنوات على الأقل",
+     "en": "At least every five years"
+    },
+    {
+     "ar": "كل عشر سنوات",
+     "en": "Every ten years"
+    },
+    {
+     "ar": "عند الطلب فقط",
+     "en": "Only on request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم الخارجي كل خمس سنوات على الأقل وفق المعايير.",
+    "en": "An external assessment at least every five years under the Standards."
+   },
+   "x": [
+    {
+     "ar": "مكلف وغير مطلوب",
+     "en": "Costly and not required"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر جدًا",
+     "en": "Too infrequent"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "من يقوم بالتقييم الخارجي؟",
+    "en": "Who performs the external assessment?"
+   },
+   "o": [
+    {
+     "ar": "فريق المراجعة نفسه",
+     "en": "The internal audit team itself"
+    },
+    {
+     "ar": "مقيّم مؤهل ومستقل خارج المنشأة",
+     "en": "A qualified, independent assessor from outside the organization"
+    },
+    {
+     "ar": "الإدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "المراجع الخارجي للحسابات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم الخارجي يجريه مقيّم مؤهل مستقل خارجي.",
+    "en": "The external assessment is by a qualified independent outsider."
+   },
+   "x": [
+    {
+     "ar": "غير مستقل",
+     "en": "Not independent"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مستقل",
+     "en": "Not independent"
+    },
+    {
+     "ar": "ليس بالضرورة"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الهدف من التقييمات الداخلية المستمرة؟",
+    "en": "What is the purpose of ongoing internal assessments?"
+   },
+   "o": [
+    {
+     "ar": "إصدار تقرير سنوي",
+     "en": "Producing an annual report"
+    },
+    {
+     "ar": "متابعة الجودة في كل مهمة وتصحيح المشكلات مبكرًا",
+     "en": "Monitoring quality on every engagement and correcting issues early"
+    },
+    {
+     "ar": "تقييم الأفراد فقط",
+     "en": "Rating individuals only"
+    },
+    {
+     "ar": "إرضاء المجلس"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المستمرة تتابع الجودة على المهام وتصحح مبكرًا.",
+    "en": "Ongoing assessments monitor engagement quality and correct early."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "ليس الهدف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «المطابقة» (conformance) في تقرير الجودة؟",
+    "en": "What does conformance mean in a quality report?"
+   },
+   "o": [
+    {
+     "ar": "إنجاز المهام",
+     "en": "Completing engagements"
+    },
+    {
+     "ar": "الالتزام بالمعايير في كل الجوانب الجوهرية",
+     "en": "Adhering to the Standards in all significant respects"
+    },
+    {
+     "ar": "رضا الإدارة",
+     "en": "Management satisfaction"
+    },
+    {
+     "ar": "عدم وجود أخطاء إملائية",
+     "en": "No typos"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة تعني الالتزام بالمعايير في الجوانب الجوهرية.",
+    "en": "Conformance means adhering to the Standards in significant respects."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ماذا يجب أن تفعل المراجعة عند وجود قصور في المطابقة؟",
+    "en": "What must internal audit do when a conformance shortfall exists?"
+   },
+   "o": [
+    {
+     "ar": "إخفاؤه",
+     "en": "Conceal it"
+    },
+    {
+     "ar": "خطة عمل تصحيحية وإبلاغ المجلس عند الجوهرية",
+     "en": "A corrective action plan and board disclosure when significant"
+    },
+    {
+     "ar": "تغيير المعايير",
+     "en": "Change the Standards"
+    },
+    {
+     "ar": "إيقاف العمل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القصور يُعالج بخطة تصحيحية ويُبلَّغ للمجلس عند الجوهرية.",
+    "en": "Shortfalls get a corrective plan and board disclosure when significant."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير ضروري"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يُراجع في تقييم جودة مهمة فردية؟",
+    "en": "What is reviewed in an engagement quality review?"
+   },
+   "o": [
+    {
+     "ar": "التقرير فقط",
+     "en": "Only the report"
+    },
+    {
+     "ar": "التخطيط والتنفيذ والأدلة والاستنتاجات والتوثيق والالتزام",
+     "en": "Planning, execution, evidence, conclusions, documentation and conformance"
+    },
+    {
+     "ar": "الساعات",
+     "en": "Hours"
+    },
+    {
+     "ar": "العلاقات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مراجعة الجودة تشمل التخطيط والتنفيذ والدليل والاستنتاج والتوثيق.",
+    "en": "Quality review covers planning, execution, evidence, conclusions and documentation."
+   },
+   "x": [
+    {
+     "ar": "ناقص",
+     "en": "Incomplete"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كيف يُبلَّغ المجلس بنتائج برنامج الجودة؟",
+    "en": "How are programme results reported to the board?"
+   },
+   "o": [
+    {
+     "ar": "لا يُبلَّغ",
+     "en": "They are not"
+    },
+    {
+     "ar": "بملخص دوري يشمل النتائج والقصور والتحسينات",
+     "en": "A periodic summary of results, shortfalls and improvements"
+    },
+    {
+     "ar": "بعد خمس سنوات",
+     "en": "After five years"
+    },
+    {
+     "ar": "بالسرية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإبلاغ الدوري يوضح النتائج والقصور والتحسينات.",
+    "en": "Periodic reporting covers results, shortfalls and improvements."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «التحسين المستمر» في البرنامج؟",
+    "en": "What does continuous improvement mean in the programme?"
+   },
+   "o": [
+    {
+     "ar": "تغيير المنهجية دائمًا",
+     "en": "Always changing methodology"
+    },
+    {
+     "ar": "استخدام نتائج التقييم لتطوير العمليات والكفاءات",
+     "en": "Using assessment results to develop processes and competencies"
+    },
+    {
+     "ar": "زيادة عدد المهام",
+     "en": "More engagements"
+    },
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Cutting cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحسين يستخدم نتائج التقييم لتطوير العمليات والكفاءات.",
+    "en": "Improvement uses assessment results to develop processes and skills."
+   },
+   "x": [
+    {
+     "ar": "غير مستقر",
+     "en": "Unstable"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما فائدة التقييم الخارجي المستقل؟",
+    "en": "What is the value of an independent external assessment?"
+   },
+   "o": [
+    {
+     "ar": "تجميل الصورة",
+     "en": "Improving image"
+    },
+    {
+     "ar": "رأي مستقل حول الالتزام بالمعايير وكفاءة الوظيفة",
+     "en": "Independent opinion on conformance and function effectiveness"
+    },
+    {
+     "ar": "تقليل العمل",
+     "en": "Less work"
+    },
+    {
+     "ar": "زيادة الميزانية",
+     "en": "Higher budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم الخارجي يقدم رأيًا مستقلًا عن الالتزام والكفاءة.",
+    "en": "The external assessment gives an independent view on conformance and effectiveness."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير صحيح"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كيف تُقاس جودة العمل يوميًا؟",
+    "en": "How is day-to-day quality monitored?"
+   },
+   "o": [
+    {
+     "ar": "بالكم",
+     "en": "Volume"
+    },
+    {
+     "ar": "بالإشراف والمراجعة ومؤشرات الجودة والملاحظات",
+     "en": "Supervision, review, quality indicators and feedback"
+    },
+    {
+     "ar": "بالوقت",
+     "en": "Time"
+    },
+    {
+     "ar": "بعدد التقارير",
+     "en": "Report count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجودة تُتابع بالإشراف والمراجعة والمؤشرات والملاحظات.",
+    "en": "Quality is monitored via supervision, review, indicators and feedback."
+   },
+   "x": [
+    {
+     "ar": "مضلل",
+     "en": "Misleading"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تعيين مقيّم خارجي؟",
+    "en": "What is required when appointing an external assessor?"
+   },
+   "o": [
+    {
+     "ar": "السعر",
+     "en": "Price"
+    },
+    {
+     "ar": "تقييم الكفاءة والاستقلال والموضوعية وتوثيق التعيين",
+     "en": "Assessing competence, independence and objectivity and documenting the appointment"
+    },
+    {
+     "ar": "السمعة",
+     "en": "Reputation"
+    },
+    {
+     "ar": "الموقع"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعيين يتطلب تقييم الكفاءة والاستقلال وتوثيقًا.",
+    "en": "Appointment requires assessed competence, independence and documentation."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يُستخدم لقياس فاعلية البرنامج؟",
+    "en": "What measures programme effectiveness?"
+   },
+   "o": [
+    {
+     "ar": "عدد الصفحات",
+     "en": "Page count"
+    },
+    {
+     "ar": "مؤشرات مثل الالتزام وتنفيذ الخطط التصحيحية ورضا أصحاب المصلحة",
+     "en": "Indicators such as conformance, completion of corrective plans and stakeholder satisfaction"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الحجم",
+     "en": "Size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفاعلية تُقاس بالالتزام والتصحيح والرضا.",
+    "en": "Effectiveness is measured by conformance, correction and satisfaction."
+   },
+   "x": [
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه تقرير التقييم الخارجي؟",
+    "en": "What should an external assessment report include?"
+   },
+   "o": [
+    {
+     "ar": "المديح فقط",
+     "en": "Praise only"
+    },
+    {
+     "ar": "نطاق العمل والمنهجية والنتائج ومجالات التحسين ومدى المطابقة",
+     "en": "Scope, methodology, results, improvement areas and conformance conclusion"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الأسماء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يوضح النطاق والمنهجية والنتائج والتحسين والمطابقة.",
+    "en": "The report states scope, method, results, improvements and conformance."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير ذي صلة",
+     "en": "Irrelevant"
+    },
+    {
+     "ar": "غير ذي صلة"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كيف تُعالج ملاحظات الجودة المتعلقة بفرد؟",
+    "en": "How are quality observations about an individual handled?"
+   },
+   "o": [
+    {
+     "ar": "نشرها",
+     "en": "Publish them"
+    },
+    {
+     "ar": "بالتطوير والتدريب والإشراف مع الحفاظ على الخصوصية",
+     "en": "Through development, training and supervision while preserving privacy"
+    },
+    {
+     "ar": "بالفصل",
+     "en": "Dismissal"
+    },
+    {
+     "ar": "بالإهمال"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالجة تطويرية مع الحفاظ على الخصوصية.",
+    "en": "Handling is developmental while preserving privacy."
+   },
+   "x": [
+    {
+     "ar": "غير مهني",
+     "en": "Unprofessional"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير مناسب",
+     "en": "Inappropriate"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما العلاقة بين برنامج الجودة وثقة أصحاب المصلحة؟",
+    "en": "How does the programme relate to stakeholder confidence?"
+   },
+   "o": [
+    {
+     "ar": "لا علاقة",
+     "en": "No relation"
+    },
+    {
+     "ar": "يُظهر التزامًا موضوعيًا بالمعايير ويعزز الثقة",
+     "en": "It demonstrates objective commitment to the Standards and builds confidence"
+    },
+    {
+     "ar": "يقلل الثقة",
+     "en": "It reduces confidence"
+    },
+    {
+     "ar": "للشكليات"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البرنامج يُظهر التزامًا موضوعيًا ويعزز الثقة.",
+    "en": "The programme shows objective commitment and builds confidence."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "متى يجب أن يبدأ التخطيط للتقييم الخارجي؟",
+    "en": "When should external assessment planning start?"
+   },
+   "o": [
+    {
+     "ar": "بعد انتهائه",
+     "en": "After it finishes"
+    },
+    {
+     "ar": "مبكرًا بما يكفي لتوفير الموارد والبيانات والترتيبات",
+     "en": "Early enough to arrange resources, data and logistics"
+    },
+    {
+     "ar": "في يوم التنفيذ",
+     "en": "On the day"
+    },
+    {
+     "ar": "لا تخطيط"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط المبكر يضمن الموارد والبيانات والترتيبات.",
+    "en": "Early planning secures resources, data and logistics."
+   },
+   "x": [
+    {
+     "ar": "متأخر",
+     "en": "Too late"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مستحيل",
+     "en": "Impossible"
+    },
+    {
+     "ar": "مخالف"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه برنامج جودة مبني على المخاطر؟",
+    "en": "What is a risk-based quality programme?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة كل شيء",
+     "en": "Review everything"
+    },
+    {
+     "ar": "تركيز جهود الجودة على المهام والعمليات الأعلى مخاطرة",
+     "en": "Focusing quality effort on the highest-risk engagements and processes"
+    },
+    {
+     "ar": "تقليل المراجعة",
+     "en": "Less review"
+    },
+    {
+     "ar": "الاعتماد على الصدفة"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التركيز على المخاطر يوجه جهود الجودة حيث تؤثر أكثر.",
+    "en": "Risk focus directs quality effort where it matters most."
+   },
+   "x": [
+    {
+     "ar": "غير ممكن",
+     "en": "Impossible"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خطر",
+     "en": "Risky"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يفعله رئيس المراجعة الداخلية التنفيذي عند عدم مطابقة جوهرية؟",
+    "en": "What does the CAE do on a significant non-conformance?"
+   },
+   "o": [
+    {
+     "ar": "يتجاهل",
+     "en": "Ignores it"
+    },
+    {
+     "ar": "يبلغ المجلس ويضع خطة تصحيحية",
+     "en": "Reports to the board and sets a corrective plan"
+    },
+    {
+     "ar": "يخفي",
+     "en": "Conceals it"
+    },
+    {
+     "ar": "يستقيل"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "عدم المطابقة الجوهري يُبلَّغ للمجلس مع خطة تصحيحية.",
+    "en": "Significant non-conformance goes to the board with a corrective plan."
+   },
+   "x": [
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مخالف",
+     "en": "A breach"
+    },
+    {
+     "ar": "غير ضروري"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كيف يُستخدم «الاستعراض بين الأقران» (peer review)؟",
+    "en": "How is a peer review used?"
+   },
+   "o": [
+    {
+     "ar": "لتقييم الأفراد",
+     "en": "To rate individuals"
+    },
+    {
+     "ar": "لتقييم الجودة والالتزام بأسلوب مهني مستقل من ممارسين",
+     "en": "To assess quality and conformance by independent practitioners"
+    },
+    {
+     "ar": "لتقليل التكلفة",
+     "en": "To cut cost"
+    },
+    {
+     "ar": "للترفيه"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعراض بين الأقران تقييم مهني مستقل للجودة والالتزام.",
+    "en": "Peer review is an independent practitioner assessment of quality and conformance."
+   },
+   "x": [
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "غير مهني"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما أهمية توثيق برنامج الجودة؟",
+    "en": "Why document the quality programme?"
+   },
+   "o": [
+    {
+     "ar": "للشكليات",
+     "en": "For form"
+    },
+    {
+     "ar": "لإثبات التنفيذ ودعم المطابقة وتتبع التحسين",
+     "en": "To evidence execution, support conformance and track improvement"
+    },
+    {
+     "ar": "لتقليل العمل",
+     "en": "To reduce work"
+    },
+    {
+     "ar": "للتقارير"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يُثبت التنفيذ ويدعم المطابقة والتتبع.",
+    "en": "Documentation evidences execution, conformance and tracking."
+   },
+   "x": [
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير صحيح",
+     "en": "Incorrect"
+    },
+    {
+     "ar": "ناقص"
+    }
+   ],
+   "lv": 2,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن تتضمنه خطة العمل التصحيحية؟",
+    "en": "What should a corrective action plan contain?"
+   },
+   "o": [
+    {
+     "ar": "النية فقط",
+     "en": "Intent only"
+    },
+    {
+     "ar": "الإجراء والمالك والموعد ومعيار الإنجاز",
+     "en": "Action, owner, due date and completion criteria"
+    },
+    {
+     "ar": "الميزانية",
+     "en": "Budget"
+    },
+    {
+     "ar": "الأسماء"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تحدد الإجراء والمالك والموعد ومعيار الإنجاز.",
+    "en": "The plan sets action, owner, date and completion criteria."
+   },
+   "x": [
+    {
+     "ar": "غير كافٍ",
+     "en": "Insufficient"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "غير كافٍ"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-05",
+   "d": {
+    "ar": "برنامج تحسين الجودة والتقييم الخارجي",
+    "en": "The quality assurance and improvement program"
+   },
+   "q": {
+    "ar": "كيف يرتبط برنامج الجودة بتقييم أداء الوظيفة ككل؟",
+    "en": "How does the programme link to overall function performance?"
+   },
+   "o": [
+    {
+     "ar": "لا يرتبط",
+     "en": "No link"
+    },
+    {
+     "ar": "نتائجه تغذي قياس الفاعلية والقيمة المضافة",
+     "en": "Its results feed effectiveness and value measurement"
+    },
+    {
+     "ar": "يرتبط بالراتب فقط",
+     "en": "Only pay"
+    },
+    {
+     "ar": "يرتبط بالميزانية"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نتائج البرنامج تغذي قياس الفاعلية والقيمة.",
+    "en": "Programme results feed effectiveness and value measurement."
+   },
+   "x": [
+    {
+     "ar": "خطأ",
+     "en": "Wrong"
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "جزئي",
+     "en": "Partial"
+    },
+    {
+     "ar": "جزئي"
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
