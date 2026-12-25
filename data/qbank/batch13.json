@@ -1,0 +1,624 @@
+{
+ "topic": "mixed-c3f",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما معالجة خطة تصحيح تأخر تنفيذها دون مبرر؟",
+    "en": "How is an unjustifiably delayed action plan handled?"
+   },
+   "o": [
+    {
+     "ar": "إغلاقها",
+     "en": "Close it"
+    },
+    {
+     "ar": "تصعيدها للمستوى الأعلى وتحديث الموعد بمبرر موثق",
+     "en": "Escalate to a higher level and update the date with documented justification"
+    },
+    {
+     "ar": "حذف الملاحظة",
+     "en": "Delete the finding"
+    },
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأخير غير المبرر يرفع الخطر، فيُصعّد ويُوثق بدل الإغلاق الصوري.",
+    "en": "Unjustified delay raises risk, so it escalates and is documented rather than cosmetically closed."
+   },
+   "x": [
+    {
+     "ar": "الإغلاق يخفي الخطر.",
+     "en": "Closing hides risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف يخالف النزاهة.",
+     "en": "Deletion breaches integrity."
+    },
+    {
+     "ar": "التجاهل يخالف المتابعة.",
+     "en": "Ignoring breaches follow-up."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف يُتحقق من أن التصحيح عالج السبب؟",
+    "en": "How is it verified that a correction fixed the cause?"
+   },
+   "o": [
+    {
+     "ar": "بقراءة رد الإدارة",
+     "en": "By reading management’s reply"
+    },
+    {
+     "ar": "باختبار الوضع بعد التنفيذ والتأكد من اختفاء الأثر ومصدره",
+     "en": "By testing the post-implementation state and confirming both symptom and cause are gone"
+    },
+    {
+     "ar": "بعدد الاجتماعات",
+     "en": "By counting meetings"
+    },
+    {
+     "ar": "بتوقيع المدير",
+     "en": "By the manager’s signature"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحقق يتطلب اختبارًا فعليًا بعد التنفيذ لا الاكتفاء بالإقرار.",
+    "en": "Verification requires actual post-implementation testing rather than statements."
+   },
+   "x": [
+    {
+     "ar": "الرد ليس دليلًا.",
+     "en": "A reply is not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاجتماعات ليست دليلًا.",
+     "en": "Meetings are not evidence."
+    },
+    {
+     "ar": "التوقيع ليس اختبارًا.",
+     "en": "A signature is not testing."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه إغلاق الملاحظة؟",
+    "en": "What does closing a finding mean?"
+   },
+   "o": [
+    {
+     "ar": "انتهاء المهمة",
+     "en": "The engagement ended"
+    },
+    {
+     "ar": "تنفيذ الإجراء والتحقق من أثره وقبول المخاطر المتبقية",
+     "en": "Action taken, effect verified and residual risk accepted"
+    },
+    {
+     "ar": "إلغاء الملاحظة",
+     "en": "Cancelling the finding"
+    },
+    {
+     "ar": "تأجيلها",
+     "en": "Deferring it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإغلاق يعني أن الخطر انخفض أو قُبل رسميًا، لا مجرد انقضاء الوقت.",
+    "en": "Closing means risk fell or was formally accepted, not merely that time passed."
+   },
+   "x": [
+    {
+     "ar": "انتهاء المهمة لا يغلقها.",
+     "en": "Engagement end does not close it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء مختلف.",
+     "en": "Cancelling differs."
+    },
+    {
+     "ar": "التأجيل ليس إغلاقًا.",
+     "en": "Deferral is not closure."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "من يملك قبول المخاطر المرتفعة في المنشأة؟",
+    "en": "Who may accept high risks in an entity?"
+   },
+   "o": [
+    {
+     "ar": "المراجع الداخلي",
+     "en": "Internal audit"
+    },
+    {
+     "ar": "المستوى الإداري أو الحوكمي المخول بحسب السياسة",
+     "en": "The management or governance level authorized by policy"
+    },
+    {
+     "ar": "أي موظف",
+     "en": "Any employee"
+    },
+    {
+     "ar": "المدقق الخارجي",
+     "en": "The external auditor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قبول الخطر قرار مالك النشاط بمستوى مخول، والمراجعة لا تقبل الخطر نيابة عن الإدارة.",
+    "en": "Risk acceptance belongs to the risk owner at an authorized level; audit does not accept it on management’s behalf."
+   },
+   "x": [
+    {
+     "ar": "المراجع لا يملك النشاط.",
+     "en": "Audit does not own the activity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أي موظف غير مخول.",
+     "en": "Any employee is not authorized."
+    },
+    {
+     "ar": "الخارجي ليس جهة القرار.",
+     "en": "The external auditor does not decide."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يجعل المتابعة مستمرة بعد الإغلاق؟",
+    "en": "What keeps follow-up ongoing after closure?"
+   },
+   "o": [
+    {
+     "ar": "لا متابعة بعد الإغلاق",
+     "en": "No follow-up after closure"
+    },
+    {
+     "ar": "إدراج الموضوع في مهام لاحقة وتقييم المخاطر للتأكد من ثبات التحسين",
+     "en": "Covering it in later engagements and risk assessment to confirm sustained improvement"
+    },
+    {
+     "ar": "الاعتماد على تقرير الإدارة",
+     "en": "Relying on management reporting"
+    },
+    {
+     "ar": "إعادة الملاحظة تلقائيًا",
+     "en": "Automatically re-raising it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحسين قد يتراجع، فتغطية الموضوع لاحقًا تثبت الاستدامة.",
+    "en": "Improvements can regress, so later coverage confirms sustainability."
+   },
+   "x": [
+    {
+     "ar": "غياب المتابعة خطر.",
+     "en": "No follow-up is risky."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقرير الإدارة غير كافٍ.",
+     "en": "Management reporting is insufficient."
+    },
+    {
+     "ar": "الإعادة التلقائية غير مبررة.",
+     "en": "Automatic re-raising is unjustified."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "ex": true,
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "٣٠ ملاحظة: ١٠ مغلقة، ١٥ جارية، ٥ متأخرة منها ملاحظتان مرتفعتا الخطر. وما أولوية المتابعة؟",
+    "en": "Thirty findings: 10 closed, 15 in progress and 5 overdue, two of which are high risk. What is the follow-up priority?"
+   },
+   "o": [
+    {
+     "ar": "الملاحظات العشر المغلقة",
+     "en": "The ten closed findings"
+    },
+    {
+     "ar": "الملاحظتان المرتفعتا الخطر المتأخرتان ثم بقية المتأخرة",
+     "en": "The two overdue high-risk items, then the remaining overdue ones"
+    },
+    {
+     "ar": "الخمس عشرة الجارية",
+     "en": "The fifteen in progress"
+    },
+    {
+     "ar": "لا أولوية",
+     "en": "No priority"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأولوية للخطر الأعلى مع التأخير، ثم المتأخرة الأخرى، مع استمرار متابعة الجارية.",
+    "en": "Priority goes to the highest risk combined with delay, then other overdue items, with ongoing monitoring of the rest."
+   },
+   "x": [
+    {
+     "ar": "المغلقة تحتاج تحققًا لا أولوية.",
+     "en": "Closed items need verification, not priority."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجارية أقل إلحاحًا.",
+     "en": "In-progress items are less urgent."
+    },
+    {
+     "ar": "غياب الأولوية يخالف المخاطر.",
+     "en": "No priority ignores risk."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما مضمون متابعة قبول الخطر؟",
+    "en": "What does monitoring accepted risk involve?"
+   },
+   "o": [
+    {
+     "ar": "إغلاق الملف نهائيًا",
+     "en": "Closing the file permanently"
+    },
+    {
+     "ar": "مراقبة الخطر المقبول وتحديث القرار عند تغير الظروف",
+     "en": "Monitoring the accepted risk and revisiting the decision as circumstances change"
+    },
+    {
+     "ar": "زيادة الملاحظات",
+     "en": "Adding findings"
+    },
+    {
+     "ar": "تقليل المتابعة",
+     "en": "Reducing follow-up"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول حكم على وضع معين، ويتغير بتغير الظروف فيُعاد تقييمه.",
+    "en": "Acceptance is a judgment about conditions that must be revisited as they change."
+   },
+   "x": [
+    {
+     "ar": "الإغلاق الدائم خطأ.",
+     "en": "Permanent closure is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الملاحظات ليست الهدف.",
+     "en": "More findings is not the aim."
+    },
+    {
+     "ar": "تقليل المتابعة يرفع الخطر.",
+     "en": "Less follow-up raises risk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "كيف تُعالج الملاحظات المتكررة في عدة مهام؟",
+    "en": "How are findings recurring across engagements handled?"
+   },
+   "o": [
+    {
+     "ar": "بإعادة كتابتها كما هي",
+     "en": "Restating them as is"
+    },
+    {
+     "ar": "بتحليل السبب الجذري على مستوى المنشأة والتصعيد للحوكمة",
+     "en": "Analyzing root cause at entity level and escalating to governance"
+    },
+    {
+     "ar": "بحذفها لأنها مكررة",
+     "en": "Deleting them as duplicates"
+    },
+    {
+     "ar": "بتقليل درجتها",
+     "en": "Lowering their rating"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكرار مؤشر ضعف نظامي يحتاج معالجة على مستوى أعلى لا تكرارًا للتقرير.",
+    "en": "Recurrence signals a systemic weakness needing higher-level treatment rather than repetition."
+   },
+   "x": [
+    {
+     "ar": "الإعادة لا تحل السبب.",
+     "en": "Restating fixes nothing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف يخفي ضعفًا نظاميًا.",
+     "en": "Deletion hides systemic weakness."
+    },
+    {
+     "ar": "تخفيض الدرجة مضلل.",
+     "en": "Lowering the rating misleads."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه التصحيح الجذري مقابل التصحيح السطحي؟",
+    "en": "What distinguishes root correction from superficial correction?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الجذري يعالج سبب المشكلة، والسطحي يعالج الأثر فقط",
+     "en": "Root correction addresses the cause; superficial correction addresses only the symptom"
+    },
+    {
+     "ar": "السطحي أفضل",
+     "en": "Superficial is better"
+    },
+    {
+     "ar": "الجذري مكلف دائمًا",
+     "en": "Root correction is always costly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "معالجة الأثر تُعيد المشكلة، ومعالجة السبب تمنع تكرارها.",
+    "en": "Treating symptoms brings the problem back; treating causes prevents recurrence."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السطحي يعيد المشكلة.",
+     "en": "Superficial returns the problem."
+    },
+    {
+     "ar": "التكلفة ليست دائمًا أعلى.",
+     "en": "Cost is not always higher."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "ex": true,
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "أي مؤشر يقيس قيمة المراجعة الداخلية بشكل أفضل؟",
+    "en": "Which measure best reflects internal audit’s value?"
+   },
+   "o": [
+    {
+     "ar": "عدد التقارير الصادرة",
+     "en": "Number of reports issued"
+    },
+    {
+     "ar": "نسبة التوصيات المنفذة وأثرها على المخاطر والقرارات",
+     "en": "Share of recommendations implemented and their effect on risk and decisions"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Headcount"
+    },
+    {
+     "ar": "ساعات التدريب",
+     "en": "Training hours"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة تظهر في التغيير المتحقق لا في حجم المخرجات.",
+    "en": "Value shows in realized change rather than output volume."
+   },
+   "x": [
+    {
+     "ar": "العدد مخرج لا أثر.",
+     "en": "Counts are output, not impact."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموظفون مدخل.",
+     "en": "Headcount is input."
+    },
+    {
+     "ar": "التدريب مدخل.",
+     "en": "Training is input."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-08",
+   "ex": true,
+   "d": {
+    "ar": "قياس قيمة المراجعة الداخلية وأدائها",
+    "en": "Measuring the value and performance of internal audit"
+   },
+   "q": {
+    "ar": "خطة تغطي ٩٠٪ من المخاطر العالية، ونُفذ منها ٧٥٪، وأُغلقت ٦٠٪ من التوصيات. وما أهم فجوة للإبلاغ عنها؟",
+    "en": "The plan covers 90% of high risks, 75% of it was delivered and 60% of recommendations were closed. What is the most important gap to report?"
+   },
+   "o": [
+    {
+     "ar": "لا فجوة",
+     "en": "No gap"
+    },
+    {
+     "ar": "فجوة تنفيذ ٢٥٪ وتنفيذ توصيات ٤٠٪ غير مغلقة، مع أثرها على المخاطر العالية",
+     "en": "A 25% delivery shortfall and 40% of recommendations open, with their effect on high risks"
+    },
+    {
+     "ar": "التغطية ٩٠٪ هي الفجوة",
+     "en": "The 90% coverage is the gap"
+    },
+    {
+     "ar": "عدد التوصيات",
+     "en": "The number of recommendations"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة في التنفيذ والتوصيات المفتوحة تعني خطرًا غير معالج، ويجب إبلاغ الحوكمة به.",
+    "en": "Delivery shortfall and open recommendations mean untreated risk that must be reported to governance."
+   },
+   "x": [
+    {
+     "ar": "الفجوة موجودة.",
+     "en": "A gap exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التغطية مؤشر جيد نسبيًا.",
+     "en": "Coverage is relatively strong."
+    },
+    {
+     "ar": "العدد ليس مقياسًا.",
+     "en": "Count is not a measure."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
