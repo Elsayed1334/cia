@@ -112,3 +112,6 @@ html[lang="ar"] [class~="en"]{display:none !important}
 html[lang="en"] [class~="ar"]{display:none !important}
 html[lang="ar"] .card b span.ar,html[lang="en"] .card b span.en{display:block}
 html[lang="ar"] .card > span span.ar,html[lang="en"] .card > span span.en{display:block}
+footer a{color:#a9dcf0 !important}
+footer p{color:#d7e6ee}
+footer .fine{color:#c2d3dd}
