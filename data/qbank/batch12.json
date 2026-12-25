@@ -1,0 +1,568 @@
+{
+ "topic": "mixed-c3e",
+ "questions": [
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الفرق بين التقرير المؤقت والتقرير النهائي؟",
+    "en": "What distinguishes an interim from a final report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "المؤقت ينقل تقدمًا ونتائج أولية، والنهائي يثبت النتائج والتوصيات والردود",
+     "en": "Interim communicates progress and preliminary findings; final records findings, recommendations and responses"
+    },
+    {
+     "ar": "المؤقت للجمهور",
+     "en": "Interim is public"
+    },
+    {
+     "ar": "النهائي لا يُوثق",
+     "en": "Final is undocumented"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير المؤقت أداة تواصل أثناء العمل، والنهائي وثيقة رسمية معتمدة.",
+    "en": "The interim is a working communication and the final is the formal record."
+   },
+   "x": [
+    {
+     "ar": "الفرق في الغرض والوضع.",
+     "en": "They differ in purpose and status."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقارير ليست للجمهور.",
+     "en": "Reports are not public."
+    },
+    {
+     "ar": "النهائي موثق بالضرورة.",
+     "en": "The final is documented by nature."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "لماذا تُصنف الملاحظات بحسب الخطورة؟",
+    "en": "Why are findings rated by severity?"
+   },
+   "o": [
+    {
+     "ar": "لتجميل التقرير",
+     "en": "To improve presentation"
+    },
+    {
+     "ar": "لترتيب الأولويات وتوجيه التصحيح إلى الأعلى خطرًا",
+     "en": "To prioritize and direct correction to the highest risk"
+    },
+    {
+     "ar": "لتقليل عدد الملاحظات",
+     "en": "To reduce findings"
+    },
+    {
+     "ar": "لمعاقبة الإدارات",
+     "en": "To punish departments"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يوجه الموارد إلى الأخطر ويجعل المتابعة ممكنة.",
+    "en": "Rating directs resources to the most serious items and makes follow-up possible."
+   },
+   "x": [
+    {
+     "ar": "العرض ليس الغرض.",
+     "en": "Presentation is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقليل يخفي مخاطر.",
+     "en": "Reducing hides risk."
+    },
+    {
+     "ar": "المعاقبة ليست الغرض.",
+     "en": "Punishment is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب مراعاته عند كتابة التقرير؟",
+    "en": "What should a report respect?"
+   },
+   "o": [
+    {
+     "ar": "الطول والتفصيل الكامل",
+     "en": "Length and exhaustive detail"
+    },
+    {
+     "ar": "الدقة والوضوح والإيجاز والحياد والبناء",
+     "en": "Accuracy, clarity, concision, objectivity and constructiveness"
+    },
+    {
+     "ar": "اللغة القانونية المعقدة",
+     "en": "Complex legal language"
+    },
+    {
+     "ar": "إخفاء السياق",
+     "en": "Omitting context"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير الفعال يفهمه القارئ غير المتخصص ويقود إلى إجراء.",
+    "en": "An effective report is understandable to a non-specialist and drives action."
+   },
+   "x": [
+    {
+     "ar": "الطول يضعف الأثر.",
+     "en": "Length weakens impact."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التعقيد يعوق الفهم.",
+     "en": "Complexity impedes understanding."
+    },
+    {
+     "ar": "إخفاء السياق يضلل.",
+     "en": "Omitting context misleads."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "من يجب أن يتلقى التقرير النهائي؟",
+    "en": "Who should receive the final report?"
+   },
+   "o": [
+    {
+     "ar": "كل الموظفين",
+     "en": "All staff"
+    },
+    {
+     "ar": "المعنيون بالإجراء ولجنة التدقيق والجهة المخولة بحسب الميثاق",
+     "en": "Those responsible for action, the audit committee and parties authorized by the charter"
+    },
+    {
+     "ar": "الموردين",
+     "en": "Suppliers"
+    },
+    {
+     "ar": "الجهات الرقابية دائمًا",
+     "en": "Regulators always"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع يتبع الميثاق وسياسة الإبلاغ ويحفظ السرية.",
+    "en": "Distribution follows the charter and reporting policy while preserving confidentiality."
+   },
+   "x": [
+    {
+     "ar": "الجميع مخالفة للسرية.",
+     "en": "Everyone breaches confidentiality."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموردون ليسوا معنيين.",
+     "en": "Suppliers are not recipients."
+    },
+    {
+     "ar": "الرقابي بحسب النظام لا دائمًا.",
+     "en": "Regulators only as required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "ex": true,
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ملاحظة جوهريّة تخص رئيسًا تنفيذيًا، وردّه أن التصحيح «غير ممكن». وما الأنسب؟",
+    "en": "A significant finding concerns a senior executive who says correction is “not possible”. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "حذف الملاحظة",
+     "en": "Remove the finding"
+    },
+    {
+     "ar": "تضمين الملاحظة والرد وإحالة قرار قبول الخطر إلى لجنة التدقيق",
+     "en": "Include the finding and response and refer the risk acceptance decision to the audit committee"
+    },
+    {
+     "ar": "قبول الرد وإنهاء الأمر",
+     "en": "Accept the response and close"
+    },
+    {
+     "ar": "الانسحاب من المهمة",
+     "en": "Withdraw from the engagement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قبول المخاطر قرار المستوى المخول، والمراجعة تبلغ به لا تحذفه.",
+    "en": "Risk acceptance belongs to the authorized level, and audit reports it rather than deleting the finding."
+   },
+   "x": [
+    {
+     "ar": "الحذف يخالف النزاهة.",
+     "en": "Removal breaches integrity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القبول يتجاوز الصلاحية.",
+     "en": "Acceptance exceeds authority."
+    },
+    {
+     "ar": "الانسحاب مبالغة.",
+     "en": "Withdrawal overreacts."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "ex": true,
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "تقرير أولي أشار إلى «احتمال مخالفة»، وبعد الحصول على أدلة إضافية تأكد عدم وجود مخالفة. وما الأنسب؟",
+    "en": "A draft report mentioned a “possible breach”; additional evidence shows no breach. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "إبقاء الصياغة للتحفظ",
+     "en": "Keep the cautious wording"
+    },
+    {
+     "ar": "تصحيح الصياغة في التقرير النهائي وتوثيق الأدلة وتوضيح التغير للإدارة",
+     "en": "Correct the final report, document the evidence and explain the change to management"
+    },
+    {
+     "ar": "إصدار التقرير كما هو",
+     "en": "Issue the draft unchanged"
+    },
+    {
+     "ar": "حذف الموضوع بلا تفسير",
+     "en": "Drop the topic without explanation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدقة تسبق التحفظ، فالنتيجة تُصحح بالأدلة الجديدة مع توثيق سبب التغير.",
+    "en": "Accuracy prevails: the conclusion is corrected with new evidence and the change explained."
+   },
+   "x": [
+    {
+     "ar": "الإبقاء يضلل القارئ.",
+     "en": "Keeping it misleads readers."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإصدار بلا تصحيح خطأ.",
+     "en": "Issuing unchanged is wrong."
+    },
+    {
+     "ar": "الحذف الصامت يخالف الشفافية.",
+     "en": "Silent removal breaches transparency."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-06",
+   "d": {
+    "ar": "توصيل النتائج وتقارير المراجعة",
+    "en": "Communicating results and audit reporting"
+   },
+   "q": {
+    "ar": "ما مضمون «وجهة نظر الإدارة» في التقرير؟",
+    "en": "What is management’s response in a report?"
+   },
+   "o": [
+    {
+     "ar": "رأي المراجع",
+     "en": "The auditor’s view"
+    },
+    {
+     "ar": "موقف الإدارة من الملاحظة وخطة العمل والمسؤول والموعد",
+     "en": "Management’s position, action plan, owner and date"
+    },
+    {
+     "ar": "توصية المراجع",
+     "en": "The auditor’s recommendation"
+    },
+    {
+     "ar": "ملخص التقرير",
+     "en": "The report summary"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "رد الإدارة يُثبت الاتفاق والالتزام ويجعل المتابعة ممكنة.",
+    "en": "Management’s response records agreement and commitment, enabling follow-up."
+   },
+   "x": [
+    {
+     "ar": "رأي المراجع منفصل.",
+     "en": "Audit’s view is separate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوصية من المراجع.",
+     "en": "The recommendation is audit’s."
+    },
+    {
+     "ar": "الملخص جزء آخر.",
+     "en": "The summary is another part."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الهدف من متابعة خطط التصحيح؟",
+    "en": "What is the aim of follow-up on action plans?"
+   },
+   "o": [
+    {
+     "ar": "متابعة الموظفين",
+     "en": "Monitoring staff"
+    },
+    {
+     "ar": "التأكد من معالجة الملاحظات فعليًا وتقليل الخطر",
+     "en": "Confirming findings are actually addressed and risk reduced"
+    },
+    {
+     "ar": "زيادة عدد الملاحظات",
+     "en": "Increasing findings"
+    },
+    {
+     "ar": "تقليل زمن المهام",
+     "en": "Shortening engagements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتابعة تثبت أن الإجراء نُفذ وأن أثره تحقق، لا مجرد الالتزام الشكلي.",
+    "en": "Follow-up confirms the action occurred and its effect materialized, not mere formal compliance."
+   },
+   "x": [
+    {
+     "ar": "الأشخاص ليسوا الهدف.",
+     "en": "People are not the target."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس هدفًا.",
+     "en": "Volume is not the aim."
+    },
+    {
+     "ar": "الزمن ليس هدفًا.",
+     "en": "Time is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "ما الذي يحدد توقيت المتابعة؟",
+    "en": "What determines follow-up timing?"
+   },
+   "o": [
+    {
+     "ar": "التقويم فقط",
+     "en": "The calendar only"
+    },
+    {
+     "ar": "خطورة الملاحظة والموعد المتفق عليه وأي تغيرات جوهرية",
+     "en": "Finding severity, agreed dates and material changes"
+    },
+    {
+     "ar": "طلب الإدارة",
+     "en": "Management request"
+    },
+    {
+     "ar": "عدد الملاحظات",
+     "en": "Number of findings"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأعلى خطرًا يُتابع أسرع، والمواعيد المتفق عليها تحدد الإطار.",
+    "en": "Higher-risk items are followed sooner within agreed dates."
+   },
+   "x": [
+    {
+     "ar": "التقويم وحده غير كافٍ.",
+     "en": "Calendar alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطلب ليس المعيار.",
+     "en": "Request is not the test."
+    },
+    {
+     "ar": "العدد ليس معيارًا.",
+     "en": "Count is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "c3-07",
+   "ex": true,
+   "d": {
+    "ar": "متابعة خطط التصحيح وقبول المخاطر",
+    "en": "Follow-up on action plans and risk acceptance"
+   },
+   "q": {
+    "ar": "إدارة تعتزم قبول خطر مرتفع بدل التصحيح لأنه «مكلف». وما الأنسب للمراجع الداخلي؟",
+    "en": "Management intends to accept a high risk instead of correcting it as “costly”. What should internal audit do?"
+   },
+   "o": [
+    {
+     "ar": "قبول القرار وإنهاء الملاحظة",
+     "en": "Accept and close the finding"
+    },
+    {
+     "ar": "تقييم المبررات وتوثيق قرار قبول الخطر من المستوى المخول وإبلاغ لجنة التدقيق",
+     "en": "Assess the justification, document acceptance by the authorized level and inform the audit committee"
+    },
+    {
+     "ar": "إصدار ملاحظة جديدة",
+     "en": "Raise a new finding"
+    },
+    {
+     "ar": "التصعيد للموظفين",
+     "en": "Escalate to staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قبول الخطر مسموح بشرط أن يقرره المستوى المخول بمبررات موثقة، والمراجعة تتابع وتُبلغ.",
+    "en": "Risk acceptance is permissible when decided by the authorized level with documented rationale, with audit monitoring and reporting."
+   },
+   "x": [
+    {
+     "ar": "القبول السريع يتجاوز الصلاحية.",
+     "en": "Quick acceptance exceeds authority."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الملاحظة الجديدة غير لازمة.",
+     "en": "A new finding is unnecessary."
+    },
+    {
+     "ar": "التصعيد للجميع يخالف السرية.",
+     "en": "Broad escalation breaches confidentiality."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
