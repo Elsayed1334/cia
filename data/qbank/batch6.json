@@ -1,0 +1,515 @@
+{
+ "topic": "mixed-c2c",
+ "questions": [
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «خطر الأخطاء الجوهرية» في تقييم النشاط؟",
+    "en": "What does material misstatement risk mean in assessing an activity?"
+   },
+   "o": [
+    {
+     "ar": "خطر فقدان الأصول فقط",
+     "en": "Asset loss risk only"
+    },
+    {
+     "ar": "احتمال وجود أخطاء أو تحريفات جوهرية في المعلومات أو النتائج",
+     "en": "The likelihood of material errors or misstatements in information or results"
+    },
+    {
+     "ar": "خطر عدم الالتزام النظامي",
+     "en": "Non-compliance risk"
+    },
+    {
+     "ar": "خطر تأخر التقارير",
+     "en": "Late reporting risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر يتعلق بجودة المعلومات المستخدمة في القرار، فيوجه الاختبار لجمع الأدلة الكافية.",
+    "en": "The risk concerns the quality of decision information, directing evidence gathering."
+   },
+   "x": [
+    {
+     "ar": "فقدان الأصول جزء من الخطر.",
+     "en": "Asset loss is one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الامتثال نوع منفصل.",
+     "en": "Compliance is a separate type."
+    },
+    {
+     "ar": "التأخير مؤشر تشغيلي.",
+     "en": "Delay is operational."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-05",
+   "d": {
+    "ar": "التقنية والتحليلات وخرائط العمليات",
+    "en": "Technology, analytics and process mapping"
+   },
+   "q": {
+    "ar": "ما فائدة خريطة العملية في المراجعة؟",
+    "en": "What is the value of a process map in an audit?"
+   },
+   "o": [
+    {
+     "ar": "تجميل التقرير",
+     "en": "Improving the report’s appearance"
+    },
+    {
+     "ar": "كشف الخطوات والمسؤوليات ونقاط الخطر والفصل بين المهام",
+     "en": "Revealing steps, responsibilities, risk points and segregation gaps"
+    },
+    {
+     "ar": "حساب الضريبة",
+     "en": "Computing tax"
+    },
+    {
+     "ar": "تحديد الرواتب",
+     "en": "Setting salaries"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخريطة تُظهر تدفق العملية ومن يتخذ القرار، فتكشف نقاط الضعف ومكامن الخطر.",
+    "en": "The map shows process flow and decision ownership, exposing weak points and risk areas."
+   },
+   "x": [
+    {
+     "ar": "الشكل ليس الغرض.",
+     "en": "Appearance is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة موضوع آخر.",
+     "en": "Tax is unrelated."
+    },
+    {
+     "ar": "الرواتب خارج النطاق.",
+     "en": "Salaries are out of scope."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-05",
+   "d": {
+    "ar": "التقنية والتحليلات وخرائط العمليات",
+    "en": "Technology, analytics and process mapping"
+   },
+   "q": {
+    "ar": "ما الذي يتيحه تحليل البيانات الكامل (Full population analytics)؟",
+    "en": "What does full population analytics enable?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء الحاجة للحكم المهني",
+     "en": "Eliminating professional judgment"
+    },
+    {
+     "ar": "فحص كل السجلات بدل العينات وكشف الأنماط الشاذة",
+     "en": "Examining all records instead of samples and revealing anomalies"
+    },
+    {
+     "ar": "تسريع الإقرار الضريبي",
+     "en": "Faster tax filing"
+    },
+    {
+     "ar": "تقليل عدد الموظفين",
+     "en": "Fewer staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل الشامل يرفع التغطية ويكشف الاستثناءات، لكنه لا يلغي الحكم في تقييم ما يعنيه النمط.",
+    "en": "Full analysis raises coverage and reveals exceptions but does not remove judgment about meaning."
+   },
+   "x": [
+    {
+     "ar": "الحكم المهني ضروري.",
+     "en": "Professional judgment remains."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإقرار الضريبي غير ذي صلة.",
+     "en": "Tax filing is unrelated."
+    },
+    {
+     "ar": "العدد ليس الهدف.",
+     "en": "Headcount is not the aim."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-05",
+   "ex": true,
+   "d": {
+    "ar": "التقنية والتحليلات وخرائط العمليات",
+    "en": "Technology, analytics and process mapping"
+   },
+   "q": {
+    "ar": "تحليل ٩٠,٠٠٠ فاتورة أظهر ١٤٠ فاتورة بقيمة منتهية بـ٩٩.٩٩ وموردة غير مسجلة. وما التفسير الأنسب؟",
+    "en": "Analysis of 90,000 invoices shows 140 invoices ending in 99.99 from an unregistered supplier. What is the best interpretation?"
+   },
+   "o": [
+    {
+     "ar": "أخطاء عشوائية تُهمل",
+     "en": "Random errors to ignore"
+    },
+    {
+     "ar": "نمط يستدعي فحصًا موجها يشمل الموردة والصلاحيات والتحقق من الوجود",
+     "en": "A pattern requiring targeted examination of the supplier, approvals and existence"
+    },
+    {
+     "ar": "دليل قاطع على الغش",
+     "en": "Conclusive fraud evidence"
+    },
+    {
+     "ar": "مشكلة في نظام الطباعة",
+     "en": "A printing issue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكرار مع مورد غير مسجل يشير إلى نمط محتمل، ويُتبع بفحص موجه قبل أي استنتاج.",
+    "en": "The repetition with an unregistered supplier suggests a pattern, followed by targeted examination before concluding."
+   },
+   "x": [
+    {
+     "ar": "العشوائية لا تفسر النمط.",
+     "en": "Randomness does not explain a pattern."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدليل القاطع لم يثبت بعد.",
+     "en": "Proof is not established."
+    },
+    {
+     "ar": "الطباعة لا علاقة لها.",
+     "en": "Printing is irrelevant."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-05",
+   "ex": true,
+   "d": {
+    "ar": "التقنية والتحليلات وخرائط العمليات",
+    "en": "Technology, analytics and process mapping"
+   },
+   "q": {
+    "ar": "لا يملك المراجع صلاحية قراءة قاعدة بيانات المبيعات، ووفرت الإدارة تقارير جاهزة. وما الأنسب؟",
+    "en": "The auditor lacks read access to the sales database and management offers prepared reports. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "قبول التقارير كافية",
+     "en": "Accept the reports as sufficient"
+    },
+    {
+     "ar": "طلب وصول للقراءة أو استخراج بيانات من مصدر مستقل مع تقييم اكتمال التقارير",
+     "en": "Request read access or extract data from an independent source and assess report completeness"
+    },
+    {
+     "ar": "إسقاط الاختبار",
+     "en": "Drop the test"
+    },
+    {
+     "ar": "الاعتماد على إقرار الإدارة",
+     "en": "Rely on management’s representation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقارير الجاهزة قابلة للتعديل ولا تثبت الاكتمال، فالمطلوب وصول أو مصدر مستقل مع تقييم.",
+    "en": "Prepared reports can be altered and do not prove completeness, so access or an independent source is needed."
+   },
+   "x": [
+    {
+     "ar": "القبول بلا تقييم ضعيف.",
+     "en": "Acceptance without assessment is weak."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إسقاط الاختبار يخالف العناية.",
+     "en": "Dropping the test breaches care."
+    },
+    {
+     "ar": "الإقرار لا يعوض الدليل.",
+     "en": "Representations do not replace evidence."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-06",
+   "ex": true,
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "تبين أن ٣٠٪ من فواتير الموردين تُدفع قبل استلام البضاعة، وأرجع المدير السبب إلى «خطأ الموظفين». وما الأنسب؟",
+    "en": "Thirty percent of supplier invoices are paid before goods receipt, and the manager attributes it to “staff error”. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "قبول التفسير وإنهاء المهمة",
+     "en": "Accept the explanation and close"
+    },
+    {
+     "ar": "تحليل السبب الجذري: هل النظام يسمح بالدفع دون استلام، وهل الضوابط معطلة",
+     "en": "Analyze root cause: whether the system allows payment without receipt and whether controls are disabled"
+    },
+    {
+     "ar": "معاقبة الموظفين",
+     "en": "Punish the staff"
+    },
+    {
+     "ar": "توسيع العينة فقط",
+     "en": "Only expand the sample"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السبب الظاهر لا يكفي؛ يُفحص التصميم والإعدادات والضوابط ليُعالج السبب لا الأثر.",
+    "en": "The stated cause is insufficient; design, configuration and controls are examined so the cause is fixed."
+   },
+   "x": [
+    {
+     "ar": "القبول يتجاهل السبب.",
+     "en": "Acceptance ignores the cause."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العقاب ليس إجراءً رقابيًا.",
+     "en": "Punishment is not a control action."
+    },
+    {
+     "ar": "التوسيع لا يعالج السبب.",
+     "en": "Wider sampling does not fix the cause."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-06",
+   "ex": true,
+   "d": {
+    "ar": "المراجعة التحليلية والنتائج والسبب الجذري",
+    "en": "Analytical review, findings and root cause"
+   },
+   "q": {
+    "ar": "زادت تكلفة السفر ٤٥٪ بينما انخفض عدد الرحلات ١٠٪. وما أول إجراء تحليلي مناسب؟",
+    "en": "Travel cost rose 45% while trips fell 10%. What is the first appropriate analytical step?"
+   },
+   "o": [
+    {
+     "ar": "افتراض الغش مباشرة",
+     "en": "Assume fraud"
+    },
+    {
+     "ar": "تفصيل التكلفة بحسب المسار والفئة والمدة لتحديد مصدر الزيادة",
+     "en": "Break the cost down by route, class and duration to locate the driver"
+    },
+    {
+     "ar": "إغفال الفرق لتغير الأسعار",
+     "en": "Disregard it as price changes"
+    },
+    {
+     "ar": "مراجعة المصروفات الثابتة",
+     "en": "Review fixed expenses"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل يبدأ بتفكيك الإجمالي إلى مكونات ليحدد ما إذا كانت الزيادة في السعر أو الفئة أو المدة.",
+    "en": "Analysis starts by decomposing the total to find whether price, class or duration drives it."
+   },
+   "x": [
+    {
+     "ar": "الافتراض المسبق يخالف الموضوعية.",
+     "en": "Presumption breaches objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإغفال يهدر مؤشرًا مهمًا.",
+     "en": "Disregarding wastes a key signal."
+    },
+    {
+     "ar": "المصروفات الثابتة خارج الموضوع.",
+     "en": "Fixed expenses are unrelated."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "ex": true,
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن تثبته ورقة العمل عن ملاحظة مكتشفة؟",
+    "en": "What must a workpaper establish about a finding?"
+   },
+   "o": [
+    {
+     "ar": "اسم الموظف المسؤول فقط",
+     "en": "The responsible employee’s name only"
+    },
+    {
+     "ar": "المعيار والوضع الفعلي والفرق وأثره والأدلة المؤيدة",
+     "en": "The criterion, condition, difference, effect and supporting evidence"
+    },
+    {
+     "ar": "رأي المراجع دون أدلة",
+     "en": "The auditor’s opinion without evidence"
+    },
+    {
+     "ar": "تاريخ الملاحظة فقط",
+     "en": "Only the finding date"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يربط المعيار بالوضع الفعلي بالأدلة ويبيّن الأثر ليتمكن مراجع آخر من الوصول للنتيجة نفسها.",
+    "en": "Documentation links criterion to condition with evidence and effect so another reviewer reaches the same conclusion."
+   },
+   "x": [
+    {
+     "ar": "الاسم وحده لا يكفي.",
+     "en": "A name alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرأي بلا دليل غير مدعوم.",
+     "en": "An unsupported opinion fails."
+    },
+    {
+     "ar": "التاريخ عنصر واحد.",
+     "en": "The date is one element."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-07",
+   "ex": true,
+   "d": {
+    "ar": "أوراق العمل والاستنتاجات والتوثيق",
+    "en": "Workpapers, conclusions and documentation"
+   },
+   "q": {
+    "ar": "طلب مدير الإدارة حذف ورقة عمل تحتوي دليلًا على تجاوز ارتكبه هو. وما الأنسب؟",
+    "en": "A department head asks for a workpaper evidencing his own breach to be deleted. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "الحذف للحفاظ على العلاقة",
+     "en": "Delete it to preserve relations"
+    },
+    {
+     "ar": "الرفض والإبلاغ لرئيس المراجعة مع الحفاظ على الوثيقة وسياسة الاحتفاظ",
+     "en": "Refuse, report to the chief audit executive and keep the document under the retention policy"
+    },
+    {
+     "ar": "تعديل الورقة",
+     "en": "Alter the workpaper"
+    },
+    {
+     "ar": "تسليم نسخة له",
+     "en": "Hand him a copy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أوراق العمل ملك المراجعة وتُحفظ وفق السياسة، وحذف دليل مخالفة يخالف النزاهة والتوثيق.",
+    "en": "Workpapers belong to audit and follow the retention policy; deleting evidence of a breach breaches integrity."
+   },
+   "x": [
+    {
+     "ar": "الحذف مخالفة جسيمة.",
+     "en": "Deletion is a serious breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التعديل يفسد الدليل.",
+     "en": "Altering corrupts the evidence."
+    },
+    {
+     "ar": "التسليم غير المخول يخالف السرية.",
+     "en": "Unauthorized handover breaches confidentiality."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
