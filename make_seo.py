@@ -103,7 +103,7 @@ def patch_index():
     course = ld({
         "@context": "https://schema.org", "@type": "Course",
         "name": "CIA exam preparation — Arabic and English",
-        "description": "Full coverage of the three CIA parts: 27 topics, explained questions, a 954-question bank, a timed mock exam, flashcards, a glossary and PDFs.",
+        "description": "Full coverage of the three CIA parts: 27 topics, explained questions, a 1,097-question bank, a timed mock exam, flashcards, a glossary and PDFs.",
         "url": SITE + "/", "inLanguage": ["ar", "en"],
         "provider": {"@type": "Organization", "name": "Itqan Network", "url": "https://sites.itqan-ifrs.com"},
         "isAccessibleForFree": True,
