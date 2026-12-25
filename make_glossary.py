@@ -10,6 +10,9 @@ SITE = 'https://cia.itqan-ifrs.com'
 
 def esc(t): return html.escape(str(t), quote=False)
 
+def ad(n):
+    return str(n).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
+
 STYLE = '''<style>
 .gsearch{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 10px}
 .gsearch input{flex:1 1 260px;padding:10px 14px;border:1.5px solid var(--line);border-radius:99px;font-size:15px;font-family:inherit}
@@ -60,15 +63,13 @@ def gen_glossary():
     body.append('<h1><span class="ar">قاموس مصطلحات CIA</span><span class="en">CIA glossary</span></h1>')
     body.append('<p class="sub"><span class="ar">%d مصطلحًا أساسيًا في المراجعة الداخلية والمخاطر والضوابط والحوكمة، عربي وإنجليزي مع تعريف موجز لكل مصطلح. ابحث بالعربي أو الإنجليزي، أو رشّح بالقسم.</span>'
                 '<span class="en">%d core terms in internal auditing, risk, controls and governance, Arabic and English with a short definition of each. Search in either language, or filter by section.</span></p>' % (len(terms), len(terms)))
-    body.append('<div class="chips">' + ''.join(
-        '<a class="chip" href="#c-%s"><span class="ar">%s</span><span class="en">%s</span></a>' % (c['k'], esc(c['ar']), esc(c['en'])) for c in cats) +
-        '<a class="chip" href="pdfs/glossary.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a></div>')
     body.append('<div class="gsearch"><input id="gq" type="search" placeholder="ابحث عن مصطلح… / Search a term…" aria-label="search glossary">'
                 + ''.join('<button class="chip gchip%s" type="button" data-k="%s"><span class="ar">%s</span><span class="en">%s</span></button>'
                           % (' on' if i == 0 else '', 'all' if i == 0 else c['k'], 'الكل' if i == 0 else esc(c['ar']), 'All' if i == 0 else esc(c['en']))
-                          for i, c in enumerate([{'k': 'all', 'ar': '', 'en': ''}] + cats)) + '</div>')
-    body.append('<p class="gcount"><span class="ar">عدد المصطلحات المعروضة: <b class="gcount-v">%d</b></span>'
-                '<span class="en">Terms shown: <b class="gcount-v">%d</b></span></p>' % (len(terms), len(terms)))
+                          for i, c in enumerate([{'k': 'all', 'ar': '', 'en': ''}] + cats))
+                + '<a class="chip" href="pdfs/glossary.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a></div>')
+    body.append('<p class="gcount"><span class="ar">عدد المصطلحات المعروضة: <b class="gcount-v">%s</b></span>'
+                '<span class="en">Terms shown: <b class="gcount-v">%d</b></span></p>' % (ad(len(terms)), len(terms)))
     for c in cats:
         body.append('<h2 id="c-%s"><span class="ar">%s</span><span class="en">%s</span></h2>' % (c['k'], esc(c['ar']), esc(c['en'])))
         rows = [t for t in terms if t['c'] == c['k']]
