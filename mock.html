@@ -218,7 +218,7 @@ html[lang="en"] #mock .opt, html[lang="en"] #mock .qtext{text-align:left}
       '<div class="note">'+t('saved')+'</div></div>' +
       '<div class="sec"><h3>'+t('byDomain')+'</h3><div class="tw"><table><thead><tr><th>'+t('byDomain')+'</th><th>'+t('correct')+'</th><th>%</th></tr></thead><tbody>'+domRows+'</tbody></table></div></div>' +
       '<div class="sec"><h3>'+t('review')+'</h3>'+rev+'</div>' +
-      '<p><button class="chip on" id="again">'+t('again')+'</button> <a class="chip" href="progress.html"><span class="ar">تتبّع التقدم</span><span class="en">Progress</span></a></p>';
+      '<p><button class="chip on" id="again">'+t('again')+'</button> <a class="chip" href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a></p>';
     document.getElementById('again').onclick=function(){ try{localStorage.removeItem(KEY);}catch(e){} state=null; intro(); };
   }
 
