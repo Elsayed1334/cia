@@ -1,0 +1,513 @@
+{
+ "topic": "mixed-c2b",
+ "questions": [
+  {
+   "p": 2,
+   "s": "c2-01",
+   "ex": true,
+   "d": {
+    "ar": "أهداف المهمة ونطاقها ومعايير التقييم",
+    "en": "Engagement objectives, scope and evaluation criteria"
+   },
+   "q": {
+    "ar": "طُلب من المراجع تقييم «كفاءة» قسم الصيانة دون تحديد معيار. وما الأنسب؟",
+    "en": "The auditor is asked to evaluate maintenance department “efficiency” with no criterion specified. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "البدء فورًا بالانطباع الشخصي",
+     "en": "Start on personal impression"
+    },
+    {
+     "ar": "الاتفاق على معايير قابلة للقياس مع الإدارة قبل البدء وتوثيقها",
+     "en": "Agree measurable criteria with management before starting and document them"
+    },
+    {
+     "ar": "رفض المهمة نهائيًا",
+     "en": "Decline the engagement outright"
+    },
+    {
+     "ar": "قياس عدد الموظفين فقط",
+     "en": "Measure headcount only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم بلا معيار متفق عليه لا يكون موضوعيًا، فتُحدد المعايير وتُوثق قبل التنفيذ.",
+    "en": "Judgment without an agreed criterion is not objective, so criteria are set and documented before fieldwork."
+   },
+   "x": [
+    {
+     "ar": "الانطباع ليس معيارًا.",
+     "en": "Impression is not a criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض يسبق محاولة الاتفاق.",
+     "en": "Refusal precedes any attempt to agree."
+    },
+    {
+     "ar": "عدد الموظفين مقياس ناقص.",
+     "en": "Headcount is an incomplete measure."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه الخطر الكامن (Inherent risk)؟",
+    "en": "What is inherent risk?"
+   },
+   "o": [
+    {
+     "ar": "خطر بعد تطبيق الضوابط",
+     "en": "Risk after controls"
+    },
+    {
+     "ar": "خطر قبل احتساب أثر الضوابط",
+     "en": "Risk before considering controls"
+    },
+    {
+     "ar": "خطر السمعة",
+     "en": "Reputation risk"
+    },
+    {
+     "ar": "خطر التدقيق",
+     "en": "Audit risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر الكامن طبيعة النشاط قبل الضوابط، والخطر المتبقي ما يبقى بعدها.",
+    "en": "Inherent risk is the nature of the activity before controls, residual risk is what remains after them."
+   },
+   "x": [
+    {
+     "ar": "هذا هو المتبقي.",
+     "en": "That is residual risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السمعة نوع من الأثر.",
+     "en": "Reputation is a type of impact."
+    },
+    {
+     "ar": "خطر التدقيق مفهوم آخر.",
+     "en": "Audit risk is a separate concept."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "ما الذي يخفض الخطر المتبقي؟",
+    "en": "What lowers residual risk?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد الموظفين",
+     "en": "More staff"
+    },
+    {
+     "ar": "ضوابط مصممة وفعالة تعالج الخطر",
+     "en": "Designed and effective controls addressing the risk"
+    },
+    {
+     "ar": "تغيير المدقق",
+     "en": "Changing the auditor"
+    },
+    {
+     "ar": "زيادة الإفصاح",
+     "en": "More disclosure"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتبقي ينخفض بفاعلية الضوابط لا بعدد الأشخاص أو الإفصاح.",
+    "en": "Residual risk falls with effective controls rather than headcount or disclosure."
+   },
+   "x": [
+    {
+     "ar": "العدد ليس ضابطًا.",
+     "en": "Headcount is not a control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تغيير المدقق لا يغيّر الخطر.",
+     "en": "Auditor change does not change risk."
+    },
+    {
+     "ar": "الإفصاح لا يعالج الخطر.",
+     "en": "Disclosure does not treat risk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-02",
+   "ex": true,
+   "d": {
+    "ar": "تقييم مخاطر النشاط محل المراجعة",
+    "en": "Assessing the risks of the activity under review"
+   },
+   "q": {
+    "ar": "قسمان: الأول يعالج ٥٠,٠٠٠ معاملة بمبالغ صغيرة، والثاني يعالج ٢٠٠ معاملة بقيمة إجمالية أكبر وثلاثة أطراف موافقة. وأين يوجه الاختبار؟",
+    "en": "Department A processes 50,000 small transactions; department B processes 200 larger-value transactions with three approving parties. Where should testing focus?"
+   },
+   "o": [
+    {
+     "ar": "القسم الأول لعدد معاملاته",
+     "en": "Department A for its volume"
+    },
+    {
+     "ar": "القسم الثاني لقيمة المعاملات وأثر الخطأ، مع تغطية كافية للأول إن كان جوهريًا",
+     "en": "Department B for value and impact, with adequate coverage of A if material"
+    },
+    {
+     "ar": "لا اختبار في أي منهما",
+     "en": "Test neither"
+    },
+    {
+     "ar": "اختبار عشوائي دون تقييم",
+     "en": "Random testing without assessment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأولوية تُبنى على القيمة والأثر ودرجة الخطر لا على عدد المعاملات وحده.",
+    "en": "Priority follows value, impact and risk rather than transaction count alone."
+   },
+   "x": [
+    {
+     "ar": "الحجم وحده مضلل.",
+     "en": "Volume alone is misleading."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ترك الاختبار خطأ.",
+     "en": "Skipping both is wrong."
+    },
+    {
+     "ar": "العشوائية بلا تقييم ضعيفة.",
+     "en": "Unassessed random testing is weak."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "ما فائدة الإجراءات التحليلية في مرحلة التخطيط؟",
+    "en": "What is the use of analytical procedures in planning?"
+   },
+   "o": [
+    {
+     "ar": "إثبات الفعالية",
+     "en": "Proving effectiveness"
+    },
+    {
+     "ar": "تحديد المجالات غير المعتادة لتوجيه الاختبار",
+     "en": "Identifying unusual areas to direct testing"
+    },
+    {
+     "ar": "إعداد الميزانية",
+     "en": "Preparing the budget"
+    },
+    {
+     "ar": "تقييم الموظفين",
+     "en": "Evaluating staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل في التخطيط يبرز الانحرافات والاتجاهات غير المتوقعة فيوجه الجهد إلى الأعلى خطرًا.",
+    "en": "Planning analytics highlight unexpected variances and trends, directing effort to higher risk."
+   },
+   "x": [
+    {
+     "ar": "الإثبات يأتي من الاختبار.",
+     "en": "Proof comes from testing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية عمل إداري.",
+     "en": "Budgeting is administrative."
+    },
+    {
+     "ar": "تقييم الموظفين خارج النطاق.",
+     "en": "Staff evaluation is out of scope."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-03",
+   "ex": true,
+   "d": {
+    "ar": "برنامج العمل والإجراءات والموارد",
+    "en": "The engagement work program, procedures and resources"
+   },
+   "q": {
+    "ar": "مهمة تحتاج مهارة تحليل بيانات متقدمة، والفريق لا يملكها ولا توجد ميزانية لتدريب. وما الأنسب؟",
+    "en": "An engagement needs advanced data analytics skills the team lacks, with no training budget. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ المهمة بالخبرة الحالية",
+     "en": "Proceed with current skills"
+    },
+    {
+     "ar": "الحصول على دعم خبير أو تأجيل المهمة أو تضييق نطاقها بما لا يخل بالاستنتاج",
+     "en": "Obtain expert support, reschedule, or narrow scope without impairing conclusions"
+    },
+    {
+     "ar": "إلغاء المهمة بلا إبلاغ",
+     "en": "Cancel without notice"
+    },
+    {
+     "ar": "الاعتماد على تحليل الإدارة",
+     "en": "Rely on management’s analysis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة شرط، فتُستكمل بخبير أو تُعاد جدولة المهمة أو يُضيق نطاقها بإفصاح موثق.",
+    "en": "Competence is required, met through an expert, rescheduling or a documented scope reduction."
+   },
+   "x": [
+    {
+     "ar": "الاستمرار بلا كفاءة مخالفة.",
+     "en": "Proceeding without competence is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء الصامت يضر بالخطة.",
+     "en": "Silent cancellation harms the plan."
+    },
+    {
+     "ar": "تحليل الإدارة ليس دليلًا مستقلًا.",
+     "en": "Management analysis is not independent evidence."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما الذي يرفع موثوقية دليل التأكيد الخارجي؟",
+    "en": "What raises the reliability of an external confirmation?"
+   },
+   "o": [
+    {
+     "ar": "استلامه عبر الإدارة",
+     "en": "Receipt through management"
+    },
+    {
+     "ar": "إرساله واستلامه تحت سيطرة المراجع مباشرة",
+     "en": "Being sent and received under the auditor’s direct control"
+    },
+    {
+     "ar": "توقيعه من موظف",
+     "en": "Being signed by an employee"
+    },
+    {
+     "ar": "إرفاقه بالبريد الإلكتروني فقط",
+     "en": "Being attached to an email only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "سيطرة المراجع على عملية التأكيد تمنع الاعتراض أو التعديل وتحفظ استقلال الدليل.",
+    "en": "Auditor control over the confirmation process prevents interception or alteration and preserves independence."
+   },
+   "x": [
+    {
+     "ar": "المرور بالإدارة يفتح باب التعديل.",
+     "en": "Passing through management allows alteration."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "توقيع الموظف داخلي.",
+     "en": "An employee signature is internal."
+    },
+    {
+     "ar": "البريد وحده لا يثبت المصدر.",
+     "en": "Email alone does not prove the source."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "ex": true,
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "حصل المراجع على كشف بنكي مباشر من البنك، لكنه لا يغطي آخر ٥ أيام من السنة. وما الأنسب؟",
+    "en": "The auditor obtained a bank statement directly from the bank, but it omits the last five days of the year. What is most appropriate?"
+   },
+   "o": [
+    {
+     "ar": "قبول الدليل لأنه خارجي",
+     "en": "Accept it as external"
+    },
+    {
+     "ar": "طلب كشف يغطي الفترة كاملة أو إجراء بديل يغطي الأيام الناقصة",
+     "en": "Request a full-period statement or perform alternative procedures for the missing days"
+    },
+    {
+     "ar": "تجاهل الفجوة",
+     "en": "Ignore the gap"
+    },
+    {
+     "ar": "إصدار تحفظ دائم",
+     "en": "Issue a permanent caveat"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مصدر الدليل خارجي لكن تغطيته ناقصة، فتكتمل التغطية بكشف كامل أو إجراءات بديلة موثقة.",
+    "en": "The source is external but coverage is incomplete, so it is completed with a full statement or documented alternatives."
+   },
+   "x": [
+    {
+     "ar": "الخارجية لا تعوض النقص.",
+     "en": "Externality does not cure incompleteness."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تجاهل الفجوة يخالف العناية.",
+     "en": "Ignoring the gap breaches care."
+    },
+    {
+     "ar": "التحفظ الدائم ليس العلاج.",
+     "en": "A permanent caveat is not the remedy."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "c2-04",
+   "d": {
+    "ar": "مصادر المعلومات وجودة الدليل",
+    "en": "Information sources and the quality of evidence"
+   },
+   "q": {
+    "ar": "ما المقصود بكفاية الدليل وملاءمته؟",
+    "en": "What do sufficiency and appropriateness of evidence mean?"
+   },
+   "o": [
+    {
+     "ar": "الكفاية عدد والملاءمة جودة وارتباط بالهدف",
+     "en": "Sufficiency is quantity, appropriateness is quality and relevance to the objective"
+    },
+    {
+     "ar": "الكفاية جودة والملاءمة عدد",
+     "en": "Sufficiency is quality, appropriateness quantity"
+    },
+    {
+     "ar": "مصطلحان مترادفان",
+     "en": "They are synonyms"
+    },
+    {
+     "ar": "يقيسان التكلفة",
+     "en": "They measure cost"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الدليل يحتاج كمية كافية ونوعية ملائمة للهدف، وزيادة الكمية لا تصحح دليلًا غير ملائم.",
+    "en": "Evidence needs enough quantity and relevant quality; more quantity does not fix inappropriate evidence."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس خطأ.",
+     "en": "The reverse is wrong."
+    },
+    {
+     "ar": "المصطلحان مختلفان.",
+     "en": "The terms differ."
+    },
+    {
+     "ar": "التكلفة عامل عملي لا معيار جودة.",
+     "en": "Cost is practical, not quality."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
