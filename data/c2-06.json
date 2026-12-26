@@ -4,32 +4,44 @@
  "crumb_en": "Part 2 · Section B · Topic 6",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "المراجعة التحليلية: من الشذوذ إلى السؤال",
+   "Analytical review: from anomaly to question"
+  ],
+  [
+   "النتيجة والسبب الجذري",
+   "The finding and the root cause"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -608,6 +620,472 @@
       "The effect turns an observation into a decision.",
       "The recommendation treats the cause, not the symptom."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المراجعة التحليلية: من الشذوذ إلى السؤال",
+   "h_en": "Analytical review: from anomaly to question",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحليل لا يثبت شيئًا بذاته، بل يحدد أين ننظر. الفرق بين رقم متوقع ورقم فعلي هو سؤال، والإجابة تحتاج إجراءً آخر. ومن يقدم التحليل كنتيجة نهائية يقدم انطباعًا بأرقام."
+    },
+    {
+     "type": "table",
+     "title": "أنواع المقارنات",
+     "head": [
+      "المقارنة",
+      "تكشف",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "فترة مقابل فترة",
+       "اتجاها غير مبرر",
+       "ارتفاع مصروف الصيانة ٤٠٪"
+      ],
+      [
+       "فعلي مقابل موازنة",
+       "انحرافًا عن الخطة",
+       "تجاوز ٢٥٪ في بند"
+      ],
+      [
+       "نسبة إلى الإيراد",
+       "تغيرًا هيكليًا",
+       "نسبة المصروف ترتفع مع ثبات النشاط"
+      ],
+      [
+       "مقارنة بقطاع",
+       "شذوذًا خارجيًا",
+       "هامش أعلى من المعتاد بلا ميزة معلنة"
+      ],
+      [
+       "مقارنة بين فروع",
+       "تفاوتًا داخليًا",
+       "فرع بتكلفة ضعف الباقي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تحليل مصروف الصيانة",
+     "lines": [
+      [
+       "السنة السابقة",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "السنة الحالية",
+       "٥٦٠٬٠٠٠"
+      ],
+      [
+       "الزيادة",
+       "٤٠٪"
+      ],
+      [
+       "زيادة عدد الأصول",
+       "٥٪"
+      ],
+      [
+       "الزيادة المبررة",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "الشذوذ غير المبرر",
+       "١٤٠٬٠٠٠"
+      ],
+      [
+       "السؤال",
+       "ما سبب الزيادة؟ عقد جديد؟ طارئ؟ أم إعادة تصنيف؟"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "من التحليل إلى السبب"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التحليل يقول «ماذا تغيّر»، والسبب يحتاج فحصًا: عقود، قرارات، أوامر شراء.",
+      "السبب قد يكون مشروعًا تمامًا، وهذا نتيجة مقبولة.",
+      "غياب التفسير من الإدارة ليس دليل غش، لكنه يجعل البند غير مفسر ويستحق الملاحظة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة التحليل: اكتب الشذوذ كنسبة ومبلغ، ثم اسأل سؤالًا واحدًا محددًا. السؤال المحدد يُجاب، والسؤال العام «لماذا زاد المصروف؟» يُقابل بجواب عام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analysis proves nothing by itself; it marks where to look. The gap between an expected and an actual figure is a question, and answering it needs another procedure. Presenting analysis as a final result is presenting an impression with numbers."
+    },
+    {
+     "type": "table",
+     "title": "Types of comparison",
+     "head": [
+      "Comparison",
+      "Reveals",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Period against period",
+       "An unexplained trend",
+       "Maintenance up 40%"
+      ],
+      [
+       "Actual against budget",
+       "A departure from plan",
+       "A 25% overspend on a line"
+      ],
+      [
+       "Ratio to revenue",
+       "A structural change",
+       "The expense ratio rises while activity is flat"
+      ],
+      [
+       "Against the sector",
+       "An external anomaly",
+       "A margin above the norm with no stated advantage"
+      ],
+      [
+       "Branch against branch",
+       "Internal variation",
+       "One branch at twice the cost"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Analysing maintenance expense",
+     "lines": [
+      [
+       "Prior year",
+       "400,000"
+      ],
+      [
+       "Current year",
+       "560,000"
+      ],
+      [
+       "The increase",
+       "40%"
+      ],
+      [
+       "Increase in the number of assets",
+       "5%"
+      ],
+      [
+       "Explained increase",
+       "20,000"
+      ],
+      [
+       "Unexplained anomaly",
+       "140,000"
+      ],
+      [
+       "The question",
+       "What caused it: a new contract, an emergency, or reclassification?"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "From analysis to cause"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Analysis says what changed; the cause needs examination of contracts, decisions and purchase orders.",
+      "The cause may be entirely legitimate, and that is an acceptable result.",
+      "A missing explanation from management is not evidence of fraud, but it leaves the item unexplained and worth a finding."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The analysis rule: state the anomaly as a percentage and an amount, then ask one specific question. A specific question gets an answer, while \"why did the expense rise?\" gets a general reply."
+    }
+   ]
+  },
+  {
+   "h_ar": "النتيجة والسبب الجذري",
+   "h_en": "The finding and the root cause",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النتيجة ليست شكوى، بل بنية من خمسة أجزاء: المعيار، الحالة، الأثر، السبب، التوصية. وإذا غاب السبب تحولت التوصية إلى «يجب الانتباه»، وهي توصية لا تُنفذ لأنها لا تقول ماذا يُفعل."
+    },
+    {
+     "type": "table",
+     "title": "بنية النتيجة",
+     "head": [
+      "الجزء",
+      "سؤال",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "المعيار",
+       "ما المطلوب؟",
+       "السياسة تفرض اعتمادًا كتابيًا"
+      ],
+      [
+       "الحالة",
+       "ما الواقع؟",
+       "٦ من ٨٠ بلا اعتماد"
+      ],
+      [
+       "الأثر",
+       "ما النتيجة؟",
+       "صرف بلا تفويض وتأخير في المراجعة"
+      ],
+      [
+       "السبب",
+       "لماذا حدث؟",
+       "نموذج الصرف لا يتطلب الاعتماد إلكترونيًا"
+      ],
+      [
+       "التوصية",
+       "ما الإجراء؟",
+       "إلزام الاعتماد الإلكتروني قبل الدفع"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تحليل السبب الجذري: خمس طبقات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "اسأل «لماذا؟» حتى تصل إلى سبب يمكن معالجته بإجراء.",
+      "السبب الشائع «إهمال الموظف» ليس سببًا جذريًا بل وصفًا.",
+      "الأسباب الجذرية عادة: تصميم نظام، تدريب، سياسة غامضة، أو غياب رقابة.",
+      "التوصية التي تعالج العرض لا السبب تعود في المراجعة القادمة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "من العرض إلى السبب",
+     "lines": [
+      [
+       "العرض: ٦ حالات صرف بلا اعتماد",
+       "٦ من ٨٠"
+      ],
+      [
+       "لماذا؟ لأن النموذج لا يتطلب الاعتماد إلكترونيًا",
+       "سبب تصميم"
+      ],
+      [
+       "لماذا؟ لأن النموذج أُعد قبل تعديل السياسة",
+       "سبب إجرائي"
+      ],
+      [
+       "لماذا؟ لأن تحديث السياسة لم يُترجم إلى النظام",
+       "سبب حوكمة"
+      ],
+      [
+       "التوصية الجذرية",
+       "ربط تحديث السياسات بتحديث الأنظمة إلزاميًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة السبب: إذا كانت توصيتك «زيادة الاهتمام» فهي ليست توصية. التوصية الجذرية تُغيّر تصميمًا أو صلاحية أو نظامًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A finding is not a complaint but a structure of five parts: criterion, condition, effect, cause and recommendation. Without the cause the recommendation becomes \"more attention should be paid\", which is not executed because it says nothing about what to do."
+    },
+    {
+     "type": "table",
+     "title": "The structure of a finding",
+     "head": [
+      "Part",
+      "Question",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Criterion",
+       "What is required?",
+       "Policy requires written approval"
+      ],
+      [
+       "Condition",
+       "What is the reality?",
+       "6 of 80 lacked approval"
+      ],
+      [
+       "Effect",
+       "What is the consequence?",
+       "Unauthorised payment and review delay"
+      ],
+      [
+       "Cause",
+       "Why did it happen?",
+       "The payment form does not require electronic approval"
+      ],
+      [
+       "Recommendation",
+       "What action?",
+       "Mandate electronic approval before payment"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Root cause analysis: five layers"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ask \"why\" until you reach a cause that an action can address.",
+      "The common answer \"employee negligence\" is a description rather than a root cause.",
+      "Root causes are usually design of a system, training, an ambiguous policy, or a missing control.",
+      "A recommendation that treats the symptom returns in the next audit."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "From symptom to cause",
+     "lines": [
+      [
+       "Symptom: 6 payments without approval",
+       "6 of 80"
+      ],
+      [
+       "Why? The form does not require electronic approval",
+       "A design cause"
+      ],
+      [
+       "Why? The form predates the policy change",
+       "A process cause"
+      ],
+      [
+       "Why? The policy update was not translated into the system",
+       "A governance cause"
+      ],
+      [
+       "The root recommendation",
+       "Make translating policy updates into systems mandatory"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The cause rule: if the recommendation is \"pay more attention\", it is not a recommendation. A root recommendation changes a design, an authority or a system."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "نسبة التغير = (الحالي − السابق) ÷ السابق",
+       "اتجاه"
+      ],
+      [
+       "الشذوذ = الفعلي − (المتوقع + المبرر)",
+       "قياس"
+      ],
+      [
+       "النسبة إلى الأساس = البند ÷ الإيراد أو النشاط",
+       "مقارنة"
+      ],
+      [
+       "قيمة الشذوذ النسبية = الشذوذ ÷ إجمالي البند",
+       "أهمية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "كل نتيجة: معيار + حالة + أثر + سبب + توصية",
+       "بنية"
+      ],
+      [
+       "التوصية تعالج السبب لا العرض",
+       "قاعدة"
+      ],
+      [
+       "«زيادة الاهتمام» ليست توصية",
+       "قاعدة"
+      ],
+      [
+       "الشذوذ سؤال لا نتيجة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس كلمات: معيار، حالة، أثر، سبب، توصية. النتيجة التي تحتوي الخمسة تُنفذ، والتي تنقصها واحدة تُؤجل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Analysis",
+     "lines": [
+      [
+       "Change rate = (current - prior) / prior",
+       "Trend"
+      ],
+      [
+       "Anomaly = actual - (expected + explained)",
+       "Measurement"
+      ],
+      [
+       "Ratio to base = item / revenue or activity",
+       "Comparison"
+      ],
+      [
+       "Relative size = anomaly / total item",
+       "Materiality"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Every finding: criterion + condition + effect + cause + recommendation",
+       "Structure"
+      ],
+      [
+       "The recommendation treats the cause rather than the symptom",
+       "Rule"
+      ],
+      [
+       "\"More attention\" is not a recommendation",
+       "Rule"
+      ],
+      [
+       "An anomaly is a question rather than a result",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five words: criterion, condition, effect, cause, recommendation. A finding with all five gets executed, and one missing a part gets deferred."
     }
    ]
   },
