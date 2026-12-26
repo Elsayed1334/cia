@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "الإشراف على الفريق: ما يُدار فعليًا",
+   "h_en": "Supervising the team: what is actually managed",
+   "ar": [
+    {"type": "p", "t": "الإشراف ليس متابعة الحضور، بل ضمان أن العمل المنجز يقيس ما يجب قياسه بالأدلة المطلوبة. والمدير الجيد يعرف حالة كل بند قبل أن يُسأل، لأن المعلومة تأتيه من نظام لا من سؤال."},
+    {"type": "table", "title": "ما يُدار في المهمة", "head": ["المجال", "المؤشر", "الإجراء عند الانحراف"], "rows": [["التقدم", "نسبة الإجراءات المنجزة", "إعادة توزيع المهام"], ["الجودة", "نسبة الأوراق المراجَعة", "مراجعة إضافية"], ["الأدلة", "بنود بلا دليل كافٍ", "إجراء بديل"], ["الوقت", "ساعات مستهلكة مقابل مخططة", "تقليص أو تمديد موثق"], ["العلاقة", "تصعيد أو تأخير في الردود", "تدخل مبكر"]]},
+    {"type": "h", "t": "قواعد إشرافية عملية"},
+    {"type": "ul", "items": ["لا تُترك نقطة جوهرية لعضو غير متمرس بلا مراجعة.", "المراجعة تحدث أثناء العمل لا في نهايته.", "الملاحظات على الأوراق تُغلق قبل التقرير وتُوثق.", "المشكلات تُصعّد مبكرًا، والتأخير في التصعيد يُحوّلها إلى أزمة."]},
+    {"type": "calc", "title": "لوحة متابعة المهمة", "lines": [["الإجراءات المخططة", "١٤"], ["المنجزة", "١١"], ["نسبة التقدم", "٧٩٪"], ["الأوراق المراجَعة", "٩ من ١١"], ["ساعات مستهلكة", "٧٤ من ٨٠"], ["القراءة", "التقدم جيد والوقت ضيق — تحتاج إعادة ترتيب أولويات"]]},
+    {"type": "note", "t": "قاعدة الإشراف: من لا يعرف حالة البنود الجوهرية قبل التقرير سيعرفها بعد الملاحظة، والفرق بين الاثنين هو جودة الإدارة."}
+   ],
+   "en": [
+    {"type": "p", "t": "Supervision is not tracking attendance but ensuring the work measures what it should with the required evidence. A good manager knows the status of every item before being asked, because the information comes from a system rather than a question."},
+    {"type": "table", "title": "What is managed in an engagement", "head": ["Area", "Indicator", "Action on deviation"], "rows": [["Progress", "Share of procedures completed", "Redistribute tasks"], ["Quality", "Share of papers reviewed", "Additional review"], ["Evidence", "Items without sufficient evidence", "Alternative procedure"], ["Time", "Hours used against planned", "Reduce or extend with documentation"], ["Relationships", "Escalation or slow responses", "Early intervention"]]},
+    {"type": "h", "t": "Practical supervision rules"},
+    {"type": "ul", "items": ["Do not leave a material item to an inexperienced member without review.", "Review happens during the work rather than at its end.", "Review notes on the file are cleared before the report and documented.", "Problems are escalated early, and late escalation turns them into a crisis."]},
+    {"type": "calc", "title": "An engagement dashboard", "lines": [["Procedures planned", "14"], ["Completed", "11"], ["Progress", "79%"], ["Papers reviewed", "9 of 11"], ["Hours used", "74 of 80"], ["The reading", "Progress is fine and time is tight, so priorities need reordering"]]},
+    {"type": "note", "t": "The supervision rule: whoever does not know the status of material items before the report will learn it after the finding, and the difference between the two is the quality of management."}
+   ]
+  },
+  {
+   "h_ar": "التواصل مع أصحاب المصلحة",
+   "h_en": "Communicating with stakeholders",
+   "ar": [
+    {"type": "p", "t": "التقرير ليس نهاية العمل بل بدايته. ما يحدث بعد التقرير يحدد أثره: هل فُهم؟ هل قُبل؟ هل نُفذ؟ والمراجع الذي يكتب تقريرًا صحيحًا ولا يوصله بطريقة تُفهم يخسر أثره كله."},
+    {"type": "table", "title": "الجهات وما يهمها", "head": ["الجهة", "ما تحتاجه", "ما لا تحتاجه"], "rows": [["الإدارة التنفيذية", "الأثر التشغيلي والإجراء المطلوب", "تفاصيل أوراق العمل"], ["لجنة المراجعة", "الحكم والمخاطر والاتجاه", "كل ملاحظة صغيرة"], ["المجلس", "الخطر الجوهري والمسؤولية", "التفاصيل الفنية"], ["المراجع الخارجي", "الملاحظات المؤثرة على القوائم", "التفاصيل الإدارية"]]},
+    {"type": "h", "t": "قواعد الرسالة"},
+    {"type": "ul", "items": ["الرسالة الرئيسية واحدة، وتُقال في أول فقرة.", "التقرير المطول ليس أقوى؛ التقرير الواضح هو الأقوى.", "الملاحظة تُعرض مع أثرها لا مع حجمها فقط.", "الإجماع على الملاحظة يُبنى قبل الاجتماع، لا داخله."]},
+    {"type": "calc", "title": "قياس أثر التقرير", "lines": [["توصيات مُنفذة خلال ٩٠ يومًا", "٧ من ١٢"], ["نسبة التنفيذ", "٥٨٪"], ["توصيات أُعيدت في المراجعة التالية", "٤"], ["نسبة التكرار", "٣٣٪"], ["القراءة", "التوصيات غير الجذرية هي التي تتكرر"]]},
+    {"type": "note", "t": "قاعدة التواصل: من يفهم التقرير يستطيع تنفيذه. التقرير الذي يحتاج شرحًا شفهيًا لم يكتمل بعد."}
+   ],
+   "en": [
+    {"type": "p", "t": "The report is the beginning of the work rather than its end. What happens after it decides its effect: was it understood, accepted, implemented? An auditor who writes a correct report and does not deliver it in a way that lands loses the whole effect."},
+    {"type": "table", "title": "Audiences and their needs", "head": ["Audience", "What it needs", "What it does not"], "rows": [["Executive management", "Operational effect and required action", "Working paper detail"], ["Audit committee", "The judgement, the risks and the direction", "Every small observation"], ["The board", "Material risk and responsibility", "Technical detail"], ["External audit", "Findings affecting the statements", "Administrative detail"]]},
+    {"type": "h", "t": "Message rules"},
+    {"type": "ul", "items": ["One key message, stated in the first paragraph.", "A longer report is not a stronger one; a clear report is.", "A finding is presented with its effect rather than only its size.", "Agreement on the finding is built before the meeting, not inside it."]},
+    {"type": "calc", "title": "Measuring the report's effect", "lines": [["Recommendations implemented within 90 days", "7 of 12"], ["Implementation rate", "58%"], ["Recommendations repeated in the next audit", "4"], ["Repetition rate", "33%"], ["The reading", "It is the non-root recommendations that repeat"]]},
+    {"type": "note", "t": "The communication rule: whoever understands the report can implement it. A report that needs a verbal explanation is not finished."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "قياس التقدم والأثر", "lines": [["نسبة التقدم = الإجراءات المنجزة ÷ المخططة", "متابعة"], ["نسبة المراجعة = الأوراق المراجَعة ÷ الإجمالي", "جودة"], ["نسبة التنفيذ = التوصيات المنفذة ÷ الإجمالي", "أثر"], ["نسبة التكرار = التوصيات المتكررة ÷ الإجمالي", "جذرية التوصية"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["المراجعة أثناء العمل لا بعده", "قاعدة"], ["رسالة واحدة في مقدمة التقرير", "قاعدة"], ["كل توصية بمسؤول وتاريخ", "قاعدة"], ["التصعيد المبكر للمشكلات", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: تقدم، جودة، أثر. التقدم يُدار يوميًا، والجودة تُدار بالمراجعة، والأثر يُدار بالتنفيذ."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Measuring progress and effect", "lines": [["Progress = procedures completed / planned", "Tracking"], ["Review rate = papers reviewed / total", "Quality"], ["Implementation rate = recommendations implemented / total", "Effect"], ["Repetition rate = repeated recommendations / total", "Root-cause quality"]]},
+    {"type": "calc", "title": "Rules", "lines": [["Review during the work rather than after it", "Rule"], ["One key message in the first paragraph", "Rule"], ["Every recommendation has an owner and a date", "Rule"], ["Problems are escalated early", "Rule"]]},
+    {"type": "note", "t": "Three words: progress, quality, effect. Progress is managed daily, quality by review, and effect by implementation."}
+   ]
+  }
+ ]
+}
