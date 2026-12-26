@@ -4,32 +4,44 @@
  "crumb_en": "Part 1 · Section B · Topic 5",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "الكفاءة والعناية الواجبة: ما يُتوقع فعلًا",
+   "Competence and due care: what is actually expected"
+  ],
+  [
+   "السرية: ما يُحفظ وما يُفصح عنه",
+   "Confidentiality: what is kept and what is disclosed"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -666,6 +678,404 @@
       "Skepticism asks for more evidence before any accusation.",
       "Information protection is both a technical and a behavioural duty."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "الكفاءة والعناية الواجبة: ما يُتوقع فعلًا",
+   "h_en": "Competence and due care: what is actually expected",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الكفاءة ليست شهادة، بل قدرة مثبتة على إنجاز التكليف. والعناية الواجبة ليست الكمال، بل بذل الجهد الذي يبذله مراجع حصيف في نفس الظروف: تخطيط، إشراف، مراجعة عمل الفريق، وتوثيق كافٍ."
+    },
+    {
+     "type": "table",
+     "title": "ما يُتوقع في كل مرحلة",
+     "head": [
+      "المرحلة",
+      "الكفاءة",
+      "العناية"
+     ],
+     "rows": [
+      [
+       "قبول التكليف",
+       "تقييم المعرفة والخبرة المطلوبة",
+       "تأكيد توفر الموارد والوقت"
+      ],
+      [
+       "التخطيط",
+       "فهم النشاط والمخاطر",
+       "تحديد النطاق والأدلة المطلوبة"
+      ],
+      [
+       "التنفيذ",
+       "مهارة الإجراء والتحليل",
+       "إشراف ومراجعة عمل الفريق"
+      ],
+      [
+       "التقرير",
+       "صياغة دقيقة بلا مبالغة",
+       "مطابقة كل نتيجة لدليلها"
+      ],
+      [
+       "المتابعة",
+       "تقييم كفاية التصحيح",
+       "التحقق لا الاكتفاء بالوعد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حالات تُسأل في الامتحان"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مراجع يُكلَّف بنشاط لا يعرفه: يقبل بشرط اكتساب المعرفة أو الاستعانة بخبير، لا أن يتعلم على حساب المنشأة.",
+      "عمل غير مُراجَع من مساعد: العناية الواجبة تفرض مراجعة العمل قبل التقرير.",
+      "ضغط وقت: يُوثق أثره في نطاق التكليف، لا يُخفى في التقرير."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع أن يُفهم نقص الكفاءة كخطأ شخصي فقط. في المهنة، قبول تكليف بلا كفاءة هو مخالفة مهنية، لأن الأثر يقع على المنشأة التي اعتمدت على التأكيد."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القبول: لا تقبل تكليفًا لا تستطيع إنجازه بالمهارة والوقت المتاحين. الرفض المؤدب أفضل من تقرير ضعيف يُبنى عليه قرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Competence is not a certificate but a demonstrated ability to complete the engagement. Due care is not perfection but the effort a prudent auditor would make in the same circumstances: planning, supervision, review of the team's work and adequate documentation."
+    },
+    {
+     "type": "table",
+     "title": "What is expected at each stage",
+     "head": [
+      "Stage",
+      "Competence",
+      "Due care"
+     ],
+     "rows": [
+      [
+       "Accepting the engagement",
+       "Assess the knowledge and experience required",
+       "Confirm that resources and time exist"
+      ],
+      [
+       "Planning",
+       "Understand the activity and its risks",
+       "Define scope and the evidence required"
+      ],
+      [
+       "Execution",
+       "Skill in procedure and analysis",
+       "Supervision and review of the team's work"
+      ],
+      [
+       "Reporting",
+       "Precise wording without overstatement",
+       "Tie each conclusion to its evidence"
+      ],
+      [
+       "Follow-up",
+       "Judge whether correction is adequate",
+       "Verify rather than accept a promise"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Cases that appear in exams"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An auditor assigned to an unfamiliar activity: accept on condition of acquiring the knowledge or engaging an expert, not by learning at the organisation's expense.",
+      "Work performed by an assistant and not reviewed: due care requires review before the report.",
+      "Time pressure: its effect is documented in the scope, not hidden in the report."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A common error is to read a competence shortfall as a personal failing only. Professionally, accepting an engagement without the competence is itself a breach, because the effect lands on the organisation that relied on the assurance."
+    },
+    {
+     "type": "note",
+     "t": "The acceptance rule: do not accept an engagement you cannot complete with the skill and time available. A polite refusal beats a weak report that a decision is built on."
+    }
+   ]
+  },
+  {
+   "h_ar": "السرية: ما يُحفظ وما يُفصح عنه",
+   "h_en": "Confidentiality: what is kept and what is disclosed",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السرية ليست صمتًا مطلقًا، بل قاعدة استخدام: المعلومة تُستخدم لغرض التكليف فقط، وتُشارك في الحدود التي تفرضها المهنة والقانون. والخلط بين «السرية» و«عدم الإبلاغ» هو أصل كثير من الأخطاء المهنية."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة على الحدود",
+     "head": [
+      "الحالة",
+      "الإفصاح",
+      "الأساس"
+     ],
+     "rows": [
+      [
+       "طلب معلومات من زميل داخل الفريق",
+       "يجوز",
+       "ضرورة التكليف"
+      ],
+      [
+       "طلب من إدارة غير معنية",
+       "لا يجوز عادة",
+       "لا حاجة معرفية"
+      ],
+      [
+       "إبلاغ عن مخالفة قانونية جسيمة",
+       "يجوز بل يجب",
+       "التزام قانوني/مهني"
+      ],
+      [
+       "طلب قضائي أو جهة رقابية",
+       "يجوز في الحدود",
+       "إلزام قانوني"
+      ],
+      [
+       "استخدام بيانات العميل في بحث منشور",
+       "لا يجوز",
+       "استخدام لغرض آخر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تقدير الأثر قبل الإفصاح",
+     "lines": [
+      [
+       "حساسية المعلومة",
+       "عالية"
+      ],
+      [
+       "الضرر المحتمل من الإفصاح غير المصرح",
+       "كبير"
+      ],
+      [
+       "وجود سند قانوني للإفصاح",
+       "نعم/لا"
+      ],
+      [
+       "القرار",
+       "الإفصاح في الحدود المصرح بها فقط"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "قواعد عملية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المعلومة تُشارك على أساس الحاجة المعرفية، لا على أساس الرتبة.",
+      "الأوراق وأدوات العمل تُحفظ بما يمنع الوصول غير المصرح به.",
+      "الإفصاح المصرح به يُوثق: لمن، وماذا، وبأي سند.",
+      "لا تُستخدم معلومات تكليف سابق في تكليف لاحق بلا إذن."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: السرية تحمي المعلومة من الاستخدام غير المصرح، ولا تحمي المسؤول من الإبلاغ الواجب. من يستخدم «السرية» لتغطية مخالفة يستخدمها في غير موضعها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Confidentiality is not absolute silence but a rule of use: information serves the engagement's purpose only and is shared within the limits the profession and the law set. Confusing confidentiality with non-reporting is the source of many professional errors."
+    },
+    {
+     "type": "table",
+     "title": "Examples of the limits",
+     "head": [
+      "Case",
+      "Disclosure",
+      "Basis"
+     ],
+     "rows": [
+      [
+       "Requesting information from a team colleague",
+       "Permitted",
+       "Necessary for the engagement"
+      ],
+      [
+       "A request from an unrelated department",
+       "Usually not",
+       "No need to know"
+      ],
+      [
+       "Reporting a serious legal breach",
+       "Permitted and required",
+       "A legal or professional obligation"
+      ],
+      [
+       "A court or regulator request",
+       "Permitted within limits",
+       "Legal compulsion"
+      ],
+      [
+       "Using client data in published research",
+       "Not permitted",
+       "Use for another purpose"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Assessing the effect before disclosing",
+     "lines": [
+      [
+       "Sensitivity of the information",
+       "High"
+      ],
+      [
+       "Potential harm from unauthorised disclosure",
+       "Large"
+      ],
+      [
+       "Is there a legal basis to disclose?",
+       "Yes or no"
+      ],
+      [
+       "The decision",
+       "Disclose only within the permitted limits"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Practical rules"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Information is shared on a need-to-know basis rather than by rank.",
+      "Working papers are stored so that unauthorised access is prevented.",
+      "Authorised disclosure is documented: to whom, what, and on what basis.",
+      "Information from an earlier engagement is not reused without permission."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The separation rule: confidentiality protects information from unauthorised use, and does not protect a manager from a required report. Anyone using confidentiality to cover a breach is using it out of place."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قبول التكليف",
+     "lines": [
+      [
+       "المعرفة المطلوبة مقابل المعرفة المتاحة",
+       "فجوة تُعالج أو يُرفض التكليف"
+      ],
+      [
+       "الوقت المطلوب مقابل الوقت المتاح",
+       "قرار واقعي"
+      ],
+      [
+       "الموارد والخبراء",
+       "تُحدد قبل البدء"
+      ],
+      [
+       "الإشراف والمراجعة",
+       "شرط للعناية الواجبة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد السرية",
+     "lines": [
+      [
+       "الاستخدام في غرض التكليف فقط",
+       "قاعدة"
+      ],
+      [
+       "المشاركة على أساس الحاجة المعرفية",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح الواجب قانونًا أو مهنيًا لا يُمنعه واجب السرية",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح المصرح يُوثق",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: كفاءة، عناية، سرية. الكفاءة تجعل العمل ممكنًا، والعناية تجعله موثوقًا، والسرية تجعله مقبولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Accepting an engagement",
+     "lines": [
+      [
+       "Required knowledge against available knowledge",
+       "A gap to close or the engagement is declined"
+      ],
+      [
+       "Required time against available time",
+       "A realistic decision"
+      ],
+      [
+       "Resources and experts",
+       "Determined before starting"
+      ],
+      [
+       "Supervision and review",
+       "A condition of due care"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Confidentiality rules",
+     "lines": [
+      [
+       "Use only for the purpose of the engagement",
+       "Rule"
+      ],
+      [
+       "Share on a need-to-know basis",
+       "Rule"
+      ],
+      [
+       "A legally or professionally required disclosure is not blocked by confidentiality",
+       "Rule"
+      ],
+      [
+       "Authorised disclosure is documented",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: competence, care, confidentiality. Competence makes the work possible, care makes it credible, and confidentiality makes it acceptable."
     }
    ]
   },
