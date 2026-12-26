@@ -4,32 +4,44 @@
  "crumb_en": "Part 1 · Section D · Topic 10",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "إدارة مخاطر الغش: البرنامج لا الضابط المنفرد",
+   "Fraud risk management: a programme, not a single control"
+  ],
+  [
+   "قناة الإبلاغ وفصل المهام بالأرقام",
+   "The reporting channel and segregation in numbers"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -744,6 +756,464 @@
       "Data analytics finds patterns that samples miss.",
       "Numeric indicators make the assessment discussable."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "إدارة مخاطر الغش: البرنامج لا الضابط المنفرد",
+   "h_en": "Fraud risk management: a programme, not a single control",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا يُمنع الغش بضابط واحد، بل ببرنامج يجمع خمسة عناصر: نبرة القيادة، وتقييم المخاطر، والضوابط الوقائية والكاشفة، وقناة إبلاغ، ومتابعة. وإذا غاب عنصر، انهار الأثر كله لأن الغش يبحث عن الحلقة الأضعف."
+    },
+    {
+     "type": "table",
+     "title": "عناصر البرنامج",
+     "head": [
+      "العنصر",
+      "ما يفعله",
+      "كيف يُختبر"
+     ],
+     "rows": [
+      [
+       "نبرة القيادة",
+       "يحدد ما هو مقبول",
+       "فحص القرارات في حالات المخالفة"
+      ],
+      [
+       "تقييم مخاطر الغش",
+       "يرتب المخاطر ويحدد الأنماط",
+       "فحص التقييم وحداثته"
+      ],
+      [
+       "ضوابط وقائية",
+       "فصل مهام وصلاحيات",
+       "اختبار الاستثناءات"
+      ],
+      [
+       "ضوابط كاشفة",
+       "تقارير استثناءات ومطابقات",
+       "فحص سرعة الاستجابة"
+      ],
+      [
+       "قناة إبلاغ",
+       "تتيح الإبلاغ بأمان",
+       "عدد البلاغات ونسبة معالجتها"
+      ],
+      [
+       "متابعة",
+       "تغلق الحلقة",
+       "نسبة التوصيات المغلقة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "نبرة القيادة: كيف تُقاس لا كيف تُوصف"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "سرعة الاستجابة لأول مخالفة صغيرة، لأنها تحدد السقف.",
+      "هل عُوقب مسؤول كبير كما عُوقب موظف صغير على المخالفة نفسها؟",
+      "هل تُقبل التوصيات أم تُؤجل بلا سبب؟",
+      "هل قناة الإبلاغ معروفة ومستخدمة فعلًا؟"
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قياس برنامج الغش بالأرقام",
+     "lines": [
+      [
+       "مخاطر غش محددة في التقييم",
+       "١٨"
+      ],
+      [
+       "مخاطر لها ضابط وقائي",
+       "١٣"
+      ],
+      [
+       "مخاطر لها ضابط كاشف",
+       "٩"
+      ],
+      [
+       "مخاطر بلا أي ضابط",
+       "٣"
+      ],
+      [
+       "نسبة التغطية الوقائية",
+       "٧٢٪"
+      ],
+      [
+       "الفجوة",
+       "٢٨٪ بلا ضابط وقائي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة البرنامج: الغش لا يُدار بحادثة، بل بنظام. من يبني برنامجه على آخر قضية حدثت يعالج الماضي، ومن يبنيه على تقييم مخاطر يعالج الاحتمال القادم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fraud is not prevented by one control but by a programme joining five elements: tone at the top, risk assessment, preventive and detective controls, a reporting channel, and follow-up. If one is missing the whole effect collapses, because fraud looks for the weakest link."
+    },
+    {
+     "type": "table",
+     "title": "Programme elements",
+     "head": [
+      "Element",
+      "What it does",
+      "How it is tested"
+     ],
+     "rows": [
+      [
+       "Tone at the top",
+       "Sets what is acceptable",
+       "Examine decisions in breach cases"
+      ],
+      [
+       "Fraud risk assessment",
+       "Ranks risks and identifies patterns",
+       "Review the assessment and its currency"
+      ],
+      [
+       "Preventive controls",
+       "Segregation and authority limits",
+       "Test exceptions"
+      ],
+      [
+       "Detective controls",
+       "Exception reports and reconciliations",
+       "Examine response speed"
+      ],
+      [
+       "Reporting channel",
+       "Allows safe reporting",
+       "Number of reports and share handled"
+      ],
+      [
+       "Follow-up",
+       "Closes the loop",
+       "Share of recommendations closed"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Tone at the top: measured, not described"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The speed of response to the first small breach, because it sets the ceiling.",
+      "Was a senior manager sanctioned as a junior employee was for the same breach?",
+      "Are recommendations accepted or deferred without reason?",
+      "Is the reporting channel known and actually used?"
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Measuring the fraud programme in numbers",
+     "lines": [
+      [
+       "Fraud risks identified in the assessment",
+       "18"
+      ],
+      [
+       "Risks with a preventive control",
+       "13"
+      ],
+      [
+       "Risks with a detective control",
+       "9"
+      ],
+      [
+       "Risks with no control at all",
+       "3"
+      ],
+      [
+       "Preventive coverage",
+       "72%"
+      ],
+      [
+       "The gap",
+       "28% with no preventive control"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The programme rule: fraud is managed by a system rather than by an incident. Whoever builds the programme around the last case addresses the past, while whoever builds it on a risk assessment addresses the next one."
+    }
+   ]
+  },
+  {
+   "h_ar": "قناة الإبلاغ وفصل المهام بالأرقام",
+   "h_en": "The reporting channel and segregation in numbers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قناة الإبلاغ هي الضابط الكاشف الأرخص والأقوى، بشرط أن تكون آمنة ومعروفة ومُعالجة. القناة التي لا يُبلغ عنها أحد ليست قناة، بل بند في سياسة."
+    },
+    {
+     "type": "calc",
+     "title": "قياس أداء القناة",
+     "lines": [
+      [
+       "بلاغات مستلمة في السنة",
+       "٤٢"
+      ],
+      [
+       "بلاغات جدية بعد الفحص المبدئي",
+       "١٥"
+      ],
+      [
+       "نسبة الجدية",
+       "٣٦٪"
+      ],
+      [
+       "متوسط زمن الإغلاق",
+       "٤٥ يومًا"
+      ],
+      [
+       "بلاغات أُغلقت دون إبلاغ المُبلِّغ بالنتيجة",
+       "١٢"
+      ],
+      [
+       "الأثر",
+       "٢٩٪ من المُبلغين لم يعرفوا النتيجة = تراجع الثقة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "فصل المهام: اختبار التعارض"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "من يعتمد المورد لا يصرف له ولا يسجل الفاتورة.",
+      "من يعد المطابقة البنكية لا يملك النقد ولا يسجل القيود.",
+      "من يعد كشف الرواتب لا يعتمد الصرف ولا يعدّل البيانات الأساسية.",
+      "في المنشآت الصغيرة يُعوَّض الفصل برقابة المالك المباشرة والمراجعة المفاجئة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قياس تعارض المهام",
+     "lines": [
+      [
+       "عدد المهام الحساسة في العملية",
+       "١٢"
+      ],
+      [
+       "مهام يجمعها شخص واحد",
+       "٣"
+      ],
+      [
+       "نسبة التعارض",
+       "٢٥٪"
+      ],
+      [
+       "المهام",
+       "اعتماد المورد، الصرف، تسجيل الفاتورة"
+      ],
+      [
+       "الإجراء",
+       "إعادة توزيع إحدى المهام على الأقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: لا تُقاس المخاطرة بعدد الموظفين بل بعدد الأيدي التي تمس العملية الواحدة. ثلاثة موظفين يعملون بيد واحدة أسوأ من موظفين اثنين بيدين مختلفتين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The reporting channel is the cheapest and strongest detective control, provided it is safe, known and acted upon. A channel nobody uses is not a channel but a line in a policy."
+    },
+    {
+     "type": "calc",
+     "title": "Measuring channel performance",
+     "lines": [
+      [
+       "Reports received in the year",
+       "42"
+      ],
+      [
+       "Serious reports after initial screening",
+       "15"
+      ],
+      [
+       "Serious share",
+       "36%"
+      ],
+      [
+       "Average time to close",
+       "45 days"
+      ],
+      [
+       "Reports closed without telling the reporter the outcome",
+       "12"
+      ],
+      [
+       "The effect",
+       "29% of reporters never learned the result, eroding trust"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Segregation of duties: testing the conflict"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Whoever approves a supplier does not pay it and does not record the invoice.",
+      "Whoever prepares the bank reconciliation does not hold the cash and does not post entries.",
+      "Whoever prepares payroll does not approve payment and does not amend master data.",
+      "In small entities segregation is replaced by the owner's direct oversight and surprise review."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Measuring conflicting duties",
+     "lines": [
+      [
+       "Sensitive tasks in the process",
+       "12"
+      ],
+      [
+       "Tasks combined in one person",
+       "3"
+      ],
+      [
+       "Conflict ratio",
+       "25%"
+      ],
+      [
+       "The tasks",
+       "Supplier approval, payment, invoice recording"
+      ],
+      [
+       "The action",
+       "Reassign at least one of them"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The segregation rule: risk is measured by the number of hands touching one process, not by headcount. Three employees working with one hand is worse than two working with different hands."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس البرنامج",
+     "lines": [
+      [
+       "نسبة التغطية الوقائية = مخاطر لها ضابط وقائي ÷ إجمالي مخاطر الغش",
+       "تغطية"
+      ],
+      [
+       "نسبة الجدية = البلاغات الجدية ÷ إجمالي البلاغات",
+       "قناة"
+      ],
+      [
+       "نسبة التعارض = المهام المجمعة في شخص ÷ المهام الحساسة",
+       "فصل مهام"
+      ],
+      [
+       "نسبة الإغلاق المبلَّغ به = البلاغات التي أُبلغ أصحابها بالنتيجة ÷ الإجمالي",
+       "ثقة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "نبرة القيادة تُقاس بالاستجابة لا بالتصريح",
+       "قاعدة"
+      ],
+      [
+       "قناة الإبلاغ آمنة ومعروفة ومُعالجة",
+       "قاعدة"
+      ],
+      [
+       "من ينفذ لا يعتمد ولا يسجل",
+       "قاعدة"
+      ],
+      [
+       "كل مخاطرة غش لها ضابط أو قرار قبول موثق",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع كلمات: نبرة، تقييم، ضوابط، إبلاغ. النبرة تحدد السقف، والتقييم يحدد الخريطة، والضوابط تغلق الفرصة، والإبلاغ يكشف ما تبقى."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring the programme",
+     "lines": [
+      [
+       "Preventive coverage = risks with a preventive control / total fraud risks",
+       "Coverage"
+      ],
+      [
+       "Seriousness rate = serious reports / total reports",
+       "Channel"
+      ],
+      [
+       "Conflict ratio = tasks combined in one person / sensitive tasks",
+       "Segregation"
+      ],
+      [
+       "Outcome reporting rate = reports whose reporter was told the outcome / total",
+       "Trust"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Tone at the top is measured by response, not by statement",
+       "Rule"
+      ],
+      [
+       "The reporting channel is safe, known and acted upon",
+       "Rule"
+      ],
+      [
+       "Whoever operates does not approve and does not record",
+       "Rule"
+      ],
+      [
+       "Every fraud risk has a control or a documented acceptance",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four words: tone, assessment, controls, reporting. Tone sets the ceiling, assessment draws the map, controls close the opportunity, and reporting reveals the rest."
     }
    ]
   },
