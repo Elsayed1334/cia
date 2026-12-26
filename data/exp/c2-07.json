@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "أوراق العمل: ما يجعلها دليلًا",
+   "h_en": "Working papers: what makes them evidence",
+   "ar": [
+    {"type": "p", "t": "ورقة العمل ليست ملاحظات شخصية، بل دليل يمكن لمراجع آخر أن يفهم منه ما فُعل ولماذا وما النتيجة. والاختبار الحقيقي: هل يستطيع زميل لم يحضر المهمة أن يعيد تنفيذ الإجراء من الورقة؟"},
+    {"type": "table", "title": "عناصر الورقة المكتملة", "head": ["العنصر", "لماذا"], "rows": [["الهدف", "يمنع إجراءً بلا سبب"], ["المصدر والتاريخ", "يثبت من أين جاء الدليل"], ["الإجراء المنفذ", "يوضح ما فُعل بالضبط"], ["النتيجة", "ما وُجد ومنطوقه"], ["الاستنتاج", "ما يعنيه للمخاطرة"], ["المراجعة والتاريخ", "من راجع ومتى"]]},
+    {"type": "h", "t": "قواعد التوثيق"},
+    {"type": "ul", "items": ["التوثيق في وقت التنفيذ لا بعده، لأن الذاكرة تُجمّل.", "الاستنتاج مكتوب لا متروكًا للقارئ.", "الأدلة السلبية تُوثق أيضًا: غياب المستند نتيجة.", "الملاحظات الشفهية تُسجل مع مصدرها وتاريخها."]},
+    {"type": "calc", "title": "قياس اكتمال الملف", "lines": [["عدد أوراق العمل المخططة", "٢٤"], ["مكتملة العناصر الستة", "١٨"], ["ناقصة استنتاجًا", "٤"], ["ناقصة مراجعة", "٢"], ["نسبة الاكتمال", "٧٥٪"], ["الأثر", "٢٥٪ من الملف لا يمكن الاعتماد عليه في مراجعة الجودة"]]},
+    {"type": "note", "t": "قاعدة التوثيق: ما لم يُكتب لم يحدث. الورقة التي تحمل رقمًا بلا مصدر ولا استنتاج تُقرأ كرأي لا كدليل."}
+   ],
+   "en": [
+    {"type": "p", "t": "A working paper is not a personal note but evidence from which another auditor can understand what was done, why and with what result. The real test: could a colleague who was not on the engagement re-perform the procedure from the paper?"},
+    {"type": "table", "title": "Elements of a complete paper", "head": ["Element", "Why"], "rows": [["Objective", "Prevents a purposeless procedure"], ["Source and date", "Proves where the evidence came from"], ["Procedure performed", "States exactly what was done"], ["Result", "What was found, in its terms"], ["Conclusion", "What it means for the risk"], ["Review and date", "Who reviewed and when"]]},
+    {"type": "h", "t": "Documentation rules"},
+    {"type": "ul", "items": ["Document at the time of execution rather than after it, because memory flatters.", "The conclusion is written rather than left to the reader.", "Negative evidence is documented too: the absence of a document is a result.", "Verbal notes are recorded with their source and date."]},
+    {"type": "calc", "title": "Measuring file completeness", "lines": [["Planned working papers", "24"], ["Complete on all six elements", "18"], ["Missing a conclusion", "4"], ["Missing a review", "2"], ["Completeness", "75%"], ["The effect", "25% of the file cannot support a quality review"]]},
+    {"type": "note", "t": "The documentation rule: what was not written did not happen. A paper carrying a figure with no source and no conclusion reads as opinion rather than evidence."}
+   ]
+  },
+  {
+   "h_ar": "الاستنتاج والتوصية: كيف تُصاغ",
+   "h_en": "The conclusion and recommendation: how to word them",
+   "ar": [
+    {"type": "p", "t": "الصياغة ليست تجميلًا، بل جزء من الرسالة. الاستنتاج الغامض يُترجم إلى جدال، والاستنتاج المحدد يُترجم إلى إجراء. والفرق بينهما غالبًا كلمتان: رقم ومعيار."},
+    {"type": "table", "title": "صياغة ضعيفة مقابل قوية", "head": ["الضعيفة", "القوية", "الفرق"], "rows": [["الرقابة ضعيفة", "٧٫٥٪ من أوامر الصرف بلا اعتماد مقابل حد ٢٪", "رقم ومعيار"], ["يجب تحسين الإجراءات", "إلزام الاعتماد الإلكتروني قبل الصرف", "إجراء محدد"], ["هناك مخاطر", "خطر تجاوز الاعتماد مرتفع ويحتاج ضابطًا وقائيًا", "خطر محدد وضابط"], ["يُفضل المتابعة", "متابعة شهرية لتقرير الاستثناءات مع مسؤول محدد", "تكرار ومسؤول"]]},
+    {"type": "h", "t": "قواعد الصياغة"},
+    {"type": "ul", "items": ["كل توصية لها مسؤول وتاريخ، وإلا فهي رجاء.", "لا تُستخدم كلمات مطلقة بلا دليل («دائمًا»، «كل الحالات»).", "الملاحظة تُصاغ بالمبني للمجهول عندما يكون التركيز على النظام لا الشخص.", "التوصية تُكتب بحجم يناسب السبب لا بحجم يناسب الغضب."]},
+    {"type": "calc", "title": "قياس قابلية التنفيذ", "lines": [["توصيات في التقرير", "١٢"], ["لها مسؤول محدد", "٩"], ["لها تاريخ", "٧"], ["لها مسؤول وتاريخ", "٧"], ["نسبة القابلة للتنفيذ", "٥٨٪"], ["الإجراء", "إعادة صياغة ٥ توصيات قبل الإصدار"]]},
+    {"type": "note", "t": "قاعدة الصياغة: التوصية التي لا يمكن قياس تنفيذها لا يمكن متابعتها، والتوصية التي لا يمكن متابعتها لا تُنفذ."}
+   ],
+   "en": [
+    {"type": "p", "t": "Wording is not decoration but part of the message. A vague conclusion turns into an argument and a specific one turns into action. The difference is usually two things: a number and a criterion."},
+    {"type": "table", "title": "Weak against strong wording", "head": ["Weak", "Strong", "The difference"], "rows": [["Controls are weak", "7.5% of payment vouchers lacked approval against a 2% tolerance", "A number and a criterion"], ["Procedures should be improved", "Mandate electronic approval before payment", "A specific action"], ["There are risks", "Approval override risk is high and needs a preventive control", "A specific risk and control"], ["Follow-up is preferable", "Monthly review of the exception report with a named owner", "Frequency and owner"]]},
+    {"type": "h", "t": "Wording rules"},
+    {"type": "ul", "items": ["Every recommendation has an owner and a date, otherwise it is a request.", "No absolute words without evidence (\"always\", \"in every case\").", "The finding is worded passively where the focus is the system rather than the person.", "The recommendation is sized to the cause rather than to the frustration."]},
+    {"type": "calc", "title": "Measuring actionability", "lines": [["Recommendations in the report", "12"], ["With a named owner", "9"], ["With a date", "7"], ["With both", "7"], ["Actionable share", "58%"], ["The action", "Rewrite five recommendations before issue"]]},
+    {"type": "note", "t": "The wording rule: a recommendation whose implementation cannot be measured cannot be followed up, and one that cannot be followed up is not implemented."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "قياس جودة الملف", "lines": [["نسبة الاكتمال = الأوراق المكتملة ÷ المخططة", "قياس"], ["نسبة القابلية للتنفيذ = التوصيات بمسؤول وتاريخ ÷ الإجمالي", "قياس"], ["نسبة المراجعة = الأوراق المراجَعة ÷ الإجمالي", "قياس"], ["فجوة الجودة = المطلوب − الموجود", "تشخيص"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["كل ورقة تحمل هدفًا ومصدرًا وإجراءً ونتيجة واستنتاجًا", "بنية"], ["التوثيق في وقت التنفيذ", "قاعدة"], ["الأدلة السلبية تُوثق", "قاعدة"], ["كل توصية بمسؤول وتاريخ", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: مصدر، نتيجة، استنتاج. المصدر يثبت الدليل، والنتيجة تصفه، والاستنتاج يقول ما يعنيه."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Measuring file quality", "lines": [["Completeness = complete papers / planned", "Measurement"], ["Actionability = recommendations with owner and date / total", "Measurement"], ["Review rate = reviewed papers / total", "Measurement"], ["Quality gap = required - present", "Diagnostic"]]},
+    {"type": "calc", "title": "Rules", "lines": [["Every paper carries an objective, source, procedure, result and conclusion", "Structure"], ["Documentation happens at execution", "Rule"], ["Negative evidence is documented", "Rule"], ["Every recommendation has an owner and a date", "Rule"]]},
+    {"type": "note", "t": "Three words: source, result, conclusion. The source proves the evidence, the result describes it, and the conclusion says what it means."}
+   ]
+  }
+ ]
+}
