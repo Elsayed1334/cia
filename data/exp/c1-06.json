@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "الحوكمة: من يحكم وماذا يُراقب",
+   "h_en": "Governance: who governs and what is overseen",
+   "ar": [
+    {"type": "p", "t": "الحوكمة هي توزيع السلطة والمساءلة: من يقرر، ومن يراقب، ومن يُحاسب. وضعفها لا يظهر في وثيقة، بل في قرار اتُّخذ بلا رقابة ولم يُسأل عنه أحد."},
+    {"type": "table", "title": "الأدوار الأساسية", "head": ["الجهة", "القرار", "المساءلة"], "rows": [["الجمعية العمومية", "تعيين المجلس والمراجع", "أمام المساهمين"], ["مجلس الإدارة", "الاستراتيجية والرقابة العليا", "أمام الجمعية"], ["لجنة المراجعة", "الإشراف على التقارير والمراجعة الداخلية والخارجية", "أمام المجلس"], ["الإدارة التنفيذية", "التنفيذ اليومي", "أمام المجلس"], ["المراجعة الداخلية", "التقييم والتأكيد المستقل", "أمام لجنة المراجعة"]]},
+    {"type": "h", "t": "ماذا يُراقب المجلس فعليًا"},
+    {"type": "ul", "items": ["قبول المخاطرة: أي مخاطر تُقبل وبأي حد، ومن يوقف النشاط عند تجاوزها.", "التقارير: هل تصل إليه المعلومات الصحيحة في الوقت المناسب.", "الأخلاق: كيف يتعامل مع المخالفة الصغيرة، لأنها تحدد الثقافة.", "الأداء: هل يقيس ما يهم لا ما يسهل قياسه."]},
+    {"type": "p", "t": "المؤشر العملي على حوكمة ضعيفة ليس غياب الوثائق، بل غياب الأسئلة: مجلس لا يسأل عن تقرير مراجعة، ولا يناقش تجاوزًا للحدود، ولا يعرف من يملك المخاطرة في عملية جوهرية."},
+    {"type": "note", "t": "اختبار الحوكمة: خذ قرارًا مهمًا من السنة الماضية واسأل: من قرره؟ من راجعه؟ من وثّق الاعتراض؟ إن غاب أحد الثلاثة فالثقافة ليست حوكمة."}
+   ],
+   "en": [
+    {"type": "p", "t": "Governance is the allocation of authority and accountability: who decides, who oversees, and who is held to account. Its weakness shows not in a document but in a decision taken without oversight and never questioned."},
+    {"type": "table", "title": "The core roles", "head": ["Body", "Decision", "Accountability"], "rows": [["General assembly", "Appoints the board and the auditor", "To the shareholders"], ["Board", "Strategy and top-level oversight", "To the assembly"], ["Audit committee", "Oversees reporting, internal and external audit", "To the board"], ["Executive management", "Daily execution", "To the board"], ["Internal audit", "Independent assessment and assurance", "To the audit committee"]]},
+    {"type": "h", "t": "What the board actually oversees"},
+    {"type": "ul", "items": ["Risk acceptance: which risks are taken, up to what limit, and who stops activity beyond it.", "Reporting: whether correct information reaches it in time.", "Ethics: how it treats a small breach, because that sets the culture.", "Performance: whether it measures what matters rather than what is easy."]},
+    {"type": "p", "t": "The practical sign of weak governance is not missing documents but missing questions: a board that does not ask about an audit report, does not discuss a limit breach, and does not know who owns the risk in a core process."},
+    {"type": "note", "t": "The governance test: take a significant decision from last year and ask who decided, who reviewed, and who documented an objection. If one is missing, the culture is not governance."}
+   ]
+  },
+  {
+   "h_ar": "ثقافة الرقابة والامتثال بالأرقام",
+   "h_en": "Control culture and compliance in numbers",
+   "ar": [
+    {"type": "p", "t": "الثقافة تُقاس بمؤشرات سلوكية لا بشعارات: سرعة معالجة المخالفات، ونسبة التوصيات المغلقة، وعدد الحالات التي أُبلغ عنها دون عقاب، ومتوسط زمن الاستجابة."},
+    {"type": "table", "title": "مؤشرات ثقافة الرقابة", "head": ["المؤشر", "القيمة", "القراءة"], "rows": [["بلاغات مخالفة أُبلغ عنها ذاتيًا", "١٨", "ثقافة إبلاغ قائمة"], ["بلاغات أُغلقت دون تحليل", "١٠", "٥٥٪ بلا تحليل = إشارة سلبية"], ["توصيات مفتوحة أكثر من ٩٠ يومًا", "٢٢ من ٦٠", "٣٧٪ متأخرة"], ["متوسط زمن الإغلاق", "١٢٠ يومًا", "طويل"], ["دورات توعية اكتملت", "٤ من ٥", "جيدة"]]},
+    {"type": "calc", "title": "معدل الإغلاق في الوقت", "lines": [["توصيات مفتوحة", "٦٠"], ["أُغلقت في المدة", "٣٨"], ["نسبة الإغلاق في الوقت", "٦٣٪"], ["الهدف", "٨٥٪"], ["الفجوة", "٢٢ نقطة مئوية"]]},
+    {"type": "h", "t": "ما يفسد الثقافة"},
+    {"type": "ul", "items": ["معاقبة من يبلغ عن مخالفة، فيُقتل الإبلاغ الذاتي.", "قياس الأداء بعدد الملاحظات، فينخفض العدد دون أن تنخفض المخاطرة.", "اعتماد سياسة بلا تدريب وبلا اختبار التزام.", "معالجة المخالفة الجسيمة بالصمت لأنها تخص شخصًا مؤثرًا."]},
+    {"type": "note", "t": "قاعدة الثقافة: ما يُعاقب عليه يُخفى، وما يُكافأ عليه يُكرر. اختر ما تكافئه بعناية، فالسلوك يتبع المكافأة لا الشعار."}
+   ],
+   "en": [
+    {"type": "p", "t": "Culture is measured by behavioural indicators rather than slogans: how fast breaches are handled, the share of recommendations closed, how many cases are reported without punishment, and the average response time."},
+    {"type": "table", "title": "Control culture indicators", "head": ["Indicator", "Value", "Reading"], "rows": [["Breaches self-reported", "18", "A reporting culture exists"], ["Reports closed without analysis", "10", "55% unanalysed is a negative signal"], ["Recommendations open over 90 days", "22 of 60", "37% overdue"], ["Average closure time", "120 days", "Long"], ["Awareness sessions completed", "4 of 5", "Acceptable"]]},
+    {"type": "calc", "title": "On-time closure rate", "lines": [["Open recommendations", "60"], ["Closed within the deadline", "38"], ["On-time closure rate", "63%"], ["The target", "85%"], ["The gap", "22 percentage points"]]},
+    {"type": "h", "t": "What corrupts culture"},
+    {"type": "ul", "items": ["Punishing whoever reports a breach, which kills self-reporting.", "Measuring performance by the number of findings, so the number falls without the risk falling.", "Adopting a policy with no training and no compliance testing.", "Handling a serious breach in silence because it concerns an influential person."]},
+    {"type": "note", "t": "The culture rule: what is punished is hidden and what is rewarded is repeated. Choose rewards carefully, because behaviour follows the reward rather than the slogan."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "مؤشرات الحوكمة", "lines": [["نسبة الإغلاق في الوقت = المغلقة في المدة ÷ إجمالي التوصيات", "قياس"], ["نسبة البلاغات المحللة = المحللة ÷ إجمالي البلاغات", "قياس"], ["متوسط زمن الإغلاق = مجموع أيام الإغلاق ÷ عدد التوصيات المغلقة", "قياس"], ["فجوة الأداء = الهدف − الفعلي", "تشخيص"]]},
+    {"type": "calc", "title": "قواعد الحوكمة", "lines": [["المراجعة الداخلية ترفع تقريرها الوظيفي إلى لجنة المراجعة", "قاعدة"], ["لجنة المراجعة تشرف على المراجع الخارجي وتوصي بتعيينه", "قاعدة"], ["مجلس الإدارة يقر المخاطر المقبولة وحدودها", "قاعدة"], ["الإبلاغ عن المخالفة محمي من الانتقام", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: سلطة، مساءلة، إفصاح. الحوكمة تبدأ بتحديد من يملك السلطة، وتُثبت بالمساءلة، وتُختبر بالإفصاح."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Governance measures", "lines": [["On-time closure rate = closed on time / total recommendations", "Measurement"], ["Analysed report rate = analysed / total reports", "Measurement"], ["Average closure time = total closure days / recommendations closed", "Measurement"], ["Performance gap = target - actual", "Diagnostic"]]},
+    {"type": "calc", "title": "Governance rules", "lines": [["Internal audit reports functionally to the audit committee", "Rule"], ["The audit committee oversees the external auditor and recommends appointment", "Rule"], ["The board approves accepted risks and their limits", "Rule"], ["Reporting a breach is protected from retaliation", "Rule"]]},
+    {"type": "note", "t": "Three words: authority, accountability, disclosure. Governance starts by defining who holds authority, is proven by accountability, and is tested by disclosure."}
+   ]
+  }
+ ]
+}
