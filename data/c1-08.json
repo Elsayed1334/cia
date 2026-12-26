@@ -4,32 +4,44 @@
  "crumb_en": "Part 1 · Section C · Topic 8",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "أنواع الضوابط ومتى يُختار كل نوع",
+   "Control types and when each is chosen"
+  ],
+  [
+   "الفعالية بالأرقام: كيف تُقاس وتُحكم",
+   "Effectiveness in numbers: measuring and judging"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -750,6 +762,460 @@
       "Sample size follows frequency.",
       "Recommendations address root cause."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع الضوابط ومتى يُختار كل نوع",
+   "h_en": "Control types and when each is chosen",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضابط ليس إجراءً واحدًا، بل اختيار بين أنواع بحسب طبيعة الخطر: هل نمنع الحدث؟ نكتشفه بعد وقوعه؟ نصححه؟ أم نوجّه السلوك؟ ومن يختار نوعًا واحدًا لكل المخاطر يُنتج نظامًا مكلفًا وأقل فعالية."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع ومكانها",
+     "head": [
+      "النوع",
+      "يعمل",
+      "مثال",
+      "حدّه"
+     ],
+     "rows": [
+      [
+       "وقائي",
+       "قبل الحدث",
+       "فصل المهام، صلاحيات الصرف",
+       "لا يكشف ما تجاوزه"
+      ],
+      [
+       "كاشف",
+       "بعد الحدث",
+       "مطابقة بنكية، تقرير استثناءات",
+       "لا يمنع الخسارة الأولى"
+      ],
+      [
+       "تصحيحي",
+       "بعد الاكتشاف",
+       "إصلاح الفرق، استرداد مبلغ",
+       "لا يعمل إن لم يُكتشف"
+      ],
+      [
+       "توجيهي",
+       "عبر السياسات والتدريب",
+       "سياسة اعتماد الموردين",
+       "لا يعمل بلا رقابة تنفيذ"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التصميم: ثلاثة أسئلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ما الخطر الذي يعالجه الضابط بالتحديد؟ الضابط بلا خطر محدد هو إجراء إداري.",
+      "هل يعمل قبل الحدث أم بعده؟ هذا يحدد ما إذا كان يمنع خسارة أم يكتشفها.",
+      "من يملكه ومن يختبره؟ الضابط الذي يختبره من ينفذه ليس ضابطًا مستقلًا."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختبار فعالية ضابط الاعتماد",
+     "lines": [
+      [
+       "عدد عمليات الصرف في الفترة",
+       "٢٬٤٠٠"
+      ],
+      [
+       "العينة",
+       "٨٠"
+      ],
+      [
+       "حالات بلا اعتماد موثق",
+       "٦"
+      ],
+      [
+       "نسبة الاستثناء",
+       "٧٫٥٪"
+      ],
+      [
+       "حد القبول",
+       "٢٪"
+      ],
+      [
+       "النتيجة",
+       "الضابط مُصمَّم لكنه غير فعّال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين التصميم والفعالية هو أول ما يُسأل عنه: تصميم سليم يعمل بنسبة استثناء عالية = ضابط غير فعّال، وتصميم ضعيف يعمل بانتظام = ضابط فعّال لكنه لا يحمي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A control is not a single procedure but a choice among types according to the nature of the risk: do we prevent the event, detect it after it occurs, correct it, or direct behaviour? Choosing one type for all risks produces a costly and less effective system."
+    },
+    {
+     "type": "table",
+     "title": "Types and where they sit",
+     "head": [
+      "Type",
+      "Operates",
+      "Example",
+      "Its limit"
+     ],
+     "rows": [
+      [
+       "Preventive",
+       "Before the event",
+       "Segregation of duties, payment authority",
+       "Does not detect what bypassed it"
+      ],
+      [
+       "Detective",
+       "After the event",
+       "Bank reconciliation, exception report",
+       "Does not prevent the first loss"
+      ],
+      [
+       "Corrective",
+       "After detection",
+       "Correcting a difference, recovering an amount",
+       "Useless if not detected"
+      ],
+      [
+       "Directive",
+       "Through policy and training",
+       "Supplier approval policy",
+       "Ineffective without enforcement"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Design: three questions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Which specific risk does the control address? A control with no defined risk is an administrative step.",
+      "Does it operate before or after the event? That decides whether it prevents a loss or detects one.",
+      "Who owns it and who tests it? A control tested by the person operating it is not independent."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Testing the effectiveness of an approval control",
+     "lines": [
+      [
+       "Payment transactions in the period",
+       "2,400"
+      ],
+      [
+       "Sample",
+       "80"
+      ],
+      [
+       "Cases without documented approval",
+       "6"
+      ],
+      [
+       "Exception rate",
+       "7.5%"
+      ],
+      [
+       "Tolerance",
+       "2%"
+      ],
+      [
+       "Outcome",
+       "The control is designed but not effective"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Design versus effectiveness is the first question asked: a sound design running at a high exception rate is an ineffective control, and a weak design running perfectly is effective but not protective."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفعالية بالأرقام: كيف تُقاس وتُحكم",
+   "h_en": "Effectiveness in numbers: measuring and judging",
+   "ar": [
+    {
+     "type": "p",
+     "t": "فعالية الضوابط لا تُحكم بالانطباع. تُقاس بمعدل الاستثناء، وبالتكرار، وبمدى الاعتماد على الضابط في منع الخسارة، وبالتكلفة مقابل الأثر. والرقم وحده لا يكفي: لا بد من تفسير سبب الاستثناء."
+    },
+    {
+     "type": "calc",
+     "title": "قياس التكلفة مقابل الأثر",
+     "lines": [
+      [
+       "تكلفة الضابط السنوية",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الخسارة المتوقعة قبل الضابط",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "الخسارة المتوقعة بعده",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "الخفض",
+       "٢٨٠٬٠٠٠"
+      ],
+      [
+       "صافي المنفعة",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "القرار",
+       "الاستمرار مع تحسين التصميم"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أسباب الاستثناء وما تعنيه",
+     "head": [
+      "السبب",
+      "المعنى",
+      "الإجراء"
+     ],
+     "rows": [
+      [
+       "تجاوز إداري معتمد",
+       "الضابط يعمل والاستثناء موثق",
+       "لا إجراء"
+      ],
+      [
+       "تجاوز بلا توثيق",
+       "الضابط مُتجاوَز",
+       "تصعيد ومساءلة"
+      ],
+      [
+       "خطأ فهم في التنفيذ",
+       "ضعف تدريب",
+       "إعادة تدريب"
+      ],
+      [
+       "استثناء متكرر في فرع واحد",
+       "خلل بيئة رقابية",
+       "مراجعة الفرع كاملًا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الفعالية التشغيلية مقابل فعالية التصميم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التصميم يجيب: هل الضابط قادر على معالجة الخطر في حال تطبيقه؟",
+      "التشغيل يجيب: هل طُبق فعلًا كما صُمم خلال الفترة؟",
+      "الفعالية الكلية تحتاج الاثنين، ولا تُستنتج من أحدهما."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: لا تقل «الضابط ضعيف». قل «الضابط مُصمَّم لمعالجة الخطر كذا، ونسبة الاستثناء كذا، والأثر كذا». الحكم بلا رقم يُجادل، والحكم بالرقم يُعالج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Control effectiveness is not judged by impression. It is measured by exception rate, frequency, the extent to which the control is relied on to prevent loss, and cost against effect. A figure alone is not enough: the reason for the exception must be explained."
+    },
+    {
+     "type": "calc",
+     "title": "Measuring cost against effect",
+     "lines": [
+      [
+       "Annual cost of the control",
+       "80,000"
+      ],
+      [
+       "Expected loss before the control",
+       "400,000"
+      ],
+      [
+       "Expected loss after it",
+       "120,000"
+      ],
+      [
+       "The reduction",
+       "280,000"
+      ],
+      [
+       "Net benefit",
+       "200,000"
+      ],
+      [
+       "The decision",
+       "Continue with design improvement"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Exception causes and what they mean",
+     "head": [
+      "Cause",
+      "Meaning",
+      "Action"
+     ],
+     "rows": [
+      [
+       "An approved management override",
+       "The control works and the exception is documented",
+       "No action"
+      ],
+      [
+       "An undocumented override",
+       "The control was bypassed",
+       "Escalate and hold to account"
+      ],
+      [
+       "A misunderstanding in execution",
+       "A training weakness",
+       "Retrain"
+      ],
+      [
+       "A recurring exception in one branch",
+       "A weak control environment there",
+       "Review the whole branch"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Design effectiveness against operating effectiveness"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Design answers: could this control address the risk if applied?",
+      "Operation answers: was it actually applied as designed during the period?",
+      "Overall effectiveness needs both and cannot be inferred from either."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The judgement rule: do not say \"the control is weak\". Say \"the control is designed for this risk, the exception rate is this, and the effect is this\". A judgement without a figure invites argument; one with a figure invites action."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس الضوابط",
+     "lines": [
+      [
+       "نسبة الاستثناء = الحالات المخالفة ÷ حجم العينة",
+       "فعالية"
+      ],
+      [
+       "الاستثناء المسقط = نسبة الاستثناء × عدد العمليات",
+       "تقدير"
+      ],
+      [
+       "تكرار الاختبار = عدد مرات اختبار الضابط في السنة",
+       "تغطية"
+      ],
+      [
+       "صافي منفعة الضابط = الخفض في الخسارة المتوقعة − التكلفة",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد التصميم",
+     "lines": [
+      [
+       "لا ضابط بلا خطر محدد",
+       "قاعدة"
+      ],
+      [
+       "من ينفذ لا يختبر نفسه",
+       "فصل مهام"
+      ],
+      [
+       "الضابط الكاشف لا يمنع الخسارة الأولى",
+       "حد"
+      ],
+      [
+       "الاستثناء غير الموثق تجاوز لا استثناء",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: خطر، تصميم، تشغيل. الخطر يحدد النوع، والتصميم يحدد القدرة، والتشغيل يثبت الفعالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring controls",
+     "lines": [
+      [
+       "Exception rate = exceptions / sample size",
+       "Effectiveness"
+      ],
+      [
+       "Projected exceptions = exception rate x number of transactions",
+       "Estimate"
+      ],
+      [
+       "Testing frequency = how many times a year the control is tested",
+       "Coverage"
+      ],
+      [
+       "Net benefit = reduction in expected loss - cost",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Design rules",
+     "lines": [
+      [
+       "No control without a defined risk",
+       "Rule"
+      ],
+      [
+       "Whoever operates a control does not test it",
+       "Segregation"
+      ],
+      [
+       "A detective control does not prevent the first loss",
+       "Limit"
+      ],
+      [
+       "An undocumented exception is an override",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: risk, design, operation. Risk sets the type, design sets the capability, and operation proves effectiveness."
     }
    ]
   },
