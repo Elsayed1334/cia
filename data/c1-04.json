@@ -4,32 +4,44 @@
  "crumb_en": "Part 1 · Section B · Topic 4",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "النزاهة أولًا: كيف تُختبر في موقف",
+   "Integrity first: how it is tested in a situation"
+  ],
+  [
+   "حماية الموضوعية: الهدايا والعلاقات والمهام",
+   "Safeguarding objectivity: gifts, relationships and assignments"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -702,6 +714,392 @@
       "Gifts are judged by value, timing and relationship to the work.",
       "Every ethical decision is documented and reported to the right level."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "النزاهة أولًا: كيف تُختبر في موقف",
+   "h_en": "Integrity first: how it is tested in a situation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النزاهة ليست صفة تُدَّعى، بل قرار يُتخذ في لحظة يكون فيها الصدق مكلفًا. ولهذا تُختبر في المراجعة الداخلية بثلاثة مواقف متكررة: ملاحظة تخص شخصًا قويًا، وتقرير سيُغضب من يقيّم أداءك، ومعلومة إن أفشيتها خسرت مصلحة."
+    },
+    {
+     "type": "table",
+     "title": "مواقف ومخرجاتها",
+     "head": [
+      "الموقف",
+      "السلوك النزيه",
+      "السلوك غير النزيه"
+     ],
+     "rows": [
+      [
+       "خطأ مالي اكتشفه المدير المالي",
+       "إدراجه في التقرير بنصه وأثره",
+       "حذفه أو تحويله إلى «ملاحظة إدارية»"
+      ],
+      [
+       "طلب من رئيسك تأجيل ملاحظة",
+       "توثيق الطلب وتصعيده حسب السياسة",
+       "التأجيل بلا توثيق"
+      ],
+      [
+       "عرض إخفاء حالة عدم مطابقة",
+       "رفض وتوثيق",
+       "المساومة على الصياغة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الموضوعية: العدو الهادئ"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الرغبة في إرضاء الإدارة تُضعف الحكم دون أن يشعر المراجع.",
+      "العلاقة الشخصية الطويلة تجعل الملاحظة تبدو خيانة لا مهنة.",
+      "الخوف من التصنيف السنوي يحوّل التقرير إلى تفاوض."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمعالجة ليست بالبطولة الفردية، بل بالضوابط: فصل التقييم عن الإدارة، وتوثيق الطلبات، ووجود قناة تصعيد واضحة. المراجع الذي يعتمد على شخصيته وحده ينجح مرة وينهار مرة."
+    },
+    {
+     "type": "note",
+     "t": "معيار الاختبار العملي: هل يمكنك أن تشرح ما فعلته أمام لجنة المراجعة بكل تفاصيله؟ إن كان الشرح يحتاج حذف جزء، فالقرار يحتاج مراجعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Integrity is not a claimed quality but a decision taken at a moment when honesty is costly. In internal audit it is tested by three recurring situations: a finding about a powerful person, a report that will anger whoever rates your performance, and information that costs you an interest if disclosed."
+    },
+    {
+     "type": "table",
+     "title": "Situations and their outcomes",
+     "head": [
+      "Situation",
+      "The integrity behaviour",
+      "The alternative"
+     ],
+     "rows": [
+      [
+       "An error found in the finance manager's work",
+       "Report it with its text and effect",
+       "Delete it or downgrade it to an administrative note"
+      ],
+      [
+       "A request from your head to delay a finding",
+       "Document the request and escalate per policy",
+       "Delay it without documentation"
+      ],
+      [
+       "An offer to conceal a non-compliance",
+       "Refuse and document",
+       "Negotiate the wording"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Objectivity: the quiet threat"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The wish to please management weakens judgement without the auditor noticing.",
+      "A long personal relationship makes a finding feel like betrayal rather than work.",
+      "Fear of the annual rating turns the report into a negotiation."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The remedy is not individual heroism but controls: separating assessment from management, documenting requests, and having a clear escalation channel. An auditor who relies on personality alone succeeds once and fails once."
+    },
+    {
+     "type": "note",
+     "t": "The practical test: could you explain what you did before the audit committee in full detail? If the explanation needs part removed, the decision needs review."
+    }
+   ]
+  },
+  {
+   "h_ar": "حماية الموضوعية: الهدايا والعلاقات والمهام",
+   "h_en": "Safeguarding objectivity: gifts, relationships and assignments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموضوعية تُحمى بإجراءات لا بنوايا. والسياسة الجيدة تحدد ما يُقبل وما يُرفض قبل أن يحدث الموقف، لأن الحكم في اللحظة يتأثر بالعلاقة لا بالسياسة."
+    },
+    {
+     "type": "table",
+     "title": "تصنيف الهدايا والعلاقات",
+     "head": [
+      "الحالة",
+      "الحكم",
+      "الإجراء"
+     ],
+     "rows": [
+      [
+       "هدية رمزية منخفضة القيمة معلنة",
+       "مقبولة عادة",
+       "تسجيل في سجل الهدايا"
+      ],
+      [
+       "هدية من مورد تحت المراجعة",
+       "غير مقبولة",
+       "رفض ولطف في الاعتذار"
+      ],
+      [
+       "دعوة سفر أو إقامة",
+       "غير مقبولة",
+       "رفض وتوثيق"
+      ],
+      [
+       "وظيفة سابقة لدى النشاط المراجَع",
+       "تحتاج ضوابط",
+       "عدم مراجعة العمل السابق مباشرة"
+      ],
+      [
+       "قرابة مع مسؤول في النشاط",
+       "تحتاج إفصاحًا",
+       "إعادة توزيع التكليف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر قبول هدية على الحكم",
+     "lines": [
+      [
+       "قيمة الهدية",
+       "٢٬٠٠٠"
+      ],
+      [
+       "قيمة العقد الذي يراجعه المراجع",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "نسبة الهدية إلى العقد",
+       "٠٫٠٤٪"
+      ],
+      [
+       "الأثر على الحكم",
+       "لا يُقاس بالنسبة بل بالعلاقة"
+      ],
+      [
+       "القرار الصحيح",
+       "الرفض أو التسجيل والإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يُعاد توزيع التكليف"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عند وجود قرابة أو علاقة عمل سابقة قريبة.",
+      "عندما يكون المراجع قد شارك في تصميم النظام.",
+      "عندما تكون نتيجة المراجعة مرتبطة بمصلحة مالية له.",
+      "عندما يطلب ذلك الشخص نفسه حفاظًا على الحياد."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحماية: الإفصاح قبل التكليف، والتوثيق أثناءه، والمراجعة بعده. ومن يفصح بعد النتيجة يكون قد أبلغ عن مشكلة لا عن إجراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Objectivity is protected by procedures rather than intentions. A good policy decides what is accepted and refused before the situation arises, because judgement at the moment is shaped by the relationship rather than by the policy."
+    },
+    {
+     "type": "table",
+     "title": "Classifying gifts and relationships",
+     "head": [
+      "Case",
+      "Judgement",
+      "Action"
+     ],
+     "rows": [
+      [
+       "A disclosed low-value token gift",
+       "Usually acceptable",
+       "Recorded in the gifts register"
+      ],
+      [
+       "A gift from a supplier under review",
+       "Not acceptable",
+       "Decline politely"
+      ],
+      [
+       "A travel or accommodation invitation",
+       "Not acceptable",
+       "Decline and document"
+      ],
+      [
+       "Prior employment in the audited activity",
+       "Needs safeguards",
+       "No direct review of prior work"
+      ],
+      [
+       "A family relationship with an official there",
+       "Needs disclosure",
+       "Reassign the engagement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of accepting a gift",
+     "lines": [
+      [
+       "Value of the gift",
+       "2,000"
+      ],
+      [
+       "Value of the contract being reviewed",
+       "5,000,000"
+      ],
+      [
+       "The gift as a share of the contract",
+       "0.04%"
+      ],
+      [
+       "The effect on judgement",
+       "Measured by the relationship, not the percentage"
+      ],
+      [
+       "The right decision",
+       "Decline, or record and disclose"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When an engagement is reassigned"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Where a close family or prior working relationship exists.",
+      "Where the auditor took part in designing the system.",
+      "Where the outcome is tied to a financial interest of the auditor.",
+      "Where the person concerned asks for it to protect impartiality."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The safeguard rule: disclose before the engagement, document during it, review after it. Disclosing after the result is reporting a problem rather than performing a step."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبار القرار المهني",
+     "lines": [
+      [
+       "هل القرار مطابق للسياسة؟",
+       "نعم ← يُنفذ"
+      ],
+      [
+       "هل يمكن شرحه كاملًا أمام لجنة المراجعة؟",
+       "لا ← يُعاد النظر"
+      ],
+      [
+       "هل يوجد تعارض مصلحة؟",
+       "نعم ← إفصاح وإعادة توزيع"
+      ],
+      [
+       "هل يعتمد على معلومة غير موثقة؟",
+       "نعم ← تُوثق قبل التنفيذ"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد النزاهة والموضوعية",
+     "lines": [
+      [
+       "لا تُحذف ملاحظة لأنها تخص شخصًا مؤثرًا",
+       "قاعدة"
+      ],
+      [
+       "الطلب بتأجيل ملاحظة يُوثق ويُصعّد",
+       "قاعدة"
+      ],
+      [
+       "الهدايا تُسجل وتُفصح ولا تُقبل من مورد تحت المراجعة",
+       "قاعدة"
+      ],
+      [
+       "التكليف يُعاد توزيعه عند وجود علاقة أو عمل سابق",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: نزاهة، إفصاح، توثيق. النزاهة تحدد الاتجاه، والإفصاح يحمي الحكم، والتوثيق يحمي المراجع نفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Testing a professional decision",
+     "lines": [
+      [
+       "Is the decision consistent with policy?",
+       "Yes: proceed"
+      ],
+      [
+       "Can it be explained in full to the audit committee?",
+       "No: reconsider"
+      ],
+      [
+       "Is there a conflict of interest?",
+       "Yes: disclose and reassign"
+      ],
+      [
+       "Does it rest on undocumented information?",
+       "Yes: document it before acting"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Integrity and objectivity rules",
+     "lines": [
+      [
+       "A finding is not removed because it concerns an influential person",
+       "Rule"
+      ],
+      [
+       "A request to delay a finding is documented and escalated",
+       "Rule"
+      ],
+      [
+       "Gifts are recorded and disclosed, and never accepted from a supplier under review",
+       "Rule"
+      ],
+      [
+       "An engagement is reassigned where a relationship or prior work exists",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: integrity, disclosure, documentation. Integrity sets the direction, disclosure protects the judgement, and documentation protects the auditor."
     }
    ]
   },
