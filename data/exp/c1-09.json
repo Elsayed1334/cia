@@ -1,0 +1,56 @@
+{
+ "sections": [
+  {
+   "h_ar": "مثلث الغش: عناصره وما يعنيه عمليًا",
+   "h_en": "The fraud triangle: its elements in practice",
+   "ar": [
+    {"type": "p", "t": "الغش لا يحدث لسبب واحد. يحدث عندما يجتمع ضغط على شخص، مع فرصة تسمح له بالتنفيذ، مع تبرير يجعله مقبولًا في نظره. ولهذا فإن إغلاق باب واحد من الثلاثة يقلل الاحتمال أكثر من تشديد الرقابة على الكل بشكل متساوٍ."},
+    {"type": "table", "title": "العناصر ومؤشراتها", "head": ["العنصر", "أمثلة", "مؤشر يمكن ملاحظته"], "rows": [["الضغط", "أهداف غير واقعية، ديون شخصية، خطر فقد الوظيفة", "تجاوزات متكررة، رفض إجازات، توتر مالي معلن"], ["الفرصة", "ضعف فصل المهام، سيطرة على الموردين والنقد", "شخص واحد يعتمد ويصرف ويسجل"], ["التبرير", "«الشركة تدين لي»، «الجميع يفعلها»", "تذمر من الظلم، مقارنات بالزملاء"]]},
+    {"type": "h", "t": "مؤشرات خطر (Red Flags) عمليًا"},
+    {"type": "ul", "items": ["مورد جديد يُصرف له بمبالغ كبيرة بلا تاريخ سابق.", "نمط فواتير متقارب المبالغ لتجنب حد الاعتماد.", "تعديلات متكررة على بيانات أساسية (حسابات بنكية للموردين).", "موظف لا يأخذ إجازة ويعمل خارج الدوام على ملفات حساسة.", "مطابقات بنكية لا تُراجع من شخص مستقل."]},
+    {"type": "calc", "title": "تحليل مؤشرات بالأرقام", "lines": [["عدد الموردين الجدد في السنة", "١٢٠"], ["موردون جدد حصلوا على أكثر من ٢٠٪ من مشترياتهم في أول ٣ أشهر", "٩"], ["نسبتهم", "٧٫٥٪"], ["فواتير بمبالغ قريبة من حد الاعتماد (٩٫٥–١٠ آلاف)", "٣٤"], ["توزيع غير طبيعي", "مؤشر يستحق فحصًا"]]},
+    {"type": "note", "t": "المؤشر ليس دليلًا. هو سؤال يجب أن يُجاب. ومن يعامل المؤشر كحكم يُظلم، ومن يتجاهله يحمي الغش."}
+   ],
+   "en": [
+    {"type": "p", "t": "Fraud does not happen for one reason. It happens when pressure on a person meets an opportunity that allows execution and a rationalisation that makes it acceptable to them. Closing one of the three reduces the likelihood more than tightening controls equally on all."},
+    {"type": "table", "title": "The elements and their indicators", "head": ["Element", "Examples", "An observable indicator"], "rows": [["Pressure", "Unrealistic targets, personal debt, fear of losing the job", "Frequent overrides, refusing leave, visible financial stress"], ["Opportunity", "Weak segregation, control of both suppliers and cash", "One person approves, pays and records"], ["Rationalisation", "\"The company owes me\", \"everyone does it\"", "Complaints of unfairness, comparisons with colleagues"]]},
+    {"type": "h", "t": "Red flags in practice"},
+    {"type": "ul", "items": ["A new supplier receiving large amounts with no prior history.", "A pattern of invoices just under an approval threshold.", "Frequent changes to master data such as supplier bank accounts.", "An employee who never takes leave and works on sensitive files outside hours.", "Bank reconciliations not reviewed by an independent person."]},
+    {"type": "calc", "title": "Analysing indicators in numbers", "lines": [["New suppliers in the year", "120"], ["New suppliers receiving more than 20% of their purchases in the first three months", "9"], ["Their share", "7.5%"], ["Invoices just under the approval threshold (9.5-10 thousand)", "34"], ["An abnormal distribution", "An indicator deserving examination"]]},
+    {"type": "note", "t": "An indicator is not evidence; it is a question that must be answered. Treating it as a verdict is unfair, and ignoring it protects the fraud."}
+   ]
+  },
+  {
+   "h_ar": "أنماط الغش وكيف تُكشف",
+   "h_en": "Fraud patterns and how they are detected",
+   "ar": [
+    {"type": "table", "title": "أنماط شائعة ومسار الكشف", "head": ["النمط", "المظهر", "إجراء الكشف"], "rows": [["تضخيم مصروفات", "فواتير مبالغ فيها من مورد مرتبط", "مقارنة الأسعار، فحص ملكية المورد"], ["مورد وهمي", "عنوان مشترك أو حساب بنكي مكرر", "مطابقة بيانات الموردين مع ملفات الموظفين"], ["اختلاس تحصيلات", "مدينون يُسددون بلا إيداع", "مطابقة التحصيل بالإيداع، فحص الإلغاءات"], ["تلاعب رواتب", "موظف وهمي أو ساعات زائدة", "مطابقة كشف الرواتب بالموارد البشرية"], ["تلاعب مخزون", "فروق جرد متكررة", "جرد مفاجئ ومطابقة الحركة"]]},
+    {"type": "calc", "title": "كشف مورد وهمي بالأرقام", "lines": [["عدد الموردين", "٤٥٠"], ["موردون بعنوان مطابق لعنوان موظف", "٢"], ["حجم مدفوعاتهم السنوية", "١٨٠٬٠٠٠"], ["نسبة من إجمالي المشتريات", "١٫٥٪"], ["الإجراء", "فحص كامل لملفَي المورد والقرارات المرتبطة"]]},
+    {"type": "h", "t": "قواعد التحقيق"},
+    {"type": "ul", "items": ["لا تُواجه المشتبه به بمعلومة قبل تأمين الأدلة، لأن الأدلة تُتلف بسهولة.", "الأدلة الرقمية تُحفظ بنسخة موثقة قبل أي فحص.", "السرية أثناء التحقيق ليست تشكيكًا في الجميع بل حماية للنتيجة.", "التحقيق يُدار بالتوثيق لا بالانطباع."]},
+    {"type": "note", "t": "قاعدة الكشف: الغش يظهر في التفاصيل المتسقة لا في الرقم الكبير. مبلغ صغير يتكرر بنمط ثابت أسهل اكتشافًا من مبلغ كبير يحدث مرة."}
+   ],
+   "en": [
+    {"type": "table", "title": "Common patterns and the detection path", "head": ["Pattern", "Appearance", "Detection procedure"], "rows": [["Inflated expenses", "Overpriced invoices from a related supplier", "Price comparison, check supplier ownership"], ["A fictitious supplier", "A shared address or a duplicate bank account", "Match supplier data against employee files"], ["Skimming collections", "Customers pay without a deposit", "Match collection to deposit, review cancellations"], ["Payroll manipulation", "A ghost employee or inflated hours", "Match payroll to human resources records"], ["Inventory manipulation", "Recurring count differences", "Surprise counts and movement reconciliation"]]},
+    {"type": "calc", "title": "Detecting a fictitious supplier in numbers", "lines": [["Number of suppliers", "450"], ["Suppliers with an address matching an employee's", "2"], ["Their annual payments", "180,000"], ["Share of total purchases", "1.5%"], ["The action", "A full review of both supplier files and the related approvals"]]},
+    {"type": "h", "t": "Investigation rules"},
+    {"type": "ul", "items": ["Do not confront a suspect with information before securing the evidence, because evidence is easily destroyed.", "Digital evidence is preserved in a documented copy before any examination.", "Confidentiality during an investigation is protection of the outcome rather than suspicion of everyone.", "An investigation is run on documentation, not on impression."]},
+    {"type": "note", "t": "The detection rule: fraud shows up in consistent detail rather than in the big figure. A small amount repeating in a fixed pattern is easier to detect than a large amount occurring once."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "تحليل مؤشرات", "lines": [["نسبة مجموعة إلى الإجمالي = قيمة المجموعة ÷ الإجمالي", "تحليل"], ["تكرار النمط = عدد الحالات في الفئة ÷ إجمالي الحالات", "كشف"], ["قيمة التعرض = مجموع المبالغ في الفئة المشتبه فيها", "تقدير"], ["حد الجوهرية للتحقيق = التعرض × احتمالية الإثبات", "قرار"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["الغش يحتاج ضغطًا وفرصة وتبريرًا", "إطار"], ["المؤشر سؤال لا دليل", "قاعدة"], ["الأدلة تُؤمَّن قبل المواجهة", "قاعدة"], ["التحقيق يُوثق خطوة بخطوة", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: ضغط، فرصة، تبرير. ومن يعالج الفرصة وحدها يخفض الغش لكنه لا يمنعه، لأن الضغط يبحث عن فرصة جديدة."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Analysing indicators", "lines": [["Group share of total = group value / total", "Analysis"], ["Pattern frequency = cases in the band / total cases", "Detection"], ["Exposure value = sum of amounts in the suspect band", "Estimate"], ["Investigation threshold = exposure x likelihood of proof", "Decision"]]},
+    {"type": "calc", "title": "Rules", "lines": [["Fraud requires pressure, opportunity and rationalisation", "Framework"], ["An indicator is a question, not evidence", "Rule"], ["Evidence is secured before any confrontation", "Rule"], ["An investigation is documented step by step", "Rule"]]},
+    {"type": "note", "t": "Three words: pressure, opportunity, rationalisation. Addressing opportunity alone reduces fraud but does not stop it, because pressure looks for the next opportunity."}
+   ]
+  }
+ ]
+}
