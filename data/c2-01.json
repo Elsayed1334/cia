@@ -4,32 +4,44 @@
  "crumb_en": "Part 2 · Section A · Topic 1",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "صياغة الهدف والنطاق",
+   "Framing the objective and scope"
+  ],
+  [
+   "معايير التقييم: من أين تأتي",
+   "Assessment criteria: where they come from"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -638,6 +650,482 @@
       "A change needs an effect estimate and a decision.",
       "Documentation protects both the engagement and the auditor."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "صياغة الهدف والنطاق",
+   "h_en": "Framing the objective and scope",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المهمة التي تبدأ بجملة عامة تنتهي بتقرير عام. والهدف الجيد يجيب على ثلاثة أسئلة: ماذا نقيّم؟ مقابل أي معيار؟ وفي أي فترة؟ والنطاق يحدد ما يدخل وما يخرج، لأن ما لا يُستثنى صريحًا يُطالب به لاحقًا."
+    },
+    {
+     "type": "table",
+     "title": "مكونات ورقة التكليف",
+     "head": [
+      "المكوّن",
+      "السؤال",
+      "مثال صياغة"
+     ],
+     "rows": [
+      [
+       "الهدف",
+       "ماذا نقيّم؟",
+       "تقييم فعالية الرقابة على المخزون"
+      ],
+      [
+       "النطاق",
+       "أين ومتى؟",
+       "المستودع الرئيسي، السنة المنتهية"
+      ],
+      [
+       "المعايير",
+       "مقابل ماذا؟",
+       "سياسة المخزون وإطار رقابة معترف به"
+      ],
+      [
+       "المخرجات",
+       "ماذا يُسلَّم؟",
+       "تقرير بنتائج وتوصيات"
+      ],
+      [
+       "القيود",
+       "ما لا يدخل؟",
+       "المستودعات الإقليمية مستثناة"
+      ],
+      [
+       "المسؤوليات",
+       "من يفعل ماذا؟",
+       "الفريق والإشراف والمراجعة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "أخطاء الصياغة الشائعة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هدف بلا معيار: «تقييم كفاءة المشتريات» لا يمكن قياسه بلا معيار محدد.",
+      "نطاق بلا حدود زمنية: يفتح الباب لجدال لاحق على الفترة.",
+      "هدف يخلط بين التأكيد والاستشارة: «تحسين عملية الصرف» ليس هدف تأكيد.",
+      "إغفال القيود: ثم يُطالب المراجع بما لم يدخل نطاقه."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تقدير حجم العمل من النطاق",
+     "lines": [
+      [
+       "عدد الفروع في النطاق",
+       "٤"
+      ],
+      [
+       "عدد العمليات السنوية",
+       "٤٨٬٠٠٠"
+      ],
+      [
+       "نسبة التغطية المستهدفة",
+       "١٠٪"
+      ],
+      [
+       "حجم الاختبار",
+       "٤٬٨٠٠ عملية"
+      ],
+      [
+       "متوسط زمن الاختبار للعملية",
+       "٤ دقائق"
+      ],
+      [
+       "الساعات المطلوبة للاختبار",
+       "٣٢٠ ساعة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الصياغة: إن لم تستطع كتابة معيار التقييم بجانب الهدف، فالهدف لم يُصغ بعد، وأي عمل سيُبنى عليه سيكون انطباعًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An engagement that opens with a general sentence ends with a general report. A sound objective answers three questions: what is assessed, against which criterion, and over what period. Scope defines what is in and what is out, because whatever is not explicitly excluded will be demanded later."
+    },
+    {
+     "type": "table",
+     "title": "Elements of the engagement letter",
+     "head": [
+      "Element",
+      "The question",
+      "Example wording"
+     ],
+     "rows": [
+      [
+       "Objective",
+       "What is assessed?",
+       "Assess the effectiveness of inventory control"
+      ],
+      [
+       "Scope",
+       "Where and when?",
+       "The main warehouse, the year ended"
+      ],
+      [
+       "Criteria",
+       "Against what?",
+       "The inventory policy and a recognised control framework"
+      ],
+      [
+       "Outputs",
+       "What is delivered?",
+       "A report with findings and recommendations"
+      ],
+      [
+       "Limitations",
+       "What is excluded?",
+       "Regional warehouses are excluded"
+      ],
+      [
+       "Responsibilities",
+       "Who does what?",
+       "The team, supervision and review"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Common framing errors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An objective without a criterion: \"assess the efficiency of purchasing\" cannot be measured without a stated criterion.",
+      "A scope without time limits, which opens a later argument about the period.",
+      "An objective mixing assurance and consulting: \"improve the payment process\" is not an assurance objective.",
+      "Omitting limitations, then being held to what was never in scope."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Sizing the work from the scope",
+     "lines": [
+      [
+       "Branches in scope",
+       "4"
+      ],
+      [
+       "Annual transactions",
+       "48,000"
+      ],
+      [
+       "Target coverage",
+       "10%"
+      ],
+      [
+       "Test size",
+       "4,800 transactions"
+      ],
+      [
+       "Average test time per transaction",
+       "4 minutes"
+      ],
+      [
+       "Hours required for testing",
+       "320 hours"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The framing rule: if you cannot write the assessment criterion beside the objective, the objective is not yet framed and whatever work follows will be impression."
+    }
+   ]
+  },
+  {
+   "h_ar": "معايير التقييم: من أين تأتي",
+   "h_en": "Assessment criteria: where they come from",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار هو ما يُقاس عليه الأداء، وبدونه لا يوجد حكم. وقد يكون سياسة داخلية، أو نظامًا خارجيًا، أو تعاقدًا، أو إطارًا مهنيًا معترفًا. والمعيار غير الملائم يُنتج ملاحظة صحيحة قانونيًا وخاطئة مهنيًا."
+    },
+    {
+     "type": "table",
+     "title": "مصادر المعايير",
+     "head": [
+      "المصدر",
+      "مثال",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "سياسة داخلية",
+       "سياسة الاعتماد والصرف",
+       "الأقوى لأن المنشأة ألزمت به نفسها"
+      ],
+      [
+       "نظام خارجي",
+       "قواعد حماية البيانات أو الضرائب",
+       "إلزامي وله عقوبة"
+      ],
+      [
+       "تعاقد",
+       "شروط عقد مع عميل أو مورد",
+       "يُقرأ بنصه لا بفهم عام"
+      ],
+      [
+       "إطار مهني",
+       "أطر الرقابة الداخلية المعترف بها",
+       "يُستخدم كمرجع للتقييم"
+      ],
+      [
+       "أفضل ممارسة",
+       "معيار قطاعي غير ملزم",
+       "يُذكر كتوصية لا كمخالفة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "قوة المعيار وضعفه"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المعيار الواضح يقبل قياسًا واحدًا لا يقبل جدالًا.",
+      "المعيار الغامض («الرقابة الكافية») يحتاج تفصيلًا في ورقة العمل قبل الاستخدام.",
+      "عدم وجود معيار لا يمنع الملاحظة، لكنه يمنع وصفها بمخالفة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختبار معيار داخلي",
+     "lines": [
+      [
+       "نص السياسة: اعتماد كتابي قبل الصرف",
+       "المعيار"
+      ],
+      [
+       "الحالات المختبرة",
+       "٨٠"
+      ],
+      [
+       "حالات بلا اعتماد كتابي",
+       "٦"
+      ],
+      [
+       "نسبة المخالفة",
+       "٧٫٥٪"
+      ],
+      [
+       "المعيار واضح",
+       "الحكم قابل للقياس"
+      ],
+      [
+       "النتيجة",
+       "مخالفة موثقة لسياسة داخلية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة المعيار: لا تصف شيئًا بمخالفة إلا إذا استطعت أن تقتبس نص المعيار. الملاحظة التي لا معيار لها تُقدَّم كمقترح تحسين لا كمخالفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The criterion is what performance is measured against, and without it there is no judgement. It may be an internal policy, an external rule, a contract or a recognised professional framework. An unsuitable criterion produces a finding that is legally correct and professionally wrong."
+    },
+    {
+     "type": "table",
+     "title": "Sources of criteria",
+     "head": [
+      "Source",
+      "Example",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Internal policy",
+       "The approval and payment policy",
+       "The strongest, because the entity bound itself"
+      ],
+      [
+       "External rule",
+       "Data protection or tax rules",
+       "Mandatory and carries penalties"
+      ],
+      [
+       "Contract",
+       "Terms agreed with a customer or supplier",
+       "Read as written, not as generally understood"
+      ],
+      [
+       "Professional framework",
+       "Recognised internal control frameworks",
+       "Used as the reference for assessment"
+      ],
+      [
+       "Best practice",
+       "A non-binding sector standard",
+       "Cited as a recommendation, not a breach"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Strong and weak criteria"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A clear criterion admits one measurement and no argument.",
+      "A vague criterion such as \"adequate control\" needs to be broken down in the working paper before use.",
+      "The absence of a criterion does not stop a finding, but it stops describing it as a breach."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Testing an internal criterion",
+     "lines": [
+      [
+       "Policy wording: written approval before payment",
+       "The criterion"
+      ],
+      [
+       "Cases tested",
+       "80"
+      ],
+      [
+       "Cases without written approval",
+       "6"
+      ],
+      [
+       "Breach rate",
+       "7.5%"
+      ],
+      [
+       "The criterion is clear",
+       "The judgement is measurable"
+      ],
+      [
+       "Outcome",
+       "A documented breach of an internal policy"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The criterion rule: do not call anything a breach unless you can quote the criterion. A finding with no criterion is presented as an improvement suggestion, not as a breach."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حجم العمل",
+     "lines": [
+      [
+       "حجم الاختبار = عدد العمليات × نسبة التغطية",
+       "تقدير"
+      ],
+      [
+       "الساعات = حجم الاختبار × زمن الوحدة",
+       "تقدير"
+      ],
+      [
+       "نسبة المخالفة = الحالات المخالفة ÷ الحالات المختبرة",
+       "قياس"
+      ],
+      [
+       "التغطية الفعلية = الحالات المختبرة ÷ إجمالي المجتمع",
+       "تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد المهمة",
+     "lines": [
+      [
+       "كل هدف له معيار مكتوب",
+       "قاعدة"
+      ],
+      [
+       "كل نطاق له حدود زمنية ومكانية",
+       "قاعدة"
+      ],
+      [
+       "ما يُستثنى يُذكر صريحًا",
+       "قاعدة"
+      ],
+      [
+       "الملاحظة بلا معيار تُقدَّم كتوصية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: هدف، معيار، نطاق. الهدف يحدد السؤال، والمعيار يحدد الحكم، والنطاق يحدد أين نبحث."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Sizing the work",
+     "lines": [
+      [
+       "Test size = transactions x coverage",
+       "Estimate"
+      ],
+      [
+       "Hours = test size x unit time",
+       "Estimate"
+      ],
+      [
+       "Breach rate = exceptions / cases tested",
+       "Measurement"
+      ],
+      [
+       "Actual coverage = cases tested / population",
+       "Verification"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Engagement rules",
+     "lines": [
+      [
+       "Every objective has a written criterion",
+       "Rule"
+      ],
+      [
+       "Every scope has time and place limits",
+       "Rule"
+      ],
+      [
+       "Anything excluded is stated explicitly",
+       "Rule"
+      ],
+      [
+       "A finding with no criterion is presented as a recommendation",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: objective, criterion, scope. The objective sets the question, the criterion sets the judgement, and the scope sets where to look."
     }
    ]
   },
