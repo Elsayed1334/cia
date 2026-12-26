@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "تقييم مخاطر النشاط: من الفهم إلى الترتيب",
+   "h_en": "Assessing activity risk: from understanding to ranking",
+   "ar": [
+    {"type": "p", "t": "تقييم مخاطر النشاط ليس نسخًا لقائمة مخاطر الشركة، بل تقييم خاص بما قد يمنع هذا النشاط من تحقيق أهدافه. النشاط يُفهم أولًا: ما مدخلاته، ما مخرجاته، من يعمل فيه، ما الأنظمة التي يعتمد عليها، وأين يمكن أن ينحرف."},
+    {"type": "table", "title": "أبعاد الفهم قبل التقييم", "head": ["البعد", "أسئلة", "أثرها على المخاطر"], "rows": [["الأهداف", "ما الذي ينجح النشاط بتحقيقه؟", "تحدد ما يُقاس عليه"], ["العمليات", "ما خطوات العمل ومن يعتمدها؟", "تكشف نقاط التجاوز"], ["الأنظمة", "أي نظام يحمل البيانات؟", "مخاطر سلامة البيانات"], ["الأفراد", "من يعمل ومن يراجع؟", "فصل المهام والكفاءة"], ["الأطراف الخارجية", "موردون وعملاء وجهات رقابية", "مخاطر امتثال وتعارض"]]},
+    {"type": "h", "t": "ترتيب المخاطر"},
+    {"type": "ul", "items": ["الاحتمال: ما مدى تكرار الحدث المحتمل؟", "الأثر: مالي، تشغيلي، قانوني، سمعة.", "سرعة الاكتشاف: هل نعرف بسرعة أم بعد شهور؟", "قابلية التعويض: هل يمكن استرداد الخسارة؟"]},
+    {"type": "calc", "title": "مصفوفة ثلاثة مخاطر", "lines": [["مخاطرة أ: احتمال ٤ × أثر ٤ × بطء اكتشاف ٣", "٤٨"], ["مخاطرة ب: احتمال ٥ × أثر ٢ × بطء اكتشاف ٢", "٢٠"], ["مخاطرة ج: احتمال ٢ × أثر ٥ × بطء اكتشاف ٤", "٤٠"], ["الترتيب", "أ ثم ج ثم ب"], ["ملاحظة", "الاحتمال وحده لا يرتب: الأثر وسرعة الاكتشاف يغيّران الترتيب"]]},
+    {"type": "note", "t": "قاعدة الترتيب: الخطر الذي لا يُكتشف إلا متأخرًا يستحق أولوية أعلى من خطر متكرر يُكتشف سريعًا. السرعة في الكشف ليست تفصيلًا، بل جزء من الخطر."}
+   ],
+   "en": [
+    {"type": "p", "t": "Assessing activity risk is not copying the company risk register but judging what could stop this activity from meeting its objectives. The activity is understood first: its inputs, outputs, people, the systems it relies on, and where it can deviate."},
+    {"type": "table", "title": "Dimensions of understanding before assessment", "head": ["Dimension", "Questions", "Effect on risk"], "rows": [["Objectives", "What does success look like here?", "Sets what is measured"], ["Processes", "What are the steps and who approves?", "Reveals override points"], ["Systems", "Which system holds the data?", "Data integrity risk"], ["People", "Who operates and who reviews?", "Segregation and competence"], ["External parties", "Suppliers, customers, regulators", "Compliance and conflict risk"]]},
+    {"type": "h", "t": "Ranking risks"},
+    {"type": "ul", "items": ["Likelihood: how often might the event occur?", "Impact: financial, operational, legal, reputational.", "Speed of detection: would we know quickly or months later?", "Recoverability: can the loss be recovered?"]},
+    {"type": "calc", "title": "A matrix of three risks", "lines": [["Risk A: likelihood 4 x impact 4 x slow detection 3", "48"], ["Risk B: likelihood 5 x impact 2 x slow detection 2", "20"], ["Risk C: likelihood 2 x impact 5 x slow detection 4", "40"], ["Ranking", "A, then C, then B"], ["Note", "Likelihood alone does not rank: impact and detection speed change the order"]]},
+    {"type": "note", "t": "The ranking rule: a risk only discovered late deserves higher priority than a frequent one caught quickly. Detection speed is not a detail but part of the risk."}
+   ]
+  },
+  {
+   "h_ar": "ربط التقييم بالإجراء",
+   "h_en": "Linking assessment to procedure",
+   "ar": [
+    {"type": "p", "t": "التقييم الذي لا ينتهي بإجراء محدد هو عمل ناقص. لكل مخاطرة مرتفعة يجب أن يُكتب: ما الإجراء؟ ما حجم العينة؟ ما الدليل المطلوب؟ ومن ينفذه؟"},
+    {"type": "table", "title": "مخاطرة مقابل إجراء", "head": ["المخاطرة", "الإجراء", "الدليل"], "rows": [["تجاوز الاعتماد", "فحص عينة أوامر صرف", "توقيع معتمد وتاريخ"], ["موردون غير معتمدين", "مطابقة قائمة الموردين بالاعتماد", "قائمة معتمدة موقعة"], ["تعديل بيانات أساسية", "فحص سجل التعديلات", "تقرير نظام موثق"], ["عدم مطابقة بنكية", "إعادة أداء المطابقة", "كشف بنكي أصلي"], ["تراكم مخزون بطيء", "تحليل أعمار المخزون", "تقرير أعمار معتمد"]]},
+    {"type": "calc", "title": "من الخطر إلى حجم الاختبار", "lines": [["عدد العمليات", "٤٨٬٠٠٠"], ["خطر مرتفع ← تغطية ١٥٪", "٧٬٢٠٠ عملية"], ["خطر متوسط ← تغطية ٧٪", "٣٬٣٦٠ عملية"], ["خطر منخفض ← تغطية ٣٪", "١٬٤٤٠ عملية"], ["الساعات = الحالات × ٤ دقائق ÷ ٦٠", "٤٨٠ / ٢٢٤ / ٩٦ ساعة"]]},
+    {"type": "h", "t": "أخطاء الربط"},
+    {"type": "ul", "items": ["إجراء واحد لكل المخاطر بلا تمييز.", "تغطية عالية لمخاطرة منخفضة لأنها سهلة الاختبار.", "إجراء لا ينتج دليلًا موثقًا، فلا يمكن الاعتماد عليه لاحقًا.", "إغفال أثر الأنظمة: فحص المستندات دون فحص سجل النظام."]},
+    {"type": "note", "t": "قاعدة الربط: إذا لم تستطع كتابة الدليل المتوقع من الإجراء، فالإجراء غير مصمم بعد. الدليل هو ما يثبت أن العمل حدث."}
+   ],
+   "en": [
+    {"type": "p", "t": "An assessment that does not end in a specific procedure is incomplete work. For every elevated risk the file states the procedure, the sample size, the evidence required and who performs it."},
+    {"type": "table", "title": "Risk against procedure", "head": ["Risk", "Procedure", "Evidence"], "rows": [["Approval override", "Test a sample of payment vouchers", "An authorised signature and date"], ["Unapproved suppliers", "Match the supplier list to approvals", "A signed approved list"], ["Master data changes", "Review the change log", "A documented system report"], ["Missing reconciliation", "Re-perform the reconciliation", "The original bank statement"], ["Slow-moving inventory", "Analyse inventory ageing", "An approved ageing report"]]},
+    {"type": "calc", "title": "From risk to test size", "lines": [["Transactions", "48,000"], ["High risk: 15% coverage", "7,200 transactions"], ["Medium risk: 7% coverage", "3,360 transactions"], ["Low risk: 3% coverage", "1,440 transactions"], ["Hours = cases x 4 minutes / 60", "480 / 224 / 96 hours"]]},
+    {"type": "h", "t": "Linking errors"},
+    {"type": "ul", "items": ["One procedure for all risks with no differentiation.", "High coverage on a low risk because it is easy to test.", "A procedure that produces no documented evidence and so cannot be relied on later.", "Ignoring the systems dimension: examining documents without examining the system log."]},
+    {"type": "note", "t": "The linking rule: if you cannot write the evidence a procedure should produce, the procedure is not designed yet. Evidence is what proves the work happened."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "ترتيب المخاطر", "lines": [["درجة الخطر = الاحتمال × الأثر", "الأساس"], ["الدرجة المعدلة = الاحتمال × الأثر × معامل سرعة الاكتشاف", "ترتيب أدق"], ["حجم الاختبار = عدد العمليات × نسبة التغطية", "تخطيط"], ["الساعات = حجم الاختبار × زمن الوحدة", "موارد"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["لكل مخاطرة مرتفعة إجراء مكتوب ودليل متوقع", "قاعدة"], ["التغطية تتبع الخطر لا سهولة الاختبار", "قاعدة"], ["الأنظمة تُفحص بسجلاتها لا بمستنداتها فقط", "قاعدة"], ["بطء الاكتشاف يرفع درجة الخطر", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: فهم، ترتيب، إجراء. الفهم يكشف المخاطر، والترتيب يوزع الموارد، والإجراء ينتج الدليل."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Ranking risks", "lines": [["Risk score = likelihood x impact", "The base"], ["Adjusted score = likelihood x impact x detection-speed factor", "Sharper ranking"], ["Test size = transactions x coverage", "Planning"], ["Hours = test size x unit time", "Resources"]]},
+    {"type": "calc", "title": "Rules", "lines": [["Every elevated risk has a written procedure and expected evidence", "Rule"], ["Coverage follows risk, not ease of testing", "Rule"], ["Systems are tested through their logs, not documents alone", "Rule"], ["Slow detection raises the risk score", "Rule"]]},
+    {"type": "note", "t": "Three words: understanding, ranking, procedure. Understanding reveals risks, ranking allocates resources, and procedure produces evidence."}
+   ]
+  }
+ ]
+}
