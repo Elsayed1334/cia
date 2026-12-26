@@ -1,0 +1,62 @@
+{
+ "sections": [
+  {
+   "h_ar": "التأكيد والاستشارة: الفرق العملي",
+   "h_en": "Assurance and consulting: the practical difference",
+   "ar": [
+    {"type": "p", "t": "الفرق بين خدمة التأكيد والخدمة الاستشارية ليس في اسم التكليف، بل في ثلاثة أشياء: من يقرر النتيجة؟ من يتحمل المخاطرة؟ وهل يوجد معيار مستقل يُقاس عليه؟ التأكيد يقيّم حالة قائمة مقابل معيار، والاستشارة تساعد على تغيير الحالة."},
+    {"type": "table", "title": "مقارنة عملية", "head": ["الوجه", "خدمة تأكيد", "خدمة استشارية"], "rows": [["السؤال", "هل الوضع مطابق للمعيار؟", "كيف نصل إلى وضع أفضل؟"], ["من يقرر", "المراجع الداخلي يبدي حكمًا", "العميل يقرر والمراجع يساعد"], ["المعيار", "إطار معترف به يقاس عليه", "لا معيار حكمي بنفس الشكل"], ["المخاطرة", "تقع على المراجع في سلامة حكمه", "تقع على العميل في القرار"], ["المخرجات", "تقرير تأكيد ودرجة مطابقة", "خيارات وتوصيات وتحليل"], ["الاستقلال", "لا يقيس ما صممه", "يجوز أن يساعد في التصميم مع ضوابط"]]},
+    {"type": "h", "t": "قواعد الفصل في الممارسة"},
+    {"type": "ul", "items": ["لا يُصمّم المراجع نظامًا ثم يشهد بأنه مطابق، لأن ذلك مراجعة للنفس.", "الاستشارة مسموحة إذا لم تتحول إلى تنفيذ تشغيلي، ولم تُنشئ حكمًا لاحقًا على عمل المراجع نفسه.", "يُفصح في التقرير عن طبيعة الخدمة، لأن الخلط بين الاثنين يُضلل القارئ.", "التكليف الاستشاري لا يُعفي من الالتزام بالمعايير المهنية والأخلاقية."]},
+    {"type": "p", "t": "والتطبيق على الحالة الواقعية: مدير يطلب من المراجع الداخلي «أن يكتب سياسة الشراء». كتابة السياسة استشارة، لكن مراجعتها لاحقًا وإصدار تأكيد عليها ستكون مراجعة لنفس العمل. الحل الصحيح: مساعدة في الإطار العام ثم انسحاب من تقييم النتيجة، أو إحالة التقييم لاحقًا إلى جهة أخرى."},
+    {"type": "note", "t": "سؤالان يفصلان أي تكليف: هل سأصدر حكمًا على عمل قمت به؟ وهل يوجد معيار خارجي أُقاس عليه؟ إن كانت الإجابة على الأول نعم، فالتكليف لا يصلح."}
+   ],
+   "en": [
+    {"type": "p", "t": "The difference between an assurance engagement and a consulting one is not the title but three things: who decides the outcome, who carries the risk, and whether an independent criterion exists. Assurance assesses an existing condition against a criterion, while consulting helps change the condition."},
+    {"type": "table", "title": "A practical comparison", "head": ["Dimension", "Assurance", "Consulting"], "rows": [["The question", "Does the condition meet the criterion?", "How do we reach a better condition?"], ["Who decides", "Internal audit issues a judgement", "The client decides and audit assists"], ["The criterion", "A recognised framework to measure against", "No judgemental criterion in the same form"], ["The risk", "Rests with audit for the soundness of the judgement", "Rests with the client for the decision"], ["Output", "An assurance report and a degree of conformity", "Options, recommendations and analysis"], ["Independence", "Cannot measure what it designed", "May assist in design with safeguards"]]},
+    {"type": "h", "t": "Separation rules in practice"},
+    {"type": "ul", "items": ["Audit does not design a system and then attest that it conforms, because that is reviewing its own work.", "Consulting is permitted where it does not become operational execution and does not create a later judgement on audit's own work.", "The report states the nature of the service, because confusing the two misleads the reader.", "A consulting engagement does not remove the obligation to follow professional and ethical standards."]},
+    {"type": "p", "t": "Applied to a real case: a manager asks internal audit to \"write the purchasing policy\". Writing it is consulting, but reviewing it later and issuing assurance on it would be reviewing its own work. The sound route is to help with the general framework and then step back from assessing the result, or have that assessment performed later by someone else."},
+    {"type": "note", "t": "Two questions separate any engagement: will I issue a judgement on work I performed, and is there an external criterion to measure against? If the first answer is yes, the engagement does not fit."}
+   ]
+  },
+  {
+   "h_ar": "تكليف تأكيد خطوة بخطوة",
+   "h_en": "An assurance engagement step by step",
+   "ar": [
+    {"type": "p", "t": "تكليف التأكيد يُدار بمسار ثابت: تحديد الموضوع والمعيار، ثم الأهمية، ثم الأدلة، ثم الحكم. وأي قفز بين هذه الخطوات يجعل التقرير رأيًا بلا أساس."},
+    {"type": "calc", "title": "تحديد الموضوع والمعيار", "lines": [["الموضوع", "فعالية الرقابة على الصرف النقدي"], ["المعيار", "سياسة الصرف المعتمدة + إطار الرقابة الداخلي المعترف به"], ["نطاق الفترة", "السنة المنتهية"], ["المستوى المطلوب من التأكيد", "تأكيد معقول"], ["مخرجات متوقعة", "تقرير بدرجة مطابقة وملاحظات"]]},
+    {"type": "table", "title": "بناء الأدلة", "head": ["الإجراء", "ما يثبته", "حدوده"], "rows": [["فحص عينة أوامر صرف", "وجود الموافقات", "لا يثبت عدم وجود صرف خارج العينة"], ["إعادة أداء مطابقة بنكية", "دقة المطابقة", "لا يثبت سلامة الأرصدة نفسها"], ["استعلام من أمين الخزينة", "فهم الإجراء", "دليل ضعيف وحده"], ["تحليل شهري للمصروف", "كشف الشذوذ", "لا يثبت السبب"]]},
+    {"type": "calc", "title": "حساب حجم العينة والأثر", "lines": [["عدد أوامر الصرف في السنة", "٢٬٤٠٠"], ["حجم العينة المختارة", "٦٠"], ["عدد الحالات بلا موافقة", "٣"], ["نسبة الخطأ في العينة", "٥٪"], ["الخطأ المسقط = ٥٪ × ٢٬٤٠٠", "١٢٠ حالة"], ["حد القبول المتفق عليه", "٢٪"], ["النتيجة", "الرقابة غير فعّالة وتحتاج تصحيحًا"]]},
+    {"type": "h", "t": "صياغة الحكم"},
+    {"type": "ul", "items": ["الحكم يُبنى على المعيار لا على الانطباع: «غير مطابق لسياسة الصرف المعتمدة» أدق من «الرقابة ضعيفة».", "كل ملاحظة تُرفق بسببها وأثرها وتوصيتها، وإلا صارت شكوى.", "الملاحظة المتكررة تُصنّف كخطر مؤسسي لا كخطأ فردي."]},
+    {"type": "note", "t": "قاعدة التقرير: كل نتيجة يجب أن تُجيب على ثلاثة أسئلة: ما المعيار؟ ما الحالة الفعلية؟ ما الأثر؟ التقرير الذي يجيب على ثلاثة أسئلة لا يحتاج إلى جدال."}
+   ],
+   "en": [
+    {"type": "p", "t": "An assurance engagement follows a fixed path: subject matter and criterion, then materiality, then evidence, then judgement. Skipping a step turns the report into an opinion without a base."},
+    {"type": "calc", "title": "Defining the subject and the criterion", "lines": [["Subject", "Effectiveness of control over cash disbursement"], ["Criterion", "The approved disbursement policy plus a recognised internal control framework"], ["Period", "The year ended"], ["Level of assurance", "Reasonable assurance"], ["Expected output", "A report with a conformity rating and findings"]]},
+    {"type": "table", "title": "Building the evidence", "head": ["Procedure", "What it proves", "Its limits"], "rows": [["Inspect a sample of payment vouchers", "That approvals exist", "Does not prove absence of payments outside the sample"], ["Re-perform a bank reconciliation", "The accuracy of the reconciliation", "Does not prove the balances themselves"], ["Inquire of the cashier", "Understanding of the process", "Weak evidence on its own"], ["Monthly expense analysis", "Detects anomalies", "Does not prove the cause"]]},
+    {"type": "calc", "title": "Sample size and its effect", "lines": [["Payment vouchers in the year", "2,400"], ["Sample selected", "60"], ["Cases without approval", "3"], ["Error rate in the sample", "5%"], ["Projected error = 5% x 2,400", "120 cases"], ["Agreed tolerance", "2%"], ["Outcome", "The control is not effective and needs correction"]]},
+    {"type": "h", "t": "Forming the conclusion"},
+    {"type": "ul", "items": ["The conclusion rests on the criterion, not on impression: \"not compliant with the approved disbursement policy\" is more precise than \"controls are weak\".", "Each finding carries its cause, its effect and its recommendation, otherwise it becomes a complaint.", "A recurring finding is classified as an institutional risk rather than an individual error."]},
+    {"type": "note", "t": "The reporting rule: every conclusion answers three questions: what is the criterion, what is the actual condition, and what is the effect? A report that answers all three needs no argument."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "حجم العينة وتقييم الخطأ", "lines": [["نسبة الخطأ في العينة = الحالات المخالفة ÷ حجم العينة", "قياس"], ["الخطأ المسقط = نسبة الخطأ × المجتمع", "تقدير"], ["مقارنة الخطأ المسقط بحد القبول", "قرار"], ["الحد الأعلى للخطأ (تقدير متحفظ) = نسبة الخطأ + هامش", "تحفظ"]]},
+    {"type": "calc", "title": "معايير التكليف", "lines": [["تأكيد معقول = أدلة كافية في ظل مخاطر مقبولة", "مستوى"], ["تأكيد محدود = إجراءات أقل ونتيجة أضعف", "مستوى"], ["غياب معيار مستقل = لا تكليف تأكيد", "قاعدة"], ["المعيار يجب أن يكون ملائمًا وموثوقًا ومتاحًا", "شروط"]]},
+    {"type": "calc", "title": "قواعد الاستقلال", "lines": [["لا مراجعة لعمل صممه المراجع", "قاعدة"], ["لا تنفيذ تشغيلي داخل النشاط المراجَع", "قاعدة"], ["الإفصاح عن طبيعة الخدمة في التقرير", "قاعدة"], ["مراجعة التكليف قبل قبوله لاختبار التعارض", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات تفصل الباب: موضوع، معيار، دليل. بلا موضوع محدد لا يوجد تكليف، وبلا معيار لا يوجد حكم، وبلا دليل لا يوجد تأكيد."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Sample size and error evaluation", "lines": [["Error rate in the sample = exceptions / sample size", "Measurement"], ["Projected error = error rate x population", "Estimate"], ["Compare the projected error with tolerance", "Decision"], ["Upper limit (conservative) = error rate + margin", "Prudence"]]},
+    {"type": "calc", "title": "Engagement criteria", "lines": [["Reasonable assurance = sufficient evidence under acceptable risk", "Level"], ["Limited assurance = fewer procedures and a weaker conclusion", "Level"], ["No independent criterion means no assurance engagement", "Rule"], ["The criterion must be suitable, reliable and available", "Conditions"]]},
+    {"type": "calc", "title": "Independence rules", "lines": [["No review of work the auditor designed", "Rule"], ["No operational execution inside the audited activity", "Rule"], ["Disclose the nature of the service in the report", "Rule"], ["Assess the engagement for conflict before accepting it", "Rule"]]},
+    {"type": "note", "t": "Three words separate this area: subject, criterion, evidence. Without a defined subject there is no engagement, without a criterion no judgement, and without evidence no assurance."}
+   ]
+  }
+ ]
+}
