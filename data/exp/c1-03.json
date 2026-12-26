@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "الاستقلالية والموضوعية: الفرق الذي يُسأل عنه دائمًا",
+   "h_en": "Independence and objectivity: the distinction that is always tested",
+   "ar": [
+    {"type": "p", "t": "الاستقلالية صفة في التنظيم: أين تقع المراجعة الداخلية في الهيكل، وإلى من ترفع تقريرها، ومن يعيّن رئيسها. والموضوعية صفة في الحكم: هل الحكم مبني على الدليل أم على رغبة؟ الأولى تُقاس بالهيكل، والثانية تُختبر بالسلوك."},
+    {"type": "table", "title": "أين يظهر كل منهما", "head": ["المظهر", "استقلالية", "موضوعية"], "rows": [["خط الإبلاغ الوظيفي", "إلى لجنة المراجعة", "لا علاقة مباشرة"], ["التعيين والعزل", "بقرار من أعلى سلطة", "لا علاقة مباشرة"], ["قبول هدية من مورد", "لا تغيّر الهيكل", "تُفسد الحكم"], ["مراجعة عمل صممه المراجع", "خلل في الاستقلال", "خلل في الموضوعية أيضًا"], ["تقييم أداء الرئيس", "يحدده الهيكل", "قد يؤثر في الحكم إن ارتبط بالنتائج"]]},
+    {"type": "h", "t": "أخطر ثلاث حالات"},
+    {"type": "ul", "items": ["أن يُرفع التقرير إلى المدير المالي مع تقرير إداري إلى الرئيس التنفيذي: التبعية تُضعف القدرة على طرح ملاحظة.", "أن يُكلَّف المراجع بإعداد السياسة ثم بتقييم الالتزام بها.", "أن تُربط مكافأة المراجع بعدد الملاحظات أو بانخفاضها، فيتحول الحكم إلى هدف إداري."]},
+    {"type": "p", "t": "الموضوعية لا تعني البرود: تعني أن الحكم لا يتغير بتغير الشخص الذي يستلمه. ولهذا فإن أهم اختبار عملي هو: هل كان الحكم سيكون نفسه لو كان المسؤول عن الموضوع شخصًا آخر؟"},
+    {"type": "note", "t": "قاعدة عملية في الحوكمة: الاستقلال يُكتب في الميثاق، والموضوعية تُثبت في الأوراق. لا تقل «كنت موضوعيًا»، بل أظهر الدليل والمعيار الذي بُني عليه الحكم."}
+   ],
+   "en": [
+    {"type": "p", "t": "Independence is a feature of the structure: where internal audit sits, to whom it reports, and who appoints its head. Objectivity is a feature of the judgement: whether it rests on evidence or on preference. The first is measured by structure, the second tested by behaviour."},
+    {"type": "table", "title": "Where each appears", "head": ["Aspect", "Independence", "Objectivity"], "rows": [["Functional reporting line", "To the audit committee", "No direct relation"], ["Appointment and removal", "Decided at the top", "No direct relation"], ["Accepting a supplier gift", "Does not change the structure", "Corrupts the judgement"], ["Reviewing work it designed", "A breach of independence", "Also a breach of objectivity"], ["Assessing the head's performance", "Set by the structure", "Can affect judgement if tied to results"]]},
+    {"type": "h", "t": "Three of the most serious cases"},
+    {"type": "ul", "items": ["Reporting to the finance manager while an administrative report goes to the chief executive: subordination weakens the ability to raise a finding.", "Being assigned to draft the policy and then to assess compliance with it.", "Tying the auditor's reward to the number of findings, or to their absence, turns judgement into a management target."]},
+    {"type": "p", "t": "Objectivity does not mean detachment: it means the judgement does not change with the person receiving it. That is why the most practical test is: would this conclusion be the same if someone else were responsible for the matter?"},
+    {"type": "note", "t": "A practical governance rule: independence is written in the charter, objectivity is proven on the file. Do not say \"I was objective\"; show the evidence and the criterion behind the conclusion."}
+   ]
+  },
+  {
+   "h_ar": "نموذج الخطوط الثلاثة في العمل اليومي",
+   "h_en": "The three lines model in daily work",
+   "ar": [
+    {"type": "p", "t": "النموذج ليس هيكلًا تنظيميًا يُرسم، بل توزيع للمسؤولية: من يملك المخاطرة، ومن يراقب الإطار، ومن يقيّم الفعالية. والخلل يحدث عندما يتولى خطٌّ عمل خط آخر، أو عندما تُترك فجوة بين الخطوط."},
+    {"type": "table", "title": "توزيع المسؤولية", "head": ["الخط", "من هو", "ماذا يفعل", "ما لا يفعله"], "rows": [["الأول", "الإدارة التشغيلية", "تملك المخاطرة وتضع الضوابط وتنفذها", "لا تقيّم فعاليتها باستقلال"], ["الثاني", "المخاطر والالتزام والجودة", "تضع الإطار وتتابع الالتزام وتقدم المشورة", "لا تنفذ العمل التشغيلي"], ["الثالث", "المراجعة الداخلية", "تقيّم الفعالية وتقدم تأكيدًا مستقلًا", "لا تدير المخاطرة ولا تصمم الضوابط التي تراجعها"]]},
+    {"type": "calc", "title": "فجوة نموذجية بالأرقام", "lines": [["عدد الضوابط الحرجة في عملية الشراء", "٤٠"], ["ضوابط مملوكة بوضوح من الإدارة التشغيلية", "٢٨"], ["ضوابط بلا مالك محدد", "١٢"], ["نسبة الفجوة", "٣٠٪"], ["الأثر", "٣٠٪ من الضوابط بلا مسؤول = لا متابعة فعلية"]]},
+    {"type": "h", "t": "متى يتحول النموذج إلى شكل بلا مضمون"},
+    {"type": "ul", "items": ["عندما تُسند المراجعة الداخلية مهام الالتزام اليومية، فتفقد استقلالها بالتدريج.", "عندما تُترك الضوابط الحرجة بلا مالك واضح، فلا أحد مسؤول عن فشلها.", "عندما تُدار المخاطرة بمؤشرات لا تُحدَّث، فتصبح تقريرًا لا أداة."]},
+    {"type": "note", "t": "سؤال تشخيصي واحد: من يملك هذا الضابط؟ إن لم يوجد اسم، فلا يوجد ضابط، ولو وُجدت ورقة تصفه."}
+   ],
+   "en": [
+    {"type": "p", "t": "The model is not an organisation chart to draw but an allocation of responsibility: who owns the risk, who oversees the framework, and who assesses effectiveness. Failure happens when one line takes on another's work or a gap opens between them."},
+    {"type": "table", "title": "Allocating responsibility", "head": ["Line", "Who", "What it does", "What it does not do"], "rows": [["First", "Operational management", "Owns risk, sets and operates controls", "Does not assess its own effectiveness independently"], ["Second", "Risk, compliance and quality", "Sets the framework, monitors compliance, advises", "Does not perform operational work"], ["Third", "Internal audit", "Assesses effectiveness and gives independent assurance", "Does not manage risk nor design the controls it reviews"]]},
+    {"type": "calc", "title": "A typical gap in numbers", "lines": [["Critical controls in the purchasing process", "40"], ["Controls clearly owned by operational management", "28"], ["Controls with no defined owner", "12"], ["The gap", "30%"], ["The effect", "30% of controls have no owner, so no real follow-up"]]},
+    {"type": "h", "t": "When the model becomes form without substance"},
+    {"type": "ul", "items": ["When internal audit takes on daily compliance tasks and gradually loses independence.", "When critical controls are left without a clear owner, so nobody is accountable for failure.", "When risk is managed through indicators that are never updated, turning it into a report rather than a tool."]},
+    {"type": "note", "t": "One diagnostic question: who owns this control? If there is no name, there is no control, even where a document describes one."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "قياس الفجوات", "lines": [["نسبة الضوابط بلا مالك = الضوابط بلا مالك ÷ إجمالي الضوابط الحرجة", "قياس"], ["نسبة التغطية = الضوابط المملوكة والمختبرة ÷ الإجمالي", "قياس"], ["فجوة المسؤولية = المهام المنفذة بلا مالك واضح", "تشخيص"]]},
+    {"type": "calc", "title": "قواعد الاستقلال", "lines": [["الخط الثالث لا ينفذ عملًا تشغيليًا", "قاعدة"], ["الخط الثالث لا يضمن الالتزام بدلًا من الخط الثاني", "قاعدة"], ["أي تكليف يُختبر قبل قبوله لاحتمال مراجعة العمل الذاتي", "قاعدة"], ["الإفصاح عن طبيعة الخدمة في التقرير", "قاعدة"]]},
+    {"type": "note", "t": "الفصل العملي: من يملك المخاطرة يقرر، ومن يراقب الإطار ينصح، ومن يقيّم الفعالية يشهد. الخلط بين الثلاثة يُنتج رقابة تُوصف ولا تعمل."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Measuring gaps", "lines": [["Unowned control ratio = unowned controls / total critical controls", "Measurement"], ["Coverage ratio = owned and tested controls / total", "Measurement"], ["Accountability gap = tasks performed with no clear owner", "Diagnostic"]]},
+    {"type": "calc", "title": "Independence rules", "lines": [["The third line performs no operational work", "Rule"], ["The third line does not assure compliance on behalf of the second", "Rule"], ["Any engagement is assessed for self-review before acceptance", "Rule"], ["The nature of the service is disclosed in the report", "Rule"]]},
+    {"type": "note", "t": "The practical separation: whoever owns the risk decides, whoever oversees the framework advises, and whoever assesses effectiveness attests. Mixing the three produces oversight that is described but does not work."}
+   ]
+  }
+ ]
+}
