@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "خرائط العمليات: كيف تُقرأ لا كيف تُرسم",
+   "h_en": "Process maps: how they are read, not just drawn",
+   "ar": [
+    {"type": "p", "t": "الخريطة ليست صورة للعمل، بل أداة كشف: أين تنتقل المسؤولية؟ أين تُدخل البيانات؟ أين يمكن أن يُتجاوَز الضابط؟ والخريطة المفيدة تُظهر نقاط القرار لا صناديق الأنشطة فقط."},
+    {"type": "table", "title": "ما يجب أن تُظهره الخريطة", "head": ["العنصر", "لماذا"], "rows": [["نقاط القرار", "كل نقطة قرار مكان محتمل للتجاوز"], ["انتقال المسؤولية", "كل انتقال نقطة ضعف في المتابعة"], ["نقاط إدخال البيانات", "مصدر معظم أخطاء النظام"], ["الضوابط المطبقة", "لكشف الفجوات"], ["المخارج الاستثنائية", "ما يحدث عند فشل الضابط"]]},
+    {"type": "h", "t": "قراءة الخريطة بأربعة أسئلة"},
+    {"type": "ul", "items": ["من يعتمد هذه الخطوة، وهل يمكن أن ينفذها نفس الشخص؟", "أي خطوة تعتمد على إدخال يدوي؟ الإدخال اليدوي أرض خصبة للخطأ والغش.", "أين يمكن أن تتوقف العملية بلا إشعار؟ نقاط التوقف الصامتة تُنتج تأخيرًا وخسارة.", "ما المسار الاستثنائي؟ العمليات تُدار في الاستثناءات أكثر من القاعدة."]},
+    {"type": "calc", "title": "تحليل خريطة عملية الشراء", "lines": [["عدد الخطوات", "١٤"], ["خطوات بإدخال يدوي", "٥"], ["خطوات بلا ضابط موثق", "٣"], ["نقاط قرار يعتمدها شخص واحد", "٢"], ["نسبة الخطوات اليدوية", "٣٦٪"], ["الأولوية", "الخطوات اليدوية بلا ضابط"]]},
+    {"type": "note", "t": "قاعدة الخريطة: إن كانت الخريطة لا تُظهر مكان تجاوز محتمل، فهي وصف إداري لا أداة مراجعة."}
+   ],
+   "en": [
+    {"type": "p", "t": "A map is not a picture of the work but a detection tool: where does responsibility pass, where is data entered, and where can a control be bypassed? A useful map shows decision points, not only activity boxes."},
+    {"type": "table", "title": "What the map should show", "head": ["Element", "Why"], "rows": [["Decision points", "Every decision is a potential override"], ["Responsibility handovers", "Every handover is a weak point in follow-up"], ["Data entry points", "The source of most system errors"], ["Applied controls", "To reveal gaps"], ["Exception paths", "What happens when a control fails"]]},
+    {"type": "h", "t": "Reading the map with four questions"},
+    {"type": "ul", "items": ["Who approves this step, and could the same person execute it?", "Which steps depend on manual entry? Manual entry is fertile ground for error and fraud.", "Where can the process stall without notice? Silent stops produce delay and loss.", "What is the exception path? Processes are run in their exceptions more than their rules."]},
+    {"type": "calc", "title": "Analysing a purchasing process map", "lines": [["Steps", "14"], ["Steps with manual entry", "5"], ["Steps with no documented control", "3"], ["Decision points approved by one person", "2"], ["Share of manual steps", "36%"], ["The priority", "Manual steps with no control"]]},
+    {"type": "note", "t": "The map rule: if the map does not show where an override could occur, it is an administrative description rather than an audit tool."}
+   ]
+  },
+  {
+   "h_ar": "التقنية في المهمة: أدوات وحدود",
+   "h_en": "Technology in the engagement: tools and limits",
+   "ar": [
+    {"type": "p", "t": "الأدوات ترفع الإنتاجية لكنها لا تستبدل الحكم. والاختيار بين أداة وأخرى يتبع السؤال: هل أحتاج فحص المجتمع كله أم تكفيني عينة؟ وهل البيانات نظيفة بما يكفي لتحليل موثوق؟"},
+    {"type": "table", "title": "أدوات وحدودها", "head": ["الأداة", "الاستخدام", "الحد"], "rows": [["تحليل المجتمع الكامل", "كشف الأنماط والشذوذ", "يحتاج تعريفًا دقيقًا للشذوذ"], ["مطابقة ملفات", "كشف تعارض البيانات", "جودة البيانات تحد النتيجة"], ["استخراج سجلات النظام", "تتبع التعديلات", "يعتمد على وجود سجل تدقيق"], ["لوحات المتابعة", "رصد الاتجاه", "قد تُظهر الرقم بلا سياق"]]},
+    {"type": "h", "t": "سلامة البيانات قبل التحليل"},
+    {"type": "ul", "items": ["هل السجل كامل للفترة؟ هل توجد فجوات تواريخ؟", "هل هناك سجل تدقيق يثبت عدم التعديل بعد الإغلاق؟", "هل الترميز موحد؟ اختلاف الترميز يُنتج نتائج كاذبة.", "من يملك البيانات؟ ومن وافق على استخراجها؟"]},
+    {"type": "calc", "title": "أثر فجوة في البيانات", "lines": [["عدد السجلات المتوقعة", "٤٨٬٠٠٠"], ["السجلات المستخرجة", "٤٥٬١٠٠"], ["الفجوة", "٢٬٩٠٠ (٦٪)"], ["الأثر", "أي تحليل يخص المجتمع ناقص بـ٦٪"], ["الإجراء", "تفسير الفجوة قبل الاعتماد على النتيجة"]]},
+    {"type": "note", "t": "قاعدة التقنية: لا تحلل بيانات لا تفهم مصدرها. التحليل على بيانات مجهولة المصدر يُنتج أرقامًا دقيقة واستنتاجات خاطئة."}
+   ],
+   "en": [
+    {"type": "p", "t": "Tools raise productivity but do not replace judgement. Choosing between them follows the question: do I need the whole population or is a sample enough, and is the data clean enough for a reliable analysis?"},
+    {"type": "table", "title": "Tools and their limits", "head": ["Tool", "Use", "Limit"], "rows": [["Full-population analysis", "Detect patterns and anomalies", "Needs a precise definition of an anomaly"], ["File matching", "Reveal conflicting data", "Data quality limits the result"], ["System log extraction", "Trace changes", "Depends on an audit trail existing"], ["Dashboards", "Track the trend", "May show the figure without context"]]},
+    {"type": "h", "t": "Data integrity before analysis"},
+    {"type": "ul", "items": ["Is the record complete for the period, with no date gaps?", "Is there an audit trail proving no changes after close?", "Is the coding consistent? Mixed coding produces false results.", "Who owns the data, and who approved its extraction?"]},
+    {"type": "calc", "title": "The effect of a data gap", "lines": [["Expected records", "48,000"], ["Records extracted", "45,100"], ["The gap", "2,900 (6%)"], ["The effect", "Any population analysis is 6% short"], ["The action", "Explain the gap before relying on the result"]]},
+    {"type": "note", "t": "The technology rule: do not analyse data whose source you do not understand. Analysis of unknown data produces exact figures and wrong conclusions."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "قياس العملية والبيانات", "lines": [["نسبة الخطوات اليدوية = الخطوات اليدوية ÷ إجمالي الخطوات", "تشخيص"], ["فجوة البيانات = المتوقع − المستخرج", "سلامة"], ["نسبة الفجوة = الفجوة ÷ المتوقع", "سلامة"], ["نسبة الشذوذ بعد الاستثناءات = حالات مشروعة مستثناة ÷ الإجمالي", "حكم"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["كل انتقال مسؤولية نقطة خطر", "قاعدة"], ["الإدخال اليدوي يُختبر أكثر من الآلي", "قاعدة"], ["شرط الشذوذ يُوثق قبل التحليل", "قاعدة"], ["فجوة البيانات تُفسر قبل الاعتماد", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: خريطة، بيانات، شرط. الخريطة تحدد أين تنظر، والبيانات تحدد ما تملك، والشرط يحدد كيف تحكم."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Measuring the process and the data", "lines": [["Manual step share = manual steps / total steps", "Diagnostic"], ["Data gap = expected - extracted", "Integrity"], ["Gap ratio = gap / expected", "Integrity"], ["Adjusted exception rate = legitimate cases excluded / total", "Judgement"]]},
+    {"type": "calc", "title": "Rules", "lines": [["Every responsibility handover is a risk point", "Rule"], ["Manual entry is tested more than automated entry", "Rule"], ["The exception condition is documented before analysis", "Rule"], ["A data gap is explained before reliance", "Rule"]]},
+    {"type": "note", "t": "Three words: map, data, condition. The map says where to look, the data says what you hold, and the condition says how to judge."}
+   ]
+  }
+ ]
+}
