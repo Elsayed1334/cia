@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "التحقيق في الغش: من يبدأ ومتى",
+   "h_en": "Fraud investigation: who starts and when",
+   "ar": [
+    {"type": "p", "t": "التحقيق ليس استكمالًا للمراجعة، بل مسارًا مختلفًا: هدفه إثبات واقعة وتحديد مسؤولية، لا إبداء رأي في رقابة. والخلط بينهما يُفسد الاثنين: التحقيق يحتاج سرية وأدلة حفظ، والمراجعة تحتاج شفافية وتوثيقًا مفتوحًا."},
+    {"type": "table", "title": "المراجعة مقابل التحقيق", "head": ["الوجه", "مراجعة داخلية", "تحقيق في غش"], "rows": [["الهدف", "تقييم الفعالية والتأكيد", "إثبات واقعة وتحديد مسؤول"], ["الأساس", "معيار ومخاطر", "دليل وقانون وسياسة"], ["السرية", "توثيق مفتوح", "محدودة بحسب الحاجة"], ["الجهة المالكة", "المراجعة الداخلية", "غالبًا لجنة أو جهة مختصة"], ["المخرجات", "تقرير وملاحظات", "تقرير تحقيق ونتائج موثقة"], ["الأثر", "تحسين", "مساءلة وقد تصل إلى القانون"]]},
+    {"type": "h", "t": "أدوار المراجع الداخلي"},
+    {"type": "ul", "items": ["تقييم برنامج إدارة مخاطر الغش: هل يغطي الأنماط الحقيقية للنشاط؟", "فحص المؤشرات والتحليلات التي تكشف الأنماط غير الطبيعية.", "إبلاغ الجهة المختصة عند وجود مؤشرات جدية، دون أن يتحول إلى محقق تلقائيًا.", "المساعدة في التحقيق عند الطلب، مع الحفاظ على الاستقلال وعدم تولي المسؤولية الإدارية."]},
+    {"type": "p", "t": "المسألة الحساسة: هل يحقق المراجع الداخلي بنفسه؟ في كثير من المنشآت نعم، بشرط أن يُوثَّق ذلك في الميثاق وأن يُفصل بين من يحقق ومن يقيّم الرقابة لاحقًا. ومن يحقق ثم يقيّم برنامج الغش كله يصبح خصمًا وشاهدًا في الوقت نفسه."},
+    {"type": "note", "t": "قاعدة الأدوار: من يحقق يثبت الواقعة، ومن يراجع يقيّم النظام. الشخص نفسه يمكن أن يفعل الاثنين في توقيتين مختلفين، لا في التكليف نفسه."}
+   ],
+   "en": [
+    {"type": "p", "t": "An investigation is not the continuation of an audit but a different track: its aim is to establish an event and identify responsibility, not to express a view on controls. Confusing the two damages both: an investigation needs confidentiality and preserved evidence, while an audit needs transparency and open documentation."},
+    {"type": "table", "title": "Audit against investigation", "head": ["Dimension", "Internal audit", "Fraud investigation"], "rows": [["Aim", "Assess effectiveness and assure", "Establish an event and identify responsibility"], ["Basis", "A criterion and risk", "Evidence, law and policy"], ["Confidentiality", "Open documentation", "Limited by need to know"], ["Ownership", "Internal audit", "Usually a committee or a specialist body"], ["Output", "A report and findings", "An investigation report and documented results"], ["Effect", "Improvement", "Accountability and possibly legal process"]]},
+    {"type": "h", "t": "Internal audit's roles"},
+    {"type": "ul", "items": ["Assess the fraud risk management programme: does it cover the patterns this activity actually faces?", "Examine indicators and analytics that reveal abnormal patterns.", "Report to the competent body where serious indicators exist, without automatically becoming the investigator.", "Assist in an investigation when asked, preserving independence and not taking on management responsibility."]},
+    {"type": "p", "t": "The sensitive question: does internal audit investigate itself? In many organisations it does, provided the charter says so and the person who investigates is separated from the person who later assesses the fraud programme. Investigating and then assessing the whole programme makes the auditor both party and witness."},
+    {"type": "note", "t": "The roles rule: the investigator establishes the event and the auditor assesses the system. The same person can do both at different times, never within the same assignment."}
+   ]
+  },
+  {
+   "h_ar": "جمع الأدلة في التحقيق",
+   "h_en": "Gathering evidence in an investigation",
+   "ar": [
+    {"type": "p", "t": "الدليل في التحقيق يُقيَّم بثلاثة معايير: الصلاحية (هل يُقبل؟)، والموثوقية (هل يُعتمد عليه؟)، والاكتمال (هل يغطي الواقعة؟). والدليل الذي يُجمع بطريقة خاطئة قد يكون صحيحًا ومرفوضًا في الوقت نفسه."},
+    {"type": "table", "title": "أنواع الأدلة وثغراتها", "head": ["الدليل", "قوته", "ثغرته"], "rows": [["مستند أصلي موقّع", "عالية", "قد يكون مزورًا باحتراف"], ["سجل نظام", "عالية", "قد يكون قابلاً للتعديل بلا سجل تدقيق"], ["بريد إلكتروني", "متوسطة إلى عالية", "يحتاج إثبات المصدر"], ["إفادة شاهد", "متوسطة", "تتأثر بالذاكرة والمصلحة"], ["إقرار المشتبه به", "عالية إن كان موثقًا", "باطل إن أُخذ تحت إكراه"]]},
+    {"type": "calc", "title": "خطة أدلة لواقعة صرف مشبوه", "lines": [["أوامر الصرف الأصلية", "٢٤ مستندًا"], ["سجلات النظام المقابلة", "٢٤ سجلًا"], ["بيانات المورد (حساب بنكي، عنوان)", "ملف كامل"], ["سجل التدقيق للتعديلات", "الفترة كاملة"], ["مقابلات", "٣ (موظف، مشرف، مورد)"], ["نسبة اكتمال الأدلة المستهدفة", "١٠٠٪ قبل أي مواجهة"]]},
+    {"type": "h", "t": "قواعد الحفظ"},
+    {"type": "ul", "items": ["نسخة موثقة (بصمة رقمية) قبل أي فحص أو نقل.", "سلسلة حفظ موثقة: من استلم ومتى ولماذا.", "عدم فتح ملفات على أجهزة المشتبه به أو بحسابه.", "توثيق كل خطوة بالتاريخ والوقت والشخص."]},
+    {"type": "note", "t": "قاعدة الدليل: ما لا يمكن إثبات مصدره لا يمكن الاعتماد عليه. ولهذا يُبدأ بحفظ المصدر قبل تحليل المضمون."}
+   ],
+   "en": [
+    {"type": "p", "t": "Evidence in an investigation is judged on three criteria: admissibility, reliability and completeness. Evidence collected the wrong way can be genuine and inadmissible at the same time."},
+    {"type": "table", "title": "Evidence types and their weaknesses", "head": ["Evidence", "Strength", "Weakness"], "rows": [["An original signed document", "High", "May be professionally forged"], ["A system record", "High", "May be alterable without an audit trail"], ["Email", "Medium to high", "Needs proof of source"], ["A witness statement", "Medium", "Affected by memory and interest"], ["A suspect's admission", "High if documented", "Void if obtained under duress"]]},
+    {"type": "calc", "title": "An evidence plan for a suspicious payment", "lines": [["Original payment vouchers", "24 documents"], ["Matching system records", "24 records"], ["Supplier data (bank account, address)", "The full file"], ["Audit trail of changes", "The whole period"], ["Interviews", "3 (employee, supervisor, supplier)"], ["Target completeness before any confrontation", "100%"]]},
+    {"type": "h", "t": "Preservation rules"},
+    {"type": "ul", "items": ["A documented copy (with a digital fingerprint) before any examination or transfer.", "A documented chain of custody: who received it, when and why.", "No opening files on a suspect's device or account.", "Every step documented with date, time and person."]},
+    {"type": "note", "t": "The evidence rule: what cannot be shown to come from a source cannot be relied on, which is why preservation comes before analysis of content."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "تقدير حجم الواقعة", "lines": [["عدد الحالات المكتشفة", "٢٤"], ["المبلغ في الحالات المكتشفة", "٢٤٠٬٠٠٠"], ["متوسط الحالة = ٢٤٠٬٠٠٠ ÷ ٢٤", "١٠٬٠٠٠"], ["الفترة الزمنية للواقعة", "١٨ شهرًا"], ["الحالات المسقطة على الفترة", "بمعدل ١٫٣ حالة شهريًا"], ["قيمة التعرض المقدرة", "تسقط على أساس المتوسط لا على الحالات المكتشفة وحدها"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["التحقيق مسار مستقل عن المراجعة", "قاعدة"], ["الأدلة تُحفظ قبل التحليل", "قاعدة"], ["المواجهة بعد اكتمال الأدلة", "قاعدة"], ["من يحقق لا يقيّم البرنامج في التكليف نفسه", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: حفظ، توثيق، فصل. الحفظ يحمي الدليل، والتوثيق يحمي التحقيق، والفصل يحمي المراجع."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Estimating the size of the event", "lines": [["Cases detected", "24"], ["Amount in detected cases", "240,000"], ["Average case = 240,000 / 24", "10,000"], ["Period of the event", "18 months"], ["Cases projected over the period", "About 1.3 cases a month"], ["Estimated exposure", "Projected on the average rather than on detected cases alone"]]},
+    {"type": "calc", "title": "Rules", "lines": [["An investigation is a track separate from the audit", "Rule"], ["Evidence is preserved before analysis", "Rule"], ["Confrontation follows complete evidence", "Rule"], ["Whoever investigates does not assess the programme in the same assignment", "Rule"]]},
+    {"type": "note", "t": "Three words: preservation, documentation, separation. Preservation protects the evidence, documentation protects the investigation, and separation protects the auditor."}
+   ]
+  }
+ ]
+}
