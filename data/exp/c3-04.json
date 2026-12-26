@@ -1,0 +1,506 @@
+{
+ "sections": [
+  {
+   "h_ar": "من سجل المخاطر إلى ترتيب الأولويات",
+   "h_en": "From the risk register to a ranked plan",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كون المراجعة (Audit Universe) هو كل ما يمكن مراجعته: إدارات، عمليات، أنظمة، مشاريع، عقود، فروع. لا يُختار منه شيء بالرغبة، بل بدرجة مخاطرة محسوبة. والخطة التي تبدأ بـ«الإدارة طلبت» تنتهي بجدول يخدم من يصرخ أعلى، لا من يحمل الخطر أكبر."
+    },
+    {
+     "type": "p",
+     "t": "الخطوة الأولى: حصر الكون كاملًا بحدود واضحة (وحدة قابلة للمراجعة، لها مالك ولها مخاطر). الخطوة الثانية: تقييم كل وحدة بمعايير موزونة. الخطوة الثالثة: ترتيب تنازلي ثم قصّ القائمة على الساعات المتاحة. الخطوة الرابعة: اعتماد المجلس."
+    },
+    {
+     "type": "table",
+     "title": "معايير التقييم وأوزانها",
+     "head": [
+      "المعيار",
+      "ما يقيسه",
+      "الوزن"
+     ],
+     "rows": [
+      [
+       "الأثر المالي",
+       "حجم التعرض للخسارة أو الغرامة",
+       "٣٠٪"
+      ],
+      [
+       "تعقيد العمليات وحجمها",
+       "عدد المعاملات، الاعتماد على تقدير بشري، تداخل أنظمة",
+       "٢٠٪"
+      ],
+      [
+       "جودة الرقابة القائمة",
+       "مدى الاعتماد على رقابة داخلية موثقة ومختبرة",
+       "٢٥٪"
+      ],
+      [
+       "حجم التغيير",
+       "نظام جديد، إعادة هيكلة، دخول سوق، تغيّر قيادة",
+       "١٥٪"
+      ],
+      [
+       "حساسية أصحاب المصلحة",
+       "اهتمام المجلس والجهات التنظيمية والسمعة",
+       "١٠٪"
+      ]
+     ],
+     "note": "الوزن ليس مقدسًا؛ المهم أن يُكتب ويُعتمد قبل التقييم، لا بعده. تغيير الوزن بعد رؤية النتيجة هو تبرير لا تقييم."
+    },
+    {
+     "type": "h",
+     "t": "كيف تُحوَّل الدرجات إلى خطة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "درجة الوحدة = مجموع (درجة المعيار × وزنه)، على مقياس ثابت من ١ إلى ٥.",
+      "كل وحدة تأخذ درجة، والترتيب تنازلي. لا تُستثنى وحدة لأن مديرها مقرب.",
+      "تُراجَع الوحدات العالية كل سنة، والمتوسطة كل سنتين إلى ثلاث، والمنخفضة كل ثلاث إلى خمس، إلا إذا تغيّر شيء.",
+      "كل وحدة غير مغطاة هذه السنة تُكتب في «قائمة التغطية المؤجلة» مع سبب التأجيل ومخاطره، وتُعرض على المجلس.",
+      "الخطة تُترجم إلى مهام لها نطاق وأهداف ووقت ومسؤول، لا إلى عناوين عامة مثل «مراجعة المشتريات»."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ترتيب ثلاث وحدات",
+     "lines": [
+      [
+       "المشتريات: (٥×٠٫٣٠) + (٤×٠٫٢٠) + (٢×٠٫٢٥) + (٣×٠٫١٥) + (٤×٠٫١٠) = ٣٫٨٥",
+       "درجة"
+      ],
+      [
+       "الرواتب: (٣×٠٫٣٠) + (٣×٠٫٢٠) + (٤×٠٫٢٥) + (٢×٠٫١٥) + (٣×٠٫١٠) = ٣٫٠٥",
+       "درجة"
+      ],
+      [
+       "المخزون: (٤×٠٫٣٠) + (٥×٠٫٢٠) + (٣×٠٫٢٥) + (٥×٠٫١٥) + (٢×٠٫١٠) = ٤٫٠٥",
+       "درجة"
+      ],
+      [
+       "الترتيب: المخزون ثم المشتريات ثم الرواتب",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: الوحدة التي تغيّر نظامها هذا العام تُقدَّم سنة واحدة على الأقل، لأن المخاطر تنتقل مع التغيير لا مع الحجم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The audit universe is everything that can be audited: departments, processes, systems, projects, contracts, branches. Nothing is selected from it by preference, but by a calculated risk score. A plan that starts from 'management asked for it' ends up serving whoever shouts loudest, not whoever carries the largest risk."
+    },
+    {
+     "type": "p",
+     "t": "Step one: define the whole universe with clear boundaries (an auditable unit with an owner and risks). Step two: score each unit on weighted criteria. Step three: rank descending, then cut the list to the available hours. Step four: board approval."
+    },
+    {
+     "type": "table",
+     "title": "Scoring criteria and weights",
+     "head": [
+      "Criterion",
+      "What it measures",
+      "Weight"
+     ],
+     "rows": [
+      [
+       "Financial exposure",
+       "Size of loss or penalty exposure",
+       "30%"
+      ],
+      [
+       "Process complexity and volume",
+       "Transaction count, reliance on judgement, system interfaces",
+       "20%"
+      ],
+      [
+       "Strength of existing controls",
+       "Reliance on documented and tested internal control",
+       "25%"
+      ],
+      [
+       "Pace of change",
+       "New system, restructuring, new market, leadership change",
+       "15%"
+      ],
+      [
+       "Stakeholder sensitivity",
+       "Board, regulator and reputational interest",
+       "10%"
+      ]
+     ],
+     "note": "The weight is not sacred; what matters is that it is written and approved before scoring, not after. Changing a weight after seeing the result is justification, not assessment."
+    },
+    {
+     "type": "h",
+     "t": "Turning scores into a plan"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Unit score = sum of (criterion score x weight), on a fixed 1 to 5 scale.",
+      "Every unit gets a score and the list is ranked descending. No unit is excluded because its manager is close to someone.",
+      "High units are audited annually, medium every two to three years, low every three to five, unless something changes.",
+      "Every unit not covered this year is written into a deferred coverage list with the reason for deferral and its risk, and shown to the board.",
+      "The plan is translated into engagements with scope, objectives, timing and owner, not into generic titles such as 'procurement review'."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: ranking three units",
+     "lines": [
+      [
+       "Procurement: (5x0.30) + (4x0.20) + (2x0.25) + (3x0.15) + (4x0.10) = 3.85",
+       "Score"
+      ],
+      [
+       "Payroll: (3x0.30) + (3x0.20) + (4x0.25) + (2x0.15) + (3x0.10) = 3.05",
+       "Score"
+      ],
+      [
+       "Inventory: (4x0.30) + (5x0.20) + (3x0.25) + (5x0.15) + (2x0.10) = 4.05",
+       "Score"
+      ],
+      [
+       "Rank: inventory, then procurement, then payroll",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Practical rule: a unit that changed its system this year moves up at least one year, because risk travels with change, not with size."
+    }
+   ]
+  },
+  {
+   "h_ar": "مطابقة الخطة بالساعات: حساب السعة الحقيقية",
+   "h_en": "Matching the plan to hours: real capacity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أكثر خطأ يقتل الخطط: تُكتب بالمهام ثم تُلقى على فريق لا تتسع ساعاته. الخطة الصحيحة تبدأ من الساعات المتاحة بعد خصم الإجازات والتدريب والإدارة والتوصيات غير المخططة، ثم تُشترى بها المهام."
+    },
+    {
+     "type": "table",
+     "title": "من الساعات النظرية إلى الساعات المتاحة للمهام",
+     "head": [
+      "البند",
+      "الساعات",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "ساعات العمل النظرية (٥ مراجعين × ٢٠٠٠)",
+       "١٠٠٠٠",
+       "أساس الحساب"
+      ],
+      [
+       "إجازة سنوية وعطلات",
+       "−١٥٠٠",
+       "١٥٪"
+      ],
+      [
+       "تدريب وتطوير",
+       "−٦٠٠",
+       "٦٪"
+      ],
+      [
+       "إدارة وإشراف وتقارير",
+       "−١٢٠٠",
+       "١٢٪"
+      ],
+      [
+       "دعم لجنة المراجعة ومهام غير مخططة",
+       "−١٧٠٠",
+       "١٧٪"
+      ],
+      [
+       "الساعات المتاحة للمهام المخططة",
+       "٥٠٠٠",
+       "٥٠٪ من النظري"
+      ]
+     ],
+     "note": "المئويات هنا تقديرية لكنها تُكتب وتُراجع سنويًا من سجلات الوقت الفعلية، لا تُترك انطباعًا."
+    },
+    {
+     "type": "h",
+     "t": "توزيع الساعات على المهام"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "كل مهمة لها تقدير ساعات (تخطيط، عمل ميداني، إشراف، تقرير، متابعة). التقدير بالأدلة من مهام مشابهة.",
+      "احتفظ باحتياطي ٥–١٠٪ للمهام الطارئة التي يفرضها حدث (اكتشاف احتيال، طلب تنظيمي).",
+      "طابق المهارات: مهمة تقنية تحتاج مهارة تقنية، ولو زادت ساعاتها عن المتاح للمهارة.",
+      "استخدم المشاركة الخارجية (Co-sourcing) عند نقص مهارة أو ذروة عمل، بقرار موثق لا كحل دائم."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: هل الخطة تتسع؟",
+     "lines": [
+      [
+       "الساعات المتاحة ٥٠٠٠ ÷ متوسط ٢٥٠ ساعة للمهمة = ٢٠ مهمة",
+       "طاقة"
+      ],
+      [
+       "الخطة المقترحة ٢٣ مهمة = ٥٧٥٠ ساعة",
+       "مقترح"
+      ],
+      [
+       "الفارق −٧٥٠ ساعة = ٣ مهام تُؤجَّل أو تُنفَّذ بمشاركة خارجية",
+       "قرار"
+      ],
+      [
+       "بديل: تقليص نطاق ٣ مهام بنسبة ٣٠٪ بدل تأجيلها",
+       "بديل"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى تُحدَّث الخطة ولمن تُعتمد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تُعتمد الخطة سنويًا من لجنة المراجعة قبل بداية السنة المالية.",
+      "تُحدَّث عند تغيّر جوهري: استحواذ، نظام جديد، حادث كبير، تغيّر تنظيمي، أو انحراف تنفيذ يتجاوز ٢٠٪ من الساعات.",
+      "كل تحديث يُوثَّق بسببه ويُبلَّغ للجنة، لا يُنفَّذ شفهيًا.",
+      "التقرير الدوري للجنة يقارن المخطط بالمنفذ بالساعات والمهام، ويشرح الانحراف بأسبابه."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخطة التي لا تُقاس بالساعات تُدار بالشعور، ومع أول أزمة تُصبح قائمة أمنيات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The most common plan killer: it is written as a list of engagements and handed to a team whose hours cannot hold it. A sound plan starts from the hours available after leave, training, administration and unplanned work, then buys engagements with them."
+    },
+    {
+     "type": "table",
+     "title": "From theoretical to available engagement hours",
+     "head": [
+      "Item",
+      "Hours",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Theoretical hours (5 auditors x 2,000)",
+       "10,000",
+       "Base"
+      ],
+      [
+       "Annual leave and holidays",
+       "-1,500",
+       "15%"
+      ],
+      [
+       "Training and development",
+       "-600",
+       "6%"
+      ],
+      [
+       "Administration, supervision, reporting",
+       "-1,200",
+       "12%"
+      ],
+      [
+       "Audit committee support and unplanned work",
+       "-1,700",
+       "17%"
+      ],
+      [
+       "Hours available for planned engagements",
+       "5,000",
+       "50% of theoretical"
+      ]
+     ],
+     "note": "These percentages are estimates, but they are written down and reviewed each year against actual time records rather than left to impression."
+    },
+    {
+     "type": "h",
+     "t": "Allocating hours to engagements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Every engagement carries an hour estimate (planning, fieldwork, supervision, reporting, follow-up), evidenced from similar prior engagements.",
+      "Hold a 5-10% reserve for event-driven work (fraud discovery, regulatory request).",
+      "Match skills: a technical engagement needs the technical skill, even if its hours exceed that skill's availability.",
+      "Use co-sourcing where a skill is missing or workload peaks, by a documented decision rather than as a permanent fix."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: does the plan fit?",
+     "lines": [
+      [
+       "Available 5,000 hours / 250 hours average per engagement = 20 engagements",
+       "Capacity"
+      ],
+      [
+       "Proposed plan of 23 engagements = 5,750 hours",
+       "Proposal"
+      ],
+      [
+       "Gap of -750 hours = defer 3 engagements or co-source them",
+       "Decision"
+      ],
+      [
+       "Alternative: cut scope on 3 engagements by 30% instead of deferring",
+       "Alternative"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When the plan is updated and who approves it"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Approved annually by the audit committee before the financial year starts.",
+      "Updated on a material change: acquisition, new system, major incident, regulatory change, or execution drift above 20% of hours.",
+      "Every update is documented with its reason and reported to the committee, not applied verbally.",
+      "The periodic committee report compares plan against actual in hours and engagements and explains the variance."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A plan not measured in hours is managed by feeling, and it becomes a wish list at the first crisis."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حساب الخطة",
+     "lines": [
+      [
+       "درجة المخاطرة = Σ (درجة المعيار × وزنه)",
+       "ترتيب"
+      ],
+      [
+       "الساعات المتاحة = الساعات النظرية − (إجازة + تدريب + إدارة + احتياطي)",
+       "سعة"
+      ],
+      [
+       "عدد المهام = الساعات المتاحة ÷ متوسط ساعات المهمة",
+       "طاقة"
+      ],
+      [
+       "نسبة التنفيذ = الساعات المنفذة ÷ الساعات المخططة",
+       "متابعة"
+      ],
+      [
+       "نسبة التغطية = المخاطر العالية المغطاة ÷ إجمالي المخاطر العالية",
+       "تغطية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد لا تُخترق",
+     "lines": [
+      [
+       "الوزن يُعتمد قبل التقييم لا بعده",
+       "قاعدة"
+      ],
+      [
+       "لا خطة بلا ساعات، ولا مهمة بلا نطاق",
+       "قاعدة"
+      ],
+      [
+       "ما أُجّل يُكتب بسببه ويُعرض على اللجنة",
+       "قاعدة"
+      ],
+      [
+       "كل تغيير في الخطة موثق ومعتمد",
+       "قاعدة"
+      ],
+      [
+       "انحراف يتجاوز ٢٠٪ يستدعي مراجعة الخطة لا تبريرها فقط",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحكم الخطة: الكون، الأوزان، الساعات. إن صحّت هذه صحّت الخطة، وإن سقط أحدها سقطت كلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Planning arithmetic",
+     "lines": [
+      [
+       "Risk score = sum of (criterion score x weight)",
+       "Ranking"
+      ],
+      [
+       "Available hours = theoretical - (leave + training + admin + reserve)",
+       "Capacity"
+      ],
+      [
+       "Engagement count = available hours / average engagement hours",
+       "Capacity"
+      ],
+      [
+       "Execution rate = hours performed / hours planned",
+       "Monitoring"
+      ],
+      [
+       "Coverage rate = high risks covered / total high risks",
+       "Coverage"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules that are not broken",
+     "lines": [
+      [
+       "Weights are approved before scoring, not after",
+       "Rule"
+      ],
+      [
+       "No plan without hours, no engagement without scope",
+       "Rule"
+      ],
+      [
+       "Anything deferred is documented with its reason and shown to the committee",
+       "Rule"
+      ],
+      [
+       "Every plan change is documented and approved",
+       "Rule"
+      ],
+      [
+       "Drift above 20% triggers a plan review, not just an explanation",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers govern the plan: the universe, the weights, the hours. Get these right and the plan holds; lose one and all of it falls."
+    }
+   ]
+  }
+ ]
+}

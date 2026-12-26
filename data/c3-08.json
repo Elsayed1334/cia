@@ -4,32 +4,44 @@
  "crumb_en": "Part 3 · Section D · Topic 8",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "مخرج أم أثر: الفرق الذي يحدد كل شيء",
+   "Output versus impact: the distinction that decides everything"
+  ],
+  [
+   "تقرير القيمة للمجلس: بناء وأرقام وإفصاح",
+   "The board value report: structure, numbers, disclosure"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -584,6 +596,468 @@
       "Disclosure is the price of credibility.",
       "Satisfaction alone is not value."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "مخرج أم أثر: الفرق الذي يحدد كل شيء",
+   "h_en": "Output versus impact: the distinction that decides everything",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عدد التقارير مخرج. عدد التوصيات مخرج. ساعات التدريب مخرج. كلها تقيس ما فعلناه، لا ما تغيّر بسببنا. القيمة في الأثر: خطر أُزيل، خسارة مُنعت، قرار تحسّن، ثقة المجلس زادت لأن العمل أثبت أنه يرى ما لا يُرى."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث طبقات للقياس",
+     "head": [
+      "الطبقة",
+      "أمثلة",
+      "ما تقوله"
+     ],
+     "rows": [
+      [
+       "المخرجات",
+       "مهام منفذة، تقارير صادرة، توصيات مكتوبة",
+       "كم عملنا"
+      ],
+      [
+       "النتائج",
+       "توصيات نُفذت، رقابة تحسّنت، مخالفة توقفت",
+       "هل تغيّر شيء"
+      ],
+      [
+       "الأثر",
+       "خسارة مُنعت، غرامة تجنّبت، دورة قصّرت، قرار صحيح اتُّخذ",
+       "ما الذي كان سيحدث لولانا"
+      ]
+     ],
+     "note": "معظم تقارير القيمة تتوقف عند الطبقة الثانية وتسمّيها أثرًا. الطبقة الثالثة هي التي تُقنع المجلس."
+    },
+    {
+     "type": "h",
+     "t": "ما يُقاس وما يُدّعى"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "قِس ما تستطيع إسناده إلى عمل محدد: نتيجة مراجعة، تاريخ تنفيذ، فرق قابل للقياس قبل وبعد.",
+      "لا تنسب إلى نفسك ما كان سيحدث بلا عملك ولا دليل عليه (تحسّن السوق، قرار الإدارة المستقل).",
+      "الرقم الذي لا يمكن إسناده يُذكر كتقدير مع افتراضاته، أو لا يُذكر.",
+      "الأثر السالب موجود: مراجعة أوقفت مشروعًا جيدًا، أو توصية أضافت بيروقراطية. الوظيفة الصادقة تذكره."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مخرج وأثر من نفس المهمة",
+     "lines": [
+      [
+       "المخرج: ١٤ توصية في مراجعة المشتريات",
+       "مخرج"
+      ],
+      [
+       "النتيجة: ١١ توصية نُفذت خلال ٦ أشهر (٧٩٪)",
+       "نتيجة"
+      ],
+      [
+       "الأثر: إلغاء ٣ استثناءات متكررة = ٢٤٠ ألفًا لم تُصرف على فروق أسعار",
+       "أثر"
+      ],
+      [
+       "الإسناد: مقارنة فروق الأسعار قبل/بعد + تاريخ سريان القاعدة",
+       "إثبات"
+      ],
+      [
+       "الحد: ٦٠ ألفًا من التوفير قد يكون من انخفاض السوق، ذُكر كحد أعلى",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القيمة لا تُقاس بحجم الصوت الذي نُصدره، بل بحجم ما تحرّك بعد أن تكلّمنا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Report count is output. Finding count is output. Training hours are output. They measure what we did, not what changed because of us. Value is impact: a risk removed, a loss prevented, a decision improved, board confidence raised because the work proved it sees what others do not."
+    },
+    {
+     "type": "table",
+     "title": "Three layers of measurement",
+     "head": [
+      "Layer",
+      "Examples",
+      "What it says"
+     ],
+     "rows": [
+      [
+       "Output",
+       "Engagements delivered, reports issued, findings written",
+       "How much we worked"
+      ],
+      [
+       "Outcome",
+       "Actions implemented, controls improved, an exception stopped",
+       "Whether something changed"
+      ],
+      [
+       "Impact",
+       "Loss prevented, penalty avoided, cycle shortened, better decision taken",
+       "What would have happened without us"
+      ]
+     ],
+     "note": "Most value reports stop at the second layer and call it impact. The third layer is what persuades a board."
+    },
+    {
+     "type": "h",
+     "t": "What is measured and what is claimed"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Measure what you can attribute to defined work: an audit finding, an implementation date, a measurable before-and-after difference.",
+      "Do not claim what would have happened without you when there is no evidence (market improvement, an independent management decision).",
+      "A number that cannot be attributed is stated as an estimate with its assumptions, or it is not stated.",
+      "Negative impact exists: an audit that stopped a sound project, a recommendation that added bureaucracy. An honest function says so."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: output and impact from one engagement",
+     "lines": [
+      [
+       "Output: 14 findings in a procurement review",
+       "Output"
+      ],
+      [
+       "Outcome: 11 implemented within six months (79%)",
+       "Outcome"
+      ],
+      [
+       "Impact: three recurring exceptions eliminated = 240,000 not spent on price premiums",
+       "Impact"
+      ],
+      [
+       "Attribution: price-premium comparison before and after + the rule's effective date",
+       "Evidence"
+      ],
+      [
+       "Limit: 60,000 of the saving may reflect a softer market, disclosed as an upper bound",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Value is not measured by how loud we were, but by how much moved after we spoke."
+    }
+   ]
+  },
+  {
+   "h_ar": "تقرير القيمة للمجلس: بناء وأرقام وإفصاح",
+   "h_en": "The board value report: structure, numbers, disclosure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقرير القيمة السنوي للمجلس لا يزيد عن صفحتين: ما غطّينا، وما تحرّك، وما لم نستطع قياسه، وما نوصي به للسنة القادمة. وكل رقم فيه قابل للإسناد إلى ملف أو سجل يمكن فتحه عند السؤال."
+    },
+    {
+     "type": "table",
+     "title": "بنية تقرير القيمة",
+     "head": [
+      "القسم",
+      "المحتوى",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "التغطية",
+       "المخاطر العالية المغطاة من الإجمالي",
+       "سجل المخاطر + الخطة"
+      ],
+      [
+       "الأثر",
+       "٣–٥ أمثلة أثر موثقة بأرقام",
+       "ملفات المهام + سجلات التنفيذ"
+      ],
+      [
+       "جودة التنفيذ",
+       "نسبة الإغلاق في الموعد، ومتوسط الزمن",
+       "سجل المتابعة"
+      ],
+      [
+       "حدود القياس",
+       "ما لم نستطع إسناده ولماذا",
+       "إفصاح صريح"
+      ],
+      [
+       "الأولويات القادمة",
+       "ما سنغطيه وما سنؤجله",
+       "الخطة المعتمدة"
+      ]
+     ],
+     "note": "«حدود القياس» ليست ضعفًا؛ هي ما يجعل بقية الأرقام مصدَّقة."
+    },
+    {
+     "type": "h",
+     "t": "مخاطر المبالغة في ادعاء التوفير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "توفير بلا إسناد يُضعف الوظيفة أمام المجلس أكثر من عدم ذكر أي رقم.",
+      "لا تحسب التوفير مرتين: نفس الخسارة الممنوعة لا تُنسب لتوصيتين.",
+      "لا تحسب التوفير الإجمالي بدل الصافي (التوفير ناقص تكلفة التنفيذ وتكلفة الوظيفة).",
+      "لا تُحوّل تجنّب الخسارة المحتملة إلى توفير مؤكد؛ أظهره باحتماله.",
+      "عند الشك، اختر الرقم الأقل وقابلية الدفاع عنه، لا الأعلى وقابلية الجدل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: رقم صافٍ قابل للدفاع",
+     "lines": [
+      [
+       "التوفير الإجمالي المنسوب للتوصية: ٢٤٠ ألفًا",
+       "إجمالي"
+      ],
+      [
+       "تكلفة تنفيذ الرقابة (نظام + وقت): ٧٠ ألفًا",
+       "تكلفة"
+      ],
+      [
+       "التوفير الصافي = ٢٤٠ − ٧٠ = ١٧٠ ألفًا",
+       "صافي"
+      ],
+      [
+       "تكلفة الوظيفة السنوية ٩٠٠ ألفًا، نسبة المنفعة/التكلفة = ١٧٠ ÷ ٩٠٠ = ٠٫١٩",
+       "نسبة"
+      ],
+      [
+       "الصياغة: «١٧٠ ألفًا صافيًا موثقًا، دون ادعاء توفير على مستوى الوظيفة»",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "رقم واحد موثق يساوي عشرة أرقام مبهرة تُسأل عنها ولا تُدافع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The annual value report to the board is no longer than two pages: what we covered, what moved, what we could not measure, and what we recommend for next year. Every number in it is traceable to a file or a log that can be opened when questioned."
+    },
+    {
+     "type": "table",
+     "title": "Value report structure",
+     "head": [
+      "Section",
+      "Content",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Coverage",
+       "High risks covered of the total",
+       "Risk register + plan"
+      ],
+      [
+       "Impact",
+       "Three to five evidenced impact examples with numbers",
+       "Engagement files + implementation logs"
+      ],
+      [
+       "Execution quality",
+       "On-time closure rate and average days",
+       "Follow-up log"
+      ],
+      [
+       "Measurement limits",
+       "What could not be attributed, and why",
+       "Explicit disclosure"
+      ],
+      [
+       "Next priorities",
+       "What will be covered and what deferred",
+       "Approved plan"
+      ]
+     ],
+     "note": "Measurement limits are not weakness; they are what makes the other numbers credible."
+    },
+    {
+     "type": "h",
+     "t": "The risk of over-claiming savings"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An unsupported saving damages the function in front of the board more than quoting no number at all.",
+      "Do not count the same saving twice: one prevented loss is not attributed to two recommendations.",
+      "Do not report gross instead of net (saving less implementation cost and the cost of the function).",
+      "Do not turn avoided potential loss into certain saving; show it with its likelihood.",
+      "When in doubt, choose the lower, defensible number, not the higher, arguable one."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a defensible net figure",
+     "lines": [
+      [
+       "Gross saving attributed to the recommendation: 240,000",
+       "Gross"
+      ],
+      [
+       "Cost of implementing the control (system + time): 70,000",
+       "Cost"
+      ],
+      [
+       "Net saving = 240,000 - 70,000 = 170,000",
+       "Net"
+      ],
+      [
+       "Function cost 900,000, benefit to cost = 170 / 900 = 0.19",
+       "Ratio"
+      ],
+      [
+       "Wording: '170,000 net, evidenced, without claiming a function-level saving'",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "One evidenced number beats ten impressive ones you are asked about and cannot defend."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس القيمة",
+     "lines": [
+      [
+       "التوفير الصافي = التوفير الإجمالي − تكلفة التنفيذ",
+       "صافي"
+      ],
+      [
+       "نسبة المنفعة/التكلفة = المنفعة الصافية ÷ تكلفة الوظيفة",
+       "كفاءة"
+      ],
+      [
+       "تجنّب الخسارة = التعرض × احتمال الحدوث",
+       "تقدير"
+      ],
+      [
+       "نسبة الأثر = المهام التي غيّرت قرارًا أو رقابة ÷ إجمالي المهام",
+       "أثر"
+      ],
+      [
+       "التكلفة لكل مهمة = تكلفة الوظيفة ÷ عدد المهام",
+       "كفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا رقم بلا سلسلة إسناد",
+       "مصداقية"
+      ],
+      [
+       "التوفير صافٍ لا إجمالي",
+       "دقة"
+      ],
+      [
+       "لا احتساب مزدوج لنفس الخسارة",
+       "دقة"
+      ],
+      [
+       "حدود القياس تُفصح عنها",
+       "أمانة"
+      ],
+      [
+       "المخرج ليس أثرًا",
+       "تعريف"
+      ],
+      [
+       "عند الشك اختر الرقم الأقل قابلية للدفاع عنه",
+       "حكمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المجلس لا يشتري أرقامًا كبيرة، بل يشتري وظيفة تُصدَّق أرقامها. المصداقية أصل أعلى من أي توفير معلن."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring value",
+     "lines": [
+      [
+       "Net saving = gross saving - implementation cost",
+       "Net"
+      ],
+      [
+       "Benefit to cost = net benefit / cost of the function",
+       "Efficiency"
+      ],
+      [
+       "Loss avoided = exposure x likelihood",
+       "Estimate"
+      ],
+      [
+       "Impact rate = engagements that changed a decision or control / total engagements",
+       "Impact"
+      ],
+      [
+       "Cost per engagement = function cost / engagement count",
+       "Efficiency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No number without an attribution trail",
+       "Credibility"
+      ],
+      [
+       "Savings are net, not gross",
+       "Precision"
+      ],
+      [
+       "No double counting of the same loss",
+       "Precision"
+      ],
+      [
+       "Measurement limits are disclosed",
+       "Integrity"
+      ],
+      [
+       "Output is not impact",
+       "Definition"
+      ],
+      [
+       "When in doubt, choose the defensible number",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A board does not buy big numbers, it buys a function whose numbers can be trusted. Credibility is worth more than any announced saving."
     }
    ]
   },

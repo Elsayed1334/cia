@@ -4,32 +4,44 @@
  "crumb_en": "Part 3 · Section D · Topic 7",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "المتابعة: التحقق لا السؤال",
+   "Follow-up: verification, not enquiry"
+  ],
+  [
+   "التصعيد وقبول المخاطر",
+   "Escalation and risk acceptance"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -610,6 +622,498 @@
       "Acceptance is management’s decision, not the auditor’s.",
       "Repetition points to a root cause."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المتابعة: التحقق لا السؤال",
+   "h_en": "Follow-up: verification, not enquiry",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوصية التي لا تُتابع ملاحظة في تقرير. والمتابعة ليست سؤال «هل نفّذتم؟» بل التحقق من أن الإجراء حدث وأزال الخطر: يُطلب الدليل، ويُختبر، ثم يُغلق. الإفادة وحدها ليست دليلًا، لأنها تقيس النية لا الأثر."
+    },
+    {
+     "type": "p",
+     "t": "لكل توصية سجل واحد: نص التوصية، المالك، الموعد المتفق، حالة (مفتوحة/قيد التنفيذ/مغلقة/مقبولة كمخاطرة)، ودليل الإغلاق. والسجل هو ما يُعرض على لجنة المراجعة، لا ذاكرة الفريق."
+    },
+    {
+     "type": "table",
+     "title": "أنواع الأدلة ومستوى الثقة",
+     "head": [
+      "الدليل",
+      "ما يثبته",
+      "الثقة"
+     ],
+     "rows": [
+      [
+       "سياسة معتمدة وموقعة",
+       "أن القاعدة وُضعت",
+       "متوسطة"
+      ],
+      [
+       "لقطة نظام تُظهر القاعدة مطبَّقة على حالات فعلية",
+       "أن القاعدة تعمل",
+       "عالية"
+      ],
+      [
+       "عينة مختبرة من المعاملات بعد التغيير",
+       "أن الأثر تحقق",
+       "عالية"
+      ],
+      [
+       "بريد إلكتروني يقول «تم»",
+       "النية فقط",
+       "منخفضة"
+      ],
+      [
+       "عرض تقديمي للتدريب",
+       "أن التدريب عُقد، لا أن السلوك تغيّر",
+       "منخفضة"
+      ]
+     ],
+     "note": "قاعدة الإغلاق: لا إغلاق بلا دليل من الصف الأول أو الثاني. «تم» ليست دليلًا."
+    },
+    {
+     "type": "h",
+     "t": "كيف يُختبر الإغلاق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خذ عينة بعد تاريخ التنفيذ واختبر أن المخالفة لم تتكرر.",
+      "اختبر الحالة التي فشلت أصلًا، لا حالة جديدة فقط.",
+      "إن كان الإجراء رقابة آلية، افحص إعدادها ومن يستطيع تجاوزها.",
+      "إن كان الإجراء تدريبًا، اختبر المعرفة أو السلوك لاحقًا، لا حضور الجلسة.",
+      "الإغلاق يُسجّل بتاريخ ومُختبِر ودليل مرجعي، ويُراجع من المشرف."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من التوصية إلى الإغلاق",
+     "lines": [
+      [
+       "التوصية: اعتماد مسبق لكل استثناء مشتريات",
+       "نص"
+      ],
+      [
+       "الدليل المطلوب: لقطة نظام تُظهر حجب الأمر بلا اعتماد + عينة ٢٠ أمرًا",
+       "معيار الإغلاق"
+      ],
+      [
+       "ما قُدّم أولًا: بريد «تم تعديل النظام» = غير كافٍ",
+       "رفض إغلاق"
+      ],
+      [
+       "ما قُدّم ثانيًا: لقطة + عينة، صفر مخالفات في ٢٠ = إغلاق موثق",
+       "إغلاق"
+      ],
+      [
+       "المدة من الموعد إلى الإغلاق: ١٤ يومًا تأخيرًا موثقًا",
+       "قياس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المراجع الذي يُغلق بالتوصيف يحمي العلاقة ويترك الخطر مكانه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A recommendation not followed up is a note in a report. Follow-up is not asking 'did you do it?' but verifying that the action happened and removed the risk: evidence is requested, tested, then the action is closed. An assurance alone is not evidence, because it measures intent, not effect."
+    },
+    {
+     "type": "p",
+     "t": "Every recommendation has one log entry: the wording, the owner, the agreed date, the status (open, in progress, closed, accepted as risk) and the closure evidence. That log, not the team's memory, is what the audit committee sees."
+    },
+    {
+     "type": "table",
+     "title": "Evidence types and confidence",
+     "head": [
+      "Evidence",
+      "What it proves",
+      "Confidence"
+     ],
+     "rows": [
+      [
+       "An approved, signed policy",
+       "That the rule was written",
+       "Medium"
+      ],
+      [
+       "A system screenshot showing the rule applied to live cases",
+       "That the rule operates",
+       "High"
+      ],
+      [
+       "A tested sample of transactions after the change",
+       "That the effect was achieved",
+       "High"
+      ],
+      [
+       "An email saying 'done'",
+       "Intent only",
+       "Low"
+      ],
+      [
+       "A training slide deck",
+       "That training happened, not that behaviour changed",
+       "Low"
+      ]
+     ],
+     "note": "Closure rule: no closure without first- or second-tier evidence. 'Done' is not evidence."
+    },
+    {
+     "type": "h",
+     "t": "How closure is tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Take a sample after the implementation date and test that the exception has not recurred.",
+      "Test the case that originally failed, not only a fresh case.",
+      "For an automated control, inspect its configuration and who can override it.",
+      "For a training action, test knowledge or behaviour afterwards, not attendance.",
+      "Closure is recorded with a date, a tester and an evidence reference, and reviewed by the supervisor."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: from recommendation to closure",
+     "lines": [
+      [
+       "Recommendation: prior approval for every procurement exception",
+       "Wording"
+      ],
+      [
+       "Required evidence: system screenshot blocking an order without approval + a 20-item sample",
+       "Closure criterion"
+      ],
+      [
+       "First submission: an email saying 'system updated' = insufficient",
+       "Closure refused"
+      ],
+      [
+       "Second submission: screenshot + sample, zero exceptions in 20 = documented closure",
+       "Closed"
+      ],
+      [
+       "Days from due date to closure: 14 days late, documented",
+       "Measure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An auditor who closes on a description protects the relationship and leaves the risk in place."
+    }
+   ]
+  },
+  {
+   "h_ar": "التصعيد وقبول المخاطر",
+   "h_en": "Escalation and risk acceptance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هناك حد لا يجوز تجاوزه: المراجع يوصي ويتابع، والإدارة تنفّذ أو تقبل المخاطرة. القبول قرار إداري لا يصنعه المراجع، لكنه لا يمر صامتًا: يُوثَّق كتابةً، ويُبلَّغ للمستوى المخوّل، ويكون في الغالب المجلس إذا كان الخطر جوهريًا."
+    },
+    {
+     "type": "table",
+     "title": "سلّم التصعيد",
+     "head": [
+      "الحالة",
+      "إلى من",
+      "التوقيت"
+     ],
+     "rows": [
+      [
+       "توصية متأخرة أقل من ٣٠ يومًا",
+       "مالك العملية ومديره",
+       "تذكير كتابي"
+      ],
+      [
+       "تأخير ٣٠–٩٠ يومًا أو تكرار التأجيل",
+       "الإدارة العليا",
+       "تقرير متابعة"
+      ],
+      [
+       "تأخير يتجاوز ٩٠ يومًا أو خطر جوهري مفتوح",
+       "لجنة المراجعة",
+       "التقرير الدوري أو جلسة خاصة"
+      ],
+      [
+       "قبول مخاطرة عالية",
+       "لجنة المراجعة/المجلس",
+       "قبل الإغلاق لا بعده"
+      ],
+      [
+       "مخالفة تنظيمية محتملة",
+       "المجلس والجهة المعنية وفق السياسة",
+       "فورًا"
+      ]
+     ],
+     "note": "التصعيد ليس عقابًا؛ هو نقل القرار إلى من يملك سلطة تحمّل الخطر. إبقاء الخطر في تقرير داخلي يحمّل من لا يملك القرار."
+    },
+    {
+     "type": "h",
+     "t": "كيف يُوثَّق قبول المخاطرة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "نص واضح: أي توصية لم تُنفَّذ، وما الخطر المتبقي، وما أثره المالي أو التشغيلي.",
+      "المستوى المخوّل بالقبول مذكور بالاسم/الوظيفة، وتاريخ القبول.",
+      "مدة القبول: قبول دائم أم مؤقت حتى تاريخ محدد.",
+      "المخاطر المتبقية تُدرج في سجل المخاطر المؤسسي، لا تبقى في ملف المراجعة فقط.",
+      "يُعاد تقييم القبول سنويًا أو عند تغيّر الظروف."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قبول مخاطرة موثق",
+     "lines": [
+      [
+       "التوصية: فصل صلاحيات الاعتماد عن الإدخال في نظام المشتريات",
+       "نص"
+      ],
+      [
+       "الإدارة: التكلفة ٤٠٠ ألفًا مقابل خطر مقدر ٦٠ ألفًا سنويًا",
+       "مقارنة"
+      ],
+      [
+       "القرار: قبول مؤقت ١٢ شهرًا مع رقابة تعويضية (مراجعة ١٠٠٪ للعينات)",
+       "قرار"
+      ],
+      [
+       "التوثيق: خطاب من المدير المالي، واعتماد لجنة المراجعة، وإدراج في السجل",
+       "إثبات"
+      ],
+      [
+       "المتابعة: مراجعة القبول بعد ١٢ شهرًا أو عند تجاوز الخسارة ٦٠ ألفًا",
+       "شرط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القبول بلا توقيت ليس قرارًا، بل تأجيلًا مسمّى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "There is a line that is not crossed: audit recommends and follows up, management implements or accepts the risk. Acceptance is a management decision, not the auditor's, but it never passes silently: it is documented in writing, reported to the authorised level, and usually to the board where the risk is significant."
+    },
+    {
+     "type": "table",
+     "title": "Escalation ladder",
+     "head": [
+      "Situation",
+      "To whom",
+      "Timing"
+     ],
+     "rows": [
+      [
+       "Action less than 30 days late",
+       "Process owner and their manager",
+       "Written reminder"
+      ],
+      [
+       "30-90 days late, or repeated deferral",
+       "Senior management",
+       "Follow-up report"
+      ],
+      [
+       "Over 90 days late, or a significant open risk",
+       "Audit committee",
+       "Periodic report or special session"
+      ],
+      [
+       "Acceptance of a high risk",
+       "Audit committee / board",
+       "Before closure, not after"
+      ],
+      [
+       "Possible regulatory breach",
+       "Board and the relevant regulator per policy",
+       "Immediately"
+      ]
+     ],
+     "note": "Escalation is not punishment; it moves the decision to whoever holds the authority to carry the risk. Keeping the risk in an internal report burdens someone who has no such authority."
+    },
+    {
+     "type": "h",
+     "t": "How risk acceptance is documented"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Explicit text: which recommendation is not implemented, what risk remains, and its financial or operational effect.",
+      "The authorised level accepting it, by role, with the acceptance date.",
+      "Duration: permanent acceptance or temporary until a stated date.",
+      "Residual risks are entered in the enterprise risk register, not left in the audit file only.",
+      "Acceptance is reassessed annually or when circumstances change."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: documented risk acceptance",
+     "lines": [
+      [
+       "Recommendation: segregate approval from entry in the procurement system",
+       "Wording"
+      ],
+      [
+       "Management: cost 400,000 against an estimated 60,000 annual risk",
+       "Comparison"
+      ],
+      [
+       "Decision: temporary acceptance for 12 months with a compensating control (100% sample review)",
+       "Decision"
+      ],
+      [
+       "Documentation: CFO letter, audit committee approval, entry in the register",
+       "Evidence"
+      ],
+      [
+       "Follow-up: reassess at 12 months or if losses exceed 60,000",
+       "Condition"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Acceptance without a date is not a decision, it is deferral with a name."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس المتابعة",
+     "lines": [
+      [
+       "نسبة الإغلاق = التوصيات المغلقة ÷ التوصيات المستحقة",
+       "أداء"
+      ],
+      [
+       "نسبة الإغلاق في الموعد = المغلقة قبل الموعد ÷ المستحقة",
+       "التزام"
+      ],
+      [
+       "متوسط زمن الإغلاق = مجموع الأيام ÷ عدد التوصيات المغلقة",
+       "كفاءة"
+      ],
+      [
+       "عمر التوصية المتأخرة = تاريخ اليوم − الموعد المتفق",
+       "تصعيد"
+      ],
+      [
+       "نسبة قبول المخاطر = المقبولة ÷ إجمالي التوصيات",
+       "مؤشر اتجاه"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا إغلاق بلا دليل مختبر",
+       "متابعة"
+      ],
+      [
+       "القبول قرار إداري موثق، لا قرار المراجع",
+       "حوكمة"
+      ],
+      [
+       "قبول الخطر الجوهري يُعتمد من اللجنة",
+       "حوكمة"
+      ],
+      [
+       "التأخير ٩٠ يومًا يستدعي التصعيد للجنة",
+       "تصعيد"
+      ],
+      [
+       "كل قبول له تاريخ انتهاء",
+       "توثيق"
+      ],
+      [
+       "المخاطر المتبقية تدخل السجل المؤسسي",
+       "تكامل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التوصية تُقاس بثلاثة: هل نُفّذت، وهل أزال التنفيذ الخطر، وهل الخطر المتبقي مقبول من صاحب السلطة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring follow-up",
+     "lines": [
+      [
+       "Closure rate = actions closed / actions due",
+       "Performance"
+      ],
+      [
+       "On-time closure = closed before due date / due",
+       "Discipline"
+      ],
+      [
+       "Average days to close = total days / actions closed",
+       "Efficiency"
+      ],
+      [
+       "Age of overdue action = today - agreed date",
+       "Escalation"
+      ],
+      [
+       "Acceptance rate = accepted risks / total recommendations",
+       "Trend"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No closure without tested evidence",
+       "Follow-up"
+      ],
+      [
+       "Acceptance is a documented management decision, not the auditor's",
+       "Governance"
+      ],
+      [
+       "Significant risk acceptance is approved by the committee",
+       "Governance"
+      ],
+      [
+       "Ninety days late triggers escalation to the committee",
+       "Escalation"
+      ],
+      [
+       "Every acceptance has an expiry date",
+       "Documentation"
+      ],
+      [
+       "Residual risks enter the enterprise register",
+       "Integration"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recommendation is judged on three things: was it implemented, did implementation remove the risk, and is the residual risk accepted by someone with the authority to accept it."
     }
    ]
   },

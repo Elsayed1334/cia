@@ -4,32 +4,44 @@
  "crumb_en": "Part 3 · Section D · Topic 6",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "تشريح النتيجة: خمسة عناصر لا سادس لها",
+   "The anatomy of a finding: five elements"
+  ],
+  [
+   "التقرير: البنية والمناقشة والتوزيع والتصحيح",
+   "The report: structure, discussion, distribution, correction"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -618,6 +630,458 @@
       "No discussion, no accuracy.",
       "No correction, no credibility."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "تشريح النتيجة: خمسة عناصر لا سادس لها",
+   "h_en": "The anatomy of a finding: five elements",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النتيجة الجيدة تُبنى من خمسة عناصر بالترتيب: المعيار (ما كان يجب أن يحدث)، الحالة (ما حدث فعلًا)، السبب (لماذا حدث)، الأثر (ماذا يترتب عليه)، والتوصية (ما الذي يصلحه). إن سقط السبب صارت النتيجة شكوى، وإن سقط الأثر صارت رأيًا، وإن سقط المعيار صارت ذوقًا شخصيًا."
+    },
+    {
+     "type": "table",
+     "title": "مثال على النتيجة كاملة",
+     "head": [
+      "العنصر",
+      "الصياغة"
+     ],
+     "rows": [
+      [
+       "المعيار",
+       "سياسة المشتريات ٤٫٢: اعتماد ثلاثة عروض للمشتريات فوق ٥٠ ألفًا"
+      ],
+      [
+       "الحالة",
+       "من عينة ٤٠ أمر شراء، ٩ أوامر بمبلغ ٥٨٠ ألفًا اعتُمدت بعرضين أو أقل"
+      ],
+      [
+       "السبب",
+       "قائمة الموردين المعتمدين في الفئة لا تضم سوى موردين اثنين، ولا مسار استثناء موثق"
+      ],
+      [
+       "الأثر",
+       "تعرض لخسارة تصل إلى ٤٪ من قيمة الفئة (نحو ٢٣ ألفًا) وملاحظة تنظيمية محتملة"
+      ],
+      [
+       "التوصية",
+       "توسيع قائمة الموردين المعتمدين في الفئة، وإضافة مسار استثناء مكتوب باعتماد مسبق"
+      ]
+     ],
+     "note": "لاحظ أن الأثر رقم لا صفة: «٢٣ ألفًا» لا «خطر كبير». والرقم إن كان تقديرًا يُقال تقديرًا مع أساسه."
+    },
+    {
+     "type": "h",
+     "t": "لغة التقرير: ما يُحذف وما يبقى"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُحذف: وصف ساعات العمل، والصفات الانطباعية («إهمال»، «ضعف واضح»)، والتكرار، والمصطلحات التي تحتاج قاموسًا.",
+      "يبقى: ما يغيّر قرارًا، وما يحتاجه المنفّذ ليعرف من أين يبدأ.",
+      "الصيغة الموضوعية: «لم يُعتمد العرض الثالث في ٩ حالات» لا «الفريق يتجاهل السياسة».",
+      "لا أسماء أفراد في النتائج؛ النتيجة تُنسب إلى العملية والرقابة، والإدارة تتولى الأمر الداخلي.",
+      "الترتيب: النتائج عالية المخاطر أولًا، ثم متوسطة، ثم منخفضة، وكل نتيجة مستقلة بذاتها."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تحويل ملاحظة إلى نتيجة",
+     "lines": [
+      [
+       "الملاحظة الخام: «المخزون غير منظم»",
+       "خام"
+      ],
+      [
+       "المعيار: جرد دوري موثق لكل مستودع كل ربع",
+       "معيار"
+      ],
+      [
+       "الحالة: ٣ من ٧ مستودعات بلا جرد في الربعين الأخيرين",
+       "حالة"
+      ],
+      [
+       "السبب: نقل مسؤولية الجرد دون تعيين بديل",
+       "سبب"
+      ],
+      [
+       "الأثر: فرق ١٫٨٪ بين الدفاتر والواقع = ٤٥٠ ألفًا غير مفسّرة",
+       "أثر"
+      ],
+      [
+       "التوصية: إعادة تعيين مسؤول لكل مستودع وجدول جرد معتمد",
+       "توصية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اختبار سريع: إن لم تستطع كتابة الأثر برقم أو حدث ملموس، فالنتيجة لم تُكتمل بعد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sound finding is built from five elements in order: criterion (what should have happened), condition (what did happen), cause (why), effect (what follows), and recommendation (what fixes it). Drop the cause and the finding becomes a complaint; drop the effect and it becomes an opinion; drop the criterion and it becomes a matter of taste."
+    },
+    {
+     "type": "table",
+     "title": "A complete finding",
+     "head": [
+      "Element",
+      "Wording"
+     ],
+     "rows": [
+      [
+       "Criterion",
+       "Procurement policy 4.2: three quotes required above 50,000"
+      ],
+      [
+       "Condition",
+       "Of a 40-item sample, 9 purchase orders worth 580,000 were approved with two quotes or fewer"
+      ],
+      [
+       "Cause",
+       "The approved vendor list for the category holds only two vendors and there is no documented exception route"
+      ],
+      [
+       "Effect",
+       "Exposure of up to 4% of category spend (about 23,000) and a likely regulatory observation"
+      ],
+      [
+       "Recommendation",
+       "Extend the approved vendor list for the category and add a written exception route with prior approval"
+      ]
+     ],
+     "note": "Note the effect is a number, not an adjective: '23,000', not 'significant risk'. If it is an estimate, say so and give its basis."
+    },
+    {
+     "type": "h",
+     "t": "Report language: what is cut and what stays"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Cut: fieldwork narrative, impression words ('negligence', 'clearly weak'), repetition, and jargon that needs a glossary.",
+      "Keep: whatever changes a decision and whatever the implementer needs to know where to start.",
+      "Objective form: 'the third quote was not obtained in 9 cases', not 'the team ignores policy'.",
+      "No individual names in findings; findings attach to the process and control, and management handles people matters.",
+      "Order: high-risk findings first, then medium, then low, each one standing on its own."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: turning a note into a finding",
+     "lines": [
+      [
+       "Raw note: 'inventory is a mess'",
+       "Raw"
+      ],
+      [
+       "Criterion: a documented cycle count for every warehouse each quarter",
+       "Criterion"
+      ],
+      [
+       "Condition: 3 of 7 warehouses had no count in the last two quarters",
+       "Condition"
+      ],
+      [
+       "Cause: the counting responsibility moved with no replacement assigned",
+       "Cause"
+      ],
+      [
+       "Effect: a 1.8% book-to-physical gap = 450,000 unexplained",
+       "Effect"
+      ],
+      [
+       "Recommendation: reassign an owner per warehouse and approve a count schedule",
+       "Recommendation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Quick test: if you cannot state the effect as a number or a concrete event, the finding is not finished."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقرير: البنية والمناقشة والتوزيع والتصحيح",
+   "h_en": "The report: structure, discussion, distribution, correction",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير يُقرأ على ثلاث طبقات: ملخص للإدارة العليا في صفحة، نتائج تفصيلية لمالك العملية، وملحق بالأدلة للمراجع الخارجي والجهات. الطبقة الأولى تُكتب أخيرًا وأهم ما فيها: ماذا وجدنا، وما حجمه، وما المطلوب."
+    },
+    {
+     "type": "table",
+     "title": "بنية تقرير المهمة",
+     "head": [
+      "القسم",
+      "المحتوى",
+      "الطول"
+     ],
+     "rows": [
+      [
+       "الملخص التنفيذي",
+       "الهدف، النتيجة العامة، أهم ٣ نتائج بأثرها",
+       "صفحة"
+      ],
+      [
+       "النطاق والمنهج",
+       "ما رُوجع، والفترة، والقيود",
+       "نصف صفحة"
+      ],
+      [
+       "النتائج",
+       "كل نتيجة بالعناصر الخمسة، مرتبة بالمخاطرة",
+       "حسب العدد"
+      ],
+      [
+       "رأي الإدارة",
+       "رد مكتوب على كل نتيجة قبل الإصدار النهائي",
+       "مختصر"
+      ],
+      [
+       "الملاحق",
+       "العينات، الجداول، الأدلة المرجعية",
+       "حسب الحاجة"
+      ]
+     ],
+     "note": "رد الإدارة يُدرج كما هو أو بملخص معتمد منها؛ لا يُعاد صياغته ليطابق رأينا."
+    },
+    {
+     "type": "h",
+     "t": "المناقشة قبل الإصدار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مسودة النتائج تُناقش مع مالك العملية قبل التقرير النهائي: تصحيح الوقائع، لا التفاوض على الحكم.",
+      "إن قدّمت الإدارة دليلًا يغيّر النتيجة، تُعدّل النتيجة وتُوثَّق. المرونة في الواقع لا في الرأي.",
+      "الخلاف على الحكم يُوثَّق: رأي المراجعة ورأي الإدارة، ثم القرار عند المستوى المخوّل.",
+      "التوزيع وفق قائمة معتمدة مسبقًا؛ لا إرسال عشوائي، ولا حذف جهة معنية لأن التقرير يزعجها."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الخطأ بعد الإصدار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا ظهر خطأ في رقم أو واقعة، يُصحَّح بتقرير تصحيحي يوضح ما تغيّر، ويُوزَّع على نفس المستلمين.",
+      "لا يُعاد إصدار التقرير بصمت، ولا يُحذف من الأرشيف: التاريخ يُحفظ.",
+      "السهو في التوصية يُعالج بتوصية معدّلة، لا بتوصية ثانية متضاربة.",
+      "تكرار التصحيح إشارة إلى ضعف مراجعة الجودة قبل الإصدار، فتُعالج في البرنامج لا في التقرير."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التقرير الذي يحتاج شرحًا شفهيًا لفهمه ناقص، لا القارئ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A report is read in three layers: a one-page summary for senior management, detailed findings for the process owner, and an evidence appendix for the external auditor and regulators. The first layer is written last, and it answers what was found, how big it is, and what is needed."
+    },
+    {
+     "type": "table",
+     "title": "Engagement report structure",
+     "head": [
+      "Section",
+      "Content",
+      "Length"
+     ],
+     "rows": [
+      [
+       "Executive summary",
+       "Objective, overall conclusion, top three findings with effect",
+       "One page"
+      ],
+      [
+       "Scope and approach",
+       "What was reviewed, the period, the limitations",
+       "Half a page"
+      ],
+      [
+       "Findings",
+       "Each finding in five elements, ordered by risk",
+       "As needed"
+      ],
+      [
+       "Management response",
+       "Written response to each finding before final issue",
+       "Brief"
+      ],
+      [
+       "Appendices",
+       "Samples, tables, supporting evidence",
+       "As needed"
+      ]
+     ],
+     "note": "The management response is included as written or as a summary approved by management; it is not rewritten to match our view."
+    },
+    {
+     "type": "h",
+     "t": "Discussion before issue"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Draft findings are discussed with the process owner before the final report: to correct facts, not to negotiate the judgement.",
+      "If management provides evidence that changes the finding, the finding changes and the change is documented. Flexibility on facts, not on opinion.",
+      "A disagreement on judgement is documented: audit's view and management's view, with the decision at the authorised level.",
+      "Distribution follows a pre-approved list; no ad hoc sending, and no removing a stakeholder because the report upsets them."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Error after issue"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "If a figure or fact proves wrong, it is corrected by a reissued report stating what changed, distributed to the same recipients.",
+      "The original is not silently replaced or removed from the archive: the record is kept.",
+      "A defective recommendation is fixed by an amended recommendation, not by a second conflicting one.",
+      "Repeated corrections point to weak quality review before issue, and are fixed in the programme rather than in the report."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A report that needs a verbal explanation to be understood is incomplete, not the reader."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس التقرير",
+     "lines": [
+      [
+       "زمن الإصدار = تاريخ التقرير − تاريخ نهاية العمل الميداني",
+       "كفاءة"
+      ],
+      [
+       "نسبة النتائج المقبولة = النتائج المقبولة من الإدارة ÷ إجمالي النتائج",
+       "قبول"
+      ],
+      [
+       "نسبة التوصيات القابلة للتنفيذ = التوصيات المحددة بمالك وموعد ÷ الإجمالي",
+       "جودة"
+      ],
+      [
+       "الأثر المالي = التعرض × احتمال الحدوث (تقديرًا)",
+       "أثر"
+      ],
+      [
+       "نسبة التصحيحات = التقارير المصححة ÷ التقارير الصادرة",
+       "جودة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا نتيجة بلا معيار وحالة وسبب وأثر وتوصية",
+       "بنية"
+      ],
+      [
+       "الأثر رقم أو حدث، لا صفة",
+       "دقة"
+      ],
+      [
+       "لا أسماء أفراد في النتائج",
+       "مهنية"
+      ],
+      [
+       "رد الإدارة يُدرج كما هو",
+       "أمانة"
+      ],
+      [
+       "التصحيح يُنشر ولا يُخفى",
+       "مصداقية"
+      ],
+      [
+       "كل توصية لها مالك وموعد",
+       "تنفيذ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الترتيب الذي لا يتغير: معيار، حالة، سبب، أثر، توصية. أي إعادة ترتيب تُنتج تقريرًا يُقرأ ولا يُنفَّذ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring the report",
+     "lines": [
+      [
+       "Issue time = report date - fieldwork end date",
+       "Efficiency"
+      ],
+      [
+       "Acceptance rate = findings accepted by management / total findings",
+       "Acceptance"
+      ],
+      [
+       "Actionable rate = recommendations with owner and date / total",
+       "Quality"
+      ],
+      [
+       "Financial effect = exposure x likelihood (estimated)",
+       "Effect"
+      ],
+      [
+       "Correction rate = reissued reports / reports issued",
+       "Quality"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No finding without criterion, condition, cause, effect and recommendation",
+       "Structure"
+      ],
+      [
+       "The effect is a number or an event, not an adjective",
+       "Precision"
+      ],
+      [
+       "No individual names in findings",
+       "Professional"
+      ],
+      [
+       "The management response is included as written",
+       "Integrity"
+      ],
+      [
+       "Corrections are published, not hidden",
+       "Credibility"
+      ],
+      [
+       "Every recommendation has an owner and a date",
+       "Execution"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The order never changes: criterion, condition, cause, effect, recommendation. Reorder it and you get a report that is read but not acted on."
     }
    ]
   },

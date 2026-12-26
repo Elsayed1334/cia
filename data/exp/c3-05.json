@@ -1,0 +1,480 @@
+{
+ "sections": [
+  {
+   "h_ar": "التقييمات الداخلية: المستمرة والدورية",
+   "h_en": "Internal assessments: ongoing and periodic",
+   "ar": [
+    {
+     "type": "p",
+     "t": "برنامج تحسين الجودة يجيب على سؤالين منفصلين: هل نلتزم المعايير؟ وهل نُحسّن أداءنا؟ الأول يُقاس بالمطابقة، والثاني بالتحسين. وبرنامج يقيس الأول فقط ينتج وظيفة مطابقة للمعايير وضعيفة الأثر."
+    },
+    {
+     "type": "p",
+     "t": "التقييم المستمر يحدث في كل مهمة: إشراف على العمل، مراجعة ملف العمل قبل إصدار التقرير، قوائم تحقق، وملاحظات مكتوبة. والتقييم الدوري يحدث بعدد محدود من المهام سنويًا، يقوم به شخص مستقل عن الفريق الذي نفّذ المهمة، ويقيس المطابقة بمعايير محددة."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص في التقييم الدوري",
+     "head": [
+      "العنصر",
+      "السؤال",
+      "الدليل"
+     ],
+     "rows": [
+      [
+       "تخطيط المهمة",
+       "هل النطاق والأهداف والمخاطر موثقة؟",
+       "ورقة التخطيط وبرنامج العمل"
+      ],
+      [
+       "تنفيذ العمل",
+       "هل الأدلة كافية وتدعم النتيجة؟",
+       "ملف العمل والعينات"
+      ],
+      [
+       "الإشراف",
+       "هل رُوجع العمل قبل التقرير؟",
+       "توقيع المراجعة والملاحظات"
+      ],
+      [
+       "التقرير",
+       "هل النتيجة تتبع صيغة المعيار والحالة والسبب والأثر؟",
+       "نسخة التقرير"
+      ],
+      [
+       "المتابعة",
+       "هل التوصيات مغلقة بدليل؟",
+       "سجل المتابعة"
+      ]
+     ],
+     "note": "التقييم الذي يفحص الورق فقط يجد ورقًا سليمًا. افحص أن الدليل يدعم الحكم، لا أن الملف مكتمل الحقول."
+    },
+    {
+     "type": "h",
+     "t": "من يُقيّم ومن يُبلَّغ"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التقييم المستمر: المشرف على المهمة، ويُوثَّق في ملف العمل.",
+      "التقييم الدوري: مراجع متمرس من داخل الوظيفة لكن خارج فريق المهمة، أو خبير خارجي.",
+      "النتائج تُجمَّع في تقرير داخلي يُرفع لرئيس المراجعة التنفيذي، ويُعرض على لجنة المراجعة سنويًا.",
+      "الملاحظات المتكررة تُحوَّل إلى إجراء تصحيحي في البرنامج نفسه، لا إلى ملاحظة فردية على شخص."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: خطة تقييم دوري",
+     "lines": [
+      [
+       "٢٠ مهمة سنويًا، التغطية المطلوبة ٢٠٪ = ٤ مهام تُقيَّم دوريًا",
+       "عدد"
+      ],
+      [
+       "توزيعها: مهمتان عاليتا المخاطر، مهمة متوسطة، مهمة من فريق جديد",
+       "اختيار"
+      ],
+      [
+       "ساعات التقييم ٤ × ٢٥ = ١٠٠ ساعة من أصل ٥٠٠٠ = ٢٪ من الطاقة",
+       "تكلفة"
+      ],
+      [
+       "النتيجة المستهدفة: مطابقة ١٠٠٪، وتحسينان موثقان على الأقل",
+       "هدف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التقييم ليس محاكمة للفريق. الغرض أن يتغيّر شيء في الطريقة، وأن يظهر التغيير في المهمة التالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A quality programme answers two separate questions: do we conform to the standards, and are we improving? The first is measured by conformance, the second by improvement. A programme that measures only the first produces a conforming function with weak impact."
+    },
+    {
+     "type": "p",
+     "t": "Ongoing assessment happens inside every engagement: supervision, file review before the report is issued, checklists, written notes. Periodic assessment happens on a limited number of engagements each year, performed by someone independent of the team that did the work, and measures conformance against defined criteria."
+    },
+    {
+     "type": "table",
+     "title": "What a periodic assessment examines",
+     "head": [
+      "Element",
+      "Question",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Engagement planning",
+       "Are scope, objectives and risks documented?",
+       "Planning memo and work programme"
+      ],
+      [
+       "Fieldwork",
+       "Is the evidence sufficient and does it support the conclusion?",
+       "Working papers and samples"
+      ],
+      [
+       "Supervision",
+       "Was the work reviewed before reporting?",
+       "Review sign-off and notes"
+      ],
+      [
+       "Reporting",
+       "Does the finding follow criterion, condition, cause, effect?",
+       "Report copy"
+      ],
+      [
+       "Follow-up",
+       "Are actions closed with evidence?",
+       "Follow-up log"
+      ]
+     ],
+     "note": "An assessment that only checks paper finds healthy paper. Check that the evidence supports the judgement, not that the file has its fields filled."
+    },
+    {
+     "type": "h",
+     "t": "Who assesses and who is told"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ongoing: the engagement supervisor, documented in the working papers.",
+      "Periodic: an experienced auditor inside the function but outside the engagement team, or an external expert.",
+      "Results are consolidated into an internal report to the chief audit executive and presented to the audit committee annually.",
+      "Recurring observations become a corrective action in the programme itself, not a personal note about an individual."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a periodic assessment plan",
+     "lines": [
+      [
+       "20 engagements a year, 20% coverage required = 4 assessed",
+       "Count"
+      ],
+      [
+       "Mix: two high-risk, one medium, one from a new team",
+       "Selection"
+      ],
+      [
+       "Assessment hours 4 x 25 = 100 of 5,000 = 2% of capacity",
+       "Cost"
+      ],
+      [
+       "Target: 100% conformance and at least two documented improvements",
+       "Goal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Assessment is not a trial of the team. The purpose is that something in the method changes, and that the change shows in the next engagement."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقييم الخارجي والمؤشرات والإفصاح",
+   "h_en": "External assessment, indicators and disclosure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم الخارجي تحقق مستقل من مطابقة الوظيفة كلها للمعايير، ويحدث مرة كل خمس سنوات على الأقل، يقوم به مؤهل مستقل خارج المنظمة (أو فريق بقيادة مؤهل مستقل). الغرض ليس شهادة تُعلَّق، بل نظر خارجي يكشف ما لا تراه الوظيفة في نفسها."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "النطاق يشمل الوظيفة كلها: الحوكمة، الاستقلال، الخطة، التنفيذ، التقارير، المتابعة، البرنامج نفسه.",
+      "المؤهل يجب أن يكون مستقلًا عن المنظمة وعن الوظيفة، وذا خبرة موثقة في المراجعة الداخلية.",
+      "التقرير يُرفع للمجلس أو لجنة المراجعة، ويُشارك مع الإدارة العليا.",
+      "إذا كانت نتيجة التقييم «مطابقة عامة» أو «مطابقة عامة مع ملاحظات»، تُذكر الملاحظات وخطة معالجتها.",
+      "الإفصاح عن عدم المطابقة شرط مهني، لا خيار علاقات عامة: إخفاؤه يهدم مصداقية الوظيفة كلها."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "مؤشرات الأداء: ما يصلح وما لا يصلح"
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات مقبولة وأخرى مضللة",
+     "head": [
+      "المؤشر",
+      "نوعه",
+      "الحكم"
+     ],
+     "rows": [
+      [
+       "نسبة التوصيات المغلقة في الموعد",
+       "أثر",
+       "مقبول، مع التحقق من جودة الإغلاق"
+      ],
+      [
+       "نسبة ساعات الخطة المنفذة",
+       "التزام",
+       "مقبول"
+      ],
+      [
+       "عدد الملاحظات لكل مهمة",
+       "مخرج",
+       "مضلل وحده: يدفع لتضخيم الملاحظات"
+      ],
+      [
+       "رضا الإدارة عن المراجعة",
+       "رأي",
+       "يُقرأ بحذر: الوظيفة الفعّالة تُزعج"
+      ],
+      [
+       "نسبة المهام التي غيّرت قرارًا أو رقابة",
+       "أثر",
+       "مقبول إذا كان موثقًا"
+      ],
+      [
+       "مدة إصدار التقرير بعد نهاية العمل الميداني",
+       "كفاءة",
+       "مقبول"
+      ]
+     ],
+     "note": "أي مؤشر يُصبح هدفًا يُشوَّه. لذلك تُستخدم حزمة مؤشرات معًا، ويُنظر إلى الاتجاه لا إلى رقم واحد."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تقييم برنامج الجودة",
+     "lines": [
+      [
+       "٣ مهام دورية، ٢٨ عنصرًا لكل مهمة = ٨٤ عنصرًا، المخالف ٣ = نسبة المطابقة ٩٦٫٤٪",
+       "مطابقة"
+      ],
+      [
+       "ملاحظتان متكررتان في التوثيق = إجراء تصحيحي واحد يشمل الوظيفة",
+       "تحسين"
+      ],
+      [
+       "التقييم الخارجي مستحق في السنة الخامسة، والقادم بعد ٣ سنوات",
+       "دورة"
+      ],
+      [
+       "مؤشر الإغلاق في الموعد: ٧٠٪ مقابل هدف ٨٥٪ = فجوة موثقة بخطة",
+       "فجوة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "البرنامج الناجح يُقاس بعدد الأشياء التي تغيّرت في الوظيفة بسببه، لا بعدد الصفحات التي كتبها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An external assessment is independent validation that the whole function conforms to the standards, at least once every five years, performed by an independent qualified assessor outside the organisation (or a team led by one). Its purpose is not a certificate for the wall but an outside view that reveals what the function cannot see in itself."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Scope covers the whole function: governance, independence, plan, execution, reporting, follow-up and the programme itself.",
+      "The assessor must be independent of the organisation and the function, with documented internal audit experience.",
+      "The report goes to the board or audit committee and is shared with senior management.",
+      "Where the conclusion is 'generally conforms' or 'generally conforms with observations', the observations and the remediation plan are stated.",
+      "Disclosing non-conformance is a professional requirement, not a public relations choice: concealing it destroys the credibility of the whole function."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Performance indicators: what works and what misleads"
+    },
+    {
+     "type": "table",
+     "title": "Sound and misleading indicators",
+     "head": [
+      "Indicator",
+      "Type",
+      "Verdict"
+     ],
+     "rows": [
+      [
+       "Share of actions closed on time",
+       "Impact",
+       "Sound, if closure quality is tested"
+      ],
+      [
+       "Share of planned hours delivered",
+       "Discipline",
+       "Sound"
+      ],
+      [
+       "Findings per engagement",
+       "Output",
+       "Misleading alone: rewards inflating findings"
+      ],
+      [
+       "Management satisfaction with audit",
+       "Opinion",
+       "Read with care: an effective function irritates"
+      ],
+      [
+       "Share of engagements that changed a decision or control",
+       "Impact",
+       "Sound when evidenced"
+      ],
+      [
+       "Days from fieldwork end to report issue",
+       "Efficiency",
+       "Sound"
+      ]
+     ],
+     "note": "Any indicator that becomes a target gets distorted. So indicators are read as a set, and the trend matters more than a single number."
+    },
+    {
+     "type": "calc",
+     "title": "Example: assessing the quality programme",
+     "lines": [
+      [
+       "3 periodic assessments x 28 elements = 84, with 3 exceptions = 96.4% conformance",
+       "Conformance"
+      ],
+      [
+       "Two recurring documentation observations = one function-wide corrective action",
+       "Improvement"
+      ],
+      [
+       "External assessment due in year five, next one in three years",
+       "Cycle"
+      ],
+      [
+       "On-time closure 70% against an 85% target = documented gap with a plan",
+       "Gap"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A successful programme is measured by how much changed in the function because of it, not by how many pages it produced."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس الجودة",
+     "lines": [
+      [
+       "نسبة المطابقة = (عناصر مطابقة ÷ إجمالي العناصر المفحوصة) × ١٠٠",
+       "مطابقة"
+      ],
+      [
+       "تغطية التقييم الدوري = المهام المقيَّمة ÷ إجمالي المهام",
+       "تغطية"
+      ],
+      [
+       "نسبة الإغلاق في الموعد = التوصيات المغلقة في الموعد ÷ المستحقة",
+       "أثر"
+      ],
+      [
+       "دورة التقييم الخارجي = ٥ سنوات كحد أقصى",
+       "إلزام"
+      ],
+      [
+       "مؤشر التحسين = عدد التغييرات الموثقة في الطريقة ÷ سنة",
+       "تحسين"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المقيِّم مستقل عن الفريق الذي نفّذ المهمة",
+       "استقلال"
+      ],
+      [
+       "عدم المطابقة يُفصح عنه لا يُخفى",
+       "مهنية"
+      ],
+      [
+       "لا مؤشر منفرد يحكم على الوظيفة",
+       "قياس"
+      ],
+      [
+       "كل ملاحظة متكررة تصبح إجراءً في البرنامج",
+       "تحسين"
+      ],
+      [
+       "التقييم الخارجي كل ٥ سنوات على الأقل",
+       "إلزام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اربط كل تقييم بإجراء: مطابقة بلا إجراء تصبح طقسًا سنويًا، وإجراء بلا قياس يصبح نية حسنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring quality",
+     "lines": [
+      [
+       "Conformance rate = (elements conforming / elements tested) x 100",
+       "Conformance"
+      ],
+      [
+       "Periodic coverage = engagements assessed / total engagements",
+       "Coverage"
+      ],
+      [
+       "On-time closure = actions closed on time / actions due",
+       "Impact"
+      ],
+      [
+       "External assessment cycle = five years maximum",
+       "Mandatory"
+      ],
+      [
+       "Improvement index = documented method changes / year",
+       "Improvement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The assessor is independent of the team that did the work",
+       "Independence"
+      ],
+      [
+       "Non-conformance is disclosed, not hidden",
+       "Professional"
+      ],
+      [
+       "No single indicator judges the function",
+       "Measurement"
+      ],
+      [
+       "Every recurring observation becomes a programme action",
+       "Improvement"
+      ],
+      [
+       "External assessment at least every five years",
+       "Mandatory"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Tie every assessment to an action: conformance without action becomes an annual ritual, and action without measurement becomes good intentions."
+    }
+   ]
+  }
+ ]
+}
