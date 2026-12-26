@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "مصادر المعلومات وجودة الدليل",
+   "h_en": "Information sources and evidence quality",
+   "ar": [
+    {"type": "p", "t": "جودة النتيجة لا تتجاوز جودة الدليل. والدليل يُقيَّم بثلاثة أسئلة: من أنتجه؟ هل كان قادرًا على المعرفة؟ وهل وصل إليك بلا تدخل؟ ومن يجيب على الثلاثة يستطيع أن يقرر إن كان يكفيه أو يحتاج غيره."},
+    {"type": "table", "title": "مصادر ومستوى الثقة", "head": ["المصدر", "مثال", "مستوى الثقة", "الحد"], "rows": [["خارجي مستقل", "تأكيد بنكي، تأكيد عميل", "مرتفع", "قد يتأخر أو يكون ناقصًا"], ["نظام المنشأة", "سجل معاملات مع سجل تدقيق", "مرتفع", "يعتمد على سلامة النظام"], ["مستند داخلي معتمد", "أمر صرف موقّع", "متوسط إلى مرتفع", "لا يثبت التنفيذ"], ["تقرير أعدته الإدارة", "كشف أعمار الديون", "منخفض", "يحتاج اختبارًا للمصدر"], ["استعلام شفهي", "مكالمة مع مشرف", "منخفض", "لا يُعتمد عليه وحده"]]},
+    {"type": "h", "t": "ترابط الأدلة"},
+    {"type": "ul", "items": ["الدليل الأقوى هو ما يتفق من مصدرين مختلفين.", "التناقض بين مصدرين إشارة إلى مشكلة لا إلى تفصيل.", "الدليل الوحيد على بند جوهري خطر في حد ذاته.", "غياب الدليل لا يُفسر بأن «الرقابة تعمل عادة»."]},
+    {"type": "calc", "title": "تغطية الأدلة لبند جوهري", "lines": [["رصيد المدينين", "٤٬٠٠٠٬٠٠٠"], ["تأكيدات خارجية مستلمة", "٢٬٤٠٠٬٠٠٠"], ["نسبة التغطية", "٦٠٪"], ["فحص تحصيلات لاحقة", "٨٠٠٬٠٠٠"], ["إجمالي المغطى", "٨٠٪"], ["الباقي ٨٠٠٬٠٠٠", "يحتاج إجراءً بديلًا أو تفسيرًا"]]},
+    {"type": "note", "t": "قاعدة الدليل: لا تُبنى نتيجة على مصدر واحد. وإن كان لا بد، فاكتب صراحة أن الدليل محدود وما أثره على الحكم."}
+   ],
+   "en": [
+    {"type": "p", "t": "The quality of a conclusion cannot exceed the quality of its evidence. Evidence is judged by three questions: who produced it, were they in a position to know, and did it reach you without interference? Whoever answers all three can decide whether it suffices or another source is needed."},
+    {"type": "table", "title": "Sources and confidence", "head": ["Source", "Example", "Confidence", "Limit"], "rows": [["Independent external", "Bank or customer confirmation", "High", "May be late or incomplete"], ["Entity system", "Transaction log with an audit trail", "High", "Depends on system integrity"], ["Approved internal document", "A signed payment voucher", "Medium to high", "Does not prove execution"], ["Management-prepared report", "An ageing schedule", "Low", "Needs testing of the source"], ["Verbal inquiry", "A call with a supervisor", "Low", "Never relied on alone"]]},
+    {"type": "h", "t": "Corroboration"},
+    {"type": "ul", "items": ["The strongest evidence is what agrees across two different sources.", "A contradiction between sources signals a problem rather than a detail.", "A single source for a material item is a risk in itself.", "Missing evidence is not explained by \"the control usually works\"."]},
+    {"type": "calc", "title": "Evidence coverage for a material item", "lines": [["Receivables balance", "4,000,000"], ["External confirmations received", "2,400,000"], ["Coverage", "60%"], ["Subsequent receipts testing", "800,000"], ["Total covered", "80%"], ["The remaining 800,000", "Needs an alternative procedure or an explanation"]]},
+    {"type": "note", "t": "The evidence rule: never build a conclusion on one source. Where you must, state that the evidence is limited and what that does to the judgement."}
+   ]
+  },
+  {
+   "h_ar": "التقنية والتحليلات: قوة وسياق",
+   "h_en": "Technology and analytics: power and context",
+   "ar": [
+    {"type": "p", "t": "التحليلات توسّع القدرة على الفحص: بدل عينة من ٦٠ سجلًا، يمكن فحص ٤٨٬٠٠٠ سجل كامل. لكن الأداة لا تفسر: من يجد ٣٬٠٠٠ حالة شاذة يحتاج معيارًا للحكم، وإلا غرق في نتائج بلا معنى."},
+    {"type": "calc", "title": "من التحليل إلى الحكم", "lines": [["عدد السجلات", "٤٨٬٠٠٠"], ["حالات مطابقة شرط الشذوذ", "٣٬١٠٠"], ["نسبتها", "٦٫٥٪"], ["بعد استثناء الحالات المشروعة (فترات إغلاق، عمليات معتمدة)", "٤٠٠"], ["النسبة الحقيقية", "٠٫٨٪"], ["الحكم", "نمط يستحق الفحص لا مخالفة مؤكدة"]]},
+    {"type": "table", "title": "استخدامات وحذر", "head": ["الاستخدام", "الفائدة", "الخطر"], "rows": [["تحليل كامل للمجتمع", "لا يعتمد على العينة", "ضجيج نتائج بلا معيار"], ["كشف التكرار والأنماط", "يكشف ما تخفيه العينة", "قد يخلط المشروع بغير المشروع"], ["مطابقة ملفات", "يكشف تعارض البيانات", "جودة البيانات تحد النتيجة"], ["لوحات متابعة", "ترصد الاتجاه", "مؤشرات تُعرض ولا تُفهم"]]},
+    {"type": "h", "t": "أساسيات لا تُهمل"},
+    {"type": "ul", "items": ["سلامة البيانات: هل السجل كامل وغير معدّل؟", "تعريف الشرط: من كتب قاعدة الشذوذ ولماذا؟", "التوثيق: كيف يمكن إعادة تنفيذ التحليل بعد سنة؟", "الملكية: من يملك النتيجة ومن يتابعها؟"]},
+    {"type": "note", "t": "قاعدة التحليلات: الشرط قبل الأداة. من يبدأ بالأداة يبحث عما يجده، ومن يبدأ بالسؤال يجد ما يهم."}
+   ],
+   "en": [
+    {"type": "p", "t": "Analytics widen testing: instead of a sample of 60 records, all 48,000 can be examined. But the tool does not interpret. Whoever finds 3,000 exceptions needs a criterion for judgement, otherwise they drown in meaningless results."},
+    {"type": "calc", "title": "From analysis to judgement", "lines": [["Records", "48,000"], ["Rows meeting the exception condition", "3,100"], ["Their share", "6.5%"], ["After excluding legitimate cases (closing periods, approved transactions)", "400"], ["The real rate", "0.8%"], ["The judgement", "A pattern deserving examination rather than a confirmed breach"]]},
+    {"type": "table", "title": "Uses and cautions", "head": ["Use", "Benefit", "Risk"], "rows": [["Full-population analysis", "No reliance on a sample", "Noise without a criterion"], ["Pattern and duplicate detection", "Finds what a sample hides", "May mix legitimate with improper"], ["File matching", "Reveals conflicting data", "Data quality limits the result"], ["Dashboards", "Track the trend", "Indicators shown but not understood"]]},
+    {"type": "h", "t": "Basics not to skip"},
+    {"type": "ul", "items": ["Data integrity: is the record complete and unaltered?", "The definition of the condition: who wrote the exception rule and why?", "Documentation: how can the analysis be re-run a year later?", "Ownership: who owns the result and follows it up?"]},
+    {"type": "note", "t": "The analytics rule: the condition before the tool. Whoever starts with the tool finds whatever it finds, while whoever starts with the question finds what matters."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "تغطية الأدلة والتحليل", "lines": [["نسبة التغطية = القيمة المغطاة ÷ إجمالي البند", "قياس"], ["نسبة الشذوذ = الحالات الشاذة ÷ إجمالي السجلات", "تحليل"], ["نسبة الشذوذ بعد الاستثناءات المشروعة", "حكم أدق"], ["التغطية المطلوبة = f(درجة الخطر)", "قرار"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["لا نتيجة من مصدر واحد لبند جوهري", "قاعدة"], ["التناقض يستدعي توسيعًا لا تجاهلًا", "قاعدة"], ["شرط التحليل يُوثق قبل التنفيذ", "قاعدة"], ["البيانات تُفحص سلامتها قبل تحليلها", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: مصدر، تغطية، تفسير. المصدر يحدد الثقة، والتغطية تحدد الكفاية، والتفسير يمنع الحكم الأعمى."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Evidence coverage and analysis", "lines": [["Coverage = value covered / total item", "Measurement"], ["Exception rate = exceptions / total records", "Analysis"], ["Exception rate after legitimate exclusions", "A sharper judgement"], ["Required coverage = f(risk score)", "Decision"]]},
+    {"type": "calc", "title": "Rules", "lines": [["No conclusion from one source on a material item", "Rule"], ["A contradiction calls for extension, not dismissal", "Rule"], ["The analysis condition is documented before execution", "Rule"], ["Data integrity is tested before the data is analysed", "Rule"]]},
+    {"type": "note", "t": "Three words: source, coverage, interpretation. The source sets confidence, coverage sets sufficiency, and interpretation prevents blind judgement."}
+   ]
+  }
+ ]
+}
