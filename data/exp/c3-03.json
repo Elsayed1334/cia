@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "استراتيجية الوظيفة: ما تُقرره وما لا تُقرره",
+   "h_en": "The function's strategy: what it decides and what it does not",
+   "ar": [
+    {"type": "p", "t": "الاستراتيجية ليست شعارًا، بل قرارات محددة: أي مخاطر نغطي، وبأي عمق، وما لا نفعله، وكيف نقيس النجاح. والوظيفة التي لا تقرر ما لا تفعله تنتهي بخطة تشمل كل شيء بعمق لا يكفي."},
+    {"type": "table", "title": "قرارات استراتيجية", "head": ["القرار", "البديلان", "الأثر"], "rows": [["نطاق التغطية", "كل الأنشطة بسرعة أم المخاطر العالية بعمق", "جودة التأكيد"], ["نموذج العمل", "فريق داخلي أم مزيج مع مقدم خارجي", "المرونة والتكلفة"], ["مستوى المركزية", "مركزي أم موزع على الفروع", "القرب من المخاطرة"], ["درجة الاستشارة", "تأكيد فقط أم تأكيد مع استشارة", "الاستقلال والأثر"]]},
+    {"type": "h", "t": "علاقات أصحاب المصلحة"},
+    {"type": "ul", "items": ["لجنة المراجعة: العميل الحقيقي، واعتماد الخطة والتقييم.", "الإدارة التنفيذية: شريك في الفهم، لا في الحكم.", "المراجع الخارجي: تنسيق وتجنب ازدواج الجهد، مع حفظ الاستقلال.", "الجهات الرقابية: تعامل في الحدود النظامية وبإفصاح مناسب."]},
+    {"type": "calc", "title": "اختيار نموذج التغطية", "lines": [["أنشطة جوهرية", "١٨"], ["مخاطر عالية تحتاج تغطية سنوية", "٧"], ["مخاطر متوسطة تُغطى كل سنتين", "٦"], ["مخاطر منخفضة تُغطى كل ثلاث سنوات", "٥"], ["الساعات المطلوبة", "٥٬٢٠٠"], ["المتاح", "٤٬٠٠٠"], ["القرار", "تغطية سنوية للسبعة العالية وتأجيل غيرها بقرار موثق"]]},
+    {"type": "note", "t": "قاعدة الاستراتيجية: ما لا يُقرر تركه يُترك خطأً. اكتب الأنشطة التي لن تُغطى ولماذا، فهذا الجزء يُسأل عنه قبل غيره."}
+   ],
+   "en": [
+    {"type": "p", "t": "Strategy is not a slogan but specific decisions: which risks are covered, at what depth, what is not done, and how success is measured. A function that does not decide what it will not do ends up with a plan covering everything at insufficient depth."},
+    {"type": "table", "title": "Strategic decisions", "head": ["Decision", "The alternatives", "Effect"], "rows": [["Coverage scope", "Everything quickly or high risks deeply", "Quality of assurance"], ["Operating model", "Internal team or a mix with an external provider", "Flexibility and cost"], ["Centralisation", "Central or distributed across branches", "Proximity to risk"], ["Consulting level", "Assurance only or assurance with consulting", "Independence and effect"]]},
+    {"type": "h", "t": "Stakeholder relationships"},
+    {"type": "ul", "items": ["The audit committee: the real client, approving the plan and the appraisal.", "Executive management: a partner in understanding, not in judging.", "External audit: coordination to avoid duplication, with independence preserved.", "Regulators: engagement within legal limits and with appropriate disclosure."]},
+    {"type": "calc", "title": "Choosing the coverage model", "lines": [["Core activities", "18"], ["High risks needing annual coverage", "7"], ["Medium risks covered every two years", "6"], ["Low risks covered every three years", "5"], ["Hours required", "5,200"], ["Available", "4,000"], ["The decision", "Annual coverage for the seven high risks and documented deferral of the rest"]]},
+    {"type": "note", "t": "The strategy rule: what is not explicitly left out is left out by mistake. Write down which activities will not be covered and why, because that part is questioned before any other."}
+   ]
+  },
+  {
+   "h_ar": "قياس قيمة الوظيفة",
+   "h_en": "Measuring the function's value",
+   "ar": [
+    {"type": "p", "t": "قيمة المراجعة الداخلية لا تُقاس بعدد الملاحظات، بل بالأثر: مخاطر أُغلقت، وقرارات تحسنت، وتكلفة تجنّبت. وقياسها بعدد الملاحظات يجعلها تنتج ملاحظات لا تحسينًا."},
+    {"type": "table", "title": "مؤشرات قيمة", "head": ["المؤشر", "ما يقيسه", "الخطر"], "rows": [["مخاطر جوهرية عولجت", "الأثر على المخاطرة", "قد تُحصى بلا وزن"], ["تكلفة تجنّبت", "المنفعة المالية", "تقدير قد يكون متفائلًا"], ["توصيات منفذة", "التحسن الفعلي", "قد تُنفذ شكليًا"], ["وقت الاستجابة", "كفاءة الوظيفة", "قد يشجع السرعة على الحساب"], ["رضا أصحاب المصلحة", "العلاقة", "قد يشجع المجاملة"]]},
+    {"type": "h", "t": "موازنة المؤشرات"},
+    {"type": "ul", "items": ["لا يُستخدم مؤشر واحد للحكم على الوظيفة.", "المؤشرات تُقرأ مع نوع المخاطرة التي عالجتها.", "المديح ليس مؤشرًا، والانتقاد ليس مؤشرًا.", "المقارنة تكون بالخطة والاتجاه، لا بين وظائف مختلفة الحجم."]},
+    {"type": "calc", "title": "حساب قيمة بسيطة", "lines": [["تكلفة الوظيفة السنوية", "١٬٢٠٠٬٠٠٠"], ["خسائر تجنّبت (تقدير موثق)", "٣٬٥٠٠٬٠٠٠"], ["نسبة المنفعة إلى التكلفة", "٢٫٩"], ["ملاحظة", "التقدير يوثق افتراضاته وإلا صار دعاية"]]},
+    {"type": "note", "t": "قاعدة القيمة: المنفعة تُقاس بما تغيّر لا بما كُتب. تقرير جيد لم يُنفذ لا قيمة له، وتقرير أقل بريقًا غيّر قرارًا له قيمة."}
+   ],
+   "en": [
+    {"type": "p", "t": "The value of internal audit is measured by effect rather than by the number of findings: risks closed, decisions improved, cost avoided. Measuring it by the count of findings makes it produce findings rather than improvement."},
+    {"type": "table", "title": "Value indicators", "head": ["Indicator", "What it measures", "Risk"], "rows": [["Material risks treated", "Effect on risk", "May be counted without weight"], ["Cost avoided", "Financial benefit", "An estimate that may be optimistic"], ["Recommendations implemented", "Actual improvement", "May be implemented formally"], ["Response time", "Efficiency", "May encourage speed over care"], ["Stakeholder satisfaction", "The relationship", "May encourage pleasing"]]},
+    {"type": "h", "t": "Balancing the measures"},
+    {"type": "ul", "items": ["No single indicator is used to judge the function.", "Indicators are read alongside the type of risk addressed.", "Praise is not an indicator and criticism is not an indicator.", "Comparison is against the plan and the trend, not between functions of different size."]},
+    {"type": "calc", "title": "A simple value computation", "lines": [["Annual cost of the function", "1,200,000"], ["Losses avoided (documented estimate)", "3,500,000"], ["Benefit to cost ratio", "2.9"], ["Note", "The estimate documents its assumptions, otherwise it becomes advertising"]]},
+    {"type": "note", "t": "The value rule: benefit is measured by what changed rather than what was written. A good report never implemented has no value, and a plainer report that changed a decision has value."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "قياس القيمة والتغطية", "lines": [["نسبة المنفعة إلى التكلفة = المنفعة المقدرة ÷ تكلفة الوظيفة", "قيمة"], ["نسبة التغطية السنوية = المخاطر المغطاة سنويًا ÷ إجمالي المخاطر العالية", "تغطية"], ["نسبة التنفيذ = التوصيات المنفذة ÷ الإجمالي", "أثر"], ["الاتجاه = المقارنة بالسنة السابقة", "تقييم"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["ما لن يُغطى يُكتب بقرار", "قاعدة"], ["لا مؤشر واحد يحكم على الوظيفة", "قاعدة"], ["المديح والانتقاد ليسا مؤشرين", "قاعدة"], ["المنفعة المقدرة توثق افتراضاتها", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: تغطية، أثر، اتجاه. التغطية تقول ماذا غطينا، والأثر يقول ماذا تغيّر، والاتجاه يقول إلى أين نسير."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Measuring value and coverage", "lines": [["Benefit to cost = estimated benefit / cost of the function", "Value"], ["Annual coverage = high risks covered annually / total high risks", "Coverage"], ["Implementation rate = recommendations implemented / total", "Effect"], ["Trend = comparison with the prior year", "Assessment"]]},
+    {"type": "calc", "title": "Rules", "lines": [["What will not be covered is recorded as a decision", "Rule"], ["No single indicator judges the function", "Rule"], ["Praise and criticism are not indicators", "Rule"], ["Estimated benefit documents its assumptions", "Rule"]]},
+    {"type": "note", "t": "Three words: coverage, effect, trend. Coverage says what was covered, effect says what changed, and trend says where it is going."}
+   ]
+  }
+ ]
+}
