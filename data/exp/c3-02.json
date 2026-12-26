@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "الموارد: كفايتها وتوزيعها",
+   "h_en": "Resources: adequacy and allocation",
+   "ar": [
+    {"type": "p", "t": "كفاية الموارد ليست سؤالًا عن العدد، بل عن القدرة على تغطية المخاطر المهمة بالمهارة والوقت المناسبين. وظيفة بثلاثة أشخاص متمرسين قد تكون أكفى من ستة بلا خبرة في النشاط."},
+    {"type": "table", "title": "أبعاد الكفاية", "head": ["البعد", "السؤال", "المؤشر"], "rows": [["العدد", "هل تكفي الساعات لتغطية الخطة؟", "ساعات متاحة ÷ مطلوبة"], ["المهارة", "هل توجد خبرة في الأنشطة الحرجة؟", "فجوات مهارة مسجلة"], ["المزيج", "هل يوجد تنوع معرفي؟", "تقني، مالي، تشغيلي، امتثال"], ["الاستمرارية", "ماذا يحدث عند غياب فرد؟", "خطة بديل لكل دور حرج"], ["التقنية", "هل الأدوات تتيح التحليل؟", "نسبة الاختبارات الآلية"]]},
+    {"type": "h", "t": "فجوة المهارة وكيف تُعالج"},
+    {"type": "ul", "items": ["تدريب داخلي مخطط له لا عشوائي.", "استعانة بخبير في تكليف محدد لا في الوظيفة كلها.", "تدوير الفريق بين الأنشطة لبناء خبرة موزعة.", "تسجيل الفجوة في تقرير الكفاية المعروض على اللجنة."]},
+    {"type": "calc", "title": "تحليل فجوة الموارد", "lines": [["الساعات المطلوبة للخطة", "٥٬٢٠٠"], ["الساعات المتاحة", "٤٬٠٠٠"], ["الفجوة", "١٬٢٠٠ ساعة (٢٣٪)"], ["عدد المهام المتأثرة", "٦ من ٢٤"], ["الخيارات", "تعيين، أو مقدم خارجي، أو تقليص النطاق"], ["القرار الموثق", "يُعرض على اللجنة مع أثر كل خيار"]]},
+    {"type": "note", "t": "قاعدة الكفاية: الفجوة تُعلن لا تُخفى. من يقلص التغطية بصمت ينتج تأكيدًا أقل مما ادّعى، والادعاء بلا تغطية أخطر من الاعتراف بالنقص."}
+   ],
+   "en": [
+    {"type": "p", "t": "Resource adequacy is not a question of headcount but of the ability to cover material risks with the right skill and time. A function of three experienced people can be more adequate than six without knowledge of the activity."},
+    {"type": "table", "title": "Dimensions of adequacy", "head": ["Dimension", "The question", "Indicator"], "rows": [["Numbers", "Do the hours cover the plan?", "Available / required hours"], ["Skill", "Is there expertise in critical activities?", "Logged skill gaps"], ["Mix", "Is there cognitive variety?", "Technology, finance, operations, compliance"], ["Continuity", "What happens if one person leaves?", "A backup for every critical role"], ["Technology", "Do tools allow analysis?", "Share of automated testing"]]},
+    {"type": "h", "t": "The skill gap and how it is closed"},
+    {"type": "ul", "items": ["Planned internal training rather than ad hoc courses.", "An expert engaged for a specific assignment rather than for the whole function.", "Rotating the team across activities to build distributed experience.", "Recording the gap in the adequacy report presented to the committee."]},
+    {"type": "calc", "title": "Analysing the resource gap", "lines": [["Hours required by the plan", "5,200"], ["Hours available", "4,000"], ["The gap", "1,200 hours (23%)"], ["Engagements affected", "6 of 24"], ["Options", "Hire, engage externally, or reduce scope"], ["The documented decision", "Presented to the committee with the effect of each option"]]},
+    {"type": "note", "t": "The adequacy rule: a gap is disclosed rather than hidden. Whoever silently reduces coverage delivers less assurance than claimed, and a claim without coverage is more dangerous than an admitted shortfall."}
+   ]
+  },
+  {
+   "h_ar": "التقنية والاستمرارية",
+   "h_en": "Technology and continuity",
+   "ar": [
+    {"type": "p", "t": "التقنية في الوظيفة ليست رفاهية: تحدد ما يمكن اختباره. الوظيفة التي تعمل بالمستندات الورقية تختبر عينة، والتي تعمل بالأدوات تختبر المجتمع كله. الفرق ليس في الجهد بل في نوع النتيجة."},
+    {"type": "table", "title": "قدرات ومتطلبات", "head": ["القدرة", "الفائدة", "المتطلب"], "rows": [["استخراج بيانات النظام", "فحص المجتمع كاملًا", "وصول مقنن للبيانات"], ["تحليل الأنماط", "كشف التكرار والشذوذ", "أدوات وشرط موثق"], ["أتمتة الاختبارات المتكررة", "تحرير ساعات للتحليل", "بيانات نظيفة وتعريف ثابت"], ["أرشفة الأوراق", "استمرارية الدليل", "نظام أرشفة مع صلاحيات"]]},
+    {"type": "h", "t": "الاستمرارية"},
+    {"type": "ul", "items": ["بديل معروف لكل دور حرج، موثق لا شفهي.", "أوراق العمل محفوظة ومتاحة عند غياب الفرد.", "المعرفة موزعة لا محتكرة: من يعرف كل شيء يصبح نقطة انقطاع.", "خطة للطوارئ عند فقد مفاجئ لعضو فريق."]},
+    {"type": "calc", "title": "أثر الأتمتة على الساعات", "lines": [["اختبار يدوي: ١٠٠ عملية في ٤ ساعات", "٢٥ عملية/ساعة"], ["اختبار آلي: ٤٨٬٠٠٠ سجل في ٦ ساعات", "٨٬٠٠٠ سجل/ساعة"], ["الساعات المحررة سنويًا", "تقدير ٣٠٠ ساعة"], ["الاستخدام", "تحليل أعمق لا تقليص فريق"]]},
+    {"type": "note", "t": "قاعدة التقنية: الأداة تُشترى للسؤال لا للعرض. أداة تحليل بلا سؤال واضح تُنتج تقارير لا قرارات."}
+   ],
+   "en": [
+    {"type": "p", "t": "Technology in the function is not a luxury: it sets what can be tested. A function working on paper tests a sample, while one with tools tests the whole population. The difference is not effort but the kind of result."},
+    {"type": "table", "title": "Capabilities and requirements", "head": ["Capability", "Benefit", "Requirement"], "rows": [["System data extraction", "Full population testing", "Governed access to data"], ["Pattern analysis", "Detect duplication and anomalies", "Tools and a documented condition"], ["Automating repeat tests", "Free hours for analysis", "Clean data and a stable definition"], ["Paper archiving", "Continuity of evidence", "An archive with permissions"]]},
+    {"type": "h", "t": "Continuity"},
+    {"type": "ul", "items": ["A known backup for every critical role, documented rather than verbal.", "Working papers stored and available when an individual is absent.", "Knowledge distributed rather than monopolised: whoever knows everything becomes a single point of failure.", "A contingency plan for the sudden loss of a team member."]},
+    {"type": "calc", "title": "The effect of automation on hours", "lines": [["Manual testing: 100 transactions in 4 hours", "25 per hour"], ["Automated testing: 48,000 records in 6 hours", "8,000 per hour"], ["Hours freed annually", "Estimated 300 hours"], ["How they are used", "Deeper analysis rather than a smaller team"]]},
+    {"type": "note", "t": "The technology rule: a tool is bought for a question rather than for a presentation. Analysis without a clear question produces reports rather than decisions."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "كفاية الموارد", "lines": [["نسبة الكفاية = الساعات المتاحة ÷ المطلوبة", "قياس"], ["نسبة الفجوة = (المطلوبة − المتاحة) ÷ المطلوبة", "تشخيص"], ["إنتاجية الاختبار = السجلات المختبرة ÷ الساعات", "قياس"], ["الساعات المحررة = (الساعات اليدوية − الآلية) × عدد الاختبارات", "أتمتة"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["فجوة الموارد تُعلن للجنة", "قاعدة"], ["بديل موثق لكل دور حرج", "قاعدة"], ["المعرفة موزعة لا محتكرة", "قاعدة"], ["الأدوات تخدم سؤالًا محددًا", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: ساعات، مهارة، استمرارية. الساعات تحدد الكم، والمهارة تحدد النوع، والاستمرارية تحمي الاثنين."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Resource adequacy", "lines": [["Adequacy ratio = available hours / required", "Measurement"], ["Gap ratio = (required - available) / required", "Diagnostic"], ["Testing productivity = records tested / hours", "Measurement"], ["Hours freed = (manual hours - automated hours) x number of tests", "Automation"]]},
+    {"type": "calc", "title": "Rules", "lines": [["A resource gap is disclosed to the committee", "Rule"], ["A documented backup exists for every critical role", "Rule"], ["Knowledge is distributed rather than monopolised", "Rule"], ["Tools serve a defined question", "Rule"]]},
+    {"type": "note", "t": "Three words: hours, skill, continuity. Hours set the quantity, skill sets the quality, and continuity protects both."}
+   ]
+  }
+ ]
+}
