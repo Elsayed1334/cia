@@ -4,32 +4,44 @@
  "crumb_en": "Part 2 · Section A · Topic 3",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "برنامج العمل: من الخطر إلى ورقة تنفيذ",
+   "The work programme: from risk to an execution sheet"
+  ],
+  [
+   "الموارد والإشراف",
+   "Resources and supervision"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -650,6 +662,484 @@
       "Resources are calculated from the programme.",
       "Limitations are declared, not hidden."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "برنامج العمل: من الخطر إلى ورقة تنفيذ",
+   "h_en": "The work programme: from risk to an execution sheet",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البرنامج ليس قائمة إجراءات متشابهة لكل مهمة، بل ترجمة للتقييم: كل إجراء مرتبط بمخاطرة، ولكل إجراء دليل متوقع، ومسؤول، ووقت. والبرنامج الجيد يقرأه المنفذ بلا سؤال."
+    },
+    {
+     "type": "table",
+     "title": "بنية سطر في البرنامج",
+     "head": [
+      "الحقل",
+      "مثال",
+      "لماذا"
+     ],
+     "rows": [
+      [
+       "الخطر",
+       "تجاوز حد الاعتماد",
+       "يمنع الإجراءات بلا سبب"
+      ],
+      [
+       "الإجراء",
+       "فحص ٦٠ أمر صرف",
+       "قابل للتنفيذ والقياس"
+      ],
+      [
+       "الدليل",
+       "توقيع وتاريخ",
+       "يجعل النتيجة قابلة للفحص"
+      ],
+      [
+       "المسؤول",
+       "عضو الفريق",
+       "يمنع الفراغ في المسؤولية"
+      ],
+      [
+       "الوقت",
+       "٣ أيام",
+       "يجعل التخطيط واقعيًا"
+      ],
+      [
+       "النتيجة المتوقعة",
+       "معدل مخالفة",
+       "يحدد شكل الإبلاغ"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "أنواع الإجراءات وحدودها"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فحص مستندي: يثبت الوجود والشكل، ولا يثبت الجوهر.",
+      "إعادة أداء: يثبت الحساب، لا يثبت صحة المدخلات.",
+      "تحليلي: يكشف الشذوذ، ولا يثبت السبب.",
+      "استعلام: يعطي فهمًا، ولا يُعتمد عليه وحده.",
+      "ملاحظة: تثبت الحالة لحظة المشاهدة، لا التاريخ كله."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تقدير موارد البرنامج",
+     "lines": [
+      [
+       "عدد الإجراءات",
+       "١٤"
+      ],
+      [
+       "متوسط الأيام للإجراء",
+       "١٫٥"
+      ],
+      [
+       "أيام التنفيذ = ١٤ × ١٫٥",
+       "٢١ يومًا"
+      ],
+      [
+       "أيام التخطيط والإشراف والتقرير",
+       "٧ أيام"
+      ],
+      [
+       "الإجمالي",
+       "٢٨ يومًا عمل"
+      ],
+      [
+       "الطاقة المتاحة (٢ مراجعين × ٢٠ يومًا)",
+       "٤٠ يومًا"
+      ],
+      [
+       "الفائض",
+       "١٢ يومًا للطوارئ والمتابعة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة البرنامج: لا إجراء بلا خطر، ولا خطر بلا إجراء. البرنامج الذي يحتوي إجراءات بلا خطر يُنفذ لأنه مكتوب، وليس لأنه مفيد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The programme is not a list of similar procedures for every engagement but the translation of the assessment: each procedure ties to a risk, and each has expected evidence, an owner and a time. A sound programme is read by the person executing it without questions."
+    },
+    {
+     "type": "table",
+     "title": "The structure of a programme line",
+     "head": [
+      "Field",
+      "Example",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Risk",
+       "Approval limit override",
+       "Prevents procedures with no purpose"
+      ],
+      [
+       "Procedure",
+       "Test 60 payment vouchers",
+       "Executable and measurable"
+      ],
+      [
+       "Evidence",
+       "Signature and date",
+       "Makes the result checkable"
+      ],
+      [
+       "Owner",
+       "A team member",
+       "Prevents a gap in responsibility"
+      ],
+      [
+       "Time",
+       "3 days",
+       "Makes planning realistic"
+      ],
+      [
+       "Expected result",
+       "A breach rate",
+       "Defines the reporting form"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Procedure types and their limits"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Documentary inspection proves existence and form, not substance.",
+      "Re-performance proves the arithmetic, not the validity of the inputs.",
+      "Analytics reveal anomalies, not causes.",
+      "Inquiry gives understanding and cannot stand alone.",
+      "Observation proves the condition at the moment seen, not across the period."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Estimating programme resources",
+     "lines": [
+      [
+       "Number of procedures",
+       "14"
+      ],
+      [
+       "Average days per procedure",
+       "1.5"
+      ],
+      [
+       "Execution days = 14 x 1.5",
+       "21 days"
+      ],
+      [
+       "Planning, supervision and reporting days",
+       "7 days"
+      ],
+      [
+       "Total",
+       "28 working days"
+      ],
+      [
+       "Available capacity (2 auditors x 20 days)",
+       "40 days"
+      ],
+      [
+       "The surplus",
+       "12 days for surprises and follow-up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The programme rule: no procedure without a risk and no risk without a procedure. A programme containing purposeless procedures gets executed because it is written, not because it is useful."
+    }
+   ]
+  },
+  {
+   "h_ar": "الموارد والإشراف",
+   "h_en": "Resources and supervision",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المهمة تفشل بأحد سببين: برنامج خاطئ أو موارد غير كافية. والموارد ليست عددًا فقط، بل مهارة مناسبة ووقت واقعي وإشراف فعلي. الإشراف ليس توقيعًا على التقرير، بل مراجعة العمل أثناءه."
+    },
+    {
+     "type": "table",
+     "title": "توزيع الأدوار",
+     "head": [
+      "الدور",
+      "المسؤولية",
+      "ما يُراجعه"
+     ],
+     "rows": [
+      [
+       "قائد المهمة",
+       "التخطيط والتوازن بين الوقت والجودة",
+       "البرنامج والأدلة"
+      ],
+      [
+       "عضو الفريق",
+       "تنفيذ الإجراء وتوثيق الدليل",
+       "لا شيء — عمله يُراجع"
+      ],
+      [
+       "مشرف",
+       "مراجعة الأوراق قبل التقرير",
+       "الاكتمال والاتساق"
+      ],
+      [
+       "رئيس المراجعة",
+       "الاعتماد النهائي",
+       "الالتزام بالمعايير والرسائل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قياس كفاية الموارد",
+     "lines": [
+      [
+       "الأيام المطلوبة",
+       "٢٨"
+      ],
+      [
+       "الأيام المتاحة",
+       "٢٤"
+      ],
+      [
+       "الفجوة",
+       "−٤ أيام"
+      ],
+      [
+       "الخيار ١: تقليص التغطية من ١٥٪ إلى ١٢٪",
+       "يفقد ١٢٪ من الأدلة المخططة"
+      ],
+      [
+       "الخيار ٢: تمديد الموعد ٤ أيام",
+       "يحفظ التغطية"
+      ],
+      [
+       "القرار الموثق",
+       "التمديد أو تقليص النطاق كتابةً لا ضمنيًا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "قواعد الإشراف"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مراجعة العمل قبل التقرير لا بعده.",
+      "توثيق الملاحظات على الأوراق وتصحيحها.",
+      "عدم ترك عضو غير متمرس على بند جوهري بلا مراجعة.",
+      "تسجيل وقت كل إجراء لمعرفة أين ذهبت الساعات."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الموارد: النقص لا يُعالج بالصمت. من يقلص التغطية بلا توثيق ينتج تقريرًا يبدو كاملًا وهو أقل من المخطط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An engagement fails for one of two reasons: a wrong programme or insufficient resources. Resources are not only headcount but the right skill, realistic time and real supervision. Supervision is not signing the report but reviewing the work as it happens."
+    },
+    {
+     "type": "table",
+     "title": "Allocating roles",
+     "head": [
+      "Role",
+      "Responsibility",
+      "What it reviews"
+     ],
+     "rows": [
+      [
+       "Engagement lead",
+       "Planning and balancing time against quality",
+       "The programme and the evidence"
+      ],
+      [
+       "Team member",
+       "Executing procedures and documenting evidence",
+       "Nothing, since their work is reviewed"
+      ],
+      [
+       "Supervisor",
+       "Reviewing working papers before the report",
+       "Completeness and consistency"
+      ],
+      [
+       "Head of audit",
+       "Final approval",
+       "Standards compliance and messaging"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Measuring resource adequacy",
+     "lines": [
+      [
+       "Days required",
+       "28"
+      ],
+      [
+       "Days available",
+       "24"
+      ],
+      [
+       "The gap",
+       "-4 days"
+      ],
+      [
+       "Option 1: cut coverage from 15% to 12%",
+       "Loses 12% of planned evidence"
+      ],
+      [
+       "Option 2: extend the deadline by 4 days",
+       "Preserves coverage"
+      ],
+      [
+       "The documented decision",
+       "Extend or reduce scope in writing, not implicitly"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Supervision rules"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Review the work before the report, not after it.",
+      "Record review notes on the file and clear them.",
+      "Do not leave an inexperienced member alone on a material item.",
+      "Log the time of each procedure to see where the hours went."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The resources rule: a shortfall is not fixed by silence. Whoever cuts coverage without documenting it produces a report that looks complete and is less than planned."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "تخطيط الموارد",
+     "lines": [
+      [
+       "أيام التنفيذ = عدد الإجراءات × متوسط الأيام",
+       "تقدير"
+      ],
+      [
+       "الإجمالي = التنفيذ + التخطيط + الإشراف + التقرير",
+       "تقدير"
+      ],
+      [
+       "الطاقة = عدد المراجعين × أيام العمل المتاحة",
+       "مقارنة"
+      ],
+      [
+       "الفائض/العجز = الطاقة − الإجمالي المطلوب",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "كل إجراء مرتبط بمخاطرة مكتوبة",
+       "قاعدة"
+      ],
+      [
+       "كل إجراء له دليل متوقع ومسؤول ووقت",
+       "قاعدة"
+      ],
+      [
+       "المراجعة قبل التقرير",
+       "قاعدة"
+      ],
+      [
+       "أي تقليص في التغطية يُوثق كتابةً",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: خطر، إجراء، دليل. الخطر يبرر الإجراء، والإجراء ينتج الدليل، والدليل يبرر النتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Resource planning",
+     "lines": [
+      [
+       "Execution days = procedures x average days",
+       "Estimate"
+      ],
+      [
+       "Total = execution + planning + supervision + reporting",
+       "Estimate"
+      ],
+      [
+       "Capacity = auditors x available working days",
+       "Comparison"
+      ],
+      [
+       "Surplus or shortfall = capacity - total required",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Every procedure ties to a written risk",
+       "Rule"
+      ],
+      [
+       "Every procedure has expected evidence, an owner and a time",
+       "Rule"
+      ],
+      [
+       "Review happens before the report",
+       "Rule"
+      ],
+      [
+       "Any reduction in coverage is documented in writing",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: risk, procedure, evidence. Risk justifies the procedure, the procedure produces the evidence, and the evidence justifies the conclusion."
     }
    ]
   },
