@@ -1,0 +1,60 @@
+{
+ "sections": [
+  {
+   "h_ar": "الميثاق والاستقلال: ما يُكتب وما يُقاس",
+   "h_en": "Charter and independence: what is written and what is measured",
+   "ar": [
+    {"type": "p", "t": "الميثاق ليس ورقة إدارية، بل هو ما يحدد سلطة المراجعة الداخلية وحدودها. ومن يكتب ميثاقًا عامًا يحصل على صلاحية عامة، ومن يكتب ميثاقًا محددًا يستطيع أن يعمل دون أن يُسأل كل أسبوع عن سبب وجوده."},
+    {"type": "table", "title": "عناصر الميثاق التي لا يصلح العمل بدونها", "head": ["العنصر", "السؤال الذي يجيب عنه", "أثر غيابه"], "rows": [["الغرض والرسالة", "لماذا توجد المراجعة الداخلية؟", "تُعامل كإدارة تنفيذية إضافية"], ["السلطة وحق الوصول", "إلى أي سجلات وأفراد وأصول؟", "قيود تُفرغ العمل من مضمونه"], ["النطاق", "أي أنشطة وفروع وشركات تابعة؟", "مناطق بلا رقابة"], ["الاستقلال وخط الإبلاغ", "إلى من تُرفع التقارير وظيفيًا؟", "تبعية تُضعف الموضوعية"], ["المسؤوليات", "ما يُسلَّم وما لا يُسلَّم؟", "تكليفات تتعارض مع الموضوعية"], ["المعايير المهنية", "بأي إطار يعمل؟", "تقييم بلا مرجع"]]},
+    {"type": "h", "t": "الاستقلال: ثلاث صور للخطر"},
+    {"type": "ul", "items": ["خطر التبعية: رفع التقارير إلى المدير المالي أو التنفيذي الذي يُراجَع عمله.", "خطر المشاركة: أن يكون المراجع الداخلي قد صمم النظام الذي يراجعه، فيراجع نفسه.", "خطر المصلحة: أن تتأثر ترقيته أو مكافأته بنتيجة تقريره."]},
+    {"type": "p", "t": "الموضوعية تختلف عن الاستقلال: الاستقلال صفة للتنظيم، والموضوعية حالة ذهنية في لحظة الحكم. قد يكون التنظيم مستقلًا ويُفقد الحكم موضوعيته بسبب رغبة شخصية، وقد تكون الموضوعية سليمة داخل تنظيم ضعيف لكنها لا تكفي وحدها."},
+    {"type": "note", "t": "قاعدة عملية: اكتب في الميثاق من يعيّن رئيس المراجعة الداخلية ومن يعزله، وإلى من يرفع تقريره الوظيفي. غياب هذين السطرين هو أول ما يُسأل عنه في تقييم جودة المراجعة."}
+   ],
+   "en": [
+    {"type": "p", "t": "The charter is not an administrative paper but what fixes internal audit's authority and its limits. A general charter yields general permission, while a specific one lets the function work without being asked every week why it exists."},
+    {"type": "table", "title": "Charter elements the work cannot do without", "head": ["Element", "The question it answers", "Effect of its absence"], "rows": [["Purpose and mission", "Why does internal audit exist?", "It is treated as an extra management department"], ["Authority and access", "To which records, people and assets?", "Restrictions that hollow out the work"], ["Scope", "Which activities, branches and subsidiaries?", "Unsupervised areas"], ["Independence and reporting line", "To whom does it report functionally?", "Reporting lines that weaken objectivity"], ["Responsibilities", "What is delivered and what is not?", "Assignments that conflict with objectivity"], ["Professional standards", "Which framework does it apply?", "Assessment with no reference"]]},
+    {"type": "h", "t": "Independence: three forms of threat"},
+    {"type": "ul", "items": ["Subordination: reporting to the finance or executive manager whose work is being audited.", "Self-review: having designed the system now being audited.", "Self-interest: promotion or reward affected by the finding."]},
+    {"type": "p", "t": "Objectivity differs from independence: independence is a feature of the reporting structure, while objectivity is a state of mind at the moment of judgement. A structure can be independent while judgement is compromised by personal interest, and sound objectivity inside a weak structure is not enough on its own."},
+    {"type": "note", "t": "A practical rule: state in the charter who appoints and removes the head of internal audit and to whom the functional report goes. Missing those two lines is the first thing questioned in a quality assessment."}
+   ]
+  },
+  {
+   "h_ar": "خطة مراجعة مبنية على المخاطر بالأرقام",
+   "h_en": "A risk-based audit plan in numbers",
+   "ar": [
+    {"type": "p", "t": "الخطة السنوية ليست قائمة أنشطة، بل توزيع محدود للساعات على مخاطر متفاوتة. والسؤال الذي يُجاب عنه بالأرقام: أي عملية تأخذ أكبر حصة من الوقت؟ ولماذا؟"},
+    {"type": "table", "title": "تقييم ثلاث عمليات (احتمال ١–٥ × أثر ١–٥)", "head": ["العملية", "الاحتمال", "الأثر", "درجة الخطر"], "rows": [["المشتريات والتعاقدات", "٤", "٥", "٢٠"], ["المخزون والتقييم", "٣", "٤", "١٢"], ["الرواتب والجزاءات", "٢", "٣", "٦"]]},
+    {"type": "calc", "title": "توزيع ساعات الخطة", "lines": [["إجمالي الساعات المتاحة", "٢٬٠٠٠"], ["مجموع درجات الخطر", "٣٨"], ["حصة المشتريات = ٢٠ ÷ ٣٨", "٥٣٪"], ["حصة المخزون = ١٢ ÷ ٣٨", "٣٢٪"], ["حصة الرواتب = ٦ ÷ ٣٨", "١٦٪"], ["ساعات المشتريات = ٢٬٠٠٠ × ٥٣٪", "١٬٠٦٠ ساعة"], ["ساعات المخزون", "٦٤٠ ساعة"], ["ساعات الرواتب", "٣٠٠ ساعة"]]},
+    {"type": "p", "t": "لاحظ أن المجموع ٢٠٠٠ ساعة لا يُوزع بالكامل على المخاطر: تُحجز ساعات للعمل غير المخطط (استشارات، تحقيقات، متابعة توصيات). والخطة التي تستهلك ١٠٠٪ من الساعات تنهار عند أول طارئ."},
+    {"type": "calc", "title": "حجز احتياطي للعمل غير المخطط", "lines": [["إجمالي الساعات", "٢٬٠٠٠"], ["احتياطي ٢٠٪ للعمل غير المخطط", "٤٠٠ ساعة"], ["المتاح للخطة", "١٬٦٠٠ ساعة"], ["ساعات المشتريات بعد الحجز", "٨٤٨ ساعة"]]},
+    {"type": "note", "t": "قاعدة الخطة: المخاطر تُقيَّم قبل توزيع الساعات، لا بعده. من يبدأ بتوزيع الساعات على الإدارات ثم يبحث عن مبرر ينتج خطة تُرضي الإدارة ولا تحمي المنشأة."}
+   ],
+   "en": [
+    {"type": "p", "t": "The annual plan is not a list of activities but a distribution of limited hours across unequal risks. The question it answers in numbers is: which process gets the largest share of time, and why?"},
+    {"type": "table", "title": "Assessing three processes (likelihood 1-5 x impact 1-5)", "head": ["Process", "Likelihood", "Impact", "Risk score"], "rows": [["Purchasing and contracting", "4", "5", "20"], ["Inventory and valuation", "3", "4", "12"], ["Payroll and penalties", "2", "3", "6"]]},
+    {"type": "calc", "title": "Allocating plan hours", "lines": [["Total available hours", "2,000"], ["Total risk scores", "38"], ["Purchasing share = 20 / 38", "53%"], ["Inventory share = 12 / 38", "32%"], ["Payroll share = 6 / 38", "16%"], ["Purchasing hours = 2,000 x 53%", "1,060 hours"], ["Inventory hours", "640 hours"], ["Payroll hours", "300 hours"]]},
+    {"type": "p", "t": "Note that the 2,000 hours are not fully distributed to risks: hours are reserved for unplanned work such as advisory engagements, investigations and recommendation follow-up. A plan that consumes 100% of the hours collapses at the first surprise."},
+    {"type": "calc", "title": "Reserving for unplanned work", "lines": [["Total hours", "2,000"], ["A 20% reserve for unplanned work", "400 hours"], ["Available for the plan", "1,600 hours"], ["Purchasing hours after the reserve", "848 hours"]]},
+    {"type": "note", "t": "The planning rule: risks are assessed before hours are allocated, never after. Whoever starts by distributing hours across departments and then looks for a justification produces a plan that satisfies management without protecting the organisation."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "المخاطر والتخطيط", "lines": [["درجة الخطر = الاحتمال × الأثر", "ترتيب الأولويات"], ["حصة العملية = درجة خطرها ÷ مجموع الدرجات", "توزيع"], ["الساعات المخصصة = الساعات المتاحة × الحصة", "تنفيذ"], ["الساعات المتاحة للخطة = إجمالي الساعات − الاحتياطي", "واقعية"]]},
+    {"type": "calc", "title": "قواعد الاستقلال والموضوعية", "lines": [["رفع التقارير الوظيفي إلى لجنة المراجعة أو مجلس الإدارة", "قاعدة"], ["عدم تصميم النظام الذي يُراجع، وعدم تنفيذ عمل تشغيلي", "قاعدة"], ["الإفصاح عن أي تعارض قبل قبول التكليف", "قاعدة"], ["مراجعة الميثاق دوريًا واعتماده من أعلى سلطة", "قاعدة"]]},
+    {"type": "calc", "title": "خطوط الدفاع الثلاثة (مفهومًا لا نصًا)", "lines": [["الخط الأول: الإدارة التشغيلية تملك المخاطرة وتراقبها", "دور"], ["الخط الثاني: وظائف المخاطر والالتزام تراقب الإطار", "دور"], ["الخط الثالث: المراجعة الداخلية تقيّم الفعالية باستقلال", "دور"], ["تجاوز الحدود بين الخطوط يُضعف الاستقلال", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات تحكم الباب: ميثاق، استقلال، مخاطر. الميثاق يحدد السلطة، والاستقلال يحمي الحكم، والمخاطر تحدد أين تُصرف الساعات."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Risk and planning", "lines": [["Risk score = likelihood x impact", "Prioritisation"], ["Process share = its risk score / total scores", "Allocation"], ["Hours allocated = available hours x share", "Execution"], ["Hours available for the plan = total hours - reserve", "Realism"]]},
+    {"type": "calc", "title": "Independence and objectivity rules", "lines": [["Functional reporting to the audit committee or the board", "Rule"], ["No designing the system being audited and no operational work", "Rule"], ["Disclose any conflict before accepting an engagement", "Rule"], ["Review the charter periodically and have it approved at the top", "Rule"]]},
+    {"type": "calc", "title": "The three lines model (as a concept, not a text)", "lines": [["First line: operational management owns and manages risk", "Role"], ["Second line: risk and compliance functions oversee the framework", "Role"], ["Third line: internal audit assesses effectiveness independently", "Role"], ["Blurring the lines erodes independence", "Rule"]]},
+    {"type": "note", "t": "Three words govern this area: charter, independence, risk. The charter sets authority, independence protects judgement, and risk decides where the hours go."}
+   ]
+  }
+ ]
+}
