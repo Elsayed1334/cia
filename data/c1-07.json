@@ -4,32 +4,44 @@
  "crumb_en": "Part 1 · Section C · Topic 7",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Professional application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Extended practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory points and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Chapter summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "أنواع المخاطر ودورة إدارتها",
+   "Risk types and the management cycle"
+  ],
+  [
+   "الاستجابات والتكلفة والحدود",
+   "Responses, cost and limits"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -786,6 +798,470 @@
       "Acceptance needs authority and disclosure.",
       "The auditor verifies the register rather than accepting it."
      ]
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع المخاطر ودورة إدارتها",
+   "h_en": "Risk types and the management cycle",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المخاطرة ليست شيئًا واحدًا يُدار بأداة واحدة. تصنيفها هو أول قرار، لأن كل نوع يحتاج مقياسًا واستجابة مختلفة. والخطأ الشائع أن تُدار مخاطرة السمعة بمقياس مالي، أو مخاطرة الامتثال بتحليل تكلفة."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع ومقاييسها",
+     "head": [
+      "النوع",
+      "مثال",
+      "المقياس المناسب"
+     ],
+     "rows": [
+      [
+       "استراتيجية",
+       "دخول سوق جديد",
+       "تحليل سيناريوهات وأثر على الحصة"
+      ],
+      [
+       "تشغيلية",
+       "توقف نظام أو خطأ بشري",
+       "تكرار الحدث وأثره على الخدمة"
+      ],
+      [
+       "مالية",
+       "تغير سعر صرف أو فائدة",
+       "حساسية التدفقات والقيمة"
+      ],
+      [
+       "امتثال",
+       "مخالفة نظام أو تعاقد",
+       "عدد المخالفات وغراماتها"
+      ],
+      [
+       "سمعة",
+       "شكوى واسعة أو تغطية سلبية",
+       "اتجاه المؤشرات ونطاق الانتشار"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "دورة الإدارة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تحديد: ما الحدث الذي قد يمنع تحقيق الهدف؟",
+      "تقييم: ما احتماله وما أثره؟ وما مدى سرعة اكتشافه؟",
+      "استجابة: تجنب، تقليل، مشاركة، أو قبول.",
+      "متابعة: هل انخفض الخطر فعلًا بعد الاستجابة؟"
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الخطر المتأصل مقابل المتبقي",
+     "lines": [
+      [
+       "الاحتمال المتأصل",
+       "٤ من ٥"
+      ],
+      [
+       "الأثر المتأصل",
+       "٥ من ٥"
+      ],
+      [
+       "الخطر المتأصل = ٤ × ٥",
+       "٢٠"
+      ],
+      [
+       "بعد ضابط كاشف يخفض الاحتمال إلى ٢",
+       "٢ × ٥ = ١٠"
+      ],
+      [
+       "بعد ضابط وقائي إضافي يخفض الأثر إلى ٣",
+       "٢ × ٣ = ٦"
+      ],
+      [
+       "الخطر المتبقي",
+       "٦ (٣٠٪ من المتأصل)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة التقييم: لا تُقيَّم المخاطرة بعد الضوابط فقط. الفرق بين المتأصل والمتبقي هو ما يثبت أن الضابط يعمل ويستحق تكلفته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk is not one thing managed with one tool. Classifying it is the first decision, because each type needs a different measure and response. The common error is managing reputational risk with a financial measure, or compliance risk with a cost analysis."
+    },
+    {
+     "type": "table",
+     "title": "Types and their measures",
+     "head": [
+      "Type",
+      "Example",
+      "Suitable measure"
+     ],
+     "rows": [
+      [
+       "Strategic",
+       "Entering a new market",
+       "Scenario analysis and effect on share"
+      ],
+      [
+       "Operational",
+       "System outage or human error",
+       "Event frequency and service effect"
+      ],
+      [
+       "Financial",
+       "Exchange or interest rate movement",
+       "Sensitivity of flows and value"
+      ],
+      [
+       "Compliance",
+       "Breach of a rule or contract",
+       "Number of breaches and penalties"
+      ],
+      [
+       "Reputational",
+       "Widespread complaint or negative coverage",
+       "Indicator trend and reach"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The management cycle"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Identify: which event could prevent the objective being met?",
+      "Assess: what is its likelihood and impact, and how quickly would it be detected?",
+      "Respond: avoid, reduce, share or accept.",
+      "Monitor: did the risk actually fall after the response?"
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Inherent against residual risk",
+     "lines": [
+      [
+       "Inherent likelihood",
+       "4 of 5"
+      ],
+      [
+       "Inherent impact",
+       "5 of 5"
+      ],
+      [
+       "Inherent risk = 4 x 5",
+       "20"
+      ],
+      [
+       "A detective control lowers likelihood to 2",
+       "2 x 5 = 10"
+      ],
+      [
+       "An added preventive control lowers impact to 3",
+       "2 x 3 = 6"
+      ],
+      [
+       "Residual risk",
+       "6 (30% of inherent)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The assessment rule: never assess risk only after controls. The gap between inherent and residual is what proves the control works and earns its cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستجابات والتكلفة والحدود",
+   "h_en": "Responses, cost and limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل استجابة لها تكلفة، وكل تكلفة تُقارن بالخطر الذي تخفضه. والاستجابة السليمة ليست «أقوى ضابط»، بل الضابط الذي يخفض الخطر إلى الحد المقبول بأقل تكلفة ممكنة."
+    },
+    {
+     "type": "table",
+     "title": "الاستجابات الأربع",
+     "head": [
+      "الاستجابة",
+      "المعنى",
+      "متى تُستخدم"
+     ],
+     "rows": [
+      [
+       "التجنب",
+       "إيقاف النشاط الذي ينشئ الخطر",
+       "عندما يتجاوز الخطر القدرة على التحمل"
+      ],
+      [
+       "التقليل",
+       "ضوابط تخفض الاحتمال أو الأثر",
+       "عندما يكون النشاط ضروريًا والخطر قابلًا للخفض"
+      ],
+      [
+       "المشاركة",
+       "نقل جزء من الخطر (تأمين أو تعاقد)",
+       "عندما يكون النقل أرخص من التحمل"
+      ],
+      [
+       "القبول",
+       "تحمل الخطر مع متابعة",
+       "عندما تكون تكلفة المعالجة أكبر من الخطر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مقارنة تكلفة الضابط بالخطر",
+     "lines": [
+      [
+       "الخطر السنوي المتوقع قبل الضابط = احتمال ١٠٪ × خسارة ٥٬٠٠٠٬٠٠٠",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "بعد الضابط: احتمال ٣٪",
+       "١٥٠٬٠٠٠"
+      ],
+      [
+       "الخفض في الخطر المتوقع",
+       "٣٥٠٬٠٠٠"
+      ],
+      [
+       "تكلفة الضابط السنوية",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "صافي المنفعة",
+       "٢٣٠٬٠٠٠"
+      ],
+      [
+       "القرار",
+       "تنفيذ الضابط"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حدود التحمل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حد التحمل يُقرر من مجلس الإدارة لا من الإدارة التنفيذية وحدها.",
+      "تجاوز الحد يستوجب إجراءً مكتوبًا لا تفسيرًا شفهيًا.",
+      "المخاطر المتجمعة قد تتجاوز الحد حتى لو كان كل خطر منفردًا داخل الحد."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحدود: الخطر الفردي يُقاس وحده، والخطر الكلي يُقاس مع غيره. محفظة مخاطر كل عنصر فيها مقبول قد تكون غير مقبولة مجتمعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every response costs something, and every cost is compared with the risk it reduces. A sound response is not the strongest control but the one that brings the risk to the accepted level at the lowest cost."
+    },
+    {
+     "type": "table",
+     "title": "The four responses",
+     "head": [
+      "Response",
+      "Meaning",
+      "When used"
+     ],
+     "rows": [
+      [
+       "Avoid",
+       "Stop the activity creating the risk",
+       "When the risk exceeds the capacity to bear it"
+      ],
+      [
+       "Reduce",
+       "Controls that lower likelihood or impact",
+       "When the activity is necessary and the risk can be lowered"
+      ],
+      [
+       "Share",
+       "Transfer part of the risk (insurance or contract)",
+       "When transfer is cheaper than bearing it"
+      ],
+      [
+       "Accept",
+       "Bear the risk with monitoring",
+       "When treatment costs more than the risk"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Comparing control cost with risk",
+     "lines": [
+      [
+       "Annual expected risk before the control = 10% x 5,000,000",
+       "500,000"
+      ],
+      [
+       "After the control: 3% likelihood",
+       "150,000"
+      ],
+      [
+       "Reduction in expected risk",
+       "350,000"
+      ],
+      [
+       "Annual cost of the control",
+       "120,000"
+      ],
+      [
+       "Net benefit",
+       "230,000"
+      ],
+      [
+       "The decision",
+       "Implement the control"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Tolerance limits"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The tolerance limit is set by the board rather than by executive management alone.",
+      "A breach requires a written action rather than a verbal explanation.",
+      "Aggregated risk may breach the limit even where each single risk sits within it."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The limits rule: individual risk is measured alone, total risk is measured with the rest. A portfolio whose every element is acceptable may be unacceptable together."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس الخطر",
+     "lines": [
+      [
+       "درجة الخطر = الاحتمال × الأثر",
+       "الأساس"
+      ],
+      [
+       "الخطر المتوقع = الاحتمال × قيمة الخسارة",
+       "مالي"
+      ],
+      [
+       "الخطر المتبقي = الخطر المتأصل × (١ − أثر الضوابط)",
+       "بعد الضوابط"
+      ],
+      [
+       "صافي منفعة الضابط = الخفض في الخطر المتوقع − تكلفة الضابط",
+       "قرار"
+      ],
+      [
+       "نسبة التغطية التأمينية = مبلغ التأمين ÷ الخسارة القصوى المحتملة",
+       "مشاركة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "حد التحمل يُعتمد من مجلس الإدارة",
+       "قاعدة"
+      ],
+      [
+       "تجاوز الحد يُوثق ويُعالج بخطة",
+       "قاعدة"
+      ],
+      [
+       "المخاطر المتجمعة تُقاس مجتمعة",
+       "قاعدة"
+      ],
+      [
+       "الضابط يُقيَّم بتكلفته مقابل الخطر الذي يخفضه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع كلمات تحكم الباب: تحديد، تقييم، استجابة، متابعة. ومن يقفز من التحديد إلى الاستجابة يشتري ضوابط لحل مشكلة لم يحددها بعد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring risk",
+     "lines": [
+      [
+       "Risk score = likelihood x impact",
+       "The base"
+      ],
+      [
+       "Expected risk = likelihood x loss value",
+       "Financial"
+      ],
+      [
+       "Residual risk = inherent risk x (1 - effect of controls)",
+       "After controls"
+      ],
+      [
+       "Net benefit of a control = reduction in expected risk - cost of the control",
+       "Decision"
+      ],
+      [
+       "Insurance coverage ratio = sum insured / maximum probable loss",
+       "Sharing"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The tolerance limit is approved by the board",
+       "Rule"
+      ],
+      [
+       "A breach is documented and handled with a plan",
+       "Rule"
+      ],
+      [
+       "Aggregated risks are measured together",
+       "Rule"
+      ],
+      [
+       "A control is assessed by its cost against the risk it reduces",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four words govern the area: identify, assess, respond, monitor. Whoever jumps from identification to response buys controls for a problem not yet defined."
     }
    ]
   },
