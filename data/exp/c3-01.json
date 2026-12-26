@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "إدارة وظيفة المراجعة الداخلية",
+   "h_en": "Managing the internal audit function",
+   "ar": [
+    {"type": "p", "t": "إدارة الوظيفة ليست إدارة مهام فقط، بل إدارة نظام: سياسات مكتوبة، خطة مبنية على المخاطر، ميزانية وموارد، جودة، وعلاقة واضحة مع لجنة المراجعة. والوظيفة التي تُدار بالمهام تتحول إلى إدارة استجابة لا إدارة مخاطر."},
+    {"type": "table", "title": "مكونات إدارة الوظيفة", "head": ["المكوّن", "المخرج", "المؤشر"], "rows": [["الميثاق والسياسات", "وثيقة معتمدة", "اعتماد ومراجعة دورية"], ["الخطة السنوية", "تغطية مبنية على المخاطر", "نسبة التغطية للمخاطر العالية"], ["الميزانية", "موارد كافية", "الساعات المتاحة مقابل المطلوبة"], ["الجودة", "برنامج تحسين", "نتائج التقييم الداخلي والخارجي"], ["التقارير", "تواصل مع اللجنة", "عدد الاجتماعات والموضوعات"]]},
+    {"type": "h", "t": "الاستعانة بمقدم خدمة خارجي"},
+    {"type": "ul", "items": ["يجوز عند نقص الخبرة أو الطاقة، بشرط بقاء المسؤولية على الوظيفة لا على المقدم.", "يُقيَّم المقدم على: الكفاءة، والاستقلال، والجودة، والتكلفة، والقدرة على العمل داخل الإطار.", "الميثاق والخطة يبقيان معتمدين من الداخل، ولا يُفوَّض الحكم المهني بالكامل.", "العقد يحدد الملكية والسرية والوصول والحق في مراجعة العمل."]},
+    {"type": "calc", "title": "قرار الاستعانة بمقدم خارجي", "lines": [["الساعات المطلوبة سنويًا", "٤٬٠٠٠"], ["الساعات المتاحة داخليًا", "٢٬٨٠٠"], ["الفجوة", "١٬٢٠٠ ساعة"], ["تكلفة الساعة الداخلية", "١٠٠"], ["تكلفة الساعة الخارجية", "١٨٠"], ["تكلفة الفجوة داخليًا (تعيين)", "١٢٠٬٠٠٠ سنويًا + أعباء"], ["تكلفة الفجوة خارجيًا", "٢١٦٬٠٠٠"]]},
+    {"type": "note", "t": "قاعدة القرار: الاستعانة الخارجية حل لفجوة محددة لا بديل عن الوظيفة. من يفوّض كل شيء يبقى بلا قدرة على تقييم ما وصله."}
+   ],
+   "en": [
+    {"type": "p", "t": "Managing the function is not managing tasks but managing a system: written policies, a risk-based plan, budget and resources, quality, and a clear relationship with the audit committee. A function managed by tasks becomes a response department rather than a risk function."},
+    {"type": "table", "title": "Components of running the function", "head": ["Component", "Output", "Indicator"], "rows": [["Charter and policies", "An approved document", "Approval and periodic review"], ["Annual plan", "Risk-based coverage", "Coverage of high risks"], ["Budget", "Adequate resources", "Available against required hours"], ["Quality", "An improvement programme", "Internal and external assessment results"], ["Reporting", "Communication with the committee", "Meetings and topics covered"]]},
+    {"type": "h", "t": "Engaging an external provider"},
+    {"type": "ul", "items": ["Permitted where expertise or capacity is short, provided responsibility stays with the function rather than the provider.", "The provider is assessed on competence, independence, quality, cost and ability to work within the framework.", "The charter and plan remain approved internally, and professional judgement is not fully delegated.", "The contract fixes ownership, confidentiality, access and the right to review the work."]},
+    {"type": "calc", "title": "Deciding on an external provider", "lines": [["Hours required annually", "4,000"], ["Hours available internally", "2,800"], ["The gap", "1,200 hours"], ["Internal cost per hour", "100"], ["External cost per hour", "180"], ["Cost of the gap internally (a hire)", "120,000 a year plus on-costs"], ["Cost of the gap externally", "216,000"]]},
+    {"type": "note", "t": "The decision rule: outsourcing solves a defined gap rather than replacing the function. Whoever delegates everything is left unable to judge what comes back."}
+   ]
+  },
+  {
+   "h_ar": "العلاقة مع لجنة المراجعة",
+   "h_en": "The relationship with the audit committee",
+   "ar": [
+    {"type": "p", "t": "لجنة المراجعة هي العميل الحقيقي للمراجعة الداخلية، لا الإدارة التنفيذية. وهذا يحدد شكل التقرير: ما يهم اللجنة هو الخطر والحكم والاتجاه، لا تفاصيل الإجراءات."},
+    {"type": "table", "title": "ما يُعرض على اللجنة", "head": ["الموضوع", "التكرار", "المحتوى"], "rows": [["الخطة السنوية", "سنويًا", "التغطية والمخاطر والموارد"], ["نتائج المهام الجوهرية", "كل اجتماع", "الحكم والأثر والتوصيات"], ["متابعة التوصيات", "كل اجتماع", "نسبة الإغلاق والمتأخر"], ["مؤشرات المخاطر", "ربع سنوي", "الاتجاه والتغير"], ["الجودة", "سنويًا", "نتائج التقييم والتحسين"]]},
+    {"type": "h", "t": "قواعد التعامل"},
+    {"type": "ul", "items": ["الاجتماع الخاص مع اللجنة (بلا إدارة) حق يجب استخدامه لا حفظه.", "التصعيد إلى اللجنة عند رفض معالجة خطر جوهري.", "الخطة تُعتمد من اللجنة، وأي تغيير جوهري يُعرض عليها.", "تقييم رئيس المراجعة يتم بمدخل من اللجنة."]},
+    {"type": "calc", "title": "عرض مختصر لأداء الوظيفة", "lines": [["مهام مخططة", "٢٤"], ["مهام منجزة", "٢٢"], ["نسبة الإنجاز", "٩٢٪"], ["توصيات مفتوحة", "٤٠"], ["مغلقة في الوقت", "٢٦"], ["نسبة الإغلاق", "٦٥٪"], ["الرسالة للجنة", "الإنجاز جيد والمتابعة تحتاج إجراءً"]]},
+    {"type": "note", "t": "قاعدة العرض: رسالة واحدة، رقم واحد، طلب واحد. اللجنة لا تحتاج تقريرًا طويلًا بل قرارًا واضحًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "The audit committee is internal audit's real client rather than executive management. That shapes the report: what matters to the committee is risk, judgement and direction, not procedure detail."},
+    {"type": "table", "title": "What goes to the committee", "head": ["Topic", "Frequency", "Content"], "rows": [["Annual plan", "Annually", "Coverage, risks and resources"], ["Results of key engagements", "Each meeting", "Judgement, effect and recommendations"], ["Recommendation follow-up", "Each meeting", "Closure rate and overdue items"], ["Risk indicators", "Quarterly", "Direction and change"], ["Quality", "Annually", "Assessment results and improvement"]]},
+    {"type": "h", "t": "Working rules"},
+    {"type": "ul", "items": ["The private session without management is a right to be used rather than preserved.", "Escalate to the committee where a material risk is refused treatment.", "The plan is approved by the committee, and any material change is presented to it.", "The head of audit's appraisal includes input from the committee."]},
+    {"type": "calc", "title": "A short performance summary", "lines": [["Engagements planned", "24"], ["Completed", "22"], ["Completion rate", "92%"], ["Open recommendations", "40"], ["Closed on time", "26"], ["Closure rate", "65%"], ["The message to the committee", "Delivery is sound and follow-up needs action"]]},
+    {"type": "note", "t": "The presentation rule: one message, one figure, one ask. The committee needs a clear decision rather than a long report."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "موارد الوظيفة", "lines": [["فجوة الساعات = المطلوبة − المتاحة", "تخطيط"], ["تكلفة الفجوة داخليًا = الساعات × التكلفة الداخلية + الأعباء", "قرار"], ["تكلفة الفجوة خارجيًا = الساعات × التكلفة الخارجية", "قرار"], ["نسبة التغطية = ساعات الخطة ÷ الساعات المتاحة", "واقعية"]]},
+    {"type": "calc", "title": "قواعد", "lines": [["الوظيفة مسؤولة عن العمل ولو نفذه مقدم خارجي", "قاعدة"], ["الخطة والميثاق يعتمدهما الداخل", "قاعدة"], ["الحكم المهني لا يُفوَّض بالكامل", "قاعدة"], ["التصعيد للجنة عند رفض معالجة خطر جوهري", "قاعدة"]]},
+    {"type": "note", "t": "ثلاث كلمات: ميثاق، خطة، جودة. الميثاق يعطي السلطة، والخطة توزع الموارد، والجودة تحفظ المصداقية."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Function resources", "lines": [["Hour gap = required - available", "Planning"], ["Internal cost of the gap = hours x internal rate + on-costs", "Decision"], ["External cost of the gap = hours x external rate", "Decision"], ["Coverage = plan hours / available hours", "Realism"]]},
+    {"type": "calc", "title": "Rules", "lines": [["The function remains responsible for work performed by an external provider", "Rule"], ["The plan and charter are approved internally", "Rule"], ["Professional judgement is not fully delegated", "Rule"], ["Escalate to the committee where treatment of a material risk is refused", "Rule"]]},
+    {"type": "note", "t": "Three words: charter, plan, quality. The charter grants authority, the plan allocates resources, and quality preserves credibility."}
+   ]
+  }
+ ]
+}
