@@ -27,13 +27,20 @@ def gen_index():
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
                 '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
+                '<a class="chip" href="coverage.html"><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official coverage</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a><a class="chip" href="glossary.html"><span class="ar">قاموس المصطلحات</span><span class="en">Glossary</span></a><a class="chip" href="cards.html"><span class="ar">بطاقات واختبار سريع</span><span class="en">Flashcards</span></a><a class="chip" href="faq.html"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a><a class="chip" href="mock.html"><span class="ar">محاكي بالوقت</span><span class="en">Timed mock</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
-    body.append('</div><p class="fine"><span class="ar">%s موضوعًا في المنهج · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (ad(total), ad(pub), total, pub))
+    if pub >= total:
+        _cl = ('<span class="ar">%s موضوعًا في المنهج، وكلها منشورة الآن.</span>'
+               '<span class="en">%d topics in the outline, all of them published now.</span>' % (ad(total), total))
+    else:
+        _cl = ('<span class="ar">%s موضوعًا في المنهج · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span>'
+               '<span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span>' % (ad(total), ad(pub), total, pub))
+    body.append('</div><p class="fine">%s</p></section>' % _cl)
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
@@ -46,7 +53,7 @@ def gen_index():
         ('ملخص وقواعد وPDF', 'Summary, rules, PDF', 'ملخص الفصل وقواعده وملف تحميل', 'Chapter summary, rules and a download')]:
         body.append(card(a, e, '#', d_ar, d_en))
     body.append('</div></section>')
-    body.append('''<div class="note"><span class="ar"><b>تنبيه لمن يختبر بالعربية:</b> الاختبار بالعربية ما زال على مخطط ٢٠١٩ حتى ٢٧ ديسمبر ٢٠٢٦ (الجزء الأول Internal Audit Basics، والثاني Internal Audit Practice، والثالث Internal Audit Knowledge Elements)، وينتقل إلى مخطط ٢٠٢٥ المستخدم في هذا الموقع في ٢٨ ديسمبر ٢٠٢٦. راجع <a href="register.html">صفحة الرسوم والتسجيل</a> للتفصيل.</span><span class="en"><b>If you sit in Arabic:</b> the Arabic exam stays on the 2019 syllabus through 27 December 2026 (Part 1 Internal Audit Basics, Part 2 Internal Audit Practice, Part 3 Internal Audit Knowledge Elements) and moves to the 2025 syllabus used on this site on 28 December 2026. See the <a href="register.html">fees and registration page</a> for the detail.</span></div>''')
+    body.append('''<div class="note"><span class="ar"><b>عن نسخة المنهج والاختبار بالعربية:</b> الموقع مبني على المواصفات التفصيلية الرسمية للاختبار V2.09.2024 (© ٢٠٢٤)، وهي النسخة المعمول بها من ٢٠٢٥. والمعهد ينشر مناهج الأجزاء الثلاثة بالإنجليزية وبالعربية على صفحة المناهج الرسمية، فراجع منها نسخة اللغة التي ستختبر بها ومواعيد سريانها قبل الحجز. تفاصيل الرسوم والمواعيد على <a href="register.html">صفحة الرسوم والتسجيل</a>.</span><span class="en"><b>On the syllabus version and the Arabic exam:</b> this site follows the official Expanded Test Specifications V2.09.2024 (© 2024), in force from 2025. The IIA publishes the syllabus for all three parts in English and in Arabic on its official syllabus page, so check the version for the language you will sit, and its effective dates, before you book. Fees and dates are on the <a href="register.html">fees and registration page</a>.</span></div>''')
     body.append('<section class="sec"><h2><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></h2>'
                 '<div class="ar"><ul><li>ثلاثة أجزاء، كلها أسئلة اختيار من متعدد على الحاسب، بدون أسئلة مقالية.</li>'
                 '<li>الجزء الأول ١٢٥ سؤالًا في ١٥٠ دقيقة، والجزء الثاني ١٠٠ سؤال في ١٢٠ دقيقة، والجزء الثالث ١٠٠ سؤال في ١٢٠ دقيقة.</li>'
@@ -152,7 +159,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cia.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/coverage.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
