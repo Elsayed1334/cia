@@ -16,6 +16,7 @@ body = ['<h1><span class="ar">تغطية المنهج الرسمي</span><span c
  '<p class="sub"><span class="ar">المنهج الرسمي لامتحان CIA الصادر عن معهد المراجعين الداخليين (IIA) في ثلاث نسخ: المواصفات التفصيلية للاختبار V2.09.2024 (© ٢٠٢٤)، وهي النسخة المعمول بها من ٢٠٢٥. لكل جزء أقسام رسمية بأوزانها، وهذا الجدول يعرض كل قسم رسمي باسمه الرسمي ووزنه، ومقابله الموضوعات المنشورة التي تغطيه. كل أقسام المنهج الرسمي الـ١١ لها موضوعات مكتوبة على الموقع.</span>'
  '<span class="en">The official CIA syllabus published by the Institute of Internal Auditors (IIA): the Expanded Test Specifications V2.09.2024 (© 2024), in force from 2025. Each part has official sections with weights; the table lists every official section by its official name and weight next to the published topics covering it. All 11 official sections have written topics on the site.</span></p>']
 total = 0
+gaps = []
 for p in topics.PARTS:
     n = p['n']
     body.append('<section class="sec"><h2><span class="ar">%s</span><span class="en">%s</span></h2><div class="tw"><table class="covtable"><thead><tr>'
@@ -27,10 +28,11 @@ for p in topics.PARTS:
         for slug, ta, te in s['topics']:
             if os.path.exists(os.path.join(ROOT, slug + '.html')):
                 lis.append('<li><a href="%s.html">%s<br><span class="en">%s</span></a></li>' % (slug, ta, te)); total += 1
-        cell = '<ul class="cov">%s</ul>' % ''.join(lis) if lis else '<span class="ar">قيد الكتابة</span><span class="en">In progress</span>'
+        if not lis: gaps.append('%s.%s' % (p['n'], s['k']))
+        cell = '<ul class="cov">%s</ul>' % ''.join(lis) if lis else '<span class="ar">لا يوجد موضوع بعد</span><span class="en">No topic yet</span>'
         body.append('<tr><td><b>%s.</b> %s<br><span class="en">%s. %s</span></td><td>%d%%</td><td>%s</td></tr>' % (s['k'], s['ar'], s['k'], s['en'], s['pct'], cell))
     body.append('</tbody></table></div><p class="fine"><span class="ar">المصدر الرسمي للجزء %d: <a href="%s" target="_blank" rel="noopener">IIA Expanded Test Specifications — %s (PDF)</a>.</span><span class="en">Official source for Part %d: <a href="%s" target="_blank" rel="noopener">IIA Expanded Test Specifications, %s (PDF)</a>.</span></p></section>' % (n, PDF[n], PART_EN[n], n, PDF[n], PART_EN[n]))
-body.append('<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة المدرجة: %d.</span><span class="en">Total published topics listed: %d.</span></p>' % (total, total))
+body.append('<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة المدرجة: %d. الأقسام الرسمية بدون موضوع: %d من 11%s.</span><span class="en">Total published topics listed: %d. Official sections without a topic: %d of 11%s.</span></p>' % (total, len(gaps), (' (' + '، '.join(gaps) + ')') if gaps else '', total, len(gaps), (' (' + ', '.join(gaps) + ')') if gaps else ''))
 body.append('<section class="sec"><h2><span class="ar">المصدر والنسخة</span><span class="en">Source and version</span></h2><p class="fine">'
  '<span class="ar">معهد المراجعين الداخليين — صفحة مناهج CIA: <a href="%s" target="_blank" rel="noopener">theiia.org (CIA exam syllabus)</a>، ومنها تُحمَّل نسخة كل جزء بالعربية والإنجليزية. النسخة المعتمدة هنا: Expanded Test Specifications V2.09.2024. الأسماء الرسمية للأقسام وأوزانها منقولة كما هي، والشرح والأسئلة من تأليفنا.</span>'
  '<span class="en">Institute of Internal Auditors — CIA syllabus page: <a href="%s" target="_blank" rel="noopener">theiia.org</a>, where each part is published in Arabic and English. The version used here is the Expanded Test Specifications V2.09.2024. Official section names and weights are verbatim; the explanations and questions are ours.</span></p></section>' % (IIA, IIA))

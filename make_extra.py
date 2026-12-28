@@ -30,10 +30,10 @@ def pdf_from(htmlname, pdfname):
 def gen_register():
     body = []
     body.append('<h1><span class="ar">التسجيل والرسوم والمواعيد</span><span class="en">Registration, fees and dates</span></h1>')
-    body.append('<p class="sub"><span class="ar">كل ما تحتاجه قبل الدفع: خطوات التسجيل، شروط الأهلية، الرسوم الرسمية بالأرقام، مدة الصلاحية، إعادة الجدولة، وسياسة الإعادة والدرجات. الأرقام منشورة كما هي على موقع IIA في ٢٥ ديسمبر ٢٠٢٦، ورسوم IIA تتغير في ٤ يناير ٢٠٢٧.</span>'
-                '<span class="en">What you need before paying: the application steps, eligibility, the official fees, validity windows, rescheduling, retake and scoring. Figures are as published by The IIA on 25 December 2026, and IIA pricing changes on 4 January 2027.</span></p>')
-    body.append('<div class="note"><span class="ar">قبل أي شيء: الاختبار بالعربية ما زال على <b>مخطط ٢٠١٩</b> حتى ٢٧ ديسمبر ٢٠٢٦، وينتقل إلى <b>مخطط ٢٠٢٥</b> في ٢٨ ديسمبر ٢٠٢٦. هذا الموقع مبني على مخطط ٢٠٢٥، وهو ما سيُختبر بالعربية من ٢٨ ديسمبر ٢٠٢٦. التفصيل في القسم السادس.</span>'
-                '<span class="en">First things first: the Arabic exam is still on the <b>2019 syllabus</b> through 27 December 2026 and moves to the <b>2025 syllabus</b> on 28 December 2026. This site is built on the 2025 syllabus, which is what the Arabic exam will test from 28 December 2026. Details in section 6.</span></div>')
+    body.append('<p class="sub"><span class="ar">كل ما تحتاجه قبل الدفع: خطوات التسجيل، شروط الأهلية، الرسوم الرسمية بالأرقام، مدة الصلاحية، إعادة الجدولة، وسياسة الإعادة والدرجات. الأرقام منشورة كما هي على موقع IIA في ٢٥ ديسمبر ٢٠٢٦؛ الرسوم قد تتغير، فراجع صفحة الرسوم الرسمية قبل الدفع.</span>'
+                '<span class="en">What you need before paying: the application steps, eligibility, the official fees, validity windows, rescheduling, retake and scoring. Figures are as published by The IIA on 25 December 2026; fees can change, so check the official fees page before paying.</span></p>')
+    body.append('<div class="note"><span class="ar">قبل أي شيء: هذا الموقع مبني على <b>مخطط ٢٠٢٥</b> (المواصفات التفصيلية V2.09.2024). والمعهد ينشر المنهج بالعربية والإنجليزية، فراجع نسخة اللغة التي ستختبر بها ومواعيد سريانها على صفحة المناهج الرسمية. التفصيل في القسم السادس.</span>'
+                '<span class="en">First things first: this site is built on the <b>2025 syllabus</b> (Expanded Test Specifications V2.09.2024). The IIA publishes the syllabus in Arabic and English, so check the version for the language you will sit, and its effective dates, on the official syllabus page. Details in section 6.</span></div>')
 
     # 1 steps
     ar = '<ol>' + ''.join('<li>%s</li>' % x for x in [
@@ -88,14 +88,14 @@ def gen_register():
            '<div class="cl"><span>الفرق</span><b>٥٢٥ دولارًا</b></div>'
            '<div class="cl"><span>كل محاولة إعادة = رسم الجزء مرة أخرى</span><b>+ ٢٨٠ إلى ٤٤٥</b></div></div>'
            '<p>كل الرسوم غير قابلة للاسترداد وغير قابلة للتحويل. وخصم العضو يُطبَّق فقط إذا كانت العضوية سارية ومظهرة في حساب CCMS قبل تقديم الطلب. خارج أمريكا الشمالية، يُطلب منك مراجعة المعهد الوطني المحلي لمعرفة العضوية والرسوم والضرائب المطبقة.</p>'
-           '<p class="fine">تنبيه: IIA أعلنت أن الأسعار ستتغير بدءًا من ٤ يناير ٢٠٢٧. الأرقام أعلاه هي السارية حتى ذلك التاريخ.</p>')
+           '<p class="fine">تنبيه: الأرقام أعلاه كما نشرها IIA في التاريخ المذكور؛ الرسوم قد تتغير، فراجع صفحة الرسوم الرسمية قبل الدفع.</p>')
     en += ('<div class="calc"><div style="font-weight:800;margin:0 0 6px">Total cost for a candidate who passes first time</div>'
            '<div class="cl"><span>Member: 120 + 310 + 280 + 280</span><b>USD 990</b></div>'
            '<div class="cl"><span>Non-member: 240 + 445 + 415 + 415</span><b>USD 1,515</b></div>'
            '<div class="cl"><span>Difference</span><b>USD 525</b></div>'
            '<div class="cl"><span>Each retake costs the part fee again</span><b>+ 280 to 445</b></div></div>'
            '<p>All fees are non-refundable and non-transferable. The member rate applies only if membership is active and visible in CCMS before the application is submitted. Outside North America, contact your National Institute for membership, pricing and applicable taxes.</p>'
-           '<p class="fine">Note: The IIA has announced that pricing changes from 4 January 2027. The figures above are those in force until then.</p>')
+           '<p class="fine">Note: the figures above are as published by The IIA on the date shown; fees can change, so check the official fees page before paying.</p>')
     body.append(sec('٣) الرسوم الرسمية', '3) The official fees', ar, en))
 
     # 4 dates and validity
@@ -125,17 +125,17 @@ def gen_register():
     body.append(sec('٥) الدرجات', '5) Scoring', ar, en))
 
     # 6 languages
-    ar = ('<p>الاختبار متاح بأربع عشرة لغة، منها <b>العربية</b>. وحالة العربية الآن مهمة لمن يذاكر بالعربية:</p>'
-          '<ul><li>العربية متاحة على <b>مخطط ٢٠١٩</b> حتى <b>٢٧ ديسمبر ٢٠٢٦</b>.</li>'
-          '<li>تنتقل العربية إلى <b>مخطط ٢٠٢٥</b> في <b>٢٨ ديسمبر ٢٠٢٦</b>.</li></ul>'
-          '<p>ومخطط ٢٠١٩ ثلاثة أجزاء بأسماء مختلفة: الجزء الأول أساسيات المراجعة الداخلية (Internal Audit Basics) ١٢٥ سؤالًا في ١٥٠ دقيقة، والثاني ممارسة المراجعة الداخلية (Internal Audit Practice) ١٠٠ سؤال في ١٢٠ دقيقة، والثالث عناصر معرفة المراجعة الداخلية (Internal Audit Knowledge Elements) ١٠٠ سؤال في ١٢٠ دقيقة. الأسماء والمحتوى تختلف عن مخطط ٢٠٢٥، لكن الموضوعات الجوهرية واحدة.</p>'
-          '<p>هذا الموقع مبني على <b>مخطط ٢٠٢٥</b>: الجزء الأول أساسيات المراجعة الداخلية، والثاني تنفيذ مهمة المراجعة، والثالث وظيفة المراجعة الداخلية. وهو ما سيُختبر بالعربية من ٢٨ ديسمبر ٢٠٢٦.</p>')
-    en = ('<p>The exam is offered in fourteen languages, including <b>Arabic</b>. The Arabic situation matters for anyone studying in Arabic:</p>'
-          '<ul><li>Arabic is on the <b>2019 syllabus</b> through <b>27 December 2026</b>.</li>'
-          '<li>Arabic moves to the <b>2025 syllabus</b> on <b>28 December 2026</b>.</li></ul>'
-          '<p>The 2019 syllabus has three parts under different names: Part 1 Internal Audit Basics (125 questions in 150 minutes), Part 2 Internal Audit Practice (100 questions in 120 minutes) and Part 3 Internal Audit Knowledge Elements (100 questions in 120 minutes). The names and the split differ from the 2025 syllabus, but the core subject matter is the same.</p>'
-          '<p>This site is built on the <b>2025 syllabus</b>: Part 1 Internal Audit Fundamentals, Part 2 Internal Audit Engagement and Part 3 Internal Audit Function, which is what the Arabic exam tests from 28 December 2026.</p>')
-    body.append(sec('٦) اللغات ومخطط ٢٠١٩ للعربية', '6) Languages and the Arabic 2019 syllabus', ar, en))
+    ar = ('<p>الاختبار متاح بأربع عشرة لغة، منها <b>العربية</b>.</p>'
+          '<ul><li>المنهج متاح بالعربية والإنجليزية على صفحة مناهج IIA الرسمية؛ راجع نسخة لغتك قبل الحجز.</li>'
+          '<li>هذا الموقع مبني على <b>مخطط ٢٠٢٥</b> (المواصفات التفصيلية V2.09.2024).</li></ul>'
+          '<p>الأجزاء الثلاثة في هذا المخطط: الجزء الأول أساسيات المراجعة الداخلية، والثاني تنفيذ مهمة المراجعة، والثالث وظيفة المراجعة الداخلية.</p>'
+          '<p>وأي اختلاف في أسماء الأجزاء أو عدد الأسئلة بين لغة وأخرى يُقرأ من وثيقة المنهج الرسمية للغة التي ستختبر بها ومن صفحة بنية الامتحان على موقع IIA، لأن المعهد يحدّثها وقد تتغير.</p>')
+    en = ('<p>The exam is offered in fourteen languages, including <b>Arabic</b>.</p>'
+          '<ul><li>The syllabus is published in Arabic and English on the IIA syllabus page; check your language version before booking.</li>'
+          '<li>This site is built on the <b>2025 syllabus</b> (Expanded Test Specifications V2.09.2024).</li></ul>'
+          '<p>The three parts in that syllabus are Part 1 Internal Audit Fundamentals, Part 2 Internal Audit Engagement and Part 3 Internal Audit Function.</p>'
+          '<p>Any difference in part names or item counts between languages is read from the official syllabus document for the language you will sit and from the exam-structure page on the IIA site, because the IIA updates both and they can change.</p>')
+    body.append(sec('٦) اللغات والمنهج بالعربية', '6) Languages and the Arabic syllabus', ar, en))
 
     # 7 tips
     ar = ('<ul><li>العضوية توفّر ٥٢٥ دولارًا على المسار الكامل، فاحسبها قبل الطلب.</li>'
@@ -167,7 +167,7 @@ def gen_register():
 
     open(os.path.join(ROOT, 'register.html'), 'w', encoding='utf-8').write(
         B.page('تسجيل CIA والرسوم والمواعيد — إتقان CIA',
-               'رسوم CIA الرسمية وشروط الأهلية ومدد الصلاحية وإعادة الجدولة وسياسة الإعادة، مع تنبيه مخطط ٢٠١٩ للعربية.',
+               'رسوم CIA الرسمية وشروط الأهلية ومدد الصلاحية وإعادة الجدولة وسياسة الإعادة، مع بيان نسخة المنهج الرسمية.',
                SITE + '/register.html', ''.join(body)))
     print('register.html')
     pdf_from('register.html', 'register.pdf')
