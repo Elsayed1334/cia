@@ -88,7 +88,7 @@ def block(b, lang):
     if t == 'ol':
         return '<ol>%s</ol>' % ''.join('<li>%s</li>' % esc(x) for x in b['items'])
     if t == 'note':
-        return '<div class="note">%s</div>' % esc(b['t'])
+        return '<div class="note" style="overflow-wrap:anywhere;word-break:break-word">%s</div>' % esc(b['t'])
     if t == 'table':
         head = ''.join('<th>%s</th>' % esc(h) for h in b['head'])
         rows = ''.join('<tr>%s</tr>' % ''.join('<td>%s</td>' % esc(c) for c in r) for r in b['rows'])
