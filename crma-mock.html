@@ -118,7 +118,7 @@ table thead th{background:#0b1a33;color:#f4ecd8}
     el.innerHTML = '<section class="sec"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between">' +
       '<div style="font-weight:800">' + L('سؤال','Question') + ' ' + (s.i+1) + ' / ' + s.qs.length + '</div>' +
       '<div style="font-weight:800">' + L('الوقت','Time') + ': <span id="clock">' + fmt(Math.max(0, s.left)) + '</span></div>' +
-      '<div>' + L('المجال','Domain') + ': ' + txt(q.d) + '</div></div>' +
+      '<div>' + L('القسم','Section') + ': ' + txt(q.d) + '</div></div>' +
       '<div style="margin:16px 0;font-weight:700;line-height:1.9">' + txt(q.q) + '</div>' + opts +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">' +
       '<button class="chip" id="prev" type="button">' + L('السابق','Previous') + '</button>' +
@@ -167,7 +167,7 @@ table thead th{background:#0b1a33;color:#f4ecd8}
     var pct = Math.round(100*tot/state.qs.length);
     el.innerHTML = '<section class="sec"><h2>' + L('النتيجة','Result') + '</h2>' +
       '<div style="font-size:30px;font-weight:800;margin:6px 0">' + tot + ' / ' + state.qs.length + ' — ' + pct + '%</div>' +
-      '<div class="tw"><table><thead><tr><th>' + L('المجال','Domain') + '</th><th>' + L('الصحيح','Correct') + '</th><th>' + L('النسبة','Rate') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<div class="tw"><table><thead><tr><th>' + L('القسم','Section') + '</th><th>' + L('الصحيح','Correct') + '</th><th>' + L('النسبة','Rate') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       '<p style="margin-top:14px"><button class="chip" id="again" type="button">' + L('امتحان جديد','New exam') + '</button></p></section>' +
       '<section class="sec"><h2>' + L('مراجعة الإجابات','Review') + '</h2>' + review + '</section>';
     document.getElementById('again').onclick = function(){ intro(); };
