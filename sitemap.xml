@@ -48,4 +48,9 @@
   <url><loc>https://cia.itqan-ifrs.com/c3-06.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cia.itqan-ifrs.com/c3-07.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://cia.itqan-ifrs.com/c3-08.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cia.itqan-ifrs.com/crma.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cia.itqan-ifrs.com/crma-s1.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cia.itqan-ifrs.com/crma-s2.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cia.itqan-ifrs.com/crma-s3.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cia.itqan-ifrs.com/crma-mock.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
