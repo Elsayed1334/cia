@@ -29,7 +29,8 @@ def gen_index():
                 '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
                 '<a class="chip" href="coverage.html"><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official coverage</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
-                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a><a class="chip" href="glossary.html"><span class="ar">قاموس المصطلحات</span><span class="en">Glossary</span></a><a class="chip" href="cards.html"><span class="ar">بطاقات واختبار سريع</span><span class="en">Flashcards</span></a><a class="chip" href="faq.html"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a><a class="chip" href="mock.html"><span class="ar">محاكي بالوقت</span><span class="en">Timed mock</span></a></div>')
+                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a><a class="chip" href="glossary.html"><span class="ar">قاموس المصطلحات</span><span class="en">Glossary</span></a><a class="chip" href="cards.html"><span class="ar">بطاقات واختبار سريع</span><span class="en">Flashcards</span></a><a class="chip" href="faq.html"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a><a class="chip" href="mock.html"><span class="ar">محاكي بالوقت</span><span class="en">Timed mock</span></a>'
+                '<a class="chip" href="cisa.html"><span class="ar">قسم CISA</span><span class="en">CISA section</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
@@ -41,6 +42,12 @@ def gen_index():
         _cl = ('<span class="ar">%s موضوعًا في المنهج · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span>'
                '<span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span>' % (ad(total), ad(pub), total, pub))
     body.append('</div><p class="fine">%s</p></section>' % _cl)
+    if os.path.exists(os.path.join(ROOT, 'cisa.html')):
+        body.append('<section class="sec"><h2><span class="ar">قسم CISA — مراجع نظم المعلومات</span><span class="en">CISA section — information systems auditing</span></h2><div class="grid">')
+        body.append(card('قسم CISA', 'CISA section', 'cisa.html',
+                         'خمسة مجالات، حالات عملية، بنك أسئلة ومحاكي ١٥٠ سؤالًا',
+                         'Five domains, practice cases, a question bank and a 150-question mock'))
+        body.append('</div><p class="fine"><span class="ar">CISA شهادة ISACA لمراجعة نظم المعلومات، وقسمها هنا مستقل عن محتوى CIA.</span><span class="en">CISA is ISACA’s information systems auditing credential; its section here is separate from the CIA content.</span></p></section>')
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
@@ -160,6 +167,9 @@ def gen_misc():
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cia.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
     urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/coverage.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    for c in ['cisa.html', 'cisa-d1.html', 'cisa-d2.html', 'cisa-d3.html', 'cisa-d4.html', 'cisa-d5.html', 'cisa-mock.html']:
+        if os.path.exists(os.path.join(ROOT, c)):
+            urls.append('/' + c)
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
