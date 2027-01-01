@@ -21,8 +21,16 @@ def sec(title_ar, title_en, blocks_ar, blocks_en, sid=None):
 
 def write(name, title, desc, body):
     html = B.page(title, desc, '%s/%s' % (SITE, name), body)
-    open(os.path.join(ROOT, name), 'w', encoding='utf-8').write(html)
-    print('written', name, len(html))
+    out = os.path.join(ROOT, name)
+    open(out, 'w', encoding='utf-8').write(html)
+    pdfdir = os.path.join(ROOT, 'pdfs')
+    os.makedirs(pdfdir, exist_ok=True)
+    pdf = os.path.join(pdfdir, name.replace('.html', '.pdf'))
+    import subprocess
+    subprocess.run(['google-chrome', '--headless', '--disable-gpu', '--no-sandbox', '--no-pdf-header-footer',
+                    '--virtual-time-budget=6000', '--print-to-pdf=' + pdf, 'file://' + out],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180)
+    print('written', name, len(html), 'pdf', os.path.getsize(pdf) if os.path.exists(pdf) else 0)
 
 
 # ---------------------------------------------------------------- hub page
@@ -163,7 +171,8 @@ def domain(slug, crumb_ar, crumb_en, t_ar, t_en, sub_ar, sub_en, tree_ar, tree_e
     chips = ''.join('<a class="chip" href="#s%d"><span class="ar">%s</span><span class="en">%s</span></a>' % (i, s[0], s[1])
                     for i, s in enumerate(sections, 1))
     chips += ('<a class="chip" href="#q"><span class="ar">أسئلة</span><span class="en">Questions</span></a>'
-              '<a class="chip" href="cisa.html"><span class="ar">قسم CISA</span><span class="en">CISA section</span></a>')
+              '<a class="chip" href="cisa.html"><span class="ar">قسم CISA</span><span class="en">CISA section</span></a>'
+              '<a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a>' % slug)
     body.append('<div class="chips">%s</div>' % chips)
     body.append('<section class="sec"><h2><span class="ar">شجرة الفهم</span><span class="en">Understanding tree</span></h2>'
                 '<div class="ar">%s</div><div class="en">%s</div></section>' % (
