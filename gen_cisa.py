@@ -172,7 +172,7 @@ def domain(slug, crumb_ar, crumb_en, t_ar, t_en, sub_ar, sub_en, tree_ar, tree_e
                     for i, s in enumerate(sections, 1))
     chips += ('<a class="chip" href="#q"><span class="ar">أسئلة</span><span class="en">Questions</span></a>'
               '<a class="chip" href="cisa.html"><span class="ar">قسم CISA</span><span class="en">CISA section</span></a>'
-              '<a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a>' % slug)
+              '<a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a>' % slug.replace('.html', ''))
     body.append('<div class="chips">%s</div>' % chips)
     body.append('<section class="sec"><h2><span class="ar">شجرة الفهم</span><span class="en">Understanding tree</span></h2>'
                 '<div class="ar">%s</div><div class="en">%s</div></section>' % (
